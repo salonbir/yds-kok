@@ -1,0 +1,845 @@
+{
+  "key": "gress",
+  "form": "gress / grad / gred",
+  "meaningTr": "adım atmak, yürümek",
+  "origin": "Latince gradi (gress-): adım atmak; gradus: adım, basamak",
+  "order": 29,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "grass",
+      "reasonTr": "Eski İngilizceden gelir ve 'çim, ot' demektir."
+    },
+    {
+      "word": "grateful",
+      "reasonTr": "Latince gratus (hoşa giden) kelimesinden gelir; 'minnettar' demektir. Adım atmakla ilgisi yoktur."
+    }
+  ],
+  "words": [
+    {
+      "key": "progress-noun",
+      "lemma": "progress",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "gress",
+      "formationTr": "pro- (ileri) + gress (adım atmak)",
+      "literalTr": "ileri adım",
+      "meaningsTr": [
+        "ilerleme, gelişme"
+      ],
+      "examples": [
+        {
+          "en": "She is making good progress in English.",
+          "tr": "İngilizcede iyi ilerliyor."
+        },
+        {
+          "en": "There has been little progress in the talks.",
+          "tr": "Görüşmelerde az ilerleme oldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "progress-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Medicine has made great ____ in the last century, and many diseases can now be cured.",
+          "options": [
+            "princess",
+            "congress",
+            "witness",
+            "progress",
+            "distress"
+          ],
+          "answer": "progress",
+          "explanationTr": "'make progress': ilerleme kaydetmek."
+        },
+        {
+          "key": "progress-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The teacher writes a report on each child's ____ at the end of the term.",
+          "options": [
+            "progress",
+            "princess",
+            "business",
+            "congress",
+            "process"
+          ],
+          "answer": "progress",
+          "explanationTr": "Öğretmen çocuğun 'gelişimini' raporlar."
+        },
+        {
+          "key": "progress-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The builders are making slow ____ because of the bad weather.",
+          "options": [
+            "sickness",
+            "access",
+            "congress",
+            "weakness",
+            "progress"
+          ],
+          "answer": "progress",
+          "explanationTr": "Kötü hava 'ilerlemeyi' yavaşlatır."
+        }
+      ]
+    },
+    {
+      "key": "progressive-adjective",
+      "lemma": "progressive",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "progress-noun",
+      "highlight": "gress",
+      "formationTr": "progress (ilerleme) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ilerici",
+        "giderek artan"
+      ],
+      "examples": [
+        {
+          "en": "The school is known for its progressive ideas.",
+          "tr": "Okul ilerici fikirleriyle tanınır."
+        },
+        {
+          "en": "It is a progressive disease.",
+          "tr": "Bu, giderek ilerleyen bir hastalık."
+        }
+      ],
+      "questions": [
+        {
+          "key": "progressive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Hearing loss in old age is usually ____: it gets a little worse every year.",
+          "options": [
+            "expensive",
+            "impressive",
+            "progressive",
+            "excessive",
+            "aggressive"
+          ],
+          "answer": "progressive",
+          "explanationTr": "Her yıl biraz kötüleşen durum 'giderek ilerleyen' bir durumdur."
+        },
+        {
+          "key": "progressive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The most ____ party in parliament supports social change and equal pay.",
+          "options": [
+            "passive",
+            "progressive",
+            "oppressive",
+            "expensive",
+            "excessive"
+          ],
+          "answer": "progressive",
+          "explanationTr": "Toplumsal değişimi destekleyen parti 'ilerici'dir."
+        },
+        {
+          "key": "progressive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Unlike their traditional neighbours, her parents were ____ and sent all their daughters to university.",
+          "options": [
+            "progressive",
+            "oppressive",
+            "impressive",
+            "aggressive",
+            "excessive"
+          ],
+          "answer": "progressive",
+          "explanationTr": "unlike karşıtlık kurar: komşular geleneksel, ailesi 'ilerici'dir."
+        }
+      ]
+    },
+    {
+      "key": "aggressive-adjective",
+      "lemma": "aggressive",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "gress",
+      "formationTr": "ag- (-e doğru) + gress (adım atmak) + -ive (sıfat yapar)",
+      "literalTr": "üstüne yürüyen",
+      "meaningsTr": [
+        "saldırgan",
+        "çok iddialı"
+      ],
+      "examples": [
+        {
+          "en": "The dog became aggressive when we came close.",
+          "tr": "Yaklaşınca köpek saldırganlaştı."
+        },
+        {
+          "en": "The company uses aggressive advertising.",
+          "tr": "Şirket çok iddialı reklam yapıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "aggressive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Male deer become ____ in autumn and often fight with each other.",
+          "options": [
+            "exclusive",
+            "impressive",
+            "progressive",
+            "passive",
+            "aggressive"
+          ],
+          "answer": "aggressive",
+          "explanationTr": "Birbiriyle dövüşen geyikler 'saldırgan'dır."
+        },
+        {
+          "key": "aggressive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "He apologised for his ____ behaviour after shouting at the nurse.",
+          "options": [
+            "progressive",
+            "impressive",
+            "passive",
+            "aggressive",
+            "inclusive"
+          ],
+          "answer": "aggressive",
+          "explanationTr": "Hemşireye bağırmak 'saldırgan' bir davranıştır."
+        },
+        {
+          "key": "aggressive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Some studies link violent video games to ____ behaviour in children.",
+          "options": [
+            "aggressive",
+            "extensive",
+            "impressive",
+            "inclusive",
+            "progressive"
+          ],
+          "answer": "aggressive",
+          "explanationTr": "Şiddet içeren oyunlar 'saldırgan' davranışla ilişkilendirilir."
+        }
+      ]
+    },
+    {
+      "key": "aggression-noun",
+      "lemma": "aggression",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "aggressive-adjective",
+      "highlight": "gress",
+      "formationTr": "ag- (-e doğru) + gress (adım atmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "saldırganlık",
+        "saldırı"
+      ],
+      "examples": [
+        {
+          "en": "Sport can be a safe way to express aggression.",
+          "tr": "Spor, saldırganlığı dışa vurmanın güvenli bir yolu olabilir."
+        },
+        {
+          "en": "The attack was an act of aggression.",
+          "tr": "Saldırı düşmanca bir eylemdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "aggression-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Lack of sleep may increase anger and ____ in young people.",
+          "options": [
+            "compassion",
+            "impression",
+            "profession",
+            "aggression",
+            "possession"
+          ],
+          "answer": "aggression",
+          "explanationTr": "Uykusuzluk öfkeyi ve 'saldırganlığı' artırabilir."
+        },
+        {
+          "key": "aggression-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The United Nations condemned the invasion as an act of ____.",
+          "options": [
+            "impression",
+            "aggression",
+            "compassion",
+            "succession",
+            "confession"
+          ],
+          "answer": "aggression",
+          "explanationTr": "İstila bir 'saldırı' eylemidir."
+        },
+        {
+          "key": "aggression-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Animals often show ____ when they are protecting their young.",
+          "options": [
+            "profession",
+            "admission",
+            "impression",
+            "recession",
+            "aggression"
+          ],
+          "answer": "aggression",
+          "explanationTr": "Hayvanlar yavrularını korurken 'saldırganlık' gösterir."
+        }
+      ]
+    },
+    {
+      "key": "congress-noun",
+      "lemma": "congress",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "gress",
+      "formationTr": "con- (birlikte) + gress (adım atmak)",
+      "literalTr": "bir araya gelme",
+      "meaningsTr": [
+        "kongre"
+      ],
+      "examples": [
+        {
+          "en": "The medical congress was held in Vienna.",
+          "tr": "Tıp kongresi Viyana'da yapıldı."
+        },
+        {
+          "en": "Congress passed the bill last night.",
+          "tr": "Kongre yasa tasarısını dün gece kabul etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "congress-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Doctors from sixty countries attended the international ____ on heart disease.",
+          "options": [
+            "process",
+            "address",
+            "congress",
+            "princess",
+            "progress"
+          ],
+          "answer": "congress",
+          "explanationTr": "Altmış ülkeden doktorun katıldığı şey 'kongre'dir."
+        },
+        {
+          "key": "congress-noun-q2",
+          "type": "vocabulary",
+          "prompt": "In the United States, new laws must be approved by ____ before the president signs them.",
+          "options": [
+            "Process",
+            "Congress",
+            "Progress",
+            "Princess",
+            "Business"
+          ],
+          "answer": "Congress",
+          "explanationTr": "ABD'de yasaları 'Kongre' onaylar."
+        },
+        {
+          "key": "congress-noun-q3",
+          "type": "vocabulary",
+          "prompt": "She presented her research at an annual ____ of historians.",
+          "options": [
+            "congress",
+            "princess",
+            "address",
+            "witness",
+            "progress"
+          ],
+          "answer": "congress",
+          "explanationTr": "Tarihçilerin yıllık 'kongresinde' sunum yapmıştır."
+        }
+      ]
+    },
+    {
+      "key": "regress-verb",
+      "lemma": "regress",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "gress",
+      "formationTr": "re- (geri) + gress (adım atmak)",
+      "literalTr": "geri adım atmak",
+      "meaningsTr": [
+        "gerilemek"
+      ],
+      "examples": [
+        {
+          "en": "Without practice, his skills began to regress.",
+          "tr": "Çalışmayınca becerileri gerilemeye başladı."
+        },
+        {
+          "en": "Some patients regress after leaving hospital.",
+          "tr": "Bazı hastalar hastaneden çıkınca geriler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "regress-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The child had learned to talk but began to ____ after the accident and stopped speaking.",
+          "options": [
+            "impress",
+            "succeed",
+            "regress",
+            "express",
+            "confess"
+          ],
+          "answer": "regress",
+          "explanationTr": "Konuşmayı öğrenmişken bırakması 'gerilediğini' gösterir."
+        },
+        {
+          "key": "regress-verb-q2",
+          "type": "vocabulary",
+          "prompt": "If treatment is stopped too early, the patient may ____ to an earlier stage of the illness.",
+          "options": [
+            "possess",
+            "confess",
+            "address",
+            "impress",
+            "regress"
+          ],
+          "answer": "regress",
+          "explanationTr": "Hastanın önceki evreye dönmesi 'gerilemek'tir."
+        },
+        {
+          "key": "regress-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Rather than improving, the economy has ____ to the level of twenty years ago.",
+          "options": [
+            "impressed",
+            "confessed",
+            "possessed",
+            "regressed",
+            "expressed"
+          ],
+          "answer": "regressed",
+          "explanationTr": "rather than karşıtlık kurar: ekonomi gelişmemiş, 'gerilemiştir'."
+        }
+      ]
+    },
+    {
+      "key": "gradual-adjective",
+      "lemma": "gradual",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "grad",
+      "formationTr": "gradu (adım) + -al (sıfat yapar)",
+      "literalTr": "adım adım",
+      "meaningsTr": [
+        "yavaş yavaş olan, kademeli"
+      ],
+      "examples": [
+        {
+          "en": "There was a gradual improvement in her health.",
+          "tr": "Sağlığında yavaş yavaş bir iyileşme oldu."
+        },
+        {
+          "en": "Learning is a gradual process.",
+          "tr": "Öğrenme kademeli bir süreçtir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "gradual-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The change was so ____ that nobody noticed it until years later.",
+          "options": [
+            "gradual",
+            "annual",
+            "visual",
+            "manual",
+            "sudden"
+          ],
+          "answer": "gradual",
+          "explanationTr": "Yıllarca fark edilmeyen değişim 'yavaş yavaş' olmuştur. sudden 'ani' demektir."
+        },
+        {
+          "key": "gradual-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Doctors recommend a ____ return to exercise after surgery, starting with short walks.",
+          "options": [
+            "virtual",
+            "visual",
+            "gradual",
+            "mutual",
+            "manual"
+          ],
+          "answer": "gradual",
+          "explanationTr": "Kısa yürüyüşle başlamak 'kademeli' dönüştür."
+        },
+        {
+          "key": "gradual-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Unlike an earthquake, which strikes suddenly, erosion is a slow and ____ process.",
+          "options": [
+            "punctual",
+            "casual",
+            "manual",
+            "gradual",
+            "mutual"
+          ],
+          "answer": "gradual",
+          "explanationTr": "Aniden gelen depremin tersine erozyon 'yavaş yavaş' ilerler."
+        }
+      ]
+    },
+    {
+      "key": "gradually-adverb",
+      "lemma": "gradually",
+      "pos": "adverb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "gradual-adjective",
+      "highlight": "grad",
+      "formationTr": "gradual (kademeli) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yavaş yavaş, giderek"
+      ],
+      "examples": [
+        {
+          "en": "The weather is gradually getting warmer.",
+          "tr": "Hava giderek ısınıyor."
+        },
+        {
+          "en": "He gradually learned to trust people.",
+          "tr": "Yavaş yavaş insanlara güvenmeyi öğrendi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "gradually-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The noise ____ faded as the train moved further and further away.",
+          "options": [
+            "mutually",
+            "gradually",
+            "suddenly",
+            "punctually",
+            "annually"
+          ],
+          "answer": "gradually",
+          "explanationTr": "Tren uzaklaştıkça ses 'yavaş yavaş' azalır."
+        },
+        {
+          "key": "gradually-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "Add the milk ____, a spoonful at a time, or the sauce will be spoiled.",
+          "options": [
+            "annually",
+            "punctually",
+            "immediately",
+            "suddenly",
+            "gradually"
+          ],
+          "answer": "gradually",
+          "explanationTr": "Kaşık kaşık eklemek 'yavaş yavaş' eklemektir."
+        },
+        {
+          "key": "gradually-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "Over the centuries, the river has ____ changed its course.",
+          "options": [
+            "instantly",
+            "immediately",
+            "gradually",
+            "suddenly",
+            "punctually"
+          ],
+          "answer": "gradually",
+          "explanationTr": "Yüzyıllar süren değişim 'yavaş yavaş' olur."
+        }
+      ]
+    },
+    {
+      "key": "graduate-verb",
+      "lemma": "graduate",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "grad",
+      "formationTr": "gradu (basamak) + -ate (fiil yapar)",
+      "literalTr": "basamak çıkmak",
+      "meaningsTr": [
+        "mezun olmak"
+      ],
+      "examples": [
+        {
+          "en": "She graduated from university in 2020.",
+          "tr": "2020'de üniversiteden mezun oldu."
+        },
+        {
+          "en": "He will graduate next summer.",
+          "tr": "Gelecek yaz mezun olacak."
+        }
+      ],
+      "questions": [
+        {
+          "key": "graduate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "After he ____ from medical school, he worked in a village for two years.",
+          "options": [
+            "hesitated",
+            "separated",
+            "educated",
+            "translated",
+            "graduated"
+          ],
+          "answer": "graduated",
+          "explanationTr": "Tıp fakültesinden 'mezun olduktan' sonra köyde çalışmıştır."
+        },
+        {
+          "key": "graduate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Students must pass all their courses before they can ____.",
+          "options": [
+            "graduate",
+            "hesitate",
+            "participate",
+            "imitate",
+            "isolate"
+          ],
+          "answer": "graduate",
+          "explanationTr": "Dersleri geçmeden 'mezun olunmaz'."
+        },
+        {
+          "key": "graduate-verb-q3",
+          "type": "preposition",
+          "prompt": "My brother graduated ____ a small college in the north.",
+          "options": [
+            "to",
+            "by",
+            "with",
+            "from",
+            "for"
+          ],
+          "answer": "from",
+          "explanationTr": "'graduate from': bir okuldan mezun olmak."
+        }
+      ]
+    },
+    {
+      "key": "graduation-noun",
+      "lemma": "graduation",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "graduate-verb",
+      "highlight": "grad",
+      "formationTr": "graduat (mezun olmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "mezuniyet"
+      ],
+      "examples": [
+        {
+          "en": "The whole family came to her graduation.",
+          "tr": "Mezuniyetine bütün aile geldi."
+        },
+        {
+          "en": "He found a job soon after graduation.",
+          "tr": "Mezuniyetten kısa süre sonra iş buldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "graduation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Most students start looking for a job a few months before their ____.",
+          "options": [
+            "population",
+            "graduation",
+            "imagination",
+            "hesitation",
+            "generation"
+          ],
+          "answer": "graduation",
+          "explanationTr": "Öğrenciler 'mezuniyetten' önce iş aramaya başlar."
+        },
+        {
+          "key": "graduation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The students threw their hats into the air at the ____ ceremony.",
+          "options": [
+            "translation",
+            "graduation",
+            "generation",
+            "population",
+            "immigration"
+          ],
+          "answer": "graduation",
+          "explanationTr": "'graduation ceremony': mezuniyet töreni."
+        },
+        {
+          "key": "graduation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Upon ____, all medical students must work in a public hospital for a year.",
+          "options": [
+            "graduation",
+            "vaccination",
+            "imitation",
+            "isolation",
+            "pronunciation"
+          ],
+          "answer": "graduation",
+          "explanationTr": "'upon graduation': mezun olunca."
+        }
+      ]
+    },
+    {
+      "key": "degrade-verb",
+      "lemma": "degrade",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "grad",
+      "formationTr": "de- (aşağı) + grad (basamak)",
+      "literalTr": "bir basamak aşağı indirmek",
+      "meaningsTr": [
+        "aşağılamak",
+        "kalitesini düşürmek, bozmak"
+      ],
+      "examples": [
+        {
+          "en": "The advert degrades women.",
+          "tr": "Reklam kadınları aşağılıyor."
+        },
+        {
+          "en": "Pollution has degraded the soil.",
+          "tr": "Kirlilik toprağın kalitesini düşürdü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "degrade-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Overgrazing by sheep has ____ the land so badly that little grows there now.",
+          "options": [
+            "persuaded",
+            "decorated",
+            "defended",
+            "degraded",
+            "delivered"
+          ],
+          "answer": "degraded",
+          "explanationTr": "Az şey yetiştiğine göre toprak 'bozulmuştur'."
+        },
+        {
+          "key": "degrade-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The prisoners complained that the guards ____ them by making them crawl on the floor.",
+          "options": [
+            "upgraded",
+            "delivered",
+            "degraded",
+            "persuaded",
+            "defended"
+          ],
+          "answer": "degraded",
+          "explanationTr": "Yerde süründürmek insanı 'aşağılamaktır'. upgrade 'yükseltmek' demektir."
+        },
+        {
+          "key": "degrade-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Plastic can take hundreds of years to ____ in the sea.",
+          "options": [
+            "persuade",
+            "upgrade",
+            "declare",
+            "decorate",
+            "degrade"
+          ],
+          "answer": "degrade",
+          "explanationTr": "Plastik denizde yüzyıllar sonra 'bozunur, parçalanır'."
+        }
+      ]
+    },
+    {
+      "key": "ingredient-noun",
+      "lemma": "ingredient",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "gred",
+      "formationTr": "in- (içine) + gred (adım atmak) + -ient (isim yapar)",
+      "literalTr": "içine giren şey",
+      "meaningsTr": [
+        "malzeme, içindeki madde",
+        "öge"
+      ],
+      "examples": [
+        {
+          "en": "Mix all the ingredients in a large bowl.",
+          "tr": "Bütün malzemeleri büyük bir kâsede karıştır."
+        },
+        {
+          "en": "Trust is a key ingredient of friendship.",
+          "tr": "Güven, arkadaşlığın temel ögesidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "ingredient-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The recipe has only four ____: flour, sugar, eggs and butter.",
+          "options": [
+            "documents",
+            "recipients",
+            "opponents",
+            "incidents",
+            "ingredients"
+          ],
+          "answer": "ingredients",
+          "explanationTr": "Un, şeker, yumurta ve tereyağı birer 'malzeme'dir."
+        },
+        {
+          "key": "ingredient-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The active ____ in this medicine comes from the bark of a tree.",
+          "options": [
+            "incident",
+            "accident",
+            "ingredient",
+            "recipient",
+            "opponent"
+          ],
+          "answer": "ingredient",
+          "explanationTr": "'active ingredient': etkin madde."
+        },
+        {
+          "key": "ingredient-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Hard work is an essential ____ of success.",
+          "options": [
+            "ingredient",
+            "incident",
+            "accident",
+            "opponent",
+            "agent"
+          ],
+          "answer": "ingredient",
+          "explanationTr": "Çok çalışmak başarının temel 'ögesi'dir."
+        }
+      ]
+    }
+  ]
+}

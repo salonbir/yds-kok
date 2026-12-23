@@ -1,0 +1,910 @@
+{
+  "key": "form",
+  "form": "form",
+  "meaningTr": "biçim",
+  "origin": "Latince forma: biçim, şekil",
+  "order": 27,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "former",
+      "reasonTr": "Eski İngilizcedeki 'ilk, önceki' kelimesinden gelir; 'eski, önceki' demektir. Biçimle ilgisi yoktur."
+    },
+    {
+      "word": "perform",
+      "reasonTr": "Aslı Eski Fransızca parfournir (tamamlamak) kelimesidir. 'form' yazılışı sonradan benzetilmiştir."
+    }
+  ],
+  "words": [
+    {
+      "key": "inform-verb",
+      "lemma": "inform",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "form",
+      "formationTr": "in- (içine) + form (biçim vermek)",
+      "literalTr": "zihinde biçimlendirmek",
+      "meaningsTr": [
+        "bilgi vermek, haber vermek"
+      ],
+      "examples": [
+        {
+          "en": "Please inform us of any changes.",
+          "tr": "Lütfen değişiklikleri bize bildirin."
+        },
+        {
+          "en": "The doctor informed her about the risks.",
+          "tr": "Doktor onu riskler hakkında bilgilendirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inform-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The airline ____ passengers by text message that their flight had been cancelled.",
+          "options": [
+            "transformed",
+            "confirmed",
+            "reformed",
+            "imposed",
+            "informed"
+          ],
+          "answer": "informed",
+          "explanationTr": "Havayolu yolculara mesajla 'haber vermiştir'."
+        },
+        {
+          "key": "inform-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Doctors must ____ patients about the possible side effects of a drug.",
+          "options": [
+            "transform",
+            "inform",
+            "reform",
+            "confirm",
+            "conform"
+          ],
+          "answer": "inform",
+          "explanationTr": "Hastaya yan etkiler hakkında 'bilgi verilir'."
+        },
+        {
+          "key": "inform-verb-q3",
+          "type": "preposition",
+          "prompt": "The police informed the family ____ his arrest late at night.",
+          "options": [
+            "with",
+            "by",
+            "of",
+            "from",
+            "for"
+          ],
+          "answer": "of",
+          "explanationTr": "'inform somebody of something': birine bir şeyi bildirmek."
+        }
+      ]
+    },
+    {
+      "key": "information-noun",
+      "lemma": "information",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "inform-verb",
+      "highlight": "form",
+      "formationTr": "inform (bilgi vermek) + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bilgi"
+      ],
+      "examples": [
+        {
+          "en": "You can find more information on our website.",
+          "tr": "Sitemizde daha fazla bilgi bulabilirsin."
+        },
+        {
+          "en": "This information is secret.",
+          "tr": "Bu bilgi gizlidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "information-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The website offers useful ____ about visas, hotels and local transport.",
+          "options": [
+            "immigration",
+            "information",
+            "imagination",
+            "formation",
+            "invitation"
+          ],
+          "answer": "information",
+          "explanationTr": "Site vize ve oteller hakkında 'bilgi' sunar."
+        },
+        {
+          "key": "information-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The spy was arrested for selling military ____ to a foreign government.",
+          "options": [
+            "information",
+            "pronunciation",
+            "formation",
+            "reservation",
+            "imitation"
+          ],
+          "answer": "information",
+          "explanationTr": "Casus askerî 'bilgi' satmıştır."
+        },
+        {
+          "key": "information-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Without enough ____, it is impossible to make a sensible decision.",
+          "options": [
+            "immigration",
+            "transportation",
+            "formation",
+            "examination",
+            "information"
+          ],
+          "answer": "information",
+          "explanationTr": "Karar vermek için yeterli 'bilgi' gerekir."
+        }
+      ]
+    },
+    {
+      "key": "informative-adjective",
+      "lemma": "informative",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "inform-verb",
+      "highlight": "form",
+      "formationTr": "inform (bilgi vermek) + -ative (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bilgilendirici"
+      ],
+      "examples": [
+        {
+          "en": "The guide gave an informative talk.",
+          "tr": "Rehber bilgilendirici bir konuşma yaptı."
+        },
+        {
+          "en": "The programme was both funny and informative.",
+          "tr": "Program hem eğlenceli hem bilgilendiriciydi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "informative-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The lecture was so ____ that I filled ten pages with notes.",
+          "options": [
+            "imaginative",
+            "negative",
+            "competitive",
+            "informative",
+            "talkative"
+          ],
+          "answer": "informative",
+          "explanationTr": "On sayfa not aldıran ders 'bilgilendirici'dir."
+        },
+        {
+          "key": "informative-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The leaflet is short but ____ and answers the most common questions about the disease.",
+          "options": [
+            "negative",
+            "talkative",
+            "informative",
+            "competitive",
+            "decorative"
+          ],
+          "answer": "informative",
+          "explanationTr": "Soruları yanıtlayan broşür 'bilgilendirici'dir."
+        },
+        {
+          "key": "informative-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Visitors found the museum tour highly ____, as they learned a great deal about local history.",
+          "options": [
+            "sensitive",
+            "negative",
+            "aggressive",
+            "informative",
+            "conservative"
+          ],
+          "answer": "informative",
+          "explanationTr": "Çok şey öğreten tur 'bilgilendirici'dir."
+        }
+      ]
+    },
+    {
+      "key": "reform-noun",
+      "lemma": "reform",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "form",
+      "formationTr": "re- (yeniden) + form (biçim)",
+      "literalTr": "yeniden biçimlendirme",
+      "meaningsTr": [
+        "reform, iyileştirme"
+      ],
+      "examples": [
+        {
+          "en": "The country needs economic reform.",
+          "tr": "Ülkenin ekonomik reforma ihtiyacı var."
+        },
+        {
+          "en": "The reforms improved the school system.",
+          "tr": "Reformlar okul sistemini iyileştirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reform-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The government introduced major ____ to modernise the health system.",
+          "options": [
+            "receipts",
+            "uniforms",
+            "refunds",
+            "rewards",
+            "reforms"
+          ],
+          "answer": "reforms",
+          "explanationTr": "Sağlık sistemini yenileyen şey 'reform'dur."
+        },
+        {
+          "key": "reform-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Teachers have long demanded a ____ of the outdated examination system.",
+          "options": [
+            "uniform",
+            "reform",
+            "record",
+            "reward",
+            "refund"
+          ],
+          "answer": "reform",
+          "explanationTr": "Eskimiş sınav sistemi için 'iyileştirme, reform' istenir."
+        },
+        {
+          "key": "reform-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The new leader promised tax ____ that would help poorer families.",
+          "options": [
+            "refund",
+            "uniform",
+            "reform",
+            "reward",
+            "platform"
+          ],
+          "answer": "reform",
+          "explanationTr": "'tax reform': vergi reformu."
+        }
+      ]
+    },
+    {
+      "key": "transform-verb",
+      "lemma": "transform",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "form",
+      "formationTr": "trans- (öteye) + form (biçim vermek)",
+      "literalTr": "biçimini değiştirmek",
+      "meaningsTr": [
+        "dönüştürmek"
+      ],
+      "examples": [
+        {
+          "en": "The internet has transformed our lives.",
+          "tr": "İnternet yaşamımızı dönüştürdü."
+        },
+        {
+          "en": "They transformed the old factory into a museum.",
+          "tr": "Eski fabrikayı müzeye dönüştürdüler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "transform-verb-q1",
+          "type": "vocabulary",
+          "prompt": "A caterpillar slowly ____ itself into a butterfly.",
+          "options": [
+            "transforms",
+            "transmits",
+            "translates",
+            "transports",
+            "informs"
+          ],
+          "answer": "transforms",
+          "explanationTr": "Tırtıl kelebeğe 'dönüşür'. transport 'taşımak' demektir."
+        },
+        {
+          "key": "transform-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Tourism ____ the quiet fishing village into a busy holiday resort.",
+          "options": [
+            "transported",
+            "translated",
+            "transformed",
+            "transferred",
+            "informed"
+          ],
+          "answer": "transformed",
+          "explanationTr": "Turizm köyü tatil yerine 'dönüştürmüştür'."
+        },
+        {
+          "key": "transform-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Solar panels ____ sunlight into electricity.",
+          "options": [
+            "translate",
+            "transform",
+            "transport",
+            "transcribe",
+            "inform"
+          ],
+          "answer": "transform",
+          "explanationTr": "Paneller güneş ışığını elektriğe 'dönüştürür'."
+        }
+      ]
+    },
+    {
+      "key": "transformation-noun",
+      "lemma": "transformation",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "transform-verb",
+      "highlight": "form",
+      "formationTr": "transform (dönüştürmek) + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "dönüşüm"
+      ],
+      "examples": [
+        {
+          "en": "The city has seen a remarkable transformation.",
+          "tr": "Şehir dikkat çekici bir dönüşüm geçirdi."
+        },
+        {
+          "en": "Digital transformation takes time.",
+          "tr": "Dijital dönüşüm zaman alır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "transformation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of the desert into farmland took more than thirty years.",
+          "options": [
+            "transcription",
+            "transportation",
+            "translation",
+            "information",
+            "transformation"
+          ],
+          "answer": "transformation",
+          "explanationTr": "Çölün tarlaya 'dönüşümü' otuz yıl sürmüştür."
+        },
+        {
+          "key": "transformation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Friends hardly recognised him after his physical ____.",
+          "options": [
+            "reservation",
+            "information",
+            "transportation",
+            "transformation",
+            "translation"
+          ],
+          "answer": "transformation",
+          "explanationTr": "Tanınmayacak kadar değişmek bir 'dönüşüm'dür."
+        },
+        {
+          "key": "transformation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The industrial revolution brought about a complete ____ of society.",
+          "options": [
+            "transformation",
+            "transportation",
+            "examination",
+            "vaccination",
+            "translation"
+          ],
+          "answer": "transformation",
+          "explanationTr": "Sanayi devrimi toplumu baştan sona 'dönüştürmüştür'."
+        }
+      ]
+    },
+    {
+      "key": "conform-verb",
+      "lemma": "conform",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "form",
+      "formationTr": "con- (birlikte) + form (biçim)",
+      "literalTr": "aynı biçime girmek",
+      "meaningsTr": [
+        "uymak, uygun olmak"
+      ],
+      "examples": [
+        {
+          "en": "All toys must conform to safety rules.",
+          "tr": "Bütün oyuncaklar güvenlik kurallarına uymalıdır."
+        },
+        {
+          "en": "He refused to conform to social norms.",
+          "tr": "Toplumsal kurallara uymayı reddetti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conform-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Buildings that do not ____ to the new safety standards will be closed.",
+          "options": [
+            "inform",
+            "confess",
+            "confuse",
+            "confirm",
+            "conform"
+          ],
+          "answer": "conform",
+          "explanationTr": "'conform to standards': ölçütlere uymak. confirm 'doğrulamak' demektir."
+        },
+        {
+          "key": "conform-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Teenagers often feel pressure to ____ and dress like everybody else.",
+          "options": [
+            "confess",
+            "conform",
+            "confuse",
+            "transform",
+            "inform"
+          ],
+          "answer": "conform",
+          "explanationTr": "Herkes gibi giyinmek topluluğa 'uymaktır'."
+        },
+        {
+          "key": "conform-verb-q3",
+          "type": "preposition",
+          "prompt": "The product does not conform ____ European regulations.",
+          "options": [
+            "at",
+            "from",
+            "to",
+            "for",
+            "by"
+          ],
+          "answer": "to",
+          "explanationTr": "'conform to': bir şeye uymak."
+        }
+      ]
+    },
+    {
+      "key": "uniform-adjective",
+      "lemma": "uniform",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "form",
+      "formationTr": "uni- (tek) + form (biçim)",
+      "literalTr": "tek biçimli",
+      "meaningsTr": [
+        "tek tip, aynı"
+      ],
+      "examples": [
+        {
+          "en": "The houses are uniform in size.",
+          "tr": "Evlerin büyüklüğü aynıdır."
+        },
+        {
+          "en": "We need uniform rules for all schools.",
+          "tr": "Bütün okullar için tek tip kurallara ihtiyacımız var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "uniform-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Factory bricks are ____ in shape, unlike handmade ones, which all differ slightly.",
+          "options": [
+            "unclear",
+            "unusual",
+            "unique",
+            "uniform",
+            "urgent"
+          ],
+          "answer": "uniform",
+          "explanationTr": "unlike karşıtlık kurar: el yapımı olanlar farklı, fabrikanınkiler 'aynı'dır."
+        },
+        {
+          "key": "uniform-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "For even cooking, cut the potatoes into pieces of ____ size.",
+          "options": [
+            "uniform",
+            "unknown",
+            "unequal",
+            "uncertain",
+            "unlimited"
+          ],
+          "answer": "uniform",
+          "explanationTr": "Eşit pişmesi için parçalar 'aynı' boyda olmalıdır."
+        },
+        {
+          "key": "uniform-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The prices are not ____ across the country but vary from region to region.",
+          "options": [
+            "uniform",
+            "unhappy",
+            "urgent",
+            "universal",
+            "united"
+          ],
+          "answer": "uniform",
+          "explanationTr": "Bölgeden bölgeye değişen fiyat 'tek tip' değildir."
+        }
+      ]
+    },
+    {
+      "key": "formal-adjective",
+      "lemma": "formal",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "form",
+      "formationTr": "form (biçim) + -al (sıfat yapar)",
+      "literalTr": "biçime uygun",
+      "meaningsTr": [
+        "resmî"
+      ],
+      "examples": [
+        {
+          "en": "You should use formal language in this letter.",
+          "tr": "Bu mektupta resmî bir dil kullanmalısın."
+        },
+        {
+          "en": "He has no formal education.",
+          "tr": "Resmî bir eğitimi yok."
+        }
+      ],
+      "questions": [
+        {
+          "key": "formal-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Guests must wear ____ clothes, such as a suit or an evening dress.",
+          "options": [
+            "global",
+            "casual",
+            "formal",
+            "normal",
+            "final"
+          ],
+          "answer": "formal",
+          "explanationTr": "Takım elbise ve gece elbisesi 'resmî' giysilerdir. casual 'günlük' demektir."
+        },
+        {
+          "key": "formal-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "After several friendly talks, the two companies signed a ____ agreement.",
+          "options": [
+            "floral",
+            "formal",
+            "mental",
+            "tidal",
+            "rural"
+          ],
+          "answer": "formal",
+          "explanationTr": "Dostça konuşmalardan sonra 'resmî' anlaşma imzalanır."
+        },
+        {
+          "key": "formal-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The customer was so angry that she made a ____ complaint in writing.",
+          "options": [
+            "mental",
+            "rural",
+            "royal",
+            "formal",
+            "global"
+          ],
+          "answer": "formal",
+          "explanationTr": "'a formal complaint': resmî şikâyet."
+        }
+      ]
+    },
+    {
+      "key": "informal-adjective",
+      "lemma": "informal",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "formal-adjective",
+      "highlight": "form",
+      "formationTr": "in- (olumsuz) + formal (resmî)",
+      "literalTr": null,
+      "meaningsTr": [
+        "resmî olmayan, samimi"
+      ],
+      "examples": [
+        {
+          "en": "The meeting was short and informal.",
+          "tr": "Toplantı kısa ve samimiydi."
+        },
+        {
+          "en": "This word is only used in informal speech.",
+          "tr": "Bu kelime yalnızca günlük konuşmada kullanılır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "informal-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The dinner will be ____, so there is no need to wear a tie.",
+          "options": [
+            "intentional",
+            "illegal",
+            "immortal",
+            "internal",
+            "informal"
+          ],
+          "answer": "informal",
+          "explanationTr": "Kravat gerekmediğine göre yemek 'resmî değildir'."
+        },
+        {
+          "key": "informal-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Emails to close friends are usually written in an ____ style.",
+          "options": [
+            "annual",
+            "external",
+            "illegal",
+            "informal",
+            "educational"
+          ],
+          "answer": "informal",
+          "explanationTr": "Yakın arkadaşa 'samimi' bir dille yazılır."
+        },
+        {
+          "key": "informal-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Before the official talks, the ministers had an ____ chat over coffee.",
+          "options": [
+            "informal",
+            "agricultural",
+            "annual",
+            "external",
+            "illegal"
+          ],
+          "answer": "informal",
+          "explanationTr": "Resmî görüşmeden önceki kahve sohbeti 'resmî olmayan' bir sohbettir."
+        }
+      ]
+    },
+    {
+      "key": "formation-noun",
+      "lemma": "formation",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "form",
+      "formationTr": "form (biçim) + -ation (isim yapar)",
+      "literalTr": "biçimlenme",
+      "meaningsTr": [
+        "oluşum, oluşma"
+      ],
+      "examples": [
+        {
+          "en": "The formation of the new government took weeks.",
+          "tr": "Yeni hükûmetin kurulması haftalar sürdü."
+        },
+        {
+          "en": "The rock formations here are very old.",
+          "tr": "Buradaki kaya oluşumları çok eskidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "formation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Low temperatures lead to the ____ of ice on the roads.",
+          "options": [
+            "education",
+            "formation",
+            "translation",
+            "information",
+            "foundation"
+          ],
+          "answer": "formation",
+          "explanationTr": "Soğuk, yolda buz 'oluşmasına' yol açar."
+        },
+        {
+          "key": "formation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Geologists study the ____ of mountains over millions of years.",
+          "options": [
+            "vacation",
+            "invitation",
+            "formation",
+            "translation",
+            "information"
+          ],
+          "answer": "formation",
+          "explanationTr": "Yer bilimciler dağların 'oluşumunu' inceler."
+        },
+        {
+          "key": "formation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Fluoride helps to prevent the ____ of holes in the teeth.",
+          "options": [
+            "vacation",
+            "foundation",
+            "relation",
+            "information",
+            "formation"
+          ],
+          "answer": "formation",
+          "explanationTr": "Florür dişte çürük 'oluşumunu' önler."
+        }
+      ]
+    },
+    {
+      "key": "formula-noun",
+      "lemma": "formula",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "form",
+      "formationTr": "form (biçim) + -ula (küçültme)",
+      "literalTr": "küçük biçim",
+      "meaningsTr": [
+        "formül"
+      ],
+      "examples": [
+        {
+          "en": "Water has the chemical formula H2O.",
+          "tr": "Suyun kimyasal formülü H2O'dur."
+        },
+        {
+          "en": "There is no magic formula for success.",
+          "tr": "Başarının sihirli bir formülü yok."
+        }
+      ],
+      "questions": [
+        {
+          "key": "formula-noun-q1",
+          "type": "vocabulary",
+          "prompt": "To calculate the area of a circle, you need to know the correct ____.",
+          "options": [
+            "fortune",
+            "formula",
+            "format",
+            "fossil",
+            "forum"
+          ],
+          "answer": "formula",
+          "explanationTr": "Dairenin alanı bir 'formülle' bulunur."
+        },
+        {
+          "key": "formula-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The company keeps the ____ of its famous drink a secret.",
+          "options": [
+            "formula",
+            "forecast",
+            "fossil",
+            "frontier",
+            "fortune"
+          ],
+          "answer": "formula",
+          "explanationTr": "Gizli tutulan şey içeceğin 'formülü'dür."
+        },
+        {
+          "key": "formula-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The student wrote the chemical ____ for salt on the board.",
+          "options": [
+            "fossil",
+            "fortune",
+            "formula",
+            "forum",
+            "frontier"
+          ],
+          "answer": "formula",
+          "explanationTr": "'chemical formula': kimyasal formül."
+        }
+      ]
+    },
+    {
+      "key": "formulate-verb",
+      "lemma": "formulate",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "formula-noun",
+      "highlight": "form",
+      "formationTr": "formula (formül) + -ate (fiil yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "oluşturmak, geliştirmek",
+        "ifade etmek"
+      ],
+      "examples": [
+        {
+          "en": "Scientists formulated a new theory.",
+          "tr": "Bilim insanları yeni bir kuram geliştirdi."
+        },
+        {
+          "en": "She found it hard to formulate her question.",
+          "tr": "Sorusunu dile getirmekte zorlandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "formulate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "After studying the data for months, the team was able to ____ a clear hypothesis.",
+          "options": [
+            "hesitate",
+            "isolate",
+            "frustrate",
+            "formulate",
+            "fascinate"
+          ],
+          "answer": "formulate",
+          "explanationTr": "Veriyi inceledikten sonra varsayım 'oluşturulur'."
+        },
+        {
+          "key": "formulate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The ministry is ____ a long-term plan to deal with water shortages.",
+          "options": [
+            "fascinating",
+            "imitating",
+            "hesitating",
+            "frustrating",
+            "formulating"
+          ],
+          "answer": "formulating",
+          "explanationTr": "Bakanlık uzun vadeli bir plan 'geliştiriyor'."
+        },
+        {
+          "key": "formulate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "He paused for a moment to ____ a polite answer to the rude question.",
+          "options": [
+            "formulate",
+            "fascinate",
+            "frustrate",
+            "circulate",
+            "stimulate"
+          ],
+          "answer": "formulate",
+          "explanationTr": "Kibar bir yanıt 'oluşturmak' için durmuştur."
+        }
+      ]
+    }
+  ]
+}

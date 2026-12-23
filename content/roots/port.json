@@ -1,0 +1,982 @@
+{
+  "key": "port",
+  "form": "port",
+  "meaningTr": "taşımak",
+  "origin": "Latince portare: taşımak",
+  "order": 21,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "opportunity",
+      "reasonTr": "Latince portus (liman) kelimesinden gelir: 'limana doğru esen rüzgâr'. Taşımakla ilgisi yoktur."
+    },
+    {
+      "word": "portion",
+      "reasonTr": "Latince portio (pay) kelimesinden gelir; 'pay, porsiyon' demektir."
+    }
+  ],
+  "words": [
+    {
+      "key": "report-verb",
+      "lemma": "report",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "port",
+      "formationTr": "re- (geri) + port (taşımak)",
+      "literalTr": "haberi geri taşımak",
+      "meaningsTr": [
+        "bildirmek, haber vermek",
+        "rapor etmek"
+      ],
+      "examples": [
+        {
+          "en": "Witnesses reported a loud noise before the fire.",
+          "tr": "Tanıklar yangından önce yüksek bir ses bildirdi."
+        },
+        {
+          "en": "You must report any accident to your manager.",
+          "tr": "Her kazayı yöneticine bildirmelisin."
+        }
+      ],
+      "questions": [
+        {
+          "key": "report-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Several patients ____ headaches after taking the new drug, so the trial was stopped.",
+          "options": [
+            "reported",
+            "deported",
+            "rewarded",
+            "repaired",
+            "imported"
+          ],
+          "answer": "reported",
+          "explanationTr": "Hastalar baş ağrısı 'bildirdiği' için deneme durdurulmuştur. import 'ithal etmek' demektir."
+        },
+        {
+          "key": "report-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Researchers ____ in a recent article that bees can recognise human faces.",
+          "options": [
+            "forbid",
+            "deport",
+            "report",
+            "borrow",
+            "export"
+          ],
+          "answer": "report",
+          "explanationTr": "Araştırmacılar bulgularını bir makalede 'bildirir'."
+        },
+        {
+          "key": "report-verb-q3",
+          "type": "vocabulary",
+          "prompt": "If your passport is stolen abroad, ____ the theft to the police immediately.",
+          "options": [
+            "transport",
+            "report",
+            "support",
+            "admire",
+            "imitate"
+          ],
+          "answer": "report",
+          "explanationTr": "Hırsızlık polise 'bildirilir'. support 'desteklemek' demektir."
+        }
+      ]
+    },
+    {
+      "key": "reporter-noun",
+      "lemma": "reporter",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "report-verb",
+      "highlight": "port",
+      "formationTr": "report (bildirmek) + -er (kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "muhabir"
+      ],
+      "examples": [
+        {
+          "en": "The reporter asked the minister a difficult question.",
+          "tr": "Muhabir bakana zor bir soru sordu."
+        },
+        {
+          "en": "She works as a reporter for a local newspaper.",
+          "tr": "Yerel bir gazetede muhabir olarak çalışıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reporter-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A ____ from the evening news interviewed the survivors at the hospital.",
+          "options": [
+            "carpenter",
+            "translator",
+            "supporter",
+            "reporter",
+            "composer"
+          ],
+          "answer": "reporter",
+          "explanationTr": "Haber için görüşme yapan kişi 'muhabir'dir. supporter 'taraftar' demektir."
+        },
+        {
+          "key": "reporter-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The young ____ won a prize for her stories about corruption in the city council.",
+          "options": [
+            "importer",
+            "plumber",
+            "surgeon",
+            "supporter",
+            "reporter"
+          ],
+          "answer": "reporter",
+          "explanationTr": "Yolsuzluk haberleriyle ödül alan kişi 'muhabir'dir."
+        },
+        {
+          "key": "reporter-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Unlike an editor, who mostly stays in the office, a ____ spends much of the day gathering news outside.",
+          "options": [
+            "supporter",
+            "reporter",
+            "librarian",
+            "tenant",
+            "passenger"
+          ],
+          "answer": "reporter",
+          "explanationTr": "Dışarıda haber toplayan kişi 'muhabir'dir."
+        }
+      ]
+    },
+    {
+      "key": "support-verb",
+      "lemma": "support",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "port",
+      "formationTr": "sup- (alttan) + port (taşımak)",
+      "literalTr": "alttan taşımak",
+      "meaningsTr": [
+        "desteklemek",
+        "geçindirmek",
+        "taşımak (ağırlık)"
+      ],
+      "examples": [
+        {
+          "en": "Most people support the new law.",
+          "tr": "İnsanların çoğu yeni yasayı destekliyor."
+        },
+        {
+          "en": "He has to support a family of five.",
+          "tr": "Beş kişilik bir aileyi geçindirmek zorunda."
+        }
+      ],
+      "questions": [
+        {
+          "key": "support-verb-q1",
+          "type": "vocabulary",
+          "prompt": "There is little evidence to ____ the claim that the diet prevents cancer.",
+          "options": [
+            "import",
+            "export",
+            "imitate",
+            "support",
+            "postpone"
+          ],
+          "answer": "support",
+          "explanationTr": "'support a claim': bir iddiayı desteklemek. Kanıt iddiayı destekler."
+        },
+        {
+          "key": "support-verb-q2",
+          "type": "vocabulary",
+          "prompt": "These four columns ____ the entire weight of the roof.",
+          "options": [
+            "report",
+            "deport",
+            "invite",
+            "reduce",
+            "support"
+          ],
+          "answer": "support",
+          "explanationTr": "Sütunlar çatının ağırlığını 'taşır'. Kelimenin ilk anlamı da budur."
+        },
+        {
+          "key": "support-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The charity ____ homeless people by offering them food and a bed for the night.",
+          "options": [
+            "supports",
+            "reports",
+            "ignores",
+            "suspects",
+            "deports"
+          ],
+          "answer": "supports",
+          "explanationTr": "Yemek ve yatak sunmak evsizleri 'desteklemektir'."
+        }
+      ]
+    },
+    {
+      "key": "supporter-noun",
+      "lemma": "supporter",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "support-verb",
+      "highlight": "port",
+      "formationTr": "support (desteklemek) + -er (kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "destekçi",
+        "taraftar"
+      ],
+      "examples": [
+        {
+          "en": "Thousands of supporters filled the stadium.",
+          "tr": "Binlerce taraftar stadyumu doldurdu."
+        },
+        {
+          "en": "He is a strong supporter of animal rights.",
+          "tr": "Hayvan haklarının güçlü bir destekçisidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "supporter-noun-q1",
+          "type": "vocabulary",
+          "prompt": "After the election, the president thanked his ____ for their hard work during the campaign.",
+          "options": [
+            "importers",
+            "reporters",
+            "supporters",
+            "opponents",
+            "prisoners"
+          ],
+          "answer": "supporters",
+          "explanationTr": "Kampanyada çalıştıkları için teşekkür edilenler 'destekçiler'dir. opponent 'rakip' demektir."
+        },
+        {
+          "key": "supporter-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Although she was once a loyal ____ of the project, she now openly criticises it.",
+          "options": [
+            "shopper",
+            "supporter",
+            "porter",
+            "reporter",
+            "burglar"
+          ],
+          "answer": "supporter",
+          "explanationTr": "Although karşıtlık kurar: eskiden 'destekçi'ydi, şimdi eleştiriyor."
+        },
+        {
+          "key": "supporter-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The team's ____ sang all night to celebrate the victory.",
+          "options": [
+            "rivals",
+            "importers",
+            "supporters",
+            "landlords",
+            "reporters"
+          ],
+          "answer": "supporters",
+          "explanationTr": "Zaferi kutlayanlar takımın 'taraftarları'dır."
+        }
+      ]
+    },
+    {
+      "key": "supportive-adjective",
+      "lemma": "supportive",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "support-verb",
+      "highlight": "port",
+      "formationTr": "support (desteklemek) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "destek olan, yardımcı"
+      ],
+      "examples": [
+        {
+          "en": "My parents were very supportive when I changed jobs.",
+          "tr": "İş değiştirdiğimde ailem bana çok destek oldu."
+        },
+        {
+          "en": "Children learn best in a supportive environment.",
+          "tr": "Çocuklar en iyi destekleyici bir ortamda öğrenir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "supportive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "New teachers stay longer in schools where colleagues are ____ and willing to share advice.",
+          "options": [
+            "supportive",
+            "selective",
+            "aggressive",
+            "expensive",
+            "suspicious"
+          ],
+          "answer": "supportive",
+          "explanationTr": "Öğüt paylaşan iş arkadaşları 'destek olan' kişilerdir."
+        },
+        {
+          "key": "supportive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "His wife was extremely ____ during his illness and never left his side.",
+          "options": [
+            "destructive",
+            "secretive",
+            "abrasive",
+            "deceptive",
+            "supportive"
+          ],
+          "answer": "supportive",
+          "explanationTr": "Yanından ayrılmayan eş 'destek olan' biridir."
+        },
+        {
+          "key": "supportive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Instead of being ____, the manager blamed her for every mistake and lowered her confidence.",
+          "options": [
+            "excessive",
+            "abusive",
+            "offensive",
+            "supportive",
+            "aggressive"
+          ],
+          "answer": "supportive",
+          "explanationTr": "Instead of karşıtlık kurar: yönetici 'destek olmak' yerine onu suçlamıştır."
+        }
+      ]
+    },
+    {
+      "key": "transport-verb",
+      "lemma": "transport",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "port",
+      "formationTr": "trans- (karşıya) + port (taşımak)",
+      "literalTr": "bir yerden öbürüne taşımak",
+      "meaningsTr": [
+        "taşımak, nakletmek"
+      ],
+      "examples": [
+        {
+          "en": "The goods were transported by train.",
+          "tr": "Mallar trenle taşındı."
+        },
+        {
+          "en": "Blood transports oxygen around the body.",
+          "tr": "Kan, vücutta oksijen taşır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "transport-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Large ships ____ millions of tonnes of oil across the oceans every year.",
+          "options": [
+            "translate",
+            "support",
+            "transform",
+            "transport",
+            "report"
+          ],
+          "answer": "transport",
+          "explanationTr": "Gemiler petrolü 'taşır'. translate 'çevirmek', transform 'dönüştürmek' demektir."
+        },
+        {
+          "key": "transport-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The injured climbers were ____ to the nearest hospital by helicopter.",
+          "options": [
+            "supported",
+            "transported",
+            "reported",
+            "translated",
+            "transformed"
+          ],
+          "answer": "transported",
+          "explanationTr": "Yaralılar helikopterle hastaneye 'nakledilmiştir'."
+        },
+        {
+          "key": "transport-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Before the canal was built, traders used camels to ____ salt through the desert.",
+          "options": [
+            "support",
+            "deserve",
+            "transcribe",
+            "transform",
+            "transport"
+          ],
+          "answer": "transport",
+          "explanationTr": "Develer çölde tuz 'taşımak' için kullanılırdı."
+        }
+      ]
+    },
+    {
+      "key": "transportation-noun",
+      "lemma": "transportation",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "transport-verb",
+      "highlight": "port",
+      "formationTr": "transport (taşımak) + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ulaşım, taşımacılık"
+      ],
+      "examples": [
+        {
+          "en": "Public transportation is cheap in this city.",
+          "tr": "Bu şehirde toplu taşıma ucuzdur."
+        },
+        {
+          "en": "The price includes transportation to the airport.",
+          "tr": "Fiyata havaalanına ulaşım dahildir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "transportation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "By improving public ____, the city hopes to reduce the number of private cars.",
+          "options": [
+            "transportation",
+            "translation",
+            "immigration",
+            "explanation",
+            "transformation"
+          ],
+          "answer": "transportation",
+          "explanationTr": "'public transportation': toplu taşıma. İyileşirse özel araç azalır."
+        },
+        {
+          "key": "transportation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Because the island has no bridge, boats are the only means of ____.",
+          "options": [
+            "transcription",
+            "translation",
+            "transportation",
+            "transaction",
+            "communication"
+          ],
+          "answer": "transportation",
+          "explanationTr": "Köprüsü olmayan adada tek 'ulaşım' aracı teknedir."
+        },
+        {
+          "key": "transportation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The cost of ____ makes fruit from distant countries more expensive.",
+          "options": [
+            "transportation",
+            "pronunciation",
+            "meditation",
+            "transformation",
+            "translation"
+          ],
+          "answer": "transportation",
+          "explanationTr": "Uzaktan gelen meyveyi pahalı yapan 'taşıma' maliyetidir."
+        }
+      ]
+    },
+    {
+      "key": "import-verb",
+      "lemma": "import",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "port",
+      "formationTr": "im- (içeri) + port (taşımak)",
+      "literalTr": "içeri taşımak",
+      "meaningsTr": [
+        "ithal etmek, dışarıdan almak"
+      ],
+      "examples": [
+        {
+          "en": "Turkey imports most of its natural gas.",
+          "tr": "Türkiye doğal gazının çoğunu ithal eder."
+        },
+        {
+          "en": "The company imports coffee from Brazil.",
+          "tr": "Şirket Brezilya'dan kahve ithal ediyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "import-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Since the country has no oil of its own, it has to ____ almost all of its fuel.",
+          "options": [
+            "deport",
+            "import",
+            "improve",
+            "impress",
+            "export"
+          ],
+          "answer": "import",
+          "explanationTr": "Kendi petrolü olmayan ülke yakıtı 'ithal eder'. export 'ihraç etmek' tersidir."
+        },
+        {
+          "key": "import-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Japan ____ large amounts of wheat because it cannot grow enough at home.",
+          "options": [
+            "imposes",
+            "implies",
+            "deports",
+            "imports",
+            "exports"
+          ],
+          "answer": "imports",
+          "explanationTr": "Yeterince yetiştiremediği buğdayı 'ithal eder'."
+        },
+        {
+          "key": "import-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The shop sells toys that are ____ from China and then repackaged here.",
+          "options": [
+            "imposed",
+            "deported",
+            "imported",
+            "supported",
+            "impressed"
+          ],
+          "answer": "imported",
+          "explanationTr": "Çin'den getirilen oyuncaklar 'ithal edilmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "export-verb",
+      "lemma": "export",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "port",
+      "formationTr": "ex- (dışarı) + port (taşımak)",
+      "literalTr": "dışarı taşımak",
+      "meaningsTr": [
+        "ihraç etmek, dışarıya satmak"
+      ],
+      "examples": [
+        {
+          "en": "Italy exports wine to many countries.",
+          "tr": "İtalya birçok ülkeye şarap ihraç eder."
+        },
+        {
+          "en": "The factory exports half of its products.",
+          "tr": "Fabrika ürünlerinin yarısını ihraç ediyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "export-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Farmers in the region ____ most of their hazelnuts and sell only a small part at home.",
+          "options": [
+            "explore",
+            "deport",
+            "import",
+            "expect",
+            "export"
+          ],
+          "answer": "export",
+          "explanationTr": "Az bir kısmı içeride satıldığına göre çoğu 'ihraç edilir'."
+        },
+        {
+          "key": "export-verb-q2",
+          "type": "vocabulary",
+          "prompt": "A weak currency helps companies that ____ goods, as foreign buyers find them cheaper.",
+          "options": [
+            "export",
+            "support",
+            "import",
+            "explode",
+            "expel"
+          ],
+          "answer": "export",
+          "explanationTr": "Yabancı alıcı için ucuzlayan, 'ihraç edilen' maldır."
+        },
+        {
+          "key": "export-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The country became rich by ____ diamonds to jewellers all over the world.",
+          "options": [
+            "deporting",
+            "exposing",
+            "importing",
+            "expelling",
+            "exporting"
+          ],
+          "answer": "exporting",
+          "explanationTr": "Dünyaya elmas satmak 'ihraç etmek' demektir."
+        }
+      ]
+    },
+    {
+      "key": "important-adjective",
+      "lemma": "important",
+      "pos": "adjective",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "port",
+      "formationTr": "im- (içeri) + port (taşımak) + -ant (sıfat yapar)",
+      "literalTr": "içinde ağırlık taşıyan",
+      "meaningsTr": [
+        "önemli"
+      ],
+      "examples": [
+        {
+          "en": "Sleep is important for a healthy mind.",
+          "tr": "Uyku sağlıklı bir zihin için önemlidir."
+        },
+        {
+          "en": "She made an important decision last week.",
+          "tr": "Geçen hafta önemli bir karar verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "important-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "It is ____ to wash fresh fruit well, as it may carry harmful chemicals.",
+          "options": [
+            "hesitant",
+            "distant",
+            "important",
+            "reluctant",
+            "ignorant"
+          ],
+          "answer": "important",
+          "explanationTr": "Zararlı kimyasal olabileceği için yıkamak 'önemlidir'."
+        },
+        {
+          "key": "important-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Bees play an ____ role in nature because many plants depend on them.",
+          "options": [
+            "ignorant",
+            "important",
+            "absent",
+            "impatient",
+            "obedient"
+          ],
+          "answer": "important",
+          "explanationTr": "'play an important role': önemli bir rol oynamak."
+        },
+        {
+          "key": "important-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Nothing is more ____ to him than his children, and he would give up anything for them.",
+          "options": [
+            "ignorant",
+            "reluctant",
+            "constant",
+            "important",
+            "distant"
+          ],
+          "answer": "important",
+          "explanationTr": "Her şeyden vazgeçebildiğine göre çocukları onun için en 'önemli' şeydir."
+        }
+      ]
+    },
+    {
+      "key": "importance-noun",
+      "lemma": "importance",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "important-adjective",
+      "highlight": "port",
+      "formationTr": "import (önemli olmak) + -ance (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "önem"
+      ],
+      "examples": [
+        {
+          "en": "The teacher explained the importance of reading.",
+          "tr": "Öğretmen okumanın önemini anlattı."
+        },
+        {
+          "en": "This discovery is of great importance.",
+          "tr": "Bu buluş büyük önem taşıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "importance-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Many patients do not understand the ____ of finishing the whole course of antibiotics.",
+          "options": [
+            "substance",
+            "ignorance",
+            "distance",
+            "importance",
+            "resemblance"
+          ],
+          "answer": "importance",
+          "explanationTr": "Hastalar ilacı bitirmenin 'önemini' anlamıyor."
+        },
+        {
+          "key": "importance-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The river lost its economic ____ once goods began to travel by rail.",
+          "options": [
+            "assistance",
+            "ignorance",
+            "insurance",
+            "entrance",
+            "importance"
+          ],
+          "answer": "importance",
+          "explanationTr": "Mallar trenle taşınınca nehir ekonomik 'önemini' yitirmiştir."
+        },
+        {
+          "key": "importance-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Doctors stress the ____ of regular exercise, especially for older people.",
+          "options": [
+            "importance",
+            "appearance",
+            "tolerance",
+            "ignorance",
+            "absence"
+          ],
+          "answer": "importance",
+          "explanationTr": "'stress the importance of': öneminin altını çizmek."
+        }
+      ]
+    },
+    {
+      "key": "unimportant-adjective",
+      "lemma": "unimportant",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "important-adjective",
+      "highlight": "port",
+      "formationTr": "un- (olumsuz) + important (önemli)",
+      "literalTr": null,
+      "meaningsTr": [
+        "önemsiz"
+      ],
+      "examples": [
+        {
+          "en": "He worries about unimportant details.",
+          "tr": "Önemsiz ayrıntılara takılıyor."
+        },
+        {
+          "en": "The colour of the car is unimportant to me.",
+          "tr": "Arabanın rengi benim için önemsiz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "unimportant-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "What seemed an ____ mistake at first later caused the whole system to fail.",
+          "options": [
+            "uncertain",
+            "unimportant",
+            "unlimited",
+            "unemployed",
+            "unfriendly"
+          ],
+          "answer": "unimportant",
+          "explanationTr": "Başta 'önemsiz' görünen hata sonradan bütün sistemi çökertmiştir."
+        },
+        {
+          "key": "unimportant-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The journalist left out the names, considering them ____ to the main story.",
+          "options": [
+            "unhealthy",
+            "unconscious",
+            "unimportant",
+            "unhappy",
+            "unavoidable"
+          ],
+          "answer": "unimportant",
+          "explanationTr": "Adlar 'önemsiz' bulunduğu için yazıya konmamıştır."
+        },
+        {
+          "key": "unimportant-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "To a small child, the price of a present is ____; what matters is playing with it.",
+          "options": [
+            "uneasy",
+            "unlikely",
+            "unlucky",
+            "unfair",
+            "unimportant"
+          ],
+          "answer": "unimportant",
+          "explanationTr": "Önemli olan oynamak ise fiyat 'önemsiz'dir."
+        }
+      ]
+    },
+    {
+      "key": "portable-adjective",
+      "lemma": "portable",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "port",
+      "formationTr": "port (taşımak) + -able (-ebilir)",
+      "literalTr": "taşınabilir",
+      "meaningsTr": [
+        "taşınabilir"
+      ],
+      "examples": [
+        {
+          "en": "We took a portable radio to the beach.",
+          "tr": "Plaja taşınabilir bir radyo götürdük."
+        },
+        {
+          "en": "This printer is small and portable.",
+          "tr": "Bu yazıcı küçük ve taşınabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "portable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Early computers filled a whole room, whereas modern ones are light and ____.",
+          "options": [
+            "miserable",
+            "portable",
+            "probable",
+            "vulnerable",
+            "sociable"
+          ],
+          "answer": "portable",
+          "explanationTr": "whereas karşıtlık kurar: eskiler oda doldururdu, yeniler hafif ve 'taşınabilir'."
+        },
+        {
+          "key": "portable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Doctors in remote villages use a ____ scanner that fits in a small bag.",
+          "options": [
+            "honourable",
+            "punishable",
+            "sociable",
+            "portable",
+            "vegetable"
+          ],
+          "answer": "portable",
+          "explanationTr": "Küçük bir çantaya sığan cihaz 'taşınabilir'dir."
+        },
+        {
+          "key": "portable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The band needed a ____ stage that could be set up in a different town every night.",
+          "options": [
+            "portable",
+            "preferable",
+            "miserable",
+            "vulnerable",
+            "comparable"
+          ],
+          "answer": "portable",
+          "explanationTr": "Her gece başka şehirde kurulan sahne 'taşınabilir' olmalıdır."
+        }
+      ]
+    },
+    {
+      "key": "deport-verb",
+      "lemma": "deport",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "port",
+      "formationTr": "de- (uzağa) + port (taşımak)",
+      "literalTr": "uzağa taşımak",
+      "meaningsTr": [
+        "sınır dışı etmek"
+      ],
+      "examples": [
+        {
+          "en": "He was deported for working without a permit.",
+          "tr": "İzinsiz çalıştığı için sınır dışı edildi."
+        },
+        {
+          "en": "The government plans to deport the smugglers.",
+          "tr": "Hükûmet kaçakçıları sınır dışı etmeyi planlıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "deport-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Immigrants whose applications are refused may be ____ to their home country.",
+          "options": [
+            "reported",
+            "deserved",
+            "deported",
+            "imported",
+            "supported"
+          ],
+          "answer": "deported",
+          "explanationTr": "Başvurusu reddedilen göçmen ülkesine geri gönderilir, yani 'sınır dışı edilir'."
+        },
+        {
+          "key": "deport-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The authorities decided to ____ the foreign spy instead of putting him in prison.",
+          "options": [
+            "deposit",
+            "deport",
+            "depend",
+            "import",
+            "support"
+          ],
+          "answer": "deport",
+          "explanationTr": "Hapse atmak yerine yabancı casus 'sınır dışı edilmiştir'."
+        },
+        {
+          "key": "deport-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Lawyers are trying to stop the state from ____ a family that has lived here for twenty years.",
+          "options": [
+            "deporting",
+            "deserving",
+            "importing",
+            "exporting",
+            "reporting"
+          ],
+          "answer": "deporting",
+          "explanationTr": "Avukatlar ailenin 'sınır dışı edilmesini' önlemeye çalışıyor. export yalnızca mal için kullanılır."
+        }
+      ]
+    }
+  ]
+}

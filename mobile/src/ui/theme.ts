@@ -50,7 +50,8 @@ export const BRAND = '#0B5D46';
 
 /** Every root family has its own colour, so a word can be recognised by its family everywhere in the app. */
 const ROOT_COLORS = [BRAND, '#8A3A1D', '#22497F', '#6E2C5E', '#5B5414', '#0F5B6B', '#8E2747', '#4A3F92', '#3D5E1E', '#7A4312',
-  '#1F5F8B', '#9C2F2F', '#2E6B4F', '#7B3F8C', '#5A4632', '#2B5AA8', '#A03A6B', '#00646A', '#4F5B66', '#5C4BB0'];
+  '#1F5F8B', '#9C2F2F', '#2E6B4F', '#7B3F8C', '#5A4632', '#2B5AA8', '#A03A6B', '#00646A', '#4F5B66', '#5C4BB0',
+  '#7F3A12', '#1D4E89', '#7A2E5D', '#3B6420', '#6A3FA0', '#126457', '#8A2F3E', '#3F4C7A', '#6B5210', '#8C3370'];
 export const rootColor = (roots: Pick<Root, 'key'>[], rootKey: string | undefined): string =>
   ROOT_COLORS[Math.max(0, roots.findIndex((root) => root.key === rootKey)) % ROOT_COLORS.length];
 export const useRootColor = (rootKey: string | undefined): string => useStore((s) => rootColor(s.roots, rootKey));

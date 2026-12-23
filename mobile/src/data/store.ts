@@ -1,17 +1,18 @@
 import * as Crypto from 'expo-crypto';
 import { useSyncExternalStore } from 'react';
 
+import { GRAMMAR, ROOTS } from '@/content';
 import { dayKey, EMPTY_DAY, type Days } from '@/core/days';
 import {
   allUnsent, answerGrammar, EMPTY_GRAMMAR, grammarSent, setLearned, setNote, unsentGrammar, withUnsent,
   type GrammarCategory, type GrammarQuestion, type MyGrammar,
 } from '@/core/grammar';
 import { withQueue } from '@/core/progress';
-import { advance, allWords, isPlayable, slotOf, type Session, type Slot, type TestKind } from '@/core/session';
+import { advance, allWords, isPlayable, slotOf, stepBack, type Session, type Slot, type TestKind } from '@/core/session';
 import { ApiError, syncOnce, type LocalData } from '@/core/sync';
 import type { Goal, ProgressMap, Question, QueuedAnswer, Root } from '@/core/types';
 
-import { api, deleteAccount, fetchGrammar, fetchRoots } from './api';
+import { api, deleteAccount, fetchGrammar, fetchRoots, HAS_SERVER } from './api';
 import { keys, read, remove, write } from './storage';
 import { getToken, setToken } from './token';
 
@@ -33,7 +34,6 @@ export type State = {
   tests: TestResult[];
   waiting: number;
   sync: 'idle' | 'busy' | 'failed';
-  content: 'loading' | 'ready' | 'failed';
 };
 
 const QUEUE = 'queue:';
@@ -49,11 +49,12 @@ function readSession(slot: Slot, roots: Root[]): Session | null {
 }
 
 function load(): State {
-  const roots = read<Root[]>('roots', []);
+  // Downloaded lessons replace the ones inside the app. Without a server only an app update can bring new ones.
+  const roots = HAS_SERVER ? read<Root[]>('roots', ROOTS) : ROOTS;
   return {
     goal: read<Goal | null>('goal', null),
     roots,
-    grammar: read<GrammarCategory[]>('grammar', []),
+    grammar: HAS_SERVER ? read<GrammarCategory[]>('grammar', GRAMMAR) : GRAMMAR,
     // An earlier version saved it without answers.
     myGrammar: { ...EMPTY_GRAMMAR, ...read<Partial<MyGrammar>>('my-grammar', {}) },
     progress: withQueue(serverProgress, queue),
@@ -63,7 +64,6 @@ function load(): State {
     tests: read<TestResult[]>('tests', []),
     waiting: queue.length,
     sync: 'idle',
-    content: roots.length > 0 ? 'ready' : 'loading',
   };
 }
 
@@ -138,7 +138,7 @@ function exclusive<T>(work: () => Promise<T>): Promise<T> {
 
 let syncWaiting = false;
 export function sync(): void {
-  if (syncWaiting) return;
+  if (!HAS_SERVER || syncWaiting) return;
   syncWaiting = true;
   void exclusive(async () => {
     syncWaiting = false;
@@ -156,7 +156,7 @@ export function sync(): void {
 }
 
 export async function refreshContent(): Promise<void> {
-  if (state.roots.length === 0 || state.grammar.length === 0) set({ content: 'loading' });
+  if (!HAS_SERVER) return;
   try {
     const [roots, grammar] = await Promise.all([fetchRoots(), fetchGrammar()]);
     write('grammar', grammar);
@@ -165,10 +165,9 @@ export async function refreshContent(): Promise<void> {
     const test = readSession('test', roots);
     if (!lesson) remove('lesson');
     if (!test) remove('test');
-    set({ roots, grammar, lesson, test, content: 'ready' });
+    set({ roots, grammar, lesson, test });
   } catch (error) {
     if (__DEV__) console.warn('Content failed:', error);
-    if (state.roots.length === 0 || state.grammar.length === 0) set({ content: 'failed' });
   }
 }
 
@@ -261,11 +260,16 @@ export function nextStep(slot: Slot): void {
   set({ tests });
 }
 
+export function previousStep(slot: Slot): void {
+  const session = state[slot] && stepBack(state[slot]);
+  if (session) saveSession(session);
+}
+
 /** Deletes the account on the server first; if that fails nothing on the phone is touched. */
 export function deleteEverything(): Promise<void> {
   return exclusive(async () => {
     const token = await getToken();
-    if (token) {
+    if (token && HAS_SERVER) {
       try {
         await deleteAccount(token);
       } catch (error) {
@@ -276,6 +280,6 @@ export function deleteEverything(): Promise<void> {
     keys('').filter((key) => key !== 'roots' && key !== 'grammar').forEach(remove);
     serverProgress = {};
     queue = [];
-    set({ ...load(), roots: state.roots, grammar: state.grammar, content: state.content });
+    set({ ...load(), roots: state.roots, grammar: state.grammar });
   });
 }

@@ -29,6 +29,7 @@ STRESS = {
     "verb|extract": "ɛkstɹˈækt", "verb|object": "əbdʒˈɛkt", "verb|permit": "pɚmˈɪt", "verb|produce": "pɹədˈuːs",
     "noun|project": "pɹˈɑːdʒɛkt", "verb|project": "pɹədʒˈɛkt", "noun|prospect": "pɹˈɑːspɛkt", "verb|reject": "ɹɪdʒˈɛkt",
     "noun|subject": "sˈʌbdʒɛkt", "adjective|subject": "sˈʌbdʒɛkt", "verb|suspect": "səspˈɛkt", "verb|transfer": "tɹænsfˈɜː",
+    "verb|transport": "tɹænspˈɔːɹt", "verb|export": "ɛkspˈɔːɹt", "verb|graduate": "ɡɹˈædʒuːˌeɪt", "verb|interrupt": "ˌɪntɚɹˈʌpt",
     "adjective|abstract": "ˈæbstɹækt", "noun|abstract": "ˈæbstɹækt",
 }
 
@@ -46,6 +47,14 @@ IN_SENTENCE = {
     "The factory had to close because of the crisis.": ("klˈoʊs", "klˈoʊz"),
     "Many residents object to building a new airport.": ("ˈɑːbdʒɛkt", "əbdʒˈɛkt"),
     "People who exercise live longer.": ("lˈaɪv", "lˈɪv"),
+    "Blood transports oxygen around the body.": ("tɹˈænspɔːɹts", "tɹænspˈɔːɹts"),
+    "Italy exports wine to many countries.": ("ˈɛkspɔːɹts", "ɛkspˈɔːɹts"),
+    "The factory exports half of its products.": ("ˈɛkspɔːɹts", "ɛkspˈɔːɹts"),
+    "Education increases social mobility.": ("ˈɪŋkɹiːsᵻz", "ɪŋkɹˈiːsᵻz"),
+    "Smoking significantly increases the risk of cancer.": ("ˈɪŋkɹiːsᵻz", "ɪŋkɹˈiːsᵻz"),
+    "The teacher uses visual materials in class.": ("jˈuːsᵻz", "jˈuːzᵻz"),
+    "The factory uses a new process to clean water.": ("jˈuːsᵻz", "jˈuːzᵻz"),
+    "The company uses aggressive advertising.": ("jˈuːsᵻz", "jˈuːzᵻz"),
 }
 
 

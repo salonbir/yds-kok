@@ -5,7 +5,8 @@
 - **Telefonda:** telefona Expo Go kur, bilgisayarla aynı Wi-Fi'a bağlan, proje klasöründe `./telefonda-ac.ps1` çalıştır, çıkan kare kodu okut. Windows güvenlik duvarı sorarsa yalnızca **özel ağ** için izin ver.
 - **Bilgisayarda:** veritabanı açıkken API'yi (`dotnet run --project backend/src/YdsApp.Api`) ve `mobile` içinde `npm run web` komutunu çalıştır, `http://localhost:8081` adresini aç.
 - **Kontroller** (`mobile` içinde): `npm test`, `npm run typecheck`, `npm run lint`, `npx expo-doctor`.
-- **Yayın sürümü:** `EXPO_PUBLIC_API_URL` sunucunun `https://` adresi olmalı. Verilmezse uygulama sunucuya bağlanmaz.
+- **Sunuculu yayın sürümü:** `EXPO_PUBLIC_API_URL` sunucunun `https://` adresi olmalı.
+- **Sunucusuz sürüm (TestFlight):** `eas.json` içindeki `testflight` ayarı `EXPO_PUBLIC_OFFLINE=1` verir. Uygulama hiç sunucu aramaz.
 
 ## Klasörler
 
@@ -18,6 +19,10 @@
 
 ## Kararlar
 
+- **Dersler ve sesler uygulamanın içinde.** İlk açılış da internetsiz çalışır. Sunucu varsa daha yeni içerik iner. Bedeli yaklaşık 27 MB. Dosyaları sunucudaki `export-app` komutu yazar, elle değiştirilmez.
+- **Sunucusuz sürümde cevaplar telefonda bekler.** İnternet yokken nasıl bekliyorsa öyle. Aynı uygulama sunuculu sürüme güncellenince birikenlerin hepsi gönderilir.
+- **Ana sayfa sıradaki dersin gerçek kelimelerini gösterir.** Altında hafta özeti, günün kelimesi, kök rafı, sıradaki gramer konusu ve sınava kadarki tempo var. Yeni kökün anlamı derste sorulduğu için burada söylenmez.
+- **Kelime kartında geri dönülür, soruda dönülmez.** Hızlı basan kartı kaçırmasın; ama verilen cevap değişmesin.
 - **Cevap önce telefona, sonra sunucuya yazılır.** İnternet yokken de ders biter. Cevap, sunucu "aldım" diyene kadar telefonda kalır. Her cevabın kendi kimliği olduğu için iki kez gönderilse bile bir kez sayılır.
 - **Öğrenme kuralı iki yerde var:** sunucudaki (.NET) asıl kural, telefondaki ise internet yokken gösterilen tahmin. İkisi de `shared/progress-cases.json` içindeki aynı örneklerle test edilir. Kuralı değiştiren önce o dosyayı değiştirmeli.
 - **Yarım kalan ders ve test ayrı ayrı saklanır.** Uygulama kapansa da aynı adımdan devam eder; test açmak dersi silmez.

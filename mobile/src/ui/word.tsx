@@ -15,7 +15,7 @@ export function WordHero({ word, rootKey, bar }: { word: Word; rootKey: string |
   const insets = useSafeAreaInsets();
   const deep = useRootColor(rootKey);
   return (
-    <View style={{ backgroundColor: deep, borderBottomLeftRadius: 32, borderBottomRightRadius: 32, paddingTop: insets.top + 14, paddingBottom: 28, paddingHorizontal: 18, gap: 20 }}>
+    <View style={{ backgroundColor: deep, paddingTop: insets.top + 14, paddingBottom: 28, paddingHorizontal: 18, gap: 20 }}>
       {bar}
       <View style={{ alignItems: 'center', gap: 8 }}>
         {/* Long words get smaller letters instead of breaking in the middle. */}

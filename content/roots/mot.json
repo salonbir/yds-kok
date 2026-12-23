@@ -1,0 +1,1056 @@
+{
+  "key": "mot",
+  "form": "mot / mov / mob",
+  "meaningTr": "hareket etmek",
+  "origin": "Latince movere (mot-): hareket etmek, hareket ettirmek",
+  "order": 23,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "mother",
+      "reasonTr": "Eski İngilizcedeki 'anne' kelimesinden gelir. 'mot' harfleri tesadüftür."
+    },
+    {
+      "word": "motto",
+      "reasonTr": "Latince muttum (mırıltı, söz) kelimesinden İtalyanca yoluyla gelir; 'özdeyiş, slogan' demektir."
+    }
+  ],
+  "words": [
+    {
+      "key": "move-verb",
+      "lemma": "move",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mov",
+      "formationTr": "mov (hareket etmek)",
+      "literalTr": null,
+      "meaningsTr": [
+        "hareket etmek",
+        "taşınmak",
+        "duygulandırmak"
+      ],
+      "examples": [
+        {
+          "en": "Please do not move during the scan.",
+          "tr": "Lütfen tarama sırasında hareket etme."
+        },
+        {
+          "en": "They moved to a larger flat last spring.",
+          "tr": "Geçen bahar daha büyük bir daireye taşındılar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "move-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Glaciers ____ so slowly that the change cannot be noticed from one day to the next.",
+          "options": [
+            "solve",
+            "improve",
+            "move",
+            "prove",
+            "shine"
+          ],
+          "answer": "move",
+          "explanationTr": "Buzullar çok yavaş 'hareket eder'."
+        },
+        {
+          "key": "move-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Many young people ____ from villages to cities in search of work.",
+          "options": [
+            "promote",
+            "move",
+            "remove",
+            "prove",
+            "approve"
+          ],
+          "answer": "move",
+          "explanationTr": "İş aramak için köyden kente 'taşınırlar'. remove 'kaldırmak' demektir."
+        },
+        {
+          "key": "move-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The audience was deeply ____ by the old man's story, and some began to cry.",
+          "options": [
+            "proved",
+            "bored",
+            "improved",
+            "removed",
+            "moved"
+          ],
+          "answer": "moved",
+          "explanationTr": "Ağlamaları hikâyeden 'duygulandıklarını' gösterir."
+        }
+      ]
+    },
+    {
+      "key": "movement-noun",
+      "lemma": "movement",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "move-verb",
+      "highlight": "mov",
+      "formationTr": "move (hareket etmek) + -ment (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "hareket",
+        "(toplumsal) akım"
+      ],
+      "examples": [
+        {
+          "en": "The camera records every movement in the room.",
+          "tr": "Kamera odadaki her hareketi kaydeder."
+        },
+        {
+          "en": "She joined the women's rights movement.",
+          "tr": "Kadın hakları hareketine katıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "movement-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Joint pain can limit the ____ of the knees and make walking difficult.",
+          "options": [
+            "statement",
+            "movement",
+            "agreement",
+            "investment",
+            "argument"
+          ],
+          "answer": "movement",
+          "explanationTr": "Eklem ağrısı dizin 'hareketini' kısıtlar."
+        },
+        {
+          "key": "movement-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The environmental ____ began with a few activists and now has millions of members.",
+          "options": [
+            "movement",
+            "apartment",
+            "equipment",
+            "payment",
+            "document"
+          ],
+          "answer": "movement",
+          "explanationTr": "Birkaç eylemciyle başlayan şey çevre 'hareketi'dir."
+        },
+        {
+          "key": "movement-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Any sudden ____ may frighten the birds, so stay still.",
+          "options": [
+            "treatment",
+            "basement",
+            "movement",
+            "document",
+            "judgement"
+          ],
+          "answer": "movement",
+          "explanationTr": "Kıpırdamamak gerektiğine göre kuşları ürküten ani 'hareket'tir."
+        }
+      ]
+    },
+    {
+      "key": "remove-verb",
+      "lemma": "remove",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mov",
+      "formationTr": "re- (geri) + mov (hareket ettirmek)",
+      "literalTr": "geri çekmek",
+      "meaningsTr": [
+        "kaldırmak, çıkarmak"
+      ],
+      "examples": [
+        {
+          "en": "Remove your shoes before you enter.",
+          "tr": "Girmeden önce ayakkabılarını çıkar."
+        },
+        {
+          "en": "This liquid removes oil from clothes.",
+          "tr": "Bu sıvı giysilerdeki yağı çıkarır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "remove-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The surgeon operated for three hours to ____ the tumour.",
+          "options": [
+            "improve",
+            "approve",
+            "remind",
+            "remove",
+            "promote"
+          ],
+          "answer": "remove",
+          "explanationTr": "Cerrah tümörü 'çıkarmak' için ameliyat yapar."
+        },
+        {
+          "key": "remove-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Trees help the climate by ____ carbon dioxide from the air.",
+          "options": [
+            "moving",
+            "proving",
+            "promoting",
+            "improving",
+            "removing"
+          ],
+          "answer": "removing",
+          "explanationTr": "Ağaçlar havadan karbondioksiti 'alır, uzaklaştırır'."
+        },
+        {
+          "key": "remove-verb-q3",
+          "type": "vocabulary",
+          "prompt": "His name was ____ from the list after he failed to pay the fee.",
+          "options": [
+            "improved",
+            "removed",
+            "promoted",
+            "proved",
+            "approved"
+          ],
+          "answer": "removed",
+          "explanationTr": "Ücreti ödemeyince adı listeden 'çıkarılmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "removal-noun",
+      "lemma": "removal",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "remove-verb",
+      "highlight": "mov",
+      "formationTr": "remov (kaldırmak) + -al (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kaldırma, çıkarma"
+      ],
+      "examples": [
+        {
+          "en": "The removal of the old trees made people angry.",
+          "tr": "Yaşlı ağaçların kaldırılması insanları kızdırdı."
+        },
+        {
+          "en": "Snow removal costs the city a lot of money.",
+          "tr": "Kar temizliği şehre çok paraya mal oluyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "removal-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of trade barriers made foreign goods cheaper.",
+          "options": [
+            "rehearsal",
+            "survival",
+            "approval",
+            "refusal",
+            "removal"
+          ],
+          "answer": "removal",
+          "explanationTr": "Ticaret engellerinin 'kaldırılması' yabancı malı ucuzlatır."
+        },
+        {
+          "key": "removal-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The dentist recommended the ____ of two damaged teeth.",
+          "options": [
+            "removal",
+            "arrival",
+            "festival",
+            "interval",
+            "proposal"
+          ],
+          "answer": "removal",
+          "explanationTr": "Diş hekimi hasarlı dişlerin 'çekilmesini' önerir."
+        },
+        {
+          "key": "removal-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Citizens protested until the city agreed to the ____ of the dangerous statue.",
+          "options": [
+            "rehearsal",
+            "survival",
+            "arrival",
+            "removal",
+            "festival"
+          ],
+          "answer": "removal",
+          "explanationTr": "Halk tehlikeli heykelin 'kaldırılmasını' istemiştir."
+        }
+      ]
+    },
+    {
+      "key": "motion-noun",
+      "lemma": "motion",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mot",
+      "formationTr": "mot (hareket etmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "(cismin) hareketi",
+        "önerge"
+      ],
+      "examples": [
+        {
+          "en": "The motion of the ship made her feel sick.",
+          "tr": "Geminin hareketi midesini bulandırdı."
+        },
+        {
+          "en": "The council voted against the motion.",
+          "tr": "Meclis önergeye karşı oy verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "motion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Newton described the laws of ____, which explain how objects behave when a force acts on them.",
+          "options": [
+            "emotion",
+            "portion",
+            "motion",
+            "option",
+            "caution"
+          ],
+          "answer": "motion",
+          "explanationTr": "'laws of motion': hareket yasaları. emotion 'duygu' demektir."
+        },
+        {
+          "key": "motion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Do not open the doors while the train is in ____.",
+          "options": [
+            "mention",
+            "fashion",
+            "emotion",
+            "option",
+            "motion"
+          ],
+          "answer": "motion",
+          "explanationTr": "'in motion': hareket hâlinde."
+        },
+        {
+          "key": "motion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The replay showed the goal in slow ____ so that viewers could see every detail.",
+          "options": [
+            "notion",
+            "motion",
+            "portion",
+            "devotion",
+            "nation"
+          ],
+          "answer": "motion",
+          "explanationTr": "'in slow motion': ağır çekimde."
+        }
+      ]
+    },
+    {
+      "key": "motive-noun",
+      "lemma": "motive",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mot",
+      "formationTr": "mot (hareket ettirmek) + -ive (isim yapar)",
+      "literalTr": "harekete geçiren şey",
+      "meaningsTr": [
+        "güdü, neden"
+      ],
+      "examples": [
+        {
+          "en": "The police are still looking for a motive.",
+          "tr": "Polis hâlâ bir neden arıyor."
+        },
+        {
+          "en": "I do not trust his motives.",
+          "tr": "Onun niyetlerine güvenmiyorum."
+        }
+      ],
+      "questions": [
+        {
+          "key": "motive-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Since nothing had been stolen, detectives concluded that money was not the ____ for the crime.",
+          "options": [
+            "motive",
+            "native",
+            "adjective",
+            "alternative",
+            "relative"
+          ],
+          "answer": "motive",
+          "explanationTr": "Hiçbir şey çalınmadığına göre suçun 'nedeni' para değildir."
+        },
+        {
+          "key": "motive-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Although he claimed he wanted to help, his real ____ was to gain publicity.",
+          "options": [
+            "archive",
+            "detective",
+            "motive",
+            "relative",
+            "narrative"
+          ],
+          "answer": "motive",
+          "explanationTr": "Although karşıtlık kurar: asıl 'güdüsü' ün kazanmaktı."
+        },
+        {
+          "key": "motive-noun-q3",
+          "type": "vocabulary",
+          "prompt": "People may donate to charity from a variety of ____, including guilt and genuine kindness.",
+          "options": [
+            "detectives",
+            "natives",
+            "relatives",
+            "motives",
+            "archives"
+          ],
+          "answer": "motives",
+          "explanationTr": "Suçluluk ve iyilik, bağış yapmanın 'nedenleri'dir."
+        }
+      ]
+    },
+    {
+      "key": "motivate-verb",
+      "lemma": "motivate",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "motive-noun",
+      "highlight": "mot",
+      "formationTr": "motiv (güdü) + -ate (fiil yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "harekete geçirmek, istek vermek"
+      ],
+      "examples": [
+        {
+          "en": "A good teacher motivates students to learn.",
+          "tr": "İyi bir öğretmen öğrencilere öğrenme isteği verir."
+        },
+        {
+          "en": "He was motivated by the desire to help.",
+          "tr": "Onu harekete geçiren, yardım etme isteğiydi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "motivate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The coach tried to ____ the tired players by reminding them how close they were to victory.",
+          "options": [
+            "irritate",
+            "motivate",
+            "imitate",
+            "eliminate",
+            "hesitate"
+          ],
+          "answer": "motivate",
+          "explanationTr": "Zafere yakın olduklarını söylemek oyunculara 'istek verir'."
+        },
+        {
+          "key": "motivate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Studies suggest that praise ____ children more effectively than punishment does.",
+          "options": [
+            "motivates",
+            "hesitates",
+            "irritates",
+            "isolates",
+            "terminates"
+          ],
+          "answer": "motivates",
+          "explanationTr": "Övgü çocuklara cezadan daha çok 'istek verir'."
+        },
+        {
+          "key": "motivate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Workers who are not ____ by money alone may respond better to interesting tasks.",
+          "options": [
+            "devastated",
+            "complicated",
+            "contaminated",
+            "eliminated",
+            "motivated"
+          ],
+          "answer": "motivated",
+          "explanationTr": "Yalnızca paranın 'harekete geçirmediği' çalışanlar ilginç işlere yanıt verir."
+        }
+      ]
+    },
+    {
+      "key": "motivation-noun",
+      "lemma": "motivation",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "motivate-verb",
+      "highlight": "mot",
+      "formationTr": "motivat (harekete geçirmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "istek, motivasyon"
+      ],
+      "examples": [
+        {
+          "en": "She has the motivation to finish the course.",
+          "tr": "Kursu bitirecek isteği var."
+        },
+        {
+          "en": "Lack of motivation is a common problem.",
+          "tr": "İsteksizlik yaygın bir sorundur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "motivation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Learning a language takes years, so students need strong ____ to continue.",
+          "options": [
+            "limitation",
+            "hesitation",
+            "motivation",
+            "pollution",
+            "imitation"
+          ],
+          "answer": "motivation",
+          "explanationTr": "Yıllar süren işi sürdürmek için güçlü 'istek' gerekir."
+        },
+        {
+          "key": "motivation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "His main ____ for moving abroad was to give his children a better education.",
+          "options": [
+            "invitation",
+            "hesitation",
+            "destination",
+            "motivation",
+            "reputation"
+          ],
+          "answer": "motivation",
+          "explanationTr": "Yurt dışına taşınmasının asıl 'nedeni' çocuklarının eğitimiydi."
+        },
+        {
+          "key": "motivation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "After months of rejection letters, she lost her ____ and stopped applying for jobs.",
+          "options": [
+            "motivation",
+            "reputation",
+            "combination",
+            "vaccination",
+            "population"
+          ],
+          "answer": "motivation",
+          "explanationTr": "Başvuruyu bırakması 'isteğini' yitirdiğini gösterir."
+        }
+      ]
+    },
+    {
+      "key": "promote-verb",
+      "lemma": "promote",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mot",
+      "formationTr": "pro- (ileri) + mot (hareket ettirmek)",
+      "literalTr": "ileri taşımak",
+      "meaningsTr": [
+        "terfi ettirmek",
+        "teşvik etmek",
+        "tanıtmak"
+      ],
+      "examples": [
+        {
+          "en": "He was promoted to head of department.",
+          "tr": "Bölüm başkanlığına terfi etti."
+        },
+        {
+          "en": "The campaign promotes healthy eating.",
+          "tr": "Kampanya sağlıklı beslenmeyi teşvik ediyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "promote-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Regular exercise ____ good sleep and lowers stress.",
+          "options": [
+            "removes",
+            "denotes",
+            "provokes",
+            "prevents",
+            "promotes"
+          ],
+          "answer": "promotes",
+          "explanationTr": "Düzenli egzersiz iyi uykuyu 'destekler, teşvik eder'."
+        },
+        {
+          "key": "promote-verb-q2",
+          "type": "vocabulary",
+          "prompt": "After only a year in the company, she was ____ to regional manager.",
+          "options": [
+            "removed",
+            "provoked",
+            "promoted",
+            "demanded",
+            "prohibited"
+          ],
+          "answer": "promoted",
+          "explanationTr": "Bölge müdürlüğüne 'terfi ettirilmiştir'."
+        },
+        {
+          "key": "promote-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The singer appeared on television to ____ her new album.",
+          "options": [
+            "provoke",
+            "prohibit",
+            "prevent",
+            "promote",
+            "remove"
+          ],
+          "answer": "promote",
+          "explanationTr": "Televizyona albümünü 'tanıtmak' için çıkmıştır."
+        }
+      ]
+    },
+    {
+      "key": "promotion-noun",
+      "lemma": "promotion",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "promote-verb",
+      "highlight": "mot",
+      "formationTr": "promot (ileri taşımak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "terfi",
+        "tanıtım"
+      ],
+      "examples": [
+        {
+          "en": "She got a promotion and a higher salary.",
+          "tr": "Terfi ve daha yüksek maaş aldı."
+        },
+        {
+          "en": "The shop has a special promotion this week.",
+          "tr": "Mağazada bu hafta özel bir tanıtım kampanyası var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "promotion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He had worked hard for years, so nobody was surprised by his ____ to director.",
+          "options": [
+            "exception",
+            "promotion",
+            "production",
+            "emotion",
+            "devotion"
+          ],
+          "answer": "promotion",
+          "explanationTr": "Yıllarca çalıştıktan sonra müdürlüğe 'terfi' etmiştir."
+        },
+        {
+          "key": "promotion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The company spends more on the ____ of its products than on research.",
+          "options": [
+            "destruction",
+            "corruption",
+            "emotion",
+            "promotion",
+            "extinction"
+          ],
+          "answer": "promotion",
+          "explanationTr": "Şirket ürünlerinin 'tanıtımına' araştırmadan çok para harcar."
+        },
+        {
+          "key": "promotion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Without a university degree, his chances of ____ within the bank are limited.",
+          "options": [
+            "commotion",
+            "pollution",
+            "promotion",
+            "infection",
+            "emotion"
+          ],
+          "answer": "promotion",
+          "explanationTr": "Diploması olmayan kişinin 'terfi' şansı azdır."
+        }
+      ]
+    },
+    {
+      "key": "emotion-noun",
+      "lemma": "emotion",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mot",
+      "formationTr": "e- (dışarı) + mot (hareket ettirmek) + -ion (isim yapar)",
+      "literalTr": "içten dışarı çıkan hareket",
+      "meaningsTr": [
+        "duygu"
+      ],
+      "examples": [
+        {
+          "en": "He finds it hard to show his emotions.",
+          "tr": "Duygularını göstermekte zorlanır."
+        },
+        {
+          "en": "Fear is a powerful emotion.",
+          "tr": "Korku güçlü bir duygudur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "emotion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Her voice was calm and showed no ____, even though she had just lost her job.",
+          "options": [
+            "caution",
+            "emotion",
+            "motion",
+            "option",
+            "erosion"
+          ],
+          "answer": "emotion",
+          "explanationTr": "Sakin ses 'duygu' göstermediğini anlatır. motion 'hareket' demektir."
+        },
+        {
+          "key": "emotion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Music can create strong ____, such as joy or sadness, within seconds.",
+          "options": [
+            "options",
+            "regions",
+            "portions",
+            "promotions",
+            "emotions"
+          ],
+          "answer": "emotions",
+          "explanationTr": "Neşe ve üzüntü birer 'duygu'dur."
+        },
+        {
+          "key": "emotion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A judge must decide on the basis of facts, not ____.",
+          "options": [
+            "emotion",
+            "location",
+            "promotion",
+            "motion",
+            "erosion"
+          ],
+          "answer": "emotion",
+          "explanationTr": "Hâkim 'duyguya' göre değil, olgulara göre karar verir."
+        }
+      ]
+    },
+    {
+      "key": "emotional-adjective",
+      "lemma": "emotional",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "emotion-noun",
+      "highlight": "mot",
+      "formationTr": "emotion (duygu) + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "duygusal"
+      ],
+      "examples": [
+        {
+          "en": "It was an emotional moment for the family.",
+          "tr": "Aile için duygusal bir andı."
+        },
+        {
+          "en": "He gets emotional when he talks about his son.",
+          "tr": "Oğlundan söz ederken duygulanır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "emotional-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Victims of the earthquake need ____ support as well as food and shelter.",
+          "options": [
+            "conditional",
+            "additional",
+            "professional",
+            "emotional",
+            "regional"
+          ],
+          "answer": "emotional",
+          "explanationTr": "Yiyecek ve barınağın yanında 'duygusal' destek de gerekir."
+        },
+        {
+          "key": "emotional-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The reunion was so ____ that everyone in the room was in tears.",
+          "options": [
+            "rational",
+            "emotional",
+            "national",
+            "occasional",
+            "optional"
+          ],
+          "answer": "emotional",
+          "explanationTr": "Herkesin ağlaması buluşmanın 'duygusal' olduğunu gösterir."
+        },
+        {
+          "key": "emotional-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Losing a pet can have a serious ____ effect on a child.",
+          "options": [
+            "seasonal",
+            "intentional",
+            "emotional",
+            "sectional",
+            "optional"
+          ],
+          "answer": "emotional",
+          "explanationTr": "Evcil hayvanı yitirmek çocuğu 'duygusal' olarak etkiler."
+        }
+      ]
+    },
+    {
+      "key": "remote-adjective",
+      "lemma": "remote",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mot",
+      "formationTr": "re- (geri) + mot (hareket ettirilmiş)",
+      "literalTr": "uzağa çekilmiş",
+      "meaningsTr": [
+        "uzak, ücra",
+        "çok küçük (olasılık)"
+      ],
+      "examples": [
+        {
+          "en": "They live in a remote mountain village.",
+          "tr": "Ücra bir dağ köyünde yaşıyorlar."
+        },
+        {
+          "en": "There is a remote chance of rain.",
+          "tr": "Küçük bir yağmur olasılığı var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "remote-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The clinic is so ____ that patients must travel for two days to reach it.",
+          "options": [
+            "remote",
+            "absolute",
+            "polite",
+            "favourite",
+            "private"
+          ],
+          "answer": "remote",
+          "explanationTr": "İki gün yol gerektiğine göre klinik çok 'uzak'tır."
+        },
+        {
+          "key": "remote-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Teachers are paid extra to work in ____ areas where few people want to live.",
+          "options": [
+            "popular",
+            "wealthy",
+            "recent",
+            "urgent",
+            "remote"
+          ],
+          "answer": "remote",
+          "explanationTr": "Az kişinin yaşamak istediği yerler 'ücra' yerlerdir."
+        },
+        {
+          "key": "remote-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Doctors say there is only a ____ possibility that the disease will return.",
+          "options": [
+            "remote",
+            "crowded",
+            "rapid",
+            "certain",
+            "frequent"
+          ],
+          "answer": "remote",
+          "explanationTr": "'a remote possibility': çok küçük bir olasılık."
+        }
+      ]
+    },
+    {
+      "key": "mobile-adjective",
+      "lemma": "mobile",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mob",
+      "formationTr": "mob (hareket etmek) + -ile (-ebilir)",
+      "literalTr": "hareket edebilir",
+      "meaningsTr": [
+        "hareketli, gezici",
+        "taşınabilir"
+      ],
+      "examples": [
+        {
+          "en": "A mobile library visits the village every week.",
+          "tr": "Gezici kütüphane her hafta köye gelir."
+        },
+        {
+          "en": "She is more mobile since the operation.",
+          "tr": "Ameliyattan beri daha rahat hareket ediyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "mobile-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "A ____ hospital was sent to the disaster area and moved from town to town.",
+          "options": [
+            "sterile",
+            "hostile",
+            "fertile",
+            "fragile",
+            "mobile"
+          ],
+          "answer": "mobile",
+          "explanationTr": "Kasabadan kasabaya giden hastane 'gezici'dir."
+        },
+        {
+          "key": "mobile-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "With this lightweight wheelchair, patients can remain ____ and independent.",
+          "options": [
+            "fragile",
+            "juvenile",
+            "mobile",
+            "futile",
+            "hostile"
+          ],
+          "answer": "mobile",
+          "explanationTr": "Tekerlekli sandalye hastanın 'hareketli' kalmasını sağlar."
+        },
+        {
+          "key": "mobile-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Young workers tend to be more ____ than older ones and are willing to change cities for a job.",
+          "options": [
+            "fragile",
+            "mobile",
+            "hostile",
+            "fertile",
+            "sterile"
+          ],
+          "answer": "mobile",
+          "explanationTr": "Şehir değiştirmeye hazır olmak 'hareketli' olmaktır."
+        }
+      ]
+    },
+    {
+      "key": "mobility-noun",
+      "lemma": "mobility",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "mobile-adjective",
+      "highlight": "mob",
+      "formationTr": "mobil (hareketli) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "hareket yeteneği, hareketlilik"
+      ],
+      "examples": [
+        {
+          "en": "The injury reduced his mobility.",
+          "tr": "Yaralanma hareket yeteneğini azalttı."
+        },
+        {
+          "en": "Education increases social mobility.",
+          "tr": "Eğitim toplumsal hareketliliği artırır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "mobility-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Physiotherapy helped the patient regain ____ in her right arm.",
+          "options": [
+            "nobility",
+            "fertility",
+            "liability",
+            "mobility",
+            "hostility"
+          ],
+          "answer": "mobility",
+          "explanationTr": "Fizik tedavi kolun 'hareket yeteneğini' geri kazandırır."
+        },
+        {
+          "key": "mobility-noun-q2",
+          "type": "vocabulary",
+          "prompt": "In societies with little social ____, the children of the poor usually stay poor.",
+          "options": [
+            "brutality",
+            "nobility",
+            "morality",
+            "formality",
+            "mobility"
+          ],
+          "answer": "mobility",
+          "explanationTr": "Yoksulun çocuğunun yoksul kalması toplumsal 'hareketliliğin' azlığını gösterir."
+        },
+        {
+          "key": "mobility-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Elderly people with limited ____ may need special equipment in the bathroom.",
+          "options": [
+            "nobility",
+            "publicity",
+            "utility",
+            "mobility",
+            "hostility"
+          ],
+          "answer": "mobility",
+          "explanationTr": "Özel donanım, 'hareket yeteneği' kısıtlı yaşlılar içindir."
+        }
+      ]
+    }
+  ]
+}

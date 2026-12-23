@@ -35,7 +35,7 @@ function Topic({ topic }: { topic: GrammarTopic }) {
   const finished = results.length === topic.questions.length;
   return (
     <Screen heroColor={BRAND} hero={(
-      <View style={{ backgroundColor: BRAND, borderBottomLeftRadius: 32, borderBottomRightRadius: 32, paddingTop: insets.top + 14, paddingBottom: 26, paddingHorizontal: 18, gap: 14 }}>
+      <View style={{ backgroundColor: BRAND, paddingTop: insets.top + 14, paddingBottom: 26, paddingHorizontal: 18, gap: 14 }}>
         <RoundButton icon="chevron-back" label="Geri" onPress={back} />
         <View style={{ gap: 4 }}>
           {category ? <Txt variant="strong" style={{ color: onDeep.soft }}>{category.title}</Txt> : null}

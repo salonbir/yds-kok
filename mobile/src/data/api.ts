@@ -7,6 +7,12 @@ import type { Root, WordProgress } from '@/core/types';
 
 const TIMEOUT = 15_000;
 
+/**
+ * Off in builds made to run without a server (eas.json). Answers then wait on the phone, exactly as they do
+ * without a connection, so a later version with a server sends everything collected until then.
+ */
+export const HAS_SERVER = process.env.EXPO_PUBLIC_OFFLINE !== '1';
+
 function baseUrl(): string {
   if (process.env.EXPO_PUBLIC_API_URL) return process.env.EXPO_PUBLIC_API_URL;
   // In development the API runs on the same computer as Expo, which the phone already knows.

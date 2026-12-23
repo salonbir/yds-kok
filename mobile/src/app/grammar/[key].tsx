@@ -19,7 +19,7 @@ export default function CategoryScreen() {
   const learned = category.topics.filter((topic) => isLearned(mine, topic)).length;
   return (
     <Screen heroColor={BRAND} hero={(
-      <View style={{ backgroundColor: BRAND, borderBottomLeftRadius: 32, borderBottomRightRadius: 32, paddingTop: insets.top + 14, paddingBottom: 26, paddingHorizontal: 18, gap: 14 }}>
+      <View style={{ backgroundColor: BRAND, paddingTop: insets.top + 14, paddingBottom: 26, paddingHorizontal: 18, gap: 14 }}>
         <RoundButton icon="chevron-back" label="Geri" onPress={back} />
         <View style={{ gap: 4 }}>
           <Txt variant="title" accessibilityRole="header" style={{ color: onDeep.ink }}>{category.title}</Txt>

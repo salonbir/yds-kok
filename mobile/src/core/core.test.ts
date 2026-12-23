@@ -10,7 +10,7 @@ import {
   type GrammarCategory, type GrammarChanges, type GrammarQuestion, type MyGrammar,
 } from './grammar.ts';
 import { parseFormation } from './formation.ts';
-import { advance, currentRoot, dailySession, isPlayable, isHalfway, isUnfinished, LESSON, nextNewWords, rootProgress, suggestedTest, testSession } from './session.ts';
+import { advance, currentRoot, dailySession, isPlayable, isHalfway, isUnfinished, LESSON, nextNewWords, rootProgress, stepBack, suggestedTest, testSession, wordOfTheDay } from './session.ts';
 import { ApiError, syncOnce, type Api, type LocalData } from './sync.ts';
 import { familyTree, TREE } from './tree.ts';
 import { changeTimes, FAMILY_PAGE, pages, pickWords, widgetFamily, widgetWords, WORD_LIMIT } from './widget.ts';
@@ -436,4 +436,38 @@ test('every grammar example has a marked part in the middle of plain text', () =
     assert.ok(parts.length >= 3 && parts.length % 2 === 1 && parts.filter((_, i) => i % 2).every(Boolean), example.en);
     assert.ok(!plain(example.en).includes('*'));
   }
+});
+
+test('the content inside the app is up to date and every recording is there', () => {
+  const inside = json('mobile/src/content/roots.json') as Root[];
+  const files = readdirSync(new URL('content/roots/', repo)).map((file) => json(`content/roots/${file}`));
+  const questions = (roots: { words: { questions: { prompt: string }[] }[] }[]) => roots.flatMap((r) => r.words).flatMap((w) => w.questions).map((q) => q.prompt).sort();
+  assert.deepEqual(questions(inside), questions(files), 'Run export-app in the backend.');
+  const topics = json('mobile/src/content/grammar.json') as GrammarCategory[];
+  const plainContent = (categories: object[]) => JSON.parse(JSON.stringify(categories, (key, value) => (key === 'audio' || key === 'order' ? undefined : value)));
+  assert.deepEqual(plainContent(topics), plainContent(grammar), 'Run export-app in the backend.');
+
+  const recordings = new Set(readdirSync(new URL('mobile/assets/audio/', repo)));
+  const index = readFileSync(new URL('mobile/src/content/recordings.ts', repo), 'utf8');
+  const audio = [...inside.flatMap((r) => r.words).flatMap((w) => [w.audio, ...w.examples.map((e) => e.audio)]),
+    ...allTopics(topics).flatMap((t) => t.cards).flatMap((c) => c.examples).map((e) => e.audio)];
+  assert.equal(audio.length, 494 + 988 + 455);
+  for (const path of audio) assert.ok(path && index.includes(`'${path}'`) && recordings.has(path.split('/').at(-1)!), `no recording: ${path}`);
+});
+
+test('a word card can be returned to, a question cannot', () => {
+  const session = dailySession([sist], {}, T0, () => 0.5)!;
+  const on = (index: number) => stepBack({ ...session, index })?.index ?? null;
+  assert.equal(on(0), null);
+  assert.deepEqual([on(1), on(2)], [0, 1]);
+  const match = session.steps.findIndex((step) => step.type === 'match');
+  assert.deepEqual([on(match), on(match + 1), on(match + 2)], [match - 1, null, null]);
+});
+
+test('the word of the day stays all day and does not repeat soon', () => {
+  const roots: Root[] = readdirSync(new URL('content/roots', repo)).map((file) => json(`content/roots/${file}`));
+  const on = (day: number, hour: number) => wordOfTheDay(roots, new Date(2027, 0, day, hour))!.word.key;
+  assert.equal(on(5, 0), on(5, 23));
+  assert.equal(new Set(Array.from({ length: 200 }, (_, i) => on(i + 1, 12))).size, 200);
+  assert.equal(wordOfTheDay([], new Date()), null);
 });

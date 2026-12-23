@@ -1,0 +1,914 @@
+{
+  "key": "sequ",
+  "form": "sequ / secu / su",
+  "meaningTr": "izlemek",
+  "origin": "Latince sequi (secut-): izlemek, ardından gitmek",
+  "order": 26,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "secure",
+      "reasonTr": "Latince securus (kaygısız) kelimesinden gelir: se- (-sız) + cura (kaygı). İzlemekle ilgisi yoktur."
+    },
+    {
+      "word": "insurance",
+      "reasonTr": "O da securus (güvenli) kelimesinden gelir; 'sigorta' demektir."
+    }
+  ],
+  "words": [
+    {
+      "key": "sequence-noun",
+      "lemma": "sequence",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sequ",
+      "formationTr": "sequ (izlemek) + -ence (isim yapar)",
+      "literalTr": "birbirini izleyen şeyler",
+      "meaningsTr": [
+        "sıra, dizi"
+      ],
+      "examples": [
+        {
+          "en": "Put the pictures in the correct sequence.",
+          "tr": "Resimleri doğru sıraya koy."
+        },
+        {
+          "en": "The book describes the sequence of events.",
+          "tr": "Kitap olayların sırasını anlatıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sequence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The dance is a ____ of twelve steps that must be learned in order.",
+          "options": [
+            "sequence",
+            "presence",
+            "silence",
+            "sentence",
+            "residence"
+          ],
+          "answer": "sequence",
+          "explanationTr": "Sırayla öğrenilen adımlar bir 'dizi' oluşturur."
+        },
+        {
+          "key": "sequence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Scientists have worked out the complete DNA ____ of the virus.",
+          "options": [
+            "audience",
+            "residence",
+            "sentence",
+            "sequence",
+            "conference"
+          ],
+          "answer": "sequence",
+          "explanationTr": "'DNA sequence': DNA dizisi."
+        },
+        {
+          "key": "sequence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Follow the instructions in ____, or the machine will not start.",
+          "options": [
+            "absence",
+            "sequence",
+            "violence",
+            "distance",
+            "evidence"
+          ],
+          "answer": "sequence",
+          "explanationTr": "'in sequence': sırayla."
+        }
+      ]
+    },
+    {
+      "key": "consequence-noun",
+      "lemma": "consequence",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sequ",
+      "formationTr": "con- (birlikte) + sequ (izlemek) + -ence (isim yapar)",
+      "literalTr": "ardından gelen şey",
+      "meaningsTr": [
+        "sonuç"
+      ],
+      "examples": [
+        {
+          "en": "Every decision has consequences.",
+          "tr": "Her kararın sonuçları vardır."
+        },
+        {
+          "en": "He lost his job as a consequence of his mistake.",
+          "tr": "Hatasının sonucu olarak işini kaybetti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consequence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Cutting down forests has serious ____ for wildlife, including the loss of many species.",
+          "options": [
+            "preferences",
+            "sentences",
+            "audiences",
+            "consequences",
+            "conferences"
+          ],
+          "answer": "consequences",
+          "explanationTr": "Türlerin yok olması orman kesmenin 'sonucu'dur."
+        },
+        {
+          "key": "consequence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The flood was a direct ____ of three days of heavy rain.",
+          "options": [
+            "residence",
+            "preference",
+            "conference",
+            "confidence",
+            "consequence"
+          ],
+          "answer": "consequence",
+          "explanationTr": "Sel, yağmurun doğrudan 'sonucu'dur."
+        },
+        {
+          "key": "consequence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "People who drive without a licence must face the ____.",
+          "options": [
+            "consequences",
+            "sequences",
+            "audiences",
+            "references",
+            "conferences"
+          ],
+          "answer": "consequences",
+          "explanationTr": "'face the consequences': sonuçlarına katlanmak."
+        }
+      ]
+    },
+    {
+      "key": "consequently-adverb",
+      "lemma": "consequently",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "consequence-noun",
+      "highlight": "sequ",
+      "formationTr": "consequent (sonucu olan) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bu nedenle, sonuç olarak"
+      ],
+      "examples": [
+        {
+          "en": "The road was icy; consequently, the bus was late.",
+          "tr": "Yol buzluydu, bu nedenle otobüs gecikti."
+        },
+        {
+          "en": "He did not study and consequently failed.",
+          "tr": "Çalışmadı ve sonuç olarak kaldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consequently-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The company lost its largest customer; ____, fifty workers had to leave.",
+          "options": [
+            "previously",
+            "similarly",
+            "consequently",
+            "occasionally",
+            "fortunately"
+          ],
+          "answer": "consequently",
+          "explanationTr": "İkinci cümle birincinin sonucudur: 'bu nedenle'."
+        },
+        {
+          "key": "consequently-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The region receives almost no rain; ____, very few plants can grow there.",
+          "options": [
+            "previously",
+            "surprisingly",
+            "alternatively",
+            "consequently",
+            "similarly"
+          ],
+          "answer": "consequently",
+          "explanationTr": "Yağmurun azlığı neden, bitkinin azlığı sonuçtur."
+        },
+        {
+          "key": "consequently-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The witness changed his story twice, and ____ the jury did not believe him.",
+          "options": [
+            "consequently",
+            "alternatively",
+            "previously",
+            "similarly",
+            "fortunately"
+          ],
+          "answer": "consequently",
+          "explanationTr": "İfadesini değiştirmesinin 'sonucu olarak' jüri ona inanmamıştır."
+        }
+      ]
+    },
+    {
+      "key": "subsequent-adjective",
+      "lemma": "subsequent",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "sequ",
+      "formationTr": "sub- (hemen ardından) + sequ (izlemek) + -ent (sıfat yapar)",
+      "literalTr": "hemen ardından gelen",
+      "meaningsTr": [
+        "sonraki"
+      ],
+      "examples": [
+        {
+          "en": "Subsequent events proved her right.",
+          "tr": "Sonraki olaylar onu haklı çıkardı."
+        },
+        {
+          "en": "The mistake was corrected in subsequent editions.",
+          "tr": "Hata sonraki baskılarda düzeltildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "subsequent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The first test was difficult, but the ____ ones were much easier.",
+          "options": [
+            "insufficient",
+            "subsequent",
+            "innocent",
+            "ancient",
+            "consistent"
+          ],
+          "answer": "subsequent",
+          "explanationTr": "İlk sınavdan 'sonraki' sınavlar daha kolaydı."
+        },
+        {
+          "key": "subsequent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "His arrest and ____ trial were reported in every newspaper.",
+          "options": [
+            "efficient",
+            "sufficient",
+            "subsequent",
+            "obedient",
+            "transparent"
+          ],
+          "answer": "subsequent",
+          "explanationTr": "Tutuklanma önce, yargılanma 'sonra' gelir."
+        },
+        {
+          "key": "subsequent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The study began in 2010, and in ____ years thousands of people joined it.",
+          "options": [
+            "insufficient",
+            "previous",
+            "ancient",
+            "frequent",
+            "subsequent"
+          ],
+          "answer": "subsequent",
+          "explanationTr": "2010'dan 'sonraki' yıllar. previous 'önceki' demektir."
+        }
+      ]
+    },
+    {
+      "key": "subsequently-adverb",
+      "lemma": "subsequently",
+      "pos": "adverb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "subsequent-adjective",
+      "highlight": "sequ",
+      "formationTr": "subsequent (sonraki) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sonradan, daha sonra"
+      ],
+      "examples": [
+        {
+          "en": "He was injured and subsequently left the team.",
+          "tr": "Sakatlandı ve daha sonra takımdan ayrıldı."
+        },
+        {
+          "en": "The letter was subsequently found in a drawer.",
+          "tr": "Mektup sonradan bir çekmecede bulundu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "subsequently-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The author wrote the story as a play and ____ turned it into a novel.",
+          "options": [
+            "previously",
+            "insufficiently",
+            "subsequently",
+            "scarcely",
+            "annually"
+          ],
+          "answer": "subsequently",
+          "explanationTr": "Önce oyun, 'daha sonra' roman olmuştur."
+        },
+        {
+          "key": "subsequently-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The patient was sent home but ____ developed a high fever and had to return.",
+          "options": [
+            "hardly",
+            "previously",
+            "formerly",
+            "subsequently",
+            "efficiently"
+          ],
+          "answer": "subsequently",
+          "explanationTr": "Ateş eve gittikten 'sonra' çıkmıştır."
+        },
+        {
+          "key": "subsequently-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The bridge was destroyed in the war and was ____ rebuilt in the 1950s.",
+          "options": [
+            "subsequently",
+            "previously",
+            "originally",
+            "formerly",
+            "scarcely"
+          ],
+          "answer": "subsequently",
+          "explanationTr": "Köprü yıkıldıktan 'sonra' yeniden yapılmıştır."
+        }
+      ]
+    },
+    {
+      "key": "consecutive-adjective",
+      "lemma": "consecutive",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "secu",
+      "formationTr": "con- (birlikte) + secut (izlenmiş) + -ive (sıfat yapar)",
+      "literalTr": "birbirini izleyen",
+      "meaningsTr": [
+        "art arda, üst üste"
+      ],
+      "examples": [
+        {
+          "en": "It rained for five consecutive days.",
+          "tr": "Art arda beş gün yağmur yağdı."
+        },
+        {
+          "en": "This is their third consecutive win.",
+          "tr": "Bu, üst üste üçüncü galibiyetleri."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consecutive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Sales have fallen for three ____ years, from 2020 to 2022.",
+          "options": [
+            "protective",
+            "competitive",
+            "executive",
+            "respective",
+            "consecutive"
+          ],
+          "answer": "consecutive",
+          "explanationTr": "2020'den 2022'ye aralıksız üç yıl 'art arda' üç yıldır."
+        },
+        {
+          "key": "consecutive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The player became champion for the fourth ____ time, having won every year since 2019.",
+          "options": [
+            "sensitive",
+            "consecutive",
+            "creative",
+            "attractive",
+            "cooperative"
+          ],
+          "answer": "consecutive",
+          "explanationTr": "Her yıl kazandığına göre 'üst üste' dördüncü kezdir."
+        },
+        {
+          "key": "consecutive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Employees who miss work on two ____ days must bring a doctor's note.",
+          "options": [
+            "productive",
+            "decorative",
+            "consecutive",
+            "collective",
+            "talkative"
+          ],
+          "answer": "consecutive",
+          "explanationTr": "'two consecutive days': art arda iki gün."
+        }
+      ]
+    },
+    {
+      "key": "execute-verb",
+      "lemma": "execute",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ecu",
+      "formationTr": "ex- (sonuna kadar) + ecut (izlemek); 'secut' kökünün başındaki s düşmüş",
+      "literalTr": "sonuna kadar izlemek",
+      "meaningsTr": [
+        "uygulamak, yerine getirmek",
+        "idam etmek"
+      ],
+      "examples": [
+        {
+          "en": "The plan was perfectly executed.",
+          "tr": "Plan kusursuz uygulandı."
+        },
+        {
+          "en": "The king was executed in 1649.",
+          "tr": "Kral 1649'da idam edildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "execute-verb-q1",
+          "type": "vocabulary",
+          "prompt": "It is easy to make a plan but much harder to ____ it successfully.",
+          "options": [
+            "execute",
+            "exhibit",
+            "excuse",
+            "exclude",
+            "exhaust"
+          ],
+          "answer": "execute",
+          "explanationTr": "Planı yapmak kolay, 'uygulamak' zordur."
+        },
+        {
+          "key": "execute-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The rebels were captured and ____ by order of the emperor.",
+          "options": [
+            "exported",
+            "exceeded",
+            "exhibited",
+            "excused",
+            "executed"
+          ],
+          "answer": "executed",
+          "explanationTr": "Yakalanan asiler imparatorun emriyle 'idam edilmiştir'."
+        },
+        {
+          "key": "execute-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Pilots must be able to ____ an emergency landing in any weather.",
+          "options": [
+            "excuse",
+            "execute",
+            "exhaust",
+            "expose",
+            "exclude"
+          ],
+          "answer": "execute",
+          "explanationTr": "Pilot acil inişi 'yapabilmeli, gerçekleştirebilmelidir'."
+        }
+      ]
+    },
+    {
+      "key": "execution-noun",
+      "lemma": "execution",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "execute-verb",
+      "highlight": "ecu",
+      "formationTr": "execut (yerine getirmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "uygulama, yerine getirme",
+        "idam"
+      ],
+      "examples": [
+        {
+          "en": "The idea was good but its execution was poor.",
+          "tr": "Fikir iyiydi ama uygulaması kötüydü."
+        },
+        {
+          "en": "The execution took place at dawn.",
+          "tr": "İdam şafakta gerçekleşti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "execution-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The project failed not because of its design but because of its poor ____.",
+          "options": [
+            "exception",
+            "exhibition",
+            "explosion",
+            "execution",
+            "extinction"
+          ],
+          "answer": "execution",
+          "explanationTr": "Tasarım iyi, 'uygulama' kötüdür."
+        },
+        {
+          "key": "execution-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The prisoner was saved only hours before his ____ when new evidence was found.",
+          "options": [
+            "expression",
+            "exhibition",
+            "extension",
+            "expedition",
+            "execution"
+          ],
+          "answer": "execution",
+          "explanationTr": "Mahkûm 'idamından' saatler önce kurtulmuştur."
+        },
+        {
+          "key": "execution-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Human rights groups protested against the public ____ of criminals.",
+          "options": [
+            "execution",
+            "exhibition",
+            "exception",
+            "explanation",
+            "expedition"
+          ],
+          "answer": "execution",
+          "explanationTr": "İnsan hakları grupları suçluların 'idamına' karşı çıkar."
+        }
+      ]
+    },
+    {
+      "key": "executive-noun",
+      "lemma": "executive",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "execute-verb",
+      "highlight": "ecu",
+      "formationTr": "execut (yerine getirmek) + -ive (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "üst düzey yönetici"
+      ],
+      "examples": [
+        {
+          "en": "She is a senior executive at a bank.",
+          "tr": "Bir bankada üst düzey yönetici."
+        },
+        {
+          "en": "The executives met to discuss the crisis.",
+          "tr": "Yöneticiler krizi görüşmek için toplandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "executive-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The company's top ____ earn a hundred times more than an ordinary worker.",
+          "options": [
+            "relatives",
+            "detectives",
+            "adjectives",
+            "executives",
+            "natives"
+          ],
+          "answer": "executives",
+          "explanationTr": "En çok kazananlar şirketin 'üst düzey yöneticileri'dir."
+        },
+        {
+          "key": "executive-noun-q2",
+          "type": "vocabulary",
+          "prompt": "After years as a sales ____, he opened his own business.",
+          "options": [
+            "alternative",
+            "executive",
+            "adjective",
+            "initiative",
+            "narrative"
+          ],
+          "answer": "executive",
+          "explanationTr": "'sales executive': satış yöneticisi."
+        },
+        {
+          "key": "executive-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A television ____ decided to cancel the show because few people watched it.",
+          "options": [
+            "motive",
+            "narrative",
+            "executive",
+            "preservative",
+            "relative"
+          ],
+          "answer": "executive",
+          "explanationTr": "Yayını kaldırma kararını kanal 'yöneticisi' verir."
+        }
+      ]
+    },
+    {
+      "key": "persecute-verb",
+      "lemma": "persecute",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "secu",
+      "formationTr": "per- (sonuna kadar) + secut (izlemek)",
+      "literalTr": "peşini bırakmamak",
+      "meaningsTr": [
+        "zulmetmek"
+      ],
+      "examples": [
+        {
+          "en": "They were persecuted because of their religion.",
+          "tr": "Dinleri yüzünden zulüm gördüler."
+        },
+        {
+          "en": "The regime persecuted its critics.",
+          "tr": "Rejim kendisini eleştirenlere zulmetti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "persecute-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Many families fled the country because they were ____ for their beliefs.",
+          "options": [
+            "perceived",
+            "persuaded",
+            "persecuted",
+            "permitted",
+            "performed"
+          ],
+          "answer": "persecuted",
+          "explanationTr": "İnançları yüzünden 'zulüm gören' aileler kaçmıştır."
+        },
+        {
+          "key": "persecute-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The dictator used the secret police to ____ anyone who opposed him.",
+          "options": [
+            "permit",
+            "persecute",
+            "persuade",
+            "perceive",
+            "persist"
+          ],
+          "answer": "persecute",
+          "explanationTr": "Diktatör karşıtlarına 'zulmeder'. persuade 'ikna etmek' demektir."
+        },
+        {
+          "key": "persecute-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Throughout history, minorities have often been ____ in times of crisis.",
+          "options": [
+            "perceived",
+            "performed",
+            "purchased",
+            "persisted",
+            "persecuted"
+          ],
+          "answer": "persecuted",
+          "explanationTr": "Azınlıklar kriz dönemlerinde 'zulme uğramıştır'."
+        }
+      ]
+    },
+    {
+      "key": "persecution-noun",
+      "lemma": "persecution",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "persecute-verb",
+      "highlight": "secu",
+      "formationTr": "persecut (zulmetmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "zulüm"
+      ],
+      "examples": [
+        {
+          "en": "They left their homeland to escape persecution.",
+          "tr": "Zulümden kaçmak için yurtlarını terk ettiler."
+        },
+        {
+          "en": "The film is about the persecution of a small community.",
+          "tr": "Film küçük bir topluluğa yapılan zulmü anlatıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "persecution-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A refugee is a person who has fled because of war or ____.",
+          "options": [
+            "persecution",
+            "permission",
+            "promotion",
+            "precision",
+            "perfection"
+          ],
+          "answer": "persecution",
+          "explanationTr": "Mülteci savaştan ya da 'zulümden' kaçan kişidir."
+        },
+        {
+          "key": "persecution-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The new law protects religious groups from ____ by the state.",
+          "options": [
+            "permission",
+            "profession",
+            "perfection",
+            "persecution",
+            "production"
+          ],
+          "answer": "persecution",
+          "explanationTr": "Yasa dinî grupları devletin 'zulmünden' korur."
+        },
+        {
+          "key": "persecution-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Decades of ____ had taught the community to hide its traditions.",
+          "options": [
+            "profession",
+            "perfection",
+            "permission",
+            "persecution",
+            "cooperation"
+          ],
+          "answer": "persecution",
+          "explanationTr": "Geleneklerini gizlemeyi 'zulüm' öğretmiştir."
+        }
+      ]
+    },
+    {
+      "key": "pursue-verb",
+      "lemma": "pursue",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "su",
+      "formationTr": "pur- (ileri) + su (izlemek)",
+      "literalTr": "peşinden gitmek",
+      "meaningsTr": [
+        "peşinden gitmek, kovalamak",
+        "sürdürmek"
+      ],
+      "examples": [
+        {
+          "en": "The police pursued the car for ten miles.",
+          "tr": "Polis arabayı on mil kovaladı."
+        },
+        {
+          "en": "She wants to pursue a career in medicine.",
+          "tr": "Tıp alanında kariyer yapmak istiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "pursue-verb-q1",
+          "type": "vocabulary",
+          "prompt": "He left his job at the bank to ____ his dream of becoming a painter.",
+          "options": [
+            "persuade",
+            "pursue",
+            "purchase",
+            "pretend",
+            "punish"
+          ],
+          "answer": "pursue",
+          "explanationTr": "'pursue a dream': hayalinin peşinden gitmek."
+        },
+        {
+          "key": "pursue-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The lion ____ the deer across the plain but failed to catch it.",
+          "options": [
+            "pursued",
+            "punished",
+            "persuaded",
+            "purchased",
+            "produced"
+          ],
+          "answer": "pursued",
+          "explanationTr": "Aslan geyiği 'kovalamıştır'."
+        },
+        {
+          "key": "pursue-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Many students go abroad to ____ their studies at a better university.",
+          "options": [
+            "purchase",
+            "punish",
+            "pursue",
+            "postpone",
+            "persuade"
+          ],
+          "answer": "pursue",
+          "explanationTr": "'pursue one's studies': öğrenimini sürdürmek."
+        }
+      ]
+    },
+    {
+      "key": "pursuit-noun",
+      "lemma": "pursuit",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "pursue-verb",
+      "highlight": "su",
+      "formationTr": "pur- (ileri) + suit (izleme)",
+      "literalTr": null,
+      "meaningsTr": [
+        "peşinden gitme, kovalama",
+        "uğraş"
+      ],
+      "examples": [
+        {
+          "en": "The pursuit of happiness is important to all of us.",
+          "tr": "Mutluluğun peşinde koşmak hepimiz için önemlidir."
+        },
+        {
+          "en": "Two officers ran in pursuit of the thief.",
+          "tr": "İki memur hırsızın peşinden koştu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "pursuit-noun-q1",
+          "type": "vocabulary",
+          "prompt": "In their ____ of profit, some companies ignore the safety of their workers.",
+          "options": [
+            "permit",
+            "product",
+            "portrait",
+            "purchase",
+            "pursuit"
+          ],
+          "answer": "pursuit",
+          "explanationTr": "'in pursuit of profit': kâr peşinde."
+        },
+        {
+          "key": "pursuit-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Gardening and other outdoor ____ are popular with retired people.",
+          "options": [
+            "suits",
+            "permits",
+            "products",
+            "pursuits",
+            "portraits"
+          ],
+          "answer": "pursuits",
+          "explanationTr": "Bahçecilik açık havada yapılan bir 'uğraş'tır."
+        },
+        {
+          "key": "pursuit-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The car chase ended when the officers gave up the ____ because of the fog.",
+          "options": [
+            "pursuit",
+            "purchase",
+            "profit",
+            "fruit",
+            "habit"
+          ],
+          "answer": "pursuit",
+          "explanationTr": "Sis yüzünden 'kovalamayı' bırakmışlardır."
+        }
+      ]
+    }
+  ]
+}

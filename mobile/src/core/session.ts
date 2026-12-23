@@ -50,6 +50,13 @@ export function advance(session: Session, wasWrong: boolean): Session {
   };
 }
 
+/** Back to the word card before this one, for a tap that came too soon. A question cannot be returned to. */
+export function stepBack(session: Session): Session | null {
+  const [before, step] = [session.steps[session.index - 1], session.steps[session.index]];
+  const canReturn = (step?.type === 'learn' && (before?.type === 'learn' || before?.type === 'root')) || (step?.type === 'match' && before?.type === 'learn');
+  return canReturn ? { ...session, index: session.index - 1 } : null;
+}
+
 const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 /** The size of one lesson, not of a day: the user may take as many lessons as they like. */
 export const LESSON = { review: 20, fresh: 6 } as const;
@@ -93,6 +100,17 @@ export function nextNewWords(root: Root, progress: ProgressMap, limit: number): 
     picked.push(candidates.reduce((best, word) => (LEVELS.indexOf(word.level) < LEVELS.indexOf(best.level) ? word : best)));
   }
   return picked;
+}
+
+/** A review takes about half a minute; a new word is read, matched and asked. */
+export const lessonMinutes = (review: number, fresh: number) => Math.max(1, Math.round(review * 0.5 + fresh * 1.5));
+
+/** The same word all day, for everyone; families take turns, so neighbours in a family are weeks apart. */
+export function wordOfTheDay(roots: Root[], now: Date): { root: Root; word: Word } | null {
+  if (roots.length === 0) return null;
+  const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86_400_000);
+  const root = roots[day % roots.length];
+  return root.words.length > 0 ? { root, word: root.words[Math.floor(day / roots.length) % root.words.length] } : null;
 }
 
 /** The root to study: one already started if there is any, otherwise the next untouched one. */

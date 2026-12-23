@@ -8,13 +8,14 @@ import { grammarMistakes, topicScore } from '@/core/grammar';
 import { isHalfway, suggestedTest, TEST_SIZE, testWords, type Session, type TestKind } from '@/core/session';
 import type { Root, WordProgress } from '@/core/types';
 import { useStore, type TestResult } from '@/data/store';
-import { Bar, Button, Card, ContentGate, IconBadge, Screen, Section, Txt, type IconName } from '@/ui/components';
+import { Bar, Button, Card, IconBadge, Screen, Section, Txt, type IconName } from '@/ui/components';
 import { openTopic } from '@/ui/grammar';
 import { startTest, testName } from '@/ui/start';
 import { BRAND, font, onDeep, useColors, useRootColor } from '@/ui/theme';
 import { WordRow } from '@/ui/word';
 
 const SHOWN = 3;
+const FAMILIES = 6;
 
 /** Every test answers one question of the user. The page is built around those questions. */
 const TESTS: Record<TestKind, { icon: IconName; question: string; why: string }> = {
@@ -40,7 +41,10 @@ export default function Test() {
 
   const known = testWords('exam', roots, progress);
   const mistakes = testWords('mistakes', roots, progress).sort((a, b) => Date.parse(progress[a.key].dueAt) - Date.parse(progress[b.key].dueAt));
-  const studied = roots.filter((root) => root.words.some((word) => progress[word.key]));
+  const [allFamilies, setAllFamilies] = useState(false);
+  // The families that caused the most trouble come first; the rest wait behind a button.
+  const trouble = (root: Root) => root.words.reduce((sum, word) => sum + (progress[word.key]?.wrongCount ?? 0), 0);
+  const studied = roots.filter((root) => root.words.some((word) => progress[word.key])).sort((a, b) => trouble(b) - trouble(a));
   const exams = tests.filter((test) => test.kind === 'exam');
   const suggested = suggestedTest(roots, progress, exams[0]?.at, now.getTime());
   const count = Math.min(known.length, TEST_SIZE);
@@ -52,7 +56,7 @@ export default function Test() {
         <Txt variant="title" accessibilityRole="header">Test</Txt>
         <Txt variant="soft">Ders öğretir, test ölçer. Burada yeni kelime yok; gördüklerinden hangisinin aklında kaldığını anlarsın.</Txt>
       </View>
-      <ContentGate>
+      <>
         {known.length === 0 ? <><GrammarMistakesCard hideEmpty /><Locked /></> : (
           <>
             {isHalfway(open) ? <Resume session={open} roots={roots} /> : null}
@@ -85,8 +89,9 @@ export default function Test() {
               <Head kind="root" suggested={suggested === 'root'} />
               <Txt variant="soft">{TESTS.root.why}</Txt>
               <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
-                {studied.map((root) => <RootTest key={root.key} root={root} questions={Math.min(TEST_SIZE, testWords('root', [root], progress).length)} />)}
+                {studied.slice(0, allFamilies ? undefined : FAMILIES).map((root) => <RootTest key={root.key} root={root} questions={Math.min(TEST_SIZE, testWords('root', [root], progress).length)} />)}
               </View>
+              {studied.length > FAMILIES && !allFamilies ? <Button kind="secondary" label={`${studied.length} ailenin hepsini göster`} onPress={() => setAllFamilies(true)} /> : null}
             </Card>
 
             {exams.length > 0 ? (
@@ -103,7 +108,7 @@ export default function Test() {
             </Section>
           </>
         )}
-      </ContentGate>
+      </>
     </Screen>
   );
 }
@@ -209,7 +214,7 @@ function RootTest({ root, questions }: { root: Root; questions: number }) {
     <Pressable accessibilityRole="button" accessibilityLabel={`${root.form} ailesinden ${questions} soru çöz`} onPress={() => startTest('root', root.key)}
       style={({ pressed }) => ({ flexGrow: 1, flexBasis: '45%', flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: deep, borderRadius: 18, paddingHorizontal: 16, paddingVertical: 10, opacity: pressed ? 0.8 : 1 })}>
       <View style={{ flex: 1 }}>
-        <Txt style={{ fontFamily: font.word, fontSize: 22, lineHeight: 31, color: onDeep.ink }}>{root.form}</Txt>
+        <Txt style={{ fontFamily: font.word, fontSize: 22, lineHeight: 31, color: onDeep.ink }}>{root.form.split(' / ')[0]}</Txt>
         <Txt variant="small" style={{ color: onDeep.soft }}>{questions} soru</Txt>
       </View>
       <Ionicons name="play-circle" size={30} color={onDeep.ink} />

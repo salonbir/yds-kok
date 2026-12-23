@@ -109,7 +109,17 @@ Testler: `dotnet test`. Başka bir PostgreSQL kullanmak için `YDSAPP_TEST_DB` o
 
 ## İçeriğin yayın durumu
 
-20 kök ve 360 kelime 23 Aralık 2026'da proje sahibinin isteğiyle topluca yayınlandı. Bir İngilizce öğretmeni henüz kontrol etmedi; gramer kartları için de aynısı geçerli. Kelimeler panelden sonradan da düzeltilebilir.
+30 kök ve 494 kelime (son 10 kök ve 134 kelime dahil) 23 Aralık 2026'da proje sahibinin isteğiyle topluca yayınlandı. Bir İngilizce öğretmeni henüz kontrol etmedi; gramer kartları için de aynısı geçerli. Kelimeler panelden sonradan da düzeltilebilir.
+
+## İçeriği uygulamanın içine koymak
+
+Kelime, gramer kartı ya da ses değişince `backend` klasöründe:
+
+```powershell
+dotnet run --project src/YdsApp.Api -- export-app ../../../mobile
+```
+
+`AppBundle` yalnızca yayınlanmış içeriği yazar ve API'nin cevap sınıflarını kullanır; uygulamanın içindeki ile sunucudan inen aynı biçimdedir. Komut unutulursa `mobile` testleri hata verir.
 
 ## Ses kayıtları
 

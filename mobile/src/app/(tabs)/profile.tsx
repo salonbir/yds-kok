@@ -4,6 +4,7 @@ import { Pressable, View } from 'react-native';
 
 import { streak } from '@/core/days';
 import type { Stage } from '@/core/types';
+import { HAS_SERVER } from '@/data/api';
 import { deleteEverything, sync, useStore } from '@/data/store';
 import { Button, Card, IconBadge, Screen, Section, STAGE, StageDots, Txt, type IconName } from '@/ui/components';
 import { examLabel, longDate } from '@/ui/goal';
@@ -13,9 +14,9 @@ import { WeekBars } from '@/ui/week';
 
 const confirmDelete = () => confirmDanger(
   'Tüm verilerim silinsin mi?',
-  'Cevapların, ilerlemen, gramer notların ve hedefin hem telefondan hem sunucudan kalıcı olarak silinir. Geri alınamaz.',
+  `Cevapların, ilerlemen, gramer notların ve hedefin ${HAS_SERVER ? 'hem telefondan hem sunucudan' : 'bu telefondan'} kalıcı olarak silinir. Geri alınamaz.`,
   'Sil',
-  () => void deleteEverything().catch(() => notify('Silinemedi', 'Silmek için internet bağlantısı gerekiyor. Hiçbir şey silinmedi.')),
+  () => void deleteEverything().catch(() => notify('Silinemedi', HAS_SERVER ? 'Silmek için internet bağlantısı gerekiyor. Hiçbir şey silinmedi.' : 'Yeniden dene.')),
 );
 
 const STAGES: { stage: Stage; text: string }[] = [
@@ -96,9 +97,10 @@ export default function Profile() {
       <Section title="Hesabın">
         <Card style={{ gap: 14 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
-            <IconBadge name={status === 'failed' ? 'cloud-offline' : 'cloud-done'} />
+            <IconBadge name={!HAS_SERVER ? 'phone-portrait' : status === 'failed' ? 'cloud-offline' : 'cloud-done'} />
             <Txt variant="soft" style={{ flex: 1 }}>
-              {status === 'busy' ? 'Sunucuya gönderiliyor…'
+              {!HAS_SERVER ? 'Deneme sürümü: ilerlemen ve gramer notların yalnızca bu telefonda duruyor. İnternet gerekmez.'
+                : status === 'busy' ? 'Sunucuya gönderiliyor…'
                 : status === 'failed' ? `Sunucuya ulaşılamadı. ${waiting > 0 ? `${waiting} cevap telefonda güvende, bağlantı gelince gönderilecek.` : 'Bağlantı gelince yeniden denenecek.'}`
                 : 'Kelime ilerlemen ve gramer notların sunucuda kayıtlı.'}
             </Txt>

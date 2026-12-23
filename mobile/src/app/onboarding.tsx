@@ -26,9 +26,9 @@ export default function Onboarding() {
   if (page === 0) {
     return (
       <Screen footer={<Button label="Başlayalım" onPress={() => setPage(1)} />} heroColor={BRAND} hero={(
-        <View style={{ backgroundColor: BRAND, borderBottomLeftRadius: 32, borderBottomRightRadius: 32, paddingTop: insets.top + 24, paddingBottom: 24, paddingHorizontal: 18, gap: 14 }}>
+        <View style={{ backgroundColor: BRAND, paddingTop: insets.top + 24, paddingBottom: 24, paddingHorizontal: 18, gap: 14 }}>
           <FamilyTree words={SAMPLE} progress={SAMPLE_PROGRESS} height={230} />
-          <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', columnGap: 18 }}>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', columnGap: 18, rowGap: 8 }}>
             {FAMILY.map((lemma) => <Lemma key={lemma} deep word={{ lemma, highlight: 'sist' }} size={26} />)}
           </View>
         </View>

@@ -1,0 +1,848 @@
+{
+  "key": "serv",
+  "form": "serv",
+  "meaningTr": "korumak, saklamak",
+  "origin": "Latince servare: korumak, saklamak",
+  "order": 25,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "service",
+      "reasonTr": "Latince servire (hizmet etmek) fiilinden gelir. Yazılışı aynı, kökü başkadır."
+    },
+    {
+      "word": "deserve",
+      "reasonTr": "O da servire (hizmet etmek) fiilinden gelir: 'iyi hizmetle hak etmek'."
+    }
+  ],
+  "words": [
+    {
+      "key": "preserve-verb",
+      "lemma": "preserve",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "serv",
+      "formationTr": "pre- (önceden) + serv (korumak)",
+      "literalTr": "önceden korumak",
+      "meaningsTr": [
+        "korumak, saklamak"
+      ],
+      "examples": [
+        {
+          "en": "We must preserve our natural resources.",
+          "tr": "Doğal kaynaklarımızı korumalıyız."
+        },
+        {
+          "en": "Salt was used to preserve meat.",
+          "tr": "Eti saklamak için tuz kullanılırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "preserve-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The dry desert air has ____ the ancient wooden boats in perfect condition.",
+          "options": [
+            "prevented",
+            "presented",
+            "preserved",
+            "deserved",
+            "preceded"
+          ],
+          "answer": "preserved",
+          "explanationTr": "Kuru hava tekneleri bozulmadan 'korumuştur'. deserve 'hak etmek' demektir."
+        },
+        {
+          "key": "preserve-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Local people are trying to ____ their language by teaching it to their grandchildren.",
+          "options": [
+            "prevent",
+            "preserve",
+            "pretend",
+            "deserve",
+            "predict"
+          ],
+          "answer": "preserve",
+          "explanationTr": "Dili torunlara öğretmek onu 'korumaktır'."
+        },
+        {
+          "key": "preserve-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Freezing is one of the best ways to ____ vegetables for the winter.",
+          "options": [
+            "preserve",
+            "observe",
+            "persuade",
+            "prescribe",
+            "deserve"
+          ],
+          "answer": "preserve",
+          "explanationTr": "Dondurmak sebzeyi kışa 'saklar'."
+        }
+      ]
+    },
+    {
+      "key": "preservation-noun",
+      "lemma": "preservation",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "preserve-verb",
+      "highlight": "serv",
+      "formationTr": "preserv (korumak) + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "koruma, saklama"
+      ],
+      "examples": [
+        {
+          "en": "The preservation of old buildings is expensive.",
+          "tr": "Eski yapıların korunması pahalıdır."
+        },
+        {
+          "en": "The painting is in a good state of preservation.",
+          "tr": "Tablo iyi korunmuş durumda."
+        }
+      ],
+      "questions": [
+        {
+          "key": "preservation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Thanks to the ____ of the manuscripts in a cool cave, we can still read them today.",
+          "options": [
+            "reservation",
+            "presentation",
+            "preservation",
+            "observation",
+            "explanation"
+          ],
+          "answer": "preservation",
+          "explanationTr": "El yazmaları serin mağarada 'korunduğu' için hâlâ okunabiliyor."
+        },
+        {
+          "key": "preservation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The society raises money for the ____ of historic churches.",
+          "options": [
+            "hesitation",
+            "reservation",
+            "destination",
+            "preservation",
+            "imagination"
+          ],
+          "answer": "preservation",
+          "explanationTr": "Dernek tarihî kiliselerin 'korunması' için para toplar."
+        },
+        {
+          "key": "preservation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Vinegar plays a key role in food ____ because it stops bacteria from growing.",
+          "options": [
+            "registration",
+            "preservation",
+            "starvation",
+            "presentation",
+            "consumption"
+          ],
+          "answer": "preservation",
+          "explanationTr": "Bakteriyi durduran sirke gıda 'saklamada' işe yarar."
+        }
+      ]
+    },
+    {
+      "key": "preservative-noun",
+      "lemma": "preservative",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "preserve-verb",
+      "highlight": "serv",
+      "formationTr": "preserv (korumak) + -ative (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "koruyucu madde"
+      ],
+      "examples": [
+        {
+          "en": "This jam contains no preservatives.",
+          "tr": "Bu reçelde koruyucu madde yok."
+        },
+        {
+          "en": "Sugar acts as a natural preservative.",
+          "tr": "Şeker doğal bir koruyucu görevi görür."
+        }
+      ],
+      "questions": [
+        {
+          "key": "preservative-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Bread without ____ goes stale much faster than ordinary bread.",
+          "options": [
+            "preservatives",
+            "detectives",
+            "narratives",
+            "alternatives",
+            "relatives"
+          ],
+          "answer": "preservatives",
+          "explanationTr": "Çabuk bayatlayan ekmekte 'koruyucu madde' yoktur."
+        },
+        {
+          "key": "preservative-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Chemical ____ are added to canned food so that it can be kept for years.",
+          "options": [
+            "adjectives",
+            "relatives",
+            "representatives",
+            "initiatives",
+            "preservatives"
+          ],
+          "answer": "preservatives",
+          "explanationTr": "Konserveye uzun dayansın diye 'koruyucu maddeler' eklenir."
+        },
+        {
+          "key": "preservative-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Ancient Egyptians used honey as a ____ since it never spoils.",
+          "options": [
+            "narrative",
+            "conservative",
+            "relative",
+            "preservative",
+            "detective"
+          ],
+          "answer": "preservative",
+          "explanationTr": "Hiç bozulmayan bal 'koruyucu madde' olarak kullanılmıştır."
+        }
+      ]
+    },
+    {
+      "key": "conserve-verb",
+      "lemma": "conserve",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "serv",
+      "formationTr": "con- (tamamen) + serv (korumak)",
+      "literalTr": "bütünüyle korumak",
+      "meaningsTr": [
+        "korumak, tutumlu kullanmak"
+      ],
+      "examples": [
+        {
+          "en": "Turn off the lights to conserve energy.",
+          "tr": "Enerjiyi tutumlu kullanmak için ışıkları kapat."
+        },
+        {
+          "en": "The law aims to conserve wild animals.",
+          "tr": "Yasa yaban hayvanlarını korumayı amaçlıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conserve-verb-q1",
+          "type": "vocabulary",
+          "prompt": "During the drought, residents were asked to ____ water by taking shorter showers.",
+          "options": [
+            "concern",
+            "converse",
+            "conserve",
+            "deserve",
+            "consume"
+          ],
+          "answer": "conserve",
+          "explanationTr": "Kısa duş almak suyu 'tutumlu kullanmaktır'. consume 'tüketmek' tersidir."
+        },
+        {
+          "key": "conserve-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Bears sleep through the winter in order to ____ their body fat.",
+          "options": [
+            "convince",
+            "conserve",
+            "confess",
+            "consume",
+            "deserve"
+          ],
+          "answer": "conserve",
+          "explanationTr": "Kış uykusu vücuttaki yağı 'korur'."
+        },
+        {
+          "key": "conserve-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The museum employs experts who clean and ____ old carpets.",
+          "options": [
+            "deserve",
+            "confuse",
+            "compete",
+            "converse",
+            "conserve"
+          ],
+          "answer": "conserve",
+          "explanationTr": "Uzmanlar eski halıları temizler ve 'korur'."
+        }
+      ]
+    },
+    {
+      "key": "conservation-noun",
+      "lemma": "conservation",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "conserve-verb",
+      "highlight": "serv",
+      "formationTr": "conserv (korumak) + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "(doğa, eser) koruma"
+      ],
+      "examples": [
+        {
+          "en": "She works for a wildlife conservation group.",
+          "tr": "Yaban hayatı koruma grubunda çalışıyor."
+        },
+        {
+          "en": "Energy conservation saves money.",
+          "tr": "Enerji tasarrufu para kazandırır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conservation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Thanks to ____ projects, the number of pandas in the wild is rising again.",
+          "options": [
+            "conservation",
+            "conversation",
+            "confrontation",
+            "combination",
+            "condemnation"
+          ],
+          "answer": "conservation",
+          "explanationTr": "Panda sayısını artıran 'koruma' projeleridir. conversation 'sohbet' demektir."
+        },
+        {
+          "key": "conservation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Soil ____ is essential in regions where wind carries away the fertile top layer.",
+          "options": [
+            "observation",
+            "consumption",
+            "contamination",
+            "conversation",
+            "conservation"
+          ],
+          "answer": "conservation",
+          "explanationTr": "Verimli toprağı rüzgâr götürüyorsa toprak 'koruma' gerekir."
+        },
+        {
+          "key": "conservation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The two friends studied marine biology and now work in ocean ____.",
+          "options": [
+            "consolation",
+            "conversation",
+            "congratulation",
+            "conservation",
+            "reservation"
+          ],
+          "answer": "conservation",
+          "explanationTr": "Deniz biyologları okyanus 'koruma' alanında çalışır."
+        }
+      ]
+    },
+    {
+      "key": "conservative-adjective",
+      "lemma": "conservative",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "conserve-verb",
+      "highlight": "serv",
+      "formationTr": "conserv (korumak) + -ative (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tutucu, muhafazakâr",
+        "ihtiyatlı (tahmin)"
+      ],
+      "examples": [
+        {
+          "en": "He comes from a conservative family.",
+          "tr": "Muhafazakâr bir aileden geliyor."
+        },
+        {
+          "en": "That is a conservative estimate.",
+          "tr": "Bu ihtiyatlı bir tahmin."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conservative-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The village is quite ____ and does not welcome sudden social change.",
+          "options": [
+            "creative",
+            "innovative",
+            "conservative",
+            "talkative",
+            "decorative"
+          ],
+          "answer": "conservative",
+          "explanationTr": "Ani değişimi hoş karşılamayan köy 'tutucu'dur."
+        },
+        {
+          "key": "conservative-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "By a ____ estimate, at least two thousand people lost their homes; the real number may be far higher.",
+          "options": [
+            "conservative",
+            "talkative",
+            "competitive",
+            "decorative",
+            "cooperative"
+          ],
+          "answer": "conservative",
+          "explanationTr": "Gerçek sayı çok daha yüksek olabileceğine göre tahmin 'ihtiyatlı'dır."
+        },
+        {
+          "key": "conservative-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "My grandfather is ____ in his clothing and always wears a dark suit and tie.",
+          "options": [
+            "adventurous",
+            "conservative",
+            "innovative",
+            "imaginative",
+            "cooperative"
+          ],
+          "answer": "conservative",
+          "explanationTr": "Hep koyu takım elbise giyen kişi giyimde 'tutucu'dur."
+        }
+      ]
+    },
+    {
+      "key": "reserve-verb",
+      "lemma": "reserve",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "serv",
+      "formationTr": "re- (geri) + serv (saklamak)",
+      "literalTr": "geride saklamak",
+      "meaningsTr": [
+        "ayırtmak",
+        "ayırmak, saklamak"
+      ],
+      "examples": [
+        {
+          "en": "I reserved a table for two.",
+          "tr": "İki kişilik bir masa ayırttım."
+        },
+        {
+          "en": "These seats are reserved for old people.",
+          "tr": "Bu koltuklar yaşlılara ayrılmıştır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reserve-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The hotel is usually full in August, so you should ____ a room in advance.",
+          "options": [
+            "observe",
+            "reserve",
+            "deserve",
+            "resemble",
+            "resolve"
+          ],
+          "answer": "reserve",
+          "explanationTr": "Otel dolu olacağı için oda önceden 'ayırtılır'."
+        },
+        {
+          "key": "reserve-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The best land was ____ for the king's family, and nobody else could farm it.",
+          "options": [
+            "resolved",
+            "resembled",
+            "deserved",
+            "observed",
+            "reserved"
+          ],
+          "answer": "reserved",
+          "explanationTr": "Başkasının ekemediği toprak kralın ailesine 'ayrılmıştır'."
+        },
+        {
+          "key": "reserve-verb-q3",
+          "type": "vocabulary",
+          "prompt": "She always ____ Sunday mornings for reading and never makes other plans.",
+          "options": [
+            "reveals",
+            "resembles",
+            "deserves",
+            "reserves",
+            "observes"
+          ],
+          "answer": "reserves",
+          "explanationTr": "Pazar sabahlarını okumaya 'ayırır'."
+        }
+      ]
+    },
+    {
+      "key": "reservation-noun",
+      "lemma": "reservation",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "reserve-verb",
+      "highlight": "serv",
+      "formationTr": "reserv (saklamak) + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yer ayırtma, rezervasyon",
+        "çekince"
+      ],
+      "examples": [
+        {
+          "en": "We have a reservation for eight o'clock.",
+          "tr": "Saat sekiz için rezervasyonumuz var."
+        },
+        {
+          "en": "I accept the plan with some reservations.",
+          "tr": "Planı bazı çekincelerle kabul ediyorum."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reservation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The restaurant is so popular that you cannot get in without a ____.",
+          "options": [
+            "revolution",
+            "preservation",
+            "reservation",
+            "destination",
+            "conversation"
+          ],
+          "answer": "reservation",
+          "explanationTr": "Çok gözde lokantaya 'rezervasyon' olmadan girilmez."
+        },
+        {
+          "key": "reservation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Many doctors have serious ____ about the drug, which has not been tested enough.",
+          "options": [
+            "reservations",
+            "conversations",
+            "vibrations",
+            "revelations",
+            "destinations"
+          ],
+          "answer": "reservations",
+          "explanationTr": "Yeterince denenmemiş ilaç hakkında 'çekinceleri' vardır."
+        },
+        {
+          "key": "reservation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He phoned the airline to cancel his ____.",
+          "options": [
+            "observation",
+            "hesitation",
+            "preservation",
+            "population",
+            "reservation"
+          ],
+          "answer": "reservation",
+          "explanationTr": "Havayolu aranarak 'rezervasyon' iptal edilir."
+        }
+      ]
+    },
+    {
+      "key": "reservoir-noun",
+      "lemma": "reservoir",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "reserve-verb",
+      "highlight": "serv",
+      "formationTr": "reserv (saklamak) + -oir (yer)",
+      "literalTr": null,
+      "meaningsTr": [
+        "su deposu, baraj gölü"
+      ],
+      "examples": [
+        {
+          "en": "The reservoir supplies water to the city.",
+          "tr": "Baraj gölü şehre su sağlıyor."
+        },
+        {
+          "en": "The reservoirs are almost empty this summer.",
+          "tr": "Bu yaz su depoları neredeyse boş."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reservoir-noun-q1",
+          "type": "vocabulary",
+          "prompt": "After months without rain, the water level in the ____ fell to a record low.",
+          "options": [
+            "reservoir",
+            "corridor",
+            "elevator",
+            "wardrobe",
+            "memoir"
+          ],
+          "answer": "reservoir",
+          "explanationTr": "Yağmursuz aylarda düşen, 'baraj gölünün' su düzeyidir."
+        },
+        {
+          "key": "reservoir-noun-q2",
+          "type": "vocabulary",
+          "prompt": "A dam was built across the valley, creating a huge ____ behind it.",
+          "options": [
+            "memoir",
+            "corridor",
+            "reservoir",
+            "telescope",
+            "volcano"
+          ],
+          "answer": "reservoir",
+          "explanationTr": "Barajın arkasında oluşan şey büyük bir 'baraj gölü'dür."
+        },
+        {
+          "key": "reservoir-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Drinking water is stored in underground ____ before it is pumped to homes.",
+          "options": [
+            "elevators",
+            "volcanoes",
+            "memoirs",
+            "reservoirs",
+            "corridors"
+          ],
+          "answer": "reservoirs",
+          "explanationTr": "İçme suyu yer altındaki 'depolarda' tutulur."
+        }
+      ]
+    },
+    {
+      "key": "observe-verb",
+      "lemma": "observe",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "serv",
+      "formationTr": "ob- (-e doğru) + serv (korumak, gözetmek)",
+      "literalTr": "gözünü ayırmamak",
+      "meaningsTr": [
+        "gözlemlemek",
+        "(kurala) uymak"
+      ],
+      "examples": [
+        {
+          "en": "Scientists observed the birds for a year.",
+          "tr": "Bilim insanları kuşları bir yıl gözlemledi."
+        },
+        {
+          "en": "Visitors must observe the rules of the park.",
+          "tr": "Ziyaretçiler parkın kurallarına uymalıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "observe-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Using a powerful telescope, astronomers can ____ galaxies billions of light years away.",
+          "options": [
+            "deserve",
+            "observe",
+            "oppose",
+            "obey",
+            "reserve"
+          ],
+          "answer": "observe",
+          "explanationTr": "Teleskopla uzak galaksiler 'gözlemlenir'."
+        },
+        {
+          "key": "observe-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The psychologist ____ how the children behaved when no adult was in the room.",
+          "options": [
+            "obeyed",
+            "observed",
+            "obtained",
+            "reserved",
+            "deserved"
+          ],
+          "answer": "observed",
+          "explanationTr": "Psikolog çocukların davranışını 'gözlemlemiştir'."
+        },
+        {
+          "key": "observe-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Drivers who fail to ____ the speed limit will have to pay a fine.",
+          "options": [
+            "deserve",
+            "oppose",
+            "obtain",
+            "observe",
+            "reserve"
+          ],
+          "answer": "observe",
+          "explanationTr": "'observe the speed limit': hız sınırına uymak."
+        }
+      ]
+    },
+    {
+      "key": "observation-noun",
+      "lemma": "observation",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "observe-verb",
+      "highlight": "serv",
+      "formationTr": "observ (gözlemlemek) + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "gözlem"
+      ],
+      "examples": [
+        {
+          "en": "The patient was kept under observation overnight.",
+          "tr": "Hasta gece boyunca gözlem altında tutuldu."
+        },
+        {
+          "en": "His theory is based on careful observation.",
+          "tr": "Kuramı dikkatli gözleme dayanıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "observation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Darwin's ideas grew out of his detailed ____ of birds and plants during a long voyage.",
+          "options": [
+            "obligations",
+            "occupations",
+            "conversations",
+            "reservations",
+            "observations"
+          ],
+          "answer": "observations",
+          "explanationTr": "Darwin'in düşünceleri ayrıntılı 'gözlemlerinden' doğmuştur."
+        },
+        {
+          "key": "observation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Unlike experiments, this method relies on the ____ of people in their everyday lives.",
+          "options": [
+            "observation",
+            "preservation",
+            "starvation",
+            "reservation",
+            "obligation"
+          ],
+          "answer": "observation",
+          "explanationTr": "İnsanları günlük yaşamlarında izlemek 'gözlem'dir."
+        },
+        {
+          "key": "observation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "From the tower, soldiers had a perfect point of ____ over the whole valley.",
+          "options": [
+            "conversation",
+            "reservation",
+            "observation",
+            "obligation",
+            "opposition"
+          ],
+          "answer": "observation",
+          "explanationTr": "Kule bütün vadiye bakan bir 'gözlem' noktasıdır."
+        }
+      ]
+    },
+    {
+      "key": "observer-noun",
+      "lemma": "observer",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "observe-verb",
+      "highlight": "serv",
+      "formationTr": "observe (gözlemlemek) + -er (kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "gözlemci"
+      ],
+      "examples": [
+        {
+          "en": "International observers watched the election.",
+          "tr": "Uluslararası gözlemciler seçimi izledi."
+        },
+        {
+          "en": "To a casual observer, the twins look the same.",
+          "tr": "Dikkatsiz bir gözlemciye ikizler aynı görünür."
+        }
+      ],
+      "questions": [
+        {
+          "key": "observer-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The United Nations sent ____ to make sure that both armies respected the ceasefire.",
+          "options": [
+            "designers",
+            "strangers",
+            "observers",
+            "consumers",
+            "prisoners"
+          ],
+          "answer": "observers",
+          "explanationTr": "Ateşkesi izlemek için 'gözlemciler' gönderilmiştir."
+        },
+        {
+          "key": "observer-noun-q2",
+          "type": "vocabulary",
+          "prompt": "She attended the meeting only as an ____ and did not have the right to vote.",
+          "options": [
+            "engineer",
+            "observer",
+            "intruder",
+            "emperor",
+            "offender"
+          ],
+          "answer": "observer",
+          "explanationTr": "Oy hakkı olmadan katılan kişi 'gözlemci'dir."
+        },
+        {
+          "key": "observer-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A careful ____ would have noticed that the clock was running backwards.",
+          "options": [
+            "prisoner",
+            "consumer",
+            "customer",
+            "composer",
+            "observer"
+          ],
+          "answer": "observer",
+          "explanationTr": "Saatin ters döndüğünü dikkatli bir 'gözlemci' fark ederdi."
+        }
+      ]
+    }
+  ]
+}

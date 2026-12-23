@@ -1,0 +1,914 @@
+{
+  "key": "rupt",
+  "form": "rupt",
+  "meaningTr": "kırmak, koparmak",
+  "origin": "Latince rumpere (rupt-): kırmak, koparmak",
+  "order": 30,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "raptor",
+      "reasonTr": "Latince rapere (kapmak) fiilinden gelir; 'yırtıcı kuş' demektir."
+    },
+    {
+      "word": "rupee",
+      "reasonTr": "Sanskritçedeki 'işlenmiş gümüş' kelimesinden gelir; Hindistan'ın para birimidir."
+    }
+  ],
+  "words": [
+    {
+      "key": "interrupt-verb",
+      "lemma": "interrupt",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "rupt",
+      "formationTr": "inter- (arasına) + rupt (kırmak)",
+      "literalTr": "araya girip koparmak",
+      "meaningsTr": [
+        "sözünü kesmek",
+        "ara vermek"
+      ],
+      "examples": [
+        {
+          "en": "Please do not interrupt me while I am speaking.",
+          "tr": "Lütfen ben konuşurken sözümü kesme."
+        },
+        {
+          "en": "The match was interrupted by heavy rain.",
+          "tr": "Maç şiddetli yağmur yüzünden yarıda kesildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "interrupt-verb-q1",
+          "type": "vocabulary",
+          "prompt": "It is rude to ____ someone before they have finished their sentence.",
+          "options": [
+            "interview",
+            "interrupt",
+            "introduce",
+            "invent",
+            "interpret"
+          ],
+          "answer": "interrupt",
+          "explanationTr": "Cümle bitmeden söze girmek 'sözünü kesmek'tir."
+        },
+        {
+          "key": "interrupt-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The concert was ____ for ten minutes when the lights went out.",
+          "options": [
+            "introduced",
+            "invented",
+            "interviewed",
+            "interrupted",
+            "interpreted"
+          ],
+          "answer": "interrupted",
+          "explanationTr": "Işıklar sönünce konsere 'ara verilmiştir'."
+        },
+        {
+          "key": "interrupt-verb-q3",
+          "type": "vocabulary",
+          "prompt": "He ____ his studies to do military service and returned to university a year later.",
+          "options": [
+            "interrupted",
+            "introduced",
+            "interpreted",
+            "invited",
+            "instructed"
+          ],
+          "answer": "interrupted",
+          "explanationTr": "Bir yıl sonra döndüğüne göre öğrenimine 'ara vermiştir'."
+        }
+      ]
+    },
+    {
+      "key": "interruption-noun",
+      "lemma": "interruption",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "interrupt-verb",
+      "highlight": "rupt",
+      "formationTr": "interrupt (araya girmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kesinti, araya girme"
+      ],
+      "examples": [
+        {
+          "en": "I worked for three hours without interruption.",
+          "tr": "Üç saat kesintisiz çalıştım."
+        },
+        {
+          "en": "There were several interruptions during the lesson.",
+          "tr": "Ders birkaç kez bölündü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "interruption-noun-q1",
+          "type": "vocabulary",
+          "prompt": "She switched off her phone so that she could read without ____.",
+          "options": [
+            "introduction",
+            "instruction",
+            "intervention",
+            "interruption",
+            "interpretation"
+          ],
+          "answer": "interruption",
+          "explanationTr": "'without interruption': kesintisiz, bölünmeden."
+        },
+        {
+          "key": "interruption-noun-q2",
+          "type": "vocabulary",
+          "prompt": "A short ____ in the power supply can damage hospital equipment.",
+          "options": [
+            "invitation",
+            "introduction",
+            "interruption",
+            "institution",
+            "instruction"
+          ],
+          "answer": "interruption",
+          "explanationTr": "Elektrikteki kısa 'kesinti' aygıtlara zarar verebilir."
+        },
+        {
+          "key": "interruption-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Constant ____ from colleagues made it impossible for him to finish the report.",
+          "options": [
+            "interpretations",
+            "interruptions",
+            "inspections",
+            "introductions",
+            "institutions"
+          ],
+          "answer": "interruptions",
+          "explanationTr": "İş arkadaşlarının sürekli 'araya girmesi' raporu geciktirir."
+        }
+      ]
+    },
+    {
+      "key": "disrupt-verb",
+      "lemma": "disrupt",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "rupt",
+      "formationTr": "dis- (ayrı) + rupt (kırmak)",
+      "literalTr": "kırıp ayırmak",
+      "meaningsTr": [
+        "aksatmak, bozmak"
+      ],
+      "examples": [
+        {
+          "en": "Heavy snow disrupted train services.",
+          "tr": "Yoğun kar tren seferlerini aksattı."
+        },
+        {
+          "en": "Noise can disrupt your sleep.",
+          "tr": "Gürültü uykunu bozabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "disrupt-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The strike is expected to ____ air travel across Europe for several days.",
+          "options": [
+            "display",
+            "discover",
+            "distinguish",
+            "disguise",
+            "disrupt"
+          ],
+          "answer": "disrupt",
+          "explanationTr": "Grev hava ulaşımını 'aksatır'."
+        },
+        {
+          "key": "disrupt-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Protesters tried to ____ the ceremony by shouting and blowing whistles.",
+          "options": [
+            "discover",
+            "display",
+            "disrupt",
+            "distribute",
+            "dissolve"
+          ],
+          "answer": "disrupt",
+          "explanationTr": "Bağırıp düdük çalmak töreni 'bozmak' içindir."
+        },
+        {
+          "key": "disrupt-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Working at night ____ the body's natural rhythm.",
+          "options": [
+            "disrupts",
+            "distributes",
+            "discovers",
+            "displays",
+            "discusses"
+          ],
+          "answer": "disrupts",
+          "explanationTr": "Gece çalışmak vücudun ritmini 'bozar'."
+        }
+      ]
+    },
+    {
+      "key": "disruption-noun",
+      "lemma": "disruption",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "disrupt-verb",
+      "highlight": "rupt",
+      "formationTr": "disrupt (aksatmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "aksama, aksaklık"
+      ],
+      "examples": [
+        {
+          "en": "We apologise for the disruption to our service.",
+          "tr": "Hizmetimizdeki aksama için özür dileriz."
+        },
+        {
+          "en": "The storm caused serious disruption.",
+          "tr": "Fırtına ciddi aksamalara yol açtı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "disruption-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The repair work was done at night in order to cause less ____ to traffic.",
+          "options": [
+            "distribution",
+            "distinction",
+            "discussion",
+            "description",
+            "disruption"
+          ],
+          "answer": "disruption",
+          "explanationTr": "Gece çalışmak trafikteki 'aksamayı' azaltır."
+        },
+        {
+          "key": "disruption-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Moving to a new school can be a major ____ in a child's life.",
+          "options": [
+            "description",
+            "disruption",
+            "distribution",
+            "discussion",
+            "destination"
+          ],
+          "answer": "disruption",
+          "explanationTr": "Okul değiştirmek çocuğun düzeninde bir 'aksama'dır."
+        },
+        {
+          "key": "disruption-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A fire at the factory led to a ____ in the supply of car parts.",
+          "options": [
+            "distinction",
+            "discussion",
+            "destination",
+            "disruption",
+            "description"
+          ],
+          "answer": "disruption",
+          "explanationTr": "Yangın parça tedarikini 'aksatmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "disruptive-adjective",
+      "lemma": "disruptive",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "disrupt-verb",
+      "highlight": "rupt",
+      "formationTr": "disrupt (aksatmak) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "düzeni bozan"
+      ],
+      "examples": [
+        {
+          "en": "He was a disruptive student at school.",
+          "tr": "Okulda düzeni bozan bir öğrenciydi."
+        },
+        {
+          "en": "Frequent changes can be disruptive.",
+          "tr": "Sık değişiklikler düzeni bozabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "disruptive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The teacher asked the ____ pupil to leave because nobody else could concentrate.",
+          "options": [
+            "disruptive",
+            "decorative",
+            "productive",
+            "descriptive",
+            "attractive"
+          ],
+          "answer": "disruptive",
+          "explanationTr": "Kimsenin dikkatini toplayamaması öğrencinin 'düzeni bozduğunu' gösterir."
+        },
+        {
+          "key": "disruptive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Night flights are ____ to people who live near the airport, as they are woken several times.",
+          "options": [
+            "productive",
+            "descriptive",
+            "disruptive",
+            "decorative",
+            "attractive"
+          ],
+          "answer": "disruptive",
+          "explanationTr": "Uykudan uyandıran uçuşlar 'düzeni bozar'."
+        },
+        {
+          "key": "disruptive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The road works were less ____ than expected, and buses ran almost normally.",
+          "options": [
+            "attractive",
+            "protective",
+            "decorative",
+            "disruptive",
+            "descriptive"
+          ],
+          "answer": "disruptive",
+          "explanationTr": "Otobüsler neredeyse olağan çalıştığına göre iş az 'aksama yaratmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "corrupt-adjective",
+      "lemma": "corrupt",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "rupt",
+      "formationTr": "cor- (tamamen) + rupt (kırılmış)",
+      "literalTr": "bütünüyle bozulmuş",
+      "meaningsTr": [
+        "yozlaşmış, rüşvetçi"
+      ],
+      "examples": [
+        {
+          "en": "The corrupt officials were sent to prison.",
+          "tr": "Rüşvetçi memurlar hapse gönderildi."
+        },
+        {
+          "en": "People are tired of corrupt politicians.",
+          "tr": "Halk yozlaşmış siyasetçilerden bıktı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "corrupt-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ judge accepted money from criminals in return for shorter sentences.",
+          "options": [
+            "direct",
+            "honest",
+            "abrupt",
+            "correct",
+            "corrupt"
+          ],
+          "answer": "corrupt",
+          "explanationTr": "Suçludan para alan hâkim 'rüşvetçi'dir."
+        },
+        {
+          "key": "corrupt-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Aid never reached the poor because ____ officials kept the money for themselves.",
+          "options": [
+            "bankrupt",
+            "corrupt",
+            "correct",
+            "generous",
+            "innocent"
+          ],
+          "answer": "corrupt",
+          "explanationTr": "Parayı kendine ayıran memur 'yozlaşmış'tır."
+        },
+        {
+          "key": "corrupt-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The former president was accused of running a ____ government that stole public funds.",
+          "options": [
+            "sincere",
+            "strict",
+            "corrupt",
+            "correct",
+            "bankrupt"
+          ],
+          "answer": "corrupt",
+          "explanationTr": "Kamu parasını çalan yönetim 'yozlaşmış'tır."
+        }
+      ]
+    },
+    {
+      "key": "corruption-noun",
+      "lemma": "corruption",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "corrupt-adjective",
+      "highlight": "rupt",
+      "formationTr": "corrupt (yozlaşmış) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yolsuzluk, yozlaşma"
+      ],
+      "examples": [
+        {
+          "en": "The new party promised to fight corruption.",
+          "tr": "Yeni parti yolsuzlukla savaşacağına söz verdi."
+        },
+        {
+          "en": "He was arrested on charges of corruption.",
+          "tr": "Yolsuzluk suçlamasıyla tutuklandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "corruption-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The mayor was accused of ____ after giving city contracts to his relatives.",
+          "options": [
+            "corruption",
+            "connection",
+            "collection",
+            "correction",
+            "construction"
+          ],
+          "answer": "corruption",
+          "explanationTr": "Akrabaya ihale vermek 'yolsuzluk'tur. correction 'düzeltme' demektir."
+        },
+        {
+          "key": "corruption-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Countries with a free press usually have lower levels of political ____.",
+          "options": [
+            "correction",
+            "direction",
+            "connection",
+            "corruption",
+            "instruction"
+          ],
+          "answer": "corruption",
+          "explanationTr": "Özgür basın siyasi 'yolsuzluğu' azaltır."
+        },
+        {
+          "key": "corruption-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Bribery is one of the most common forms of ____.",
+          "options": [
+            "protection",
+            "corruption",
+            "production",
+            "correction",
+            "collection"
+          ],
+          "answer": "corruption",
+          "explanationTr": "Rüşvet bir 'yolsuzluk' türüdür."
+        }
+      ]
+    },
+    {
+      "key": "bankrupt-adjective",
+      "lemma": "bankrupt",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "rupt",
+      "formationTr": "bank (banka, tezgâh) + rupt (kırılmış)",
+      "literalTr": "tezgâhı kırılmış",
+      "meaningsTr": [
+        "iflas etmiş"
+      ],
+      "examples": [
+        {
+          "en": "The company went bankrupt last year.",
+          "tr": "Şirket geçen yıl iflas etti."
+        },
+        {
+          "en": "The crisis left thousands of farmers bankrupt.",
+          "tr": "Kriz binlerce çiftçiyi iflas ettirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "bankrupt-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Unable to pay its debts, the airline was declared ____.",
+          "options": [
+            "wealthy",
+            "corrupt",
+            "abrupt",
+            "vacant",
+            "bankrupt"
+          ],
+          "answer": "bankrupt",
+          "explanationTr": "Borcunu ödeyemeyen şirketin 'iflası' ilan edilir."
+        },
+        {
+          "key": "bankrupt-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Many small shops went ____ after the huge supermarket opened nearby.",
+          "options": [
+            "abrupt",
+            "corrupt",
+            "absent",
+            "wealthy",
+            "bankrupt"
+          ],
+          "answer": "bankrupt",
+          "explanationTr": "'go bankrupt': iflas etmek."
+        },
+        {
+          "key": "bankrupt-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "He was a millionaire at thirty but ____ at forty, having lost everything on bad investments.",
+          "options": [
+            "prosperous",
+            "bankrupt",
+            "abrupt",
+            "ambitious",
+            "wealthy"
+          ],
+          "answer": "bankrupt",
+          "explanationTr": "but karşıtlık kurar: milyonerken her şeyini yitirip 'iflas etmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "bankruptcy-noun",
+      "lemma": "bankruptcy",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "bankrupt-adjective",
+      "highlight": "rupt",
+      "formationTr": "bankrupt (iflas etmiş) + -cy (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "iflas"
+      ],
+      "examples": [
+        {
+          "en": "The firm is close to bankruptcy.",
+          "tr": "Firma iflasın eşiğinde."
+        },
+        {
+          "en": "High interest rates led to many bankruptcies.",
+          "tr": "Yüksek faiz birçok iflasa yol açtı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "bankruptcy-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The factory was saved from ____ by a large loan from the state.",
+          "options": [
+            "accuracy",
+            "pregnancy",
+            "frequency",
+            "bankruptcy",
+            "democracy"
+          ],
+          "answer": "bankruptcy",
+          "explanationTr": "Devlet kredisi fabrikayı 'iflastan' kurtarmıştır."
+        },
+        {
+          "key": "bankruptcy-noun-q2",
+          "type": "vocabulary",
+          "prompt": "After months of falling sales, the shoe company filed for ____.",
+          "options": [
+            "democracy",
+            "privacy",
+            "bankruptcy",
+            "accuracy",
+            "literacy"
+          ],
+          "answer": "bankruptcy",
+          "explanationTr": "'file for bankruptcy': iflas başvurusu yapmak."
+        },
+        {
+          "key": "bankruptcy-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Medical bills are a common cause of personal ____ in some countries.",
+          "options": [
+            "bankruptcy",
+            "accuracy",
+            "efficiency",
+            "literacy",
+            "democracy"
+          ],
+          "answer": "bankruptcy",
+          "explanationTr": "Yüksek sağlık giderleri kişisel 'iflasa' yol açar."
+        }
+      ]
+    },
+    {
+      "key": "erupt-verb",
+      "lemma": "erupt",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "rupt",
+      "formationTr": "e- (dışarı) + rupt (kırmak)",
+      "literalTr": "kırıp dışarı çıkmak",
+      "meaningsTr": [
+        "patlamak, püskürmek",
+        "aniden çıkmak"
+      ],
+      "examples": [
+        {
+          "en": "The volcano erupted without warning.",
+          "tr": "Yanardağ uyarı vermeden patladı."
+        },
+        {
+          "en": "Violence erupted in the streets.",
+          "tr": "Sokaklarda şiddet patlak verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "erupt-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Mount Vesuvius ____ in 79 AD and buried the city of Pompeii.",
+          "options": [
+            "elected",
+            "erased",
+            "escaped",
+            "erupted",
+            "evolved"
+          ],
+          "answer": "erupted",
+          "explanationTr": "Vezüv 79 yılında 'patlamıştır'."
+        },
+        {
+          "key": "erupt-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Fighting ____ between the two groups of fans after the match.",
+          "options": [
+            "enclosed",
+            "evaluated",
+            "erupted",
+            "escaped",
+            "erased"
+          ],
+          "answer": "erupted",
+          "explanationTr": "Kavga aniden 'çıkmıştır'."
+        },
+        {
+          "key": "erupt-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Scientists cannot say exactly when the volcano will ____ again.",
+          "options": [
+            "erase",
+            "erupt",
+            "elect",
+            "expel",
+            "escape"
+          ],
+          "answer": "erupt",
+          "explanationTr": "Yanardağın ne zaman 'patlayacağı' tam bilinemez."
+        }
+      ]
+    },
+    {
+      "key": "eruption-noun",
+      "lemma": "eruption",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "erupt-verb",
+      "highlight": "rupt",
+      "formationTr": "erupt (patlamak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "(yanardağ) patlama, püskürme"
+      ],
+      "examples": [
+        {
+          "en": "The eruption destroyed three villages.",
+          "tr": "Patlama üç köyü yok etti."
+        },
+        {
+          "en": "Ash from the eruption closed the airport.",
+          "tr": "Patlamanın külü havaalanını kapattı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "eruption-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The volcanic ____ sent a cloud of ash ten kilometres into the sky.",
+          "options": [
+            "erosion",
+            "education",
+            "election",
+            "edition",
+            "eruption"
+          ],
+          "answer": "eruption",
+          "explanationTr": "'volcanic eruption': yanardağ patlaması. erosion 'aşınma' demektir."
+        },
+        {
+          "key": "eruption-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Villagers living near the volcano were moved to safety days before the ____.",
+          "options": [
+            "eruption",
+            "edition",
+            "emotion",
+            "election",
+            "erosion"
+          ],
+          "answer": "eruption",
+          "explanationTr": "Köylüler yanardağın 'patlamasından' önce taşınmıştır."
+        },
+        {
+          "key": "eruption-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The soil on the island is rich thanks to past volcanic ____.",
+          "options": [
+            "emotions",
+            "erosions",
+            "elections",
+            "editions",
+            "eruptions"
+          ],
+          "answer": "eruptions",
+          "explanationTr": "Volkanik 'patlamalar' toprağı verimli kılar."
+        }
+      ]
+    },
+    {
+      "key": "abrupt-adjective",
+      "lemma": "abrupt",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "rupt",
+      "formationTr": "ab- (-den, uzağa) + rupt (kırılmış)",
+      "literalTr": "birden kopmuş",
+      "meaningsTr": [
+        "ani",
+        "(davranış) ters, kaba"
+      ],
+      "examples": [
+        {
+          "en": "The car made an abrupt turn to the left.",
+          "tr": "Araba aniden sola döndü."
+        },
+        {
+          "en": "His abrupt answer surprised her.",
+          "tr": "Ters yanıtı onu şaşırttı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "abrupt-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The road came to an ____ end at the edge of a cliff, and he had to brake hard.",
+          "options": [
+            "elegant",
+            "abrupt",
+            "ancient",
+            "absent",
+            "annual"
+          ],
+          "answer": "abrupt",
+          "explanationTr": "Sert fren gerektiren bitiş 'ani'dir."
+        },
+        {
+          "key": "abrupt-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ change in temperature, from thirty degrees to five, killed many plants.",
+          "options": [
+            "mutual",
+            "bankrupt",
+            "corrupt",
+            "abrupt",
+            "gradual"
+          ],
+          "answer": "abrupt",
+          "explanationTr": "Otuzdan beşe düşüş 'ani' bir değişikliktir. gradual tersidir."
+        },
+        {
+          "key": "abrupt-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Her manner on the phone was rather ____, and I felt she did not want to talk to me.",
+          "options": [
+            "absent",
+            "bankrupt",
+            "abrupt",
+            "adult",
+            "annual"
+          ],
+          "answer": "abrupt",
+          "explanationTr": "Konuşmak istemiyor izlenimi veren tavır 'ters, kısa'dır."
+        }
+      ]
+    },
+    {
+      "key": "abruptly-adverb",
+      "lemma": "abruptly",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "abrupt-adjective",
+      "highlight": "rupt",
+      "formationTr": "abrupt (ani) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "aniden, birdenbire"
+      ],
+      "examples": [
+        {
+          "en": "The music stopped abruptly.",
+          "tr": "Müzik aniden durdu."
+        },
+        {
+          "en": "He left abruptly without saying goodbye.",
+          "tr": "Veda etmeden birdenbire gitti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "abruptly-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The bus stopped so ____ that several passengers fell forward.",
+          "options": [
+            "abruptly",
+            "smoothly",
+            "annually",
+            "gradually",
+            "gently"
+          ],
+          "answer": "abruptly",
+          "explanationTr": "Yolcuları düşüren duruş 'ani' bir duruştur."
+        },
+        {
+          "key": "abruptly-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The interview ended ____ when the actor stood up and walked out.",
+          "options": [
+            "peacefully",
+            "abruptly",
+            "gradually",
+            "smoothly",
+            "annually"
+          ],
+          "answer": "abruptly",
+          "explanationTr": "Oyuncu kalkıp gidince görüşme 'aniden' bitmiştir."
+        },
+        {
+          "key": "abruptly-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "Patients should not stop taking this drug ____ but reduce the dose step by step.",
+          "options": [
+            "annually",
+            "slowly",
+            "abruptly",
+            "carefully",
+            "gradually"
+          ],
+          "answer": "abruptly",
+          "explanationTr": "but karşıtlık kurar: ilaç 'birdenbire' değil, adım adım bırakılır."
+        }
+      ]
+    }
+  ]
+}

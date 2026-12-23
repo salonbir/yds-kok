@@ -1,0 +1,847 @@
+{
+  "key": "quir",
+  "form": "quir / quis / quest",
+  "meaningTr": "aramak, istemek",
+  "origin": "Latince quaerere (quaesit-): aramak, sormak, istemek",
+  "order": 28,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "quite",
+      "reasonTr": "Latince quietus (sakin, serbest) kelimesine uzanır; 'oldukça' demektir. Aramakla ilgisi yoktur."
+    },
+    {
+      "word": "squirrel",
+      "reasonTr": "Eski Yunancadaki 'gölge kuyruk' sözünden gelir; 'sincap' demektir."
+    }
+  ],
+  "words": [
+    {
+      "key": "require-verb",
+      "lemma": "require",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "quir",
+      "formationTr": "re- (tekrar) + quir (istemek)",
+      "literalTr": "ısrarla istemek",
+      "meaningsTr": [
+        "gerektirmek",
+        "şart koşmak"
+      ],
+      "examples": [
+        {
+          "en": "This job requires patience.",
+          "tr": "Bu iş sabır gerektirir."
+        },
+        {
+          "en": "Visitors are required to show their passports.",
+          "tr": "Ziyaretçilerin pasaport göstermesi şarttır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "require-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Learning to play the violin well ____ years of daily practice.",
+          "options": [
+            "inquires",
+            "requires",
+            "retires",
+            "acquires",
+            "rewards"
+          ],
+          "answer": "requires",
+          "explanationTr": "Keman çalmayı öğrenmek yıllarca çalışma 'gerektirir'."
+        },
+        {
+          "key": "require-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The law ____ all drivers to wear a seat belt.",
+          "options": [
+            "acquires",
+            "inquires",
+            "requires",
+            "receives",
+            "retires"
+          ],
+          "answer": "requires",
+          "explanationTr": "Yasa emniyet kemerini 'şart koşar'."
+        },
+        {
+          "key": "require-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Patients who ____ urgent treatment are always seen first.",
+          "options": [
+            "admire",
+            "acquire",
+            "inquire",
+            "retire",
+            "require"
+          ],
+          "answer": "require",
+          "explanationTr": "Acil tedavi 'gereken' hastalara önce bakılır."
+        }
+      ]
+    },
+    {
+      "key": "requirement-noun",
+      "lemma": "requirement",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "require-verb",
+      "highlight": "quir",
+      "formationTr": "require (gerektirmek) + -ment (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "gereklilik, koşul"
+      ],
+      "examples": [
+        {
+          "en": "A driving licence is a requirement for this job.",
+          "tr": "Bu iş için ehliyet bir koşuldur."
+        },
+        {
+          "en": "The house meets all our requirements.",
+          "tr": "Ev bütün gereksinimlerimizi karşılıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "requirement-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Applicants who do not meet the minimum ____ will not be interviewed.",
+          "options": [
+            "retirements",
+            "experiments",
+            "statements",
+            "requirements",
+            "instruments"
+          ],
+          "answer": "requirements",
+          "explanationTr": "'meet the requirements': koşulları karşılamak."
+        },
+        {
+          "key": "requirement-noun-q2",
+          "type": "vocabulary",
+          "prompt": "A good knowledge of English is a basic ____ for international pilots.",
+          "options": [
+            "document",
+            "retirement",
+            "treatment",
+            "settlement",
+            "requirement"
+          ],
+          "answer": "requirement",
+          "explanationTr": "Pilotlar için iyi İngilizce temel bir 'koşul'dur."
+        },
+        {
+          "key": "requirement-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Teenagers have higher energy ____ than adults, so they need to eat more.",
+          "options": [
+            "documents",
+            "agreements",
+            "requirements",
+            "retirements",
+            "arguments"
+          ],
+          "answer": "requirements",
+          "explanationTr": "Daha çok yemeleri enerji 'gereksiniminin' yüksek olmasındandır."
+        }
+      ]
+    },
+    {
+      "key": "acquire-verb",
+      "lemma": "acquire",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "quir",
+      "formationTr": "ac- (-e doğru) + quir (aramak)",
+      "literalTr": "arayıp elde etmek",
+      "meaningsTr": [
+        "edinmek, kazanmak, elde etmek"
+      ],
+      "examples": [
+        {
+          "en": "Children acquire language naturally.",
+          "tr": "Çocuklar dili doğal olarak edinir."
+        },
+        {
+          "en": "The museum acquired a rare painting.",
+          "tr": "Müze ender bir tablo edindi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "acquire-verb-q1",
+          "type": "vocabulary",
+          "prompt": "During his years in Japan, he ____ a good knowledge of the language.",
+          "options": [
+            "acquired",
+            "required",
+            "retired",
+            "abandoned",
+            "inquired"
+          ],
+          "answer": "acquired",
+          "explanationTr": "Japonya'da yaşarken dil bilgisi 'edinmiştir'."
+        },
+        {
+          "key": "acquire-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The software giant plans to ____ a smaller rival for two billion dollars.",
+          "options": [
+            "inquire",
+            "require",
+            "accuse",
+            "acquire",
+            "retire"
+          ],
+          "answer": "acquire",
+          "explanationTr": "Büyük şirket küçük rakibini 'satın alacak, elde edecektir'."
+        },
+        {
+          "key": "acquire-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Bad habits are easy to ____ but hard to give up.",
+          "options": [
+            "inquire",
+            "acquire",
+            "admire",
+            "require",
+            "retire"
+          ],
+          "answer": "acquire",
+          "explanationTr": "Kötü alışkanlık kolay 'edinilir', zor bırakılır."
+        }
+      ]
+    },
+    {
+      "key": "acquisition-noun",
+      "lemma": "acquisition",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "acquire-verb",
+      "highlight": "quis",
+      "formationTr": "ac- (-e doğru) + quis (aramak) + -ition (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "edinme, edinim",
+        "satın alma"
+      ],
+      "examples": [
+        {
+          "en": "Language acquisition begins at birth.",
+          "tr": "Dil edinimi doğumda başlar."
+        },
+        {
+          "en": "The museum's latest acquisition is a gold ring.",
+          "tr": "Müzenin son edindiği eser altın bir yüzük."
+        }
+      ],
+      "questions": [
+        {
+          "key": "acquisition-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Studies of language ____ show that babies recognise sounds before they can speak.",
+          "options": [
+            "competition",
+            "opposition",
+            "exhibition",
+            "acquisition",
+            "ambition"
+          ],
+          "answer": "acquisition",
+          "explanationTr": "'language acquisition': dil edinimi."
+        },
+        {
+          "key": "acquisition-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The bank grew rapidly through the ____ of several smaller banks.",
+          "options": [
+            "repetition",
+            "superstition",
+            "exhibition",
+            "opposition",
+            "acquisition"
+          ],
+          "answer": "acquisition",
+          "explanationTr": "Banka küçük bankaları 'satın alarak' büyümüştür."
+        },
+        {
+          "key": "acquisition-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The course focuses on the ____ of practical skills such as cooking and sewing.",
+          "options": [
+            "opposition",
+            "superstition",
+            "acquisition",
+            "competition",
+            "position"
+          ],
+          "answer": "acquisition",
+          "explanationTr": "Kurs becerilerin 'edinilmesi' üzerinedir."
+        }
+      ]
+    },
+    {
+      "key": "inquire-verb",
+      "lemma": "inquire",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "quir",
+      "formationTr": "in- (içine) + quir (sormak)",
+      "literalTr": "içini araştırmak",
+      "meaningsTr": [
+        "sormak, bilgi istemek"
+      ],
+      "examples": [
+        {
+          "en": "She called the hotel to inquire about prices.",
+          "tr": "Fiyatları sormak için oteli aradı."
+        },
+        {
+          "en": "He inquired whether the train was late.",
+          "tr": "Trenin gecikip gecikmediğini sordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inquire-verb-q1",
+          "type": "vocabulary",
+          "prompt": "I am writing to ____ about the job advertised in yesterday's newspaper.",
+          "options": [
+            "inquire",
+            "require",
+            "acquire",
+            "inspire",
+            "retire"
+          ],
+          "answer": "inquire",
+          "explanationTr": "'inquire about': hakkında bilgi istemek."
+        },
+        {
+          "key": "inquire-verb-q2",
+          "type": "vocabulary",
+          "prompt": "A tourist stopped us to ____ how far it was to the station.",
+          "options": [
+            "acquire",
+            "inquire",
+            "require",
+            "admire",
+            "insist"
+          ],
+          "answer": "inquire",
+          "explanationTr": "Turist istasyonun uzaklığını 'sormuştur'."
+        },
+        {
+          "key": "inquire-verb-q3",
+          "type": "preposition",
+          "prompt": "Several parents phoned to inquire ____ the new school bus.",
+          "options": [
+            "by",
+            "at",
+            "about",
+            "from",
+            "with"
+          ],
+          "answer": "about",
+          "explanationTr": "'inquire about something': bir şey hakkında bilgi istemek."
+        }
+      ]
+    },
+    {
+      "key": "inquiry-noun",
+      "lemma": "inquiry",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "inquire-verb",
+      "highlight": "quir",
+      "formationTr": "inquir (araştırmak) + -y (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "soruşturma",
+        "bilgi isteme"
+      ],
+      "examples": [
+        {
+          "en": "The government ordered an inquiry into the accident.",
+          "tr": "Hükûmet kazayla ilgili soruşturma emri verdi."
+        },
+        {
+          "en": "We received many inquiries about the course.",
+          "tr": "Kurs hakkında çok soru aldık."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inquiry-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A public ____ was opened to find out why the bridge had collapsed.",
+          "options": [
+            "delivery",
+            "injury",
+            "luxury",
+            "inquiry",
+            "century"
+          ],
+          "answer": "inquiry",
+          "explanationTr": "Köprünün neden çöktüğünü bulmak için 'soruşturma' açılmıştır."
+        },
+        {
+          "key": "inquiry-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The secretary spends her mornings answering ____ from customers.",
+          "options": [
+            "luxuries",
+            "inquiries",
+            "industries",
+            "centuries",
+            "injuries"
+          ],
+          "answer": "inquiries",
+          "explanationTr": "Sekreter müşterilerin 'bilgi isteklerini' yanıtlar."
+        },
+        {
+          "key": "inquiry-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The minister resigned before the ____ into his finances was complete.",
+          "options": [
+            "delivery",
+            "discovery",
+            "injury",
+            "industry",
+            "inquiry"
+          ],
+          "answer": "inquiry",
+          "explanationTr": "Mali durumuyla ilgili 'soruşturma' bitmeden istifa etmiştir."
+        }
+      ]
+    },
+    {
+      "key": "question-noun",
+      "lemma": "question",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "quest",
+      "formationTr": "quest (sormak) + -ion (isim yapar)",
+      "literalTr": "sorma",
+      "meaningsTr": [
+        "soru",
+        "sorun, mesele"
+      ],
+      "examples": [
+        {
+          "en": "May I ask you a question?",
+          "tr": "Sana bir soru sorabilir miyim?"
+        },
+        {
+          "en": "It is only a question of time.",
+          "tr": "Bu yalnızca zaman meselesi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "question-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The exam consists of eighty ____, each with five possible answers.",
+          "options": [
+            "questions",
+            "sections",
+            "collections",
+            "suggestions",
+            "inventions"
+          ],
+          "answer": "questions",
+          "explanationTr": "Beş seçeneği olan şey 'soru'dur."
+        },
+        {
+          "key": "question-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The scandal raised serious ____ about the honesty of the police.",
+          "options": [
+            "professions",
+            "receptions",
+            "directions",
+            "sections",
+            "questions"
+          ],
+          "answer": "questions",
+          "explanationTr": "'raise questions': soru işareti doğurmak."
+        },
+        {
+          "key": "question-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The witness refused to answer any ____ without her lawyer.",
+          "options": [
+            "sections",
+            "elections",
+            "questions",
+            "directions",
+            "suggestions"
+          ],
+          "answer": "questions",
+          "explanationTr": "Tanık avukatı olmadan 'soru' yanıtlamaz."
+        }
+      ]
+    },
+    {
+      "key": "questionable-adjective",
+      "lemma": "questionable",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "question-noun",
+      "highlight": "quest",
+      "formationTr": "question (soru) + -able (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kuşkulu, tartışmalı"
+      ],
+      "examples": [
+        {
+          "en": "The accuracy of the report is questionable.",
+          "tr": "Raporun doğruluğu kuşkulu."
+        },
+        {
+          "en": "He made some questionable decisions.",
+          "tr": "Bazı tartışmalı kararlar verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "questionable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The results are ____ because the scientist tested only three people.",
+          "options": [
+            "comfortable",
+            "valuable",
+            "profitable",
+            "questionable",
+            "fashionable"
+          ],
+          "answer": "questionable",
+          "explanationTr": "Yalnızca üç kişiyle yapılan deneyin sonucu 'kuşkulu'dur."
+        },
+        {
+          "key": "questionable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "It is ____ whether the new road will reduce traffic; many experts doubt it.",
+          "options": [
+            "questionable",
+            "comfortable",
+            "honourable",
+            "profitable",
+            "predictable"
+          ],
+          "answer": "questionable",
+          "explanationTr": "Uzmanlar kuşku duyduğuna göre durum 'tartışmalı'dır."
+        },
+        {
+          "key": "questionable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The firm was accused of ____ business practices, such as hiding losses from its investors.",
+          "options": [
+            "comfortable",
+            "questionable",
+            "honourable",
+            "favourable",
+            "respectable"
+          ],
+          "answer": "questionable",
+          "explanationTr": "Zararı gizlemek 'kuşkulu' bir uygulamadır."
+        }
+      ]
+    },
+    {
+      "key": "questionnaire-noun",
+      "lemma": "questionnaire",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "question-noun",
+      "highlight": "quest",
+      "formationTr": "question (soru) + -naire (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "anket (formu)"
+      ],
+      "examples": [
+        {
+          "en": "Please fill in this short questionnaire.",
+          "tr": "Lütfen bu kısa anketi doldurun."
+        },
+        {
+          "en": "The questionnaire was sent to 500 people.",
+          "tr": "Anket 500 kişiye gönderildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "questionnaire-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Researchers asked two hundred nurses to complete a ____ about their working hours.",
+          "options": [
+            "certificate",
+            "millionaire",
+            "literature",
+            "signature",
+            "questionnaire"
+          ],
+          "answer": "questionnaire",
+          "explanationTr": "Araştırmacılar bilgi toplamak için 'anket' doldurtur."
+        },
+        {
+          "key": "questionnaire-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The first part of the ____ asks for your age and occupation.",
+          "options": [
+            "wardrobe",
+            "furniture",
+            "temperature",
+            "questionnaire",
+            "billionaire"
+          ],
+          "answer": "questionnaire",
+          "explanationTr": "Yaş ve meslek soran şey 'anket formu'dur."
+        },
+        {
+          "key": "questionnaire-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Since the ____ was anonymous, people answered honestly.",
+          "options": [
+            "atmosphere",
+            "questionnaire",
+            "millionaire",
+            "furniture",
+            "wardrobe"
+          ],
+          "answer": "questionnaire",
+          "explanationTr": "Ad yazılmayan 'anket' dürüst yanıt getirir."
+        }
+      ]
+    },
+    {
+      "key": "request-noun",
+      "lemma": "request",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "quest",
+      "formationTr": "re- (tekrar) + quest (istemek)",
+      "literalTr": null,
+      "meaningsTr": [
+        "istek, rica"
+      ],
+      "examples": [
+        {
+          "en": "The bank refused his request for a loan.",
+          "tr": "Banka kredi isteğini geri çevirdi."
+        },
+        {
+          "en": "I have a small request.",
+          "tr": "Küçük bir ricam var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "request-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The judge rejected the lawyer's ____ for more time.",
+          "options": [
+            "conquest",
+            "interest",
+            "request",
+            "arrest",
+            "harvest"
+          ],
+          "answer": "request",
+          "explanationTr": "Avukatın ek süre 'isteği' reddedilmiştir."
+        },
+        {
+          "key": "request-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Further details are available on ____ from our main office.",
+          "options": [
+            "request",
+            "protest",
+            "harvest",
+            "arrest",
+            "interest"
+          ],
+          "answer": "request",
+          "explanationTr": "'on request': istek üzerine."
+        },
+        {
+          "key": "request-noun-q3",
+          "type": "vocabulary",
+          "prompt": "At the ____ of the family, the funeral will be private.",
+          "options": [
+            "arrest",
+            "contest",
+            "request",
+            "forest",
+            "conquest"
+          ],
+          "answer": "request",
+          "explanationTr": "'at the request of': birinin isteği üzerine."
+        }
+      ]
+    },
+    {
+      "key": "conquer-verb",
+      "lemma": "conquer",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "quer",
+      "formationTr": "con- (tamamen) + quer (aramak)",
+      "literalTr": "arayıp tümüyle ele geçirmek",
+      "meaningsTr": [
+        "fethetmek",
+        "yenmek"
+      ],
+      "examples": [
+        {
+          "en": "The Romans conquered much of Europe.",
+          "tr": "Romalılar Avrupa'nın büyük bölümünü fethetti."
+        },
+        {
+          "en": "She conquered her fear of flying.",
+          "tr": "Uçma korkusunu yendi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conquer-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Alexander the Great ____ Egypt in 332 BC and founded a city there.",
+          "options": [
+            "conserved",
+            "consumed",
+            "consulted",
+            "conducted",
+            "conquered"
+          ],
+          "answer": "conquered",
+          "explanationTr": "Büyük İskender Mısır'ı 'fethetmiştir'."
+        },
+        {
+          "key": "conquer-verb-q2",
+          "type": "vocabulary",
+          "prompt": "With the help of a therapist, he managed to ____ his fear of the dark.",
+          "options": [
+            "consult",
+            "conquer",
+            "confirm",
+            "concern",
+            "consume"
+          ],
+          "answer": "conquer",
+          "explanationTr": "'conquer a fear': bir korkuyu yenmek."
+        },
+        {
+          "key": "conquer-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The empire lacked the soldiers to ____ and control such a vast territory.",
+          "options": [
+            "converse",
+            "confess",
+            "consult",
+            "conquer",
+            "consume"
+          ],
+          "answer": "conquer",
+          "explanationTr": "Asker gerektiren şey toprak 'fethetmek'tir."
+        }
+      ]
+    },
+    {
+      "key": "conquest-noun",
+      "lemma": "conquest",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "conquer-verb",
+      "highlight": "quest",
+      "formationTr": "con- (tamamen) + quest (aramak)",
+      "literalTr": null,
+      "meaningsTr": [
+        "fetih"
+      ],
+      "examples": [
+        {
+          "en": "The conquest of the city changed history.",
+          "tr": "Şehrin fethi tarihi değiştirdi."
+        },
+        {
+          "en": "The book is about the Spanish conquest of Mexico.",
+          "tr": "Kitap İspanyolların Meksika'yı fethini anlatıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conquest-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The Norman ____ of England in 1066 had a deep effect on the English language.",
+          "options": [
+            "conquest",
+            "contest",
+            "request",
+            "protest",
+            "harvest"
+          ],
+          "answer": "conquest",
+          "explanationTr": "1066'da Normanlar İngiltere'yi 'fethetmiştir'."
+        },
+        {
+          "key": "conquest-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The king paid for his military ____ by raising taxes.",
+          "options": [
+            "interests",
+            "conquests",
+            "harvests",
+            "requests",
+            "contests"
+          ],
+          "answer": "conquests",
+          "explanationTr": "Kral askerî 'fetihleri' için vergi toplamıştır."
+        },
+        {
+          "key": "conquest-noun-q3",
+          "type": "vocabulary",
+          "prompt": "After the ____, the new rulers forced the local people to change their religion.",
+          "options": [
+            "harvest",
+            "request",
+            "conquest",
+            "forest",
+            "contest"
+          ],
+          "answer": "conquest",
+          "explanationTr": "Yeni yöneticiler 'fetihten' sonra gelir."
+        }
+      ]
+    }
+  ]
+}

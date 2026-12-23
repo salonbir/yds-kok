@@ -5,7 +5,7 @@ import { Pressable, View } from 'react-native';
 
 import { allTopics, isLearned, nextTopic, searchTopics } from '@/core/grammar';
 import { useStore } from '@/data/store';
-import { Bar, Button, Card, ContentGate, IconBadge, LearnedTick, Screen, SearchField, Section, Txt } from '@/ui/components';
+import { Bar, Button, Card, IconBadge, LearnedTick, Screen, SearchField, Section, Txt } from '@/ui/components';
 import { categoryIcon, openTopic, TopicRow } from '@/ui/grammar';
 import { useColors } from '@/ui/theme';
 
@@ -27,7 +27,7 @@ export default function Grammar() {
         <Txt variant="title" accessibilityRole="header">Gramer</Txt>
         <Txt variant="soft">YDS ve YÖKDİL’de çıkan yapılar, kısa kartlarla. Oku, soruları çöz, kendi notunu ekle.</Txt>
       </View>
-      <ContentGate of="grammar">
+      <>
         <SearchField value={query} onChange={setQuery} placeholder="Konu ya da yapı ara: unless, edat, wish" />
         {search ? (
           <>
@@ -80,7 +80,7 @@ export default function Grammar() {
             </Section>
           </>
         )}
-      </ContentGate>
+      </>
     </Screen>
   );
 }

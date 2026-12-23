@@ -4,8 +4,9 @@ import * as Speech from 'expo-speech';
 import { useSyncExternalStore } from 'react';
 import { Platform } from 'react-native';
 
+import { RECORDINGS } from '@/content/recordings';
 import type { Word } from '@/core/types';
-import { serverUrl } from '@/data/api';
+import { HAS_SERVER, serverUrl } from '@/data/api';
 
 import { notify } from './notify';
 
@@ -27,9 +28,11 @@ const subscribe = (listener: () => void) => {
 };
 export const useIsPlaying = (text: string) => useSyncExternalStore(subscribe, () => playing === text, () => false);
 
-/** The recording on this phone, downloaded the first time it is needed. The web preview plays from the server. */
-async function localFile(path: string): Promise<string> {
-  if (Platform.OS === 'web') return serverUrl(path);
+/** The recording inside the app. One that is newer than the app is downloaded the first time it is needed. */
+async function recording(path: string): Promise<number | { uri: string }> {
+  if (RECORDINGS[path] !== undefined) return RECORDINGS[path];
+  if (!HAS_SERVER) throw new Error(`No recording ${path}`);
+  if (Platform.OS === 'web') return { uri: serverUrl(path) };
   const folder = new Directory(Paths.cache, 'audio');
   folder.create({ idempotent: true, intermediates: true });
   const file = new File(folder, path.slice(path.lastIndexOf('/') + 1));
@@ -41,16 +44,16 @@ async function localFile(path: string): Promise<string> {
       throw error;
     }
   }
-  return file.uri;
+  return { uri: file.uri };
 }
 
-/** Downloads a lesson's recordings before they are needed, so the lesson also has sound on the metro. */
+/** Downloads what is missing of a lesson's recordings before they are needed, so the lesson also has sound on the metro. */
 export async function prepareSound(words: Word[]): Promise<void> {
   if (Platform.OS === 'web') return;
   for (const audio of words.flatMap((word) => [word.audio, ...word.examples.map((example) => example.audio)])) {
     if (!audio) continue;
     try {
-      await localFile(audio);
+      await recording(audio);
     } catch {
       return; // Offline. The recording is fetched when it is tapped.
     }
@@ -63,9 +66,9 @@ export async function speak({ text, audio }: Spoken): Promise<void> {
   setPlaying(text);
   if (audio) {
     try {
-      const uri = await localFile(audio);
+      const source = await recording(audio);
       if (mine !== turn) return;
-      player = createAudioPlayer({ uri });
+      player = createAudioPlayer(source);
       player.addListener('playbackStatusUpdate', (status) => {
         if (mine !== turn) return;
         if (status.error) void speakWithDevice(text, mine);
@@ -88,7 +91,7 @@ async function speakWithDevice(text: string, mine: number): Promise<void> {
   const voice = english.find((v) => /^en-us/i.test(v.language.replace('_', '-'))) ?? english[0];
   if (!voice) {
     stopSpeaking();
-    notify('Ses açılamadı', 'İnternet bağlantını kontrol edip yeniden dene.');
+    notify('Ses açılamadı', HAS_SERVER ? 'İnternet bağlantını kontrol edip yeniden dene.' : 'Uygulamayı kapatıp yeniden aç.');
     return;
   }
   const done = () => { if (mine === turn) setPlaying(null); };

@@ -1,0 +1,1053 @@
+{
+  "key": "sign",
+  "form": "sign",
+  "meaningTr": "işaret",
+  "origin": "Latince signum: işaret",
+  "order": 24,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "sigh",
+      "reasonTr": "Eski İngilizceden gelir ve 'iç çekmek' demektir. Yalnızca yazılışı benzer."
+    },
+    {
+      "word": "sing",
+      "reasonTr": "Eski İngilizceden gelir ve 'şarkı söylemek' demektir; harflerin sırası farklıdır."
+    }
+  ],
+  "words": [
+    {
+      "key": "sign-verb",
+      "lemma": "sign",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sign",
+      "formationTr": "sign (işaret koymak)",
+      "literalTr": null,
+      "meaningsTr": [
+        "imzalamak"
+      ],
+      "examples": [
+        {
+          "en": "Read the contract before you sign it.",
+          "tr": "İmzalamadan önce sözleşmeyi oku."
+        },
+        {
+          "en": "Both leaders signed the agreement.",
+          "tr": "İki lider de anlaşmayı imzaladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sign-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The two countries ____ a peace treaty that ended ten years of war.",
+          "options": [
+            "resigned",
+            "resembled",
+            "signed",
+            "sighed",
+            "designed"
+          ],
+          "answer": "signed",
+          "explanationTr": "'sign a treaty': antlaşma imzalamak. resign 'istifa etmek' demektir."
+        },
+        {
+          "key": "sign-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Please ____ your name at the bottom of the form.",
+          "options": [
+            "sign",
+            "assign",
+            "design",
+            "sigh",
+            "resign"
+          ],
+          "answer": "sign",
+          "explanationTr": "Formun altına ad 'imzalanır'."
+        },
+        {
+          "key": "sign-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The player has ____ for a Spanish club and will move to Madrid in July.",
+          "options": [
+            "assigned",
+            "signed",
+            "sighed",
+            "resigned",
+            "designed"
+          ],
+          "answer": "signed",
+          "explanationTr": "'sign for a club': bir kulüple sözleşme imzalamak."
+        }
+      ]
+    },
+    {
+      "key": "signature-noun",
+      "lemma": "signature",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "sign-verb",
+      "highlight": "sign",
+      "formationTr": "sign (işaret) + -ature (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "imza"
+      ],
+      "examples": [
+        {
+          "en": "The letter had no signature.",
+          "tr": "Mektupta imza yoktu."
+        },
+        {
+          "en": "We need your signature on this form.",
+          "tr": "Bu formda imzana ihtiyacımız var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "signature-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The cheque is not valid without the ____ of the account holder.",
+          "options": [
+            "literature",
+            "creature",
+            "furniture",
+            "temperature",
+            "signature"
+          ],
+          "answer": "signature",
+          "explanationTr": "Hesap sahibinin 'imzası' olmadan çek geçerli değildir."
+        },
+        {
+          "key": "signature-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Experts compared the ____ on the painting with others to find out if it was genuine.",
+          "options": [
+            "creature",
+            "signature",
+            "departure",
+            "adventure",
+            "mixture"
+          ],
+          "answer": "signature",
+          "explanationTr": "Tablonun gerçek olup olmadığı 'imzadan' anlaşılır."
+        },
+        {
+          "key": "signature-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Campaigners collected ten thousand ____ to save the old cinema.",
+          "options": [
+            "departures",
+            "creatures",
+            "lectures",
+            "signatures",
+            "temperatures"
+          ],
+          "answer": "signatures",
+          "explanationTr": "Sinemayı kurtarmak için on bin 'imza' toplanmıştır."
+        }
+      ]
+    },
+    {
+      "key": "signal-noun",
+      "lemma": "signal",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sign",
+      "formationTr": "sign (işaret) + -al (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "işaret, sinyal"
+      ],
+      "examples": [
+        {
+          "en": "The driver gave a signal before turning.",
+          "tr": "Sürücü dönmeden önce işaret verdi."
+        },
+        {
+          "en": "There is no phone signal in the tunnel.",
+          "tr": "Tünelde telefon sinyali yok."
+        }
+      ],
+      "questions": [
+        {
+          "key": "signal-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ship sent a distress ____, and rescuers arrived within an hour.",
+          "options": [
+            "journal",
+            "festival",
+            "signal",
+            "funeral",
+            "rival"
+          ],
+          "answer": "signal",
+          "explanationTr": "'distress signal': imdat sinyali."
+        },
+        {
+          "key": "signal-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Pain is a ____ that something is wrong in the body.",
+          "options": [
+            "signal",
+            "ritual",
+            "hospital",
+            "rival",
+            "proposal"
+          ],
+          "answer": "signal",
+          "explanationTr": "Ağrı, vücutta bir sorun olduğunun 'işareti'dir."
+        },
+        {
+          "key": "signal-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The runners waited for the ____ to start the race.",
+          "options": [
+            "refusal",
+            "metal",
+            "journal",
+            "signal",
+            "arrival"
+          ],
+          "answer": "signal",
+          "explanationTr": "Yarış bir 'işaretle' başlar."
+        }
+      ]
+    },
+    {
+      "key": "signify-verb",
+      "lemma": "signify",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sign",
+      "formationTr": "sign (işaret) + -ify (fiil yapar)",
+      "literalTr": "işaret etmek",
+      "meaningsTr": [
+        "anlamına gelmek, göstermek"
+      ],
+      "examples": [
+        {
+          "en": "A red light signifies danger.",
+          "tr": "Kırmızı ışık tehlike anlamına gelir."
+        },
+        {
+          "en": "What does this symbol signify?",
+          "tr": "Bu simge ne anlama geliyor?"
+        }
+      ],
+      "questions": [
+        {
+          "key": "signify-verb-q1",
+          "type": "vocabulary",
+          "prompt": "In many cultures, white clothes ____ purity, while in others they are worn at funerals.",
+          "options": [
+            "qualify",
+            "classify",
+            "signify",
+            "purify",
+            "simplify"
+          ],
+          "answer": "signify",
+          "explanationTr": "Beyaz giysi birçok kültürde saflık 'anlamına gelir'."
+        },
+        {
+          "key": "signify-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The falling birth rate ____ a deep change in family life.",
+          "options": [
+            "justifies",
+            "signifies",
+            "terrifies",
+            "purifies",
+            "satisfies"
+          ],
+          "answer": "signifies",
+          "explanationTr": "Düşen doğum oranı derin bir değişimi 'gösterir'."
+        },
+        {
+          "key": "signify-verb-q3",
+          "type": "vocabulary",
+          "prompt": "A nod usually ____ agreement, but in some countries it means the opposite.",
+          "options": [
+            "signifies",
+            "modifies",
+            "magnifies",
+            "simplifies",
+            "horrifies"
+          ],
+          "answer": "signifies",
+          "explanationTr": "Baş sallamak genellikle onay 'anlamına gelir'."
+        }
+      ]
+    },
+    {
+      "key": "significant-adjective",
+      "lemma": "significant",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "signify-verb",
+      "highlight": "sign",
+      "formationTr": "signific (işaret etmek) + -ant (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "önemli",
+        "kayda değer"
+      ],
+      "examples": [
+        {
+          "en": "There was a significant increase in prices.",
+          "tr": "Fiyatlarda kayda değer bir artış oldu."
+        },
+        {
+          "en": "This is a significant step for the country.",
+          "tr": "Bu, ülke için önemli bir adım."
+        }
+      ],
+      "questions": [
+        {
+          "key": "significant-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The drug caused a ____ drop in blood pressure, so doctors now recommend it widely.",
+          "options": [
+            "reluctant",
+            "distant",
+            "hesitant",
+            "tolerant",
+            "significant"
+          ],
+          "answer": "significant",
+          "explanationTr": "Yaygın olarak önerildiğine göre düşüş 'kayda değer'dir."
+        },
+        {
+          "key": "significant-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The invention of printing was one of the most ____ events in European history.",
+          "options": [
+            "hesitant",
+            "vacant",
+            "redundant",
+            "arrogant",
+            "significant"
+          ],
+          "answer": "significant",
+          "explanationTr": "Matbaanın bulunuşu en 'önemli' olaylardan biridir."
+        },
+        {
+          "key": "significant-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Researchers found no ____ difference between the two groups; their results were almost the same.",
+          "options": [
+            "elegant",
+            "reluctant",
+            "significant",
+            "distant",
+            "constant"
+          ],
+          "answer": "significant",
+          "explanationTr": "Sonuçlar neredeyse aynı olduğuna göre 'kayda değer' bir fark yoktur."
+        }
+      ]
+    },
+    {
+      "key": "significantly-adverb",
+      "lemma": "significantly",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "significant-adjective",
+      "highlight": "sign",
+      "formationTr": "significant (önemli) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "önemli ölçüde"
+      ],
+      "examples": [
+        {
+          "en": "The number of tourists has risen significantly.",
+          "tr": "Turist sayısı önemli ölçüde arttı."
+        },
+        {
+          "en": "Smoking significantly increases the risk of cancer.",
+          "tr": "Sigara kanser riskini önemli ölçüde artırır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "significantly-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "Thanks to better roads, travel times have fallen ____ from five hours to two.",
+          "options": [
+            "elegantly",
+            "significantly",
+            "accidentally",
+            "reluctantly",
+            "arrogantly"
+          ],
+          "answer": "significantly",
+          "explanationTr": "Beş saatten ikiye inmek 'önemli ölçüde' azalmaktır."
+        },
+        {
+          "key": "significantly-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "Women in the study lived ____ longer than men, by an average of seven years.",
+          "options": [
+            "scarcely",
+            "barely",
+            "secretly",
+            "significantly",
+            "hesitantly"
+          ],
+          "answer": "significantly",
+          "explanationTr": "Yedi yıllık fark 'önemli ölçüde' uzun demektir."
+        },
+        {
+          "key": "significantly-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The two versions of the story differ ____; even the endings are not alike.",
+          "options": [
+            "significantly",
+            "rarely",
+            "scarcely",
+            "slightly",
+            "reluctantly"
+          ],
+          "answer": "significantly",
+          "explanationTr": "Sonları bile farklıysa metinler 'önemli ölçüde' ayrılır. slightly 'biraz' demektir."
+        }
+      ]
+    },
+    {
+      "key": "significance-noun",
+      "lemma": "significance",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "significant-adjective",
+      "highlight": "sign",
+      "formationTr": "signific (işaret etmek) + -ance (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "önem",
+        "anlam"
+      ],
+      "examples": [
+        {
+          "en": "Few people understood the significance of the discovery.",
+          "tr": "Buluşun önemini az kişi anladı."
+        },
+        {
+          "en": "The date has a special significance for them.",
+          "tr": "Bu tarihin onlar için özel bir anlamı var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "significance-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The temple has great religious ____ and is visited by millions of believers.",
+          "options": [
+            "resistance",
+            "insurance",
+            "significance",
+            "ignorance",
+            "disturbance"
+          ],
+          "answer": "significance",
+          "explanationTr": "Milyonlarca inananın gelmesi tapınağın dinî 'önemini' gösterir."
+        },
+        {
+          "key": "significance-noun-q2",
+          "type": "vocabulary",
+          "prompt": "At the time, nobody realised the ____ of his words, but later events proved him right.",
+          "options": [
+            "appearance",
+            "tolerance",
+            "annoyance",
+            "allowance",
+            "significance"
+          ],
+          "answer": "significance",
+          "explanationTr": "Sözlerinin 'önemi' sonradan anlaşılmıştır."
+        },
+        {
+          "key": "significance-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The historian explained the political ____ of the marriage, which united two kingdoms.",
+          "options": [
+            "inheritance",
+            "entrance",
+            "reluctance",
+            "significance",
+            "attendance"
+          ],
+          "answer": "significance",
+          "explanationTr": "İki krallığı birleştiren evliliğin siyasi 'önemi' vardır."
+        }
+      ]
+    },
+    {
+      "key": "insignificant-adjective",
+      "lemma": "insignificant",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "significant-adjective",
+      "highlight": "sign",
+      "formationTr": "in- (olumsuz) + significant (önemli)",
+      "literalTr": null,
+      "meaningsTr": [
+        "önemsiz, çok küçük"
+      ],
+      "examples": [
+        {
+          "en": "The cost is insignificant compared with the benefits.",
+          "tr": "Maliyet, yararların yanında önemsiz kalıyor."
+        },
+        {
+          "en": "He felt small and insignificant in the big city.",
+          "tr": "Büyük şehirde kendini küçük ve önemsiz hissetti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "insignificant-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The error was ____ and did not affect the final result at all.",
+          "options": [
+            "intolerant",
+            "insignificant",
+            "independent",
+            "intelligent",
+            "indignant"
+          ],
+          "answer": "insignificant",
+          "explanationTr": "Sonucu hiç etkilemeyen hata 'önemsiz'dir."
+        },
+        {
+          "key": "insignificant-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "A loss of ten dollars is ____ to a billionaire, but it matters to a student.",
+          "options": [
+            "insignificant",
+            "indignant",
+            "inconvenient",
+            "intolerant",
+            "impatient"
+          ],
+          "answer": "insignificant",
+          "explanationTr": "Milyarder için on dolar 'önemsiz'dir; but karşıtlık kurar."
+        },
+        {
+          "key": "insignificant-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Compared with the size of the universe, our planet seems ____.",
+          "options": [
+            "impatient",
+            "incompetent",
+            "insignificant",
+            "ignorant",
+            "insufficient"
+          ],
+          "answer": "insignificant",
+          "explanationTr": "Evrenin yanında gezegenimiz 'çok küçük, önemsiz' görünür."
+        }
+      ]
+    },
+    {
+      "key": "design-verb",
+      "lemma": "design",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sign",
+      "formationTr": "de- (aşağı) + sign (işaretlemek)",
+      "literalTr": "işaretleyerek çizmek",
+      "meaningsTr": [
+        "tasarlamak"
+      ],
+      "examples": [
+        {
+          "en": "She designs furniture for small homes.",
+          "tr": "Küçük evler için mobilya tasarlıyor."
+        },
+        {
+          "en": "The course is designed for beginners.",
+          "tr": "Kurs yeni başlayanlar için tasarlandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "design-verb-q1",
+          "type": "vocabulary",
+          "prompt": "An Italian architect was asked to ____ the new opera house.",
+          "options": [
+            "resign",
+            "design",
+            "sink",
+            "sign",
+            "assign"
+          ],
+          "answer": "design",
+          "explanationTr": "Mimar opera binasını 'tasarlar'."
+        },
+        {
+          "key": "design-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The experiment was carefully ____ to measure how stress affects memory.",
+          "options": [
+            "descended",
+            "signed",
+            "resigned",
+            "deserved",
+            "designed"
+          ],
+          "answer": "designed",
+          "explanationTr": "Deney belirli bir amaçla 'tasarlanmıştır'."
+        },
+        {
+          "key": "design-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Engineers are ____ a bridge that can survive strong earthquakes.",
+          "options": [
+            "designing",
+            "signing",
+            "resigning",
+            "sighing",
+            "deserving"
+          ],
+          "answer": "designing",
+          "explanationTr": "Mühendisler depreme dayanıklı bir köprü 'tasarlıyor'."
+        }
+      ]
+    },
+    {
+      "key": "designer-noun",
+      "lemma": "designer",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "design-verb",
+      "highlight": "sign",
+      "formationTr": "design (tasarlamak) + -er (kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tasarımcı"
+      ],
+      "examples": [
+        {
+          "en": "The designer chose bright colours for the shop.",
+          "tr": "Tasarımcı mağaza için parlak renkler seçti."
+        },
+        {
+          "en": "He works as a web designer.",
+          "tr": "Web tasarımcısı olarak çalışıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "designer-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The dress was made by a famous fashion ____ in Paris.",
+          "options": [
+            "reporter",
+            "farmer",
+            "teacher",
+            "designer",
+            "dancer"
+          ],
+          "answer": "designer",
+          "explanationTr": "Ünlü elbiseyi yapan kişi moda 'tasarımcısı'dır."
+        },
+        {
+          "key": "designer-noun-q2",
+          "type": "vocabulary",
+          "prompt": "A good ____ thinks about how people will use a product, not just how it looks.",
+          "options": [
+            "prisoner",
+            "passenger",
+            "stranger",
+            "customer",
+            "designer"
+          ],
+          "answer": "designer",
+          "explanationTr": "Ürünün nasıl kullanılacağını düşünen kişi 'tasarımcı'dır."
+        },
+        {
+          "key": "designer-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The game's ____ spent two years drawing its characters.",
+          "options": [
+            "designers",
+            "consumers",
+            "customers",
+            "passengers",
+            "strangers"
+          ],
+          "answer": "designers",
+          "explanationTr": "Oyunun karakterlerini çizenler 'tasarımcılar'dır."
+        }
+      ]
+    },
+    {
+      "key": "designate-verb",
+      "lemma": "designate",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "sign",
+      "formationTr": "de- (aşağı) + sign (işaretlemek) + -ate (fiil yapar)",
+      "literalTr": "işaretleyip ayırmak",
+      "meaningsTr": [
+        "belirlemek, ayırmak",
+        "atamak"
+      ],
+      "examples": [
+        {
+          "en": "This area is designated for smokers.",
+          "tr": "Bu alan sigara içenler için ayrılmıştır."
+        },
+        {
+          "en": "The forest was designated a national park.",
+          "tr": "Orman millî park olarak belirlendi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "designate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The old town was ____ a World Heritage Site in 1985 and has been protected since then.",
+          "options": [
+            "translated",
+            "devastated",
+            "designated",
+            "dominated",
+            "hesitated"
+          ],
+          "answer": "designated",
+          "explanationTr": "Eski kent 1985'te miras alanı olarak 'belirlenmiştir'."
+        },
+        {
+          "key": "designate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Visitors may park only in ____ areas marked with blue lines.",
+          "options": [
+            "fascinated",
+            "designated",
+            "educated",
+            "exaggerated",
+            "devastated"
+          ],
+          "answer": "designated",
+          "explanationTr": "Mavi çizgiyle 'ayrılmış' alanlara park edilir."
+        },
+        {
+          "key": "designate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The president has the power to ____ a successor if he becomes ill.",
+          "options": [
+            "translate",
+            "celebrate",
+            "imitate",
+            "designate",
+            "hesitate"
+          ],
+          "answer": "designate",
+          "explanationTr": "Başkan yerine geçecek kişiyi 'atayabilir, belirleyebilir'."
+        }
+      ]
+    },
+    {
+      "key": "assign-verb",
+      "lemma": "assign",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sign",
+      "formationTr": "as- (-e doğru) + sign (işaretlemek)",
+      "literalTr": "birine işaretlemek",
+      "meaningsTr": [
+        "(görev) vermek, atamak"
+      ],
+      "examples": [
+        {
+          "en": "The teacher assigned each student a topic.",
+          "tr": "Öğretmen her öğrenciye bir konu verdi."
+        },
+        {
+          "en": "He was assigned to a new department.",
+          "tr": "Yeni bir bölüme atandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "assign-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Each nurse is ____ four patients at the beginning of the shift.",
+          "options": [
+            "signed",
+            "assigned",
+            "assisted",
+            "resigned",
+            "designed"
+          ],
+          "answer": "assigned",
+          "explanationTr": "Her hemşireye dört hasta 'verilir'. design 'tasarlamak' demektir."
+        },
+        {
+          "key": "assign-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The editor ____ the story to a young journalist who knew the region well.",
+          "options": [
+            "assigned",
+            "resigned",
+            "assisted",
+            "designed",
+            "assumed"
+          ],
+          "answer": "assigned",
+          "explanationTr": "Editör haberi bir gazeteciye 'görev olarak vermiştir'."
+        },
+        {
+          "key": "assign-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Managers should ____ tasks according to the skills of each worker.",
+          "options": [
+            "resist",
+            "resign",
+            "assign",
+            "arise",
+            "assist"
+          ],
+          "answer": "assign",
+          "explanationTr": "Görev, çalışanın becerisine göre 'verilir'."
+        }
+      ]
+    },
+    {
+      "key": "assignment-noun",
+      "lemma": "assignment",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "assign-verb",
+      "highlight": "sign",
+      "formationTr": "assign (görev vermek) + -ment (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ödev",
+        "görev"
+      ],
+      "examples": [
+        {
+          "en": "I have to finish my history assignment tonight.",
+          "tr": "Tarih ödevimi bu gece bitirmem gerek."
+        },
+        {
+          "en": "The journalist is on an assignment in Kenya.",
+          "tr": "Gazeteci Kenya'da görevde."
+        }
+      ],
+      "questions": [
+        {
+          "key": "assignment-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Students who hand in their ____ late will lose ten points.",
+          "options": [
+            "investments",
+            "basements",
+            "apartments",
+            "assignments",
+            "instruments"
+          ],
+          "answer": "assignments",
+          "explanationTr": "Geç teslim edilen şey 'ödev'dir."
+        },
+        {
+          "key": "assignment-noun-q2",
+          "type": "vocabulary",
+          "prompt": "His first ____ as a detective was to find a missing painting.",
+          "options": [
+            "ornament",
+            "agreement",
+            "apartment",
+            "settlement",
+            "assignment"
+          ],
+          "answer": "assignment",
+          "explanationTr": "Dedektifin ilk 'görevi' kayıp tabloyu bulmaktı."
+        },
+        {
+          "key": "assignment-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The professor gave us a written ____ on climate change to complete by Friday.",
+          "options": [
+            "basement",
+            "employment",
+            "assignment",
+            "retirement",
+            "apartment"
+          ],
+          "answer": "assignment",
+          "explanationTr": "Cumaya kadar tamamlanacak yazılı 'ödev' verilmiştir."
+        }
+      ]
+    },
+    {
+      "key": "resign-verb",
+      "lemma": "resign",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sign",
+      "formationTr": "re- (geri) + sign (işaretlemek)",
+      "literalTr": "geri imzalayıp bırakmak",
+      "meaningsTr": [
+        "istifa etmek"
+      ],
+      "examples": [
+        {
+          "en": "The minister resigned after the scandal.",
+          "tr": "Bakan skandaldan sonra istifa etti."
+        },
+        {
+          "en": "She resigned from her job to care for her mother.",
+          "tr": "Annesine bakmak için işinden istifa etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "resign-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Under pressure from the public, the mayor was forced to ____.",
+          "options": [
+            "reign",
+            "resign",
+            "design",
+            "sing",
+            "assign"
+          ],
+          "answer": "resign",
+          "explanationTr": "Halkın baskısıyla başkan 'istifa etmek' zorunda kalmıştır."
+        },
+        {
+          "key": "resign-verb-q2",
+          "type": "vocabulary",
+          "prompt": "He ____ as chairman last week, and the board is now looking for a replacement.",
+          "options": [
+            "remained",
+            "designed",
+            "reigned",
+            "assigned",
+            "resigned"
+          ],
+          "answer": "resigned",
+          "explanationTr": "Yerine biri arandığına göre 'istifa etmiştir'."
+        },
+        {
+          "key": "resign-verb-q3",
+          "type": "preposition",
+          "prompt": "Three officers resigned ____ the army in protest against the new rules.",
+          "options": [
+            "at",
+            "with",
+            "for",
+            "from",
+            "by"
+          ],
+          "answer": "from",
+          "explanationTr": "'resign from': bir yerden istifa etmek."
+        }
+      ]
+    },
+    {
+      "key": "resignation-noun",
+      "lemma": "resignation",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "resign-verb",
+      "highlight": "sign",
+      "formationTr": "resign (istifa etmek) + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "istifa",
+        "boyun eğme"
+      ],
+      "examples": [
+        {
+          "en": "He handed in his resignation this morning.",
+          "tr": "Bu sabah istifasını verdi."
+        },
+        {
+          "en": "They accepted the news with resignation.",
+          "tr": "Haberi boyun eğerek karşıladılar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "resignation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The opposition demanded the ____ of the prime minister after the financial crisis.",
+          "options": [
+            "resignation",
+            "reputation",
+            "imagination",
+            "designation",
+            "destination"
+          ],
+          "answer": "resignation",
+          "explanationTr": "Muhalefet krizden sonra başbakanın 'istifasını' istemiştir."
+        },
+        {
+          "key": "resignation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Her sudden ____ surprised her colleagues, who thought she loved her job.",
+          "options": [
+            "examination",
+            "combination",
+            "graduation",
+            "resignation",
+            "vaccination"
+          ],
+          "answer": "resignation",
+          "explanationTr": "İşini sevdiği sanılan kişinin ani 'istifası' şaşırtmıştır."
+        },
+        {
+          "key": "resignation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The director wrote a letter of ____ and left the company on the same day.",
+          "options": [
+            "congratulation",
+            "invitation",
+            "recommendation",
+            "application",
+            "resignation"
+          ],
+          "answer": "resignation",
+          "explanationTr": "Aynı gün ayrıldığına göre 'istifa' mektubu yazmıştır."
+        }
+      ]
+    }
+  ]
+}

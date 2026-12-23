@@ -1,0 +1,1056 @@
+{
+  "key": "vis",
+  "form": "vis / vid",
+  "meaningTr": "görmek",
+  "origin": "Latince videre (vis-): görmek",
+  "order": 22,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "divide",
+      "reasonTr": "Latince dividere (bölmek) fiilinden gelir. İçinde 'vid' geçer ama görmekle ilgisi yoktur."
+    },
+    {
+      "word": "viscous",
+      "reasonTr": "Latince viscum (ökse otu, yapışkan) kelimesinden gelir; 'yapışkan, koyu' demektir."
+    }
+  ],
+  "words": [
+    {
+      "key": "vision-noun",
+      "lemma": "vision",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vis",
+      "formationTr": "vis (görmek) + -ion (isim yapar)",
+      "literalTr": "görme",
+      "meaningsTr": [
+        "görme yetisi",
+        "öngörü, hayal edilen gelecek"
+      ],
+      "examples": [
+        {
+          "en": "Eagles have excellent vision.",
+          "tr": "Kartalların görme yetisi çok iyidir."
+        },
+        {
+          "en": "The mayor has a clear vision for the city.",
+          "tr": "Belediye başkanının şehir için net bir öngörüsü var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "vision-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Carrots contain vitamin A, which is necessary for good night ____.",
+          "options": [
+            "pension",
+            "mission",
+            "division",
+            "vision",
+            "tension"
+          ],
+          "answer": "vision",
+          "explanationTr": "'night vision': gece görüşü. A vitamini görmeye yardım eder."
+        },
+        {
+          "key": "vision-noun-q2",
+          "type": "vocabulary",
+          "prompt": "After the accident he lost the ____ in his left eye.",
+          "options": [
+            "passion",
+            "version",
+            "vision",
+            "session",
+            "division"
+          ],
+          "answer": "vision",
+          "explanationTr": "Gözde kaybedilen şey 'görme yetisi'dir."
+        },
+        {
+          "key": "vision-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The founder's ____ of a paper-free office became reality ten years later.",
+          "options": [
+            "mansion",
+            "suspicion",
+            "erosion",
+            "division",
+            "vision"
+          ],
+          "answer": "vision",
+          "explanationTr": "Gerçekleşen şey, kurucunun gelecek için 'hayali, öngörüsü'dür."
+        }
+      ]
+    },
+    {
+      "key": "visible-adjective",
+      "lemma": "visible",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vis",
+      "formationTr": "vis (görmek) + -ible (-ebilir)",
+      "literalTr": "görülebilir",
+      "meaningsTr": [
+        "görülebilir",
+        "belirgin"
+      ],
+      "examples": [
+        {
+          "en": "The castle is visible from the road.",
+          "tr": "Kale yoldan görülebiliyor."
+        },
+        {
+          "en": "There was a visible change in his behaviour.",
+          "tr": "Davranışında belirgin bir değişiklik vardı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "visible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "On a clear night, thousands of stars are ____ to the naked eye.",
+          "options": [
+            "edible",
+            "audible",
+            "visible",
+            "flexible",
+            "responsible"
+          ],
+          "answer": "visible",
+          "explanationTr": "'visible to the naked eye': çıplak gözle görülebilir."
+        },
+        {
+          "key": "visible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Cyclists should wear bright clothes in order to be more ____ to drivers.",
+          "options": [
+            "edible",
+            "sensible",
+            "terrible",
+            "visible",
+            "horrible"
+          ],
+          "answer": "visible",
+          "explanationTr": "Parlak giysi sürücülerin bisikletliyi daha kolay 'görmesini' sağlar."
+        },
+        {
+          "key": "visible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The scar on her hand is hardly ____ now, though it was very noticeable last year.",
+          "options": [
+            "flexible",
+            "visible",
+            "audible",
+            "edible",
+            "possible"
+          ],
+          "answer": "visible",
+          "explanationTr": "though karşıtlık kurar: geçen yıl belirgindi, şimdi zor 'görülüyor'."
+        }
+      ]
+    },
+    {
+      "key": "invisible-adjective",
+      "lemma": "invisible",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "visible-adjective",
+      "highlight": "vis",
+      "formationTr": "in- (olumsuz) + vis (görmek) + -ible (-ebilir)",
+      "literalTr": null,
+      "meaningsTr": [
+        "görünmez"
+      ],
+      "examples": [
+        {
+          "en": "Germs are invisible without a microscope.",
+          "tr": "Mikroplar mikroskop olmadan görünmez."
+        },
+        {
+          "en": "The path was invisible under the snow.",
+          "tr": "Patika karın altında görünmüyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "invisible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Carbon monoxide is especially dangerous because it is ____ and has no smell.",
+          "options": [
+            "incredible",
+            "irresponsible",
+            "inedible",
+            "impossible",
+            "invisible"
+          ],
+          "answer": "invisible",
+          "explanationTr": "Kokusu olmayan ve 'görünmeyen' gaz fark edilmez."
+        },
+        {
+          "key": "invisible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The insect is the same colour as the leaf, so it is almost ____ to birds.",
+          "options": [
+            "invisible",
+            "illegible",
+            "inflexible",
+            "invincible",
+            "incapable"
+          ],
+          "answer": "invisible",
+          "explanationTr": "Yaprakla aynı renkte olan böcek kuşlara 'görünmez'."
+        },
+        {
+          "key": "invisible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Dark matter is ____, yet scientists can measure its effect on galaxies.",
+          "options": [
+            "incredible",
+            "inedible",
+            "invisible",
+            "inaudible",
+            "inevitable"
+          ],
+          "answer": "invisible",
+          "explanationTr": "yet karşıtlık kurar: 'görünmez' ama etkisi ölçülür."
+        }
+      ]
+    },
+    {
+      "key": "visibility-noun",
+      "lemma": "visibility",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "visible-adjective",
+      "highlight": "vis",
+      "formationTr": "visible (görülebilir) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "görüş mesafesi",
+        "görünürlük"
+      ],
+      "examples": [
+        {
+          "en": "Visibility was poor because of the fog.",
+          "tr": "Sis yüzünden görüş mesafesi kötüydü."
+        },
+        {
+          "en": "The campaign increased the visibility of the brand.",
+          "tr": "Kampanya markanın görünürlüğünü artırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "visibility-noun-q1",
+          "type": "vocabulary",
+          "prompt": "All flights were cancelled when heavy snow reduced ____ to fifty metres.",
+          "options": [
+            "visibility",
+            "flexibility",
+            "responsibility",
+            "sensitivity",
+            "electricity"
+          ],
+          "answer": "visibility",
+          "explanationTr": "Yoğun karın elli metreye düşürdüğü şey 'görüş mesafesi'dir."
+        },
+        {
+          "key": "visibility-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Winning an international award gave the small theatre greater ____ in the media.",
+          "options": [
+            "disability",
+            "visibility",
+            "gravity",
+            "humidity",
+            "hostility"
+          ],
+          "answer": "visibility",
+          "explanationTr": "Ödül tiyatronun basındaki 'görünürlüğünü' artırmıştır."
+        },
+        {
+          "key": "visibility-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Drivers should slow down at sunset, when ____ is low.",
+          "options": [
+            "creativity",
+            "ability",
+            "popularity",
+            "visibility",
+            "possibility"
+          ],
+          "answer": "visibility",
+          "explanationTr": "Gün batımında 'görüş' azalır."
+        }
+      ]
+    },
+    {
+      "key": "visual-adjective",
+      "lemma": "visual",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vis",
+      "formationTr": "vis (görmek) + -ual (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "görsel, görmeyle ilgili"
+      ],
+      "examples": [
+        {
+          "en": "The teacher uses visual materials in class.",
+          "tr": "Öğretmen derste görsel malzeme kullanır."
+        },
+        {
+          "en": "Painting is one of the visual arts.",
+          "tr": "Resim görsel sanatlardan biridir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "visual-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Charts and other ____ aids help the audience follow a complicated talk.",
+          "options": [
+            "mutual",
+            "annual",
+            "gradual",
+            "casual",
+            "visual"
+          ],
+          "answer": "visual",
+          "explanationTr": "'visual aids': görsel araçlar. Grafikler gözle izlenir."
+        },
+        {
+          "key": "visual-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The film has weak dialogue, but its ____ effects are stunning.",
+          "options": [
+            "mutual",
+            "usual",
+            "visual",
+            "annual",
+            "manual"
+          ],
+          "answer": "visual",
+          "explanationTr": "'visual effects': görsel efektler."
+        },
+        {
+          "key": "visual-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Some people have a strong ____ memory and can recall every detail of a picture.",
+          "options": [
+            "mutual",
+            "visual",
+            "eventual",
+            "punctual",
+            "annual"
+          ],
+          "answer": "visual",
+          "explanationTr": "Bir resmin ayrıntılarını hatırlamak 'görsel' bellektir."
+        }
+      ]
+    },
+    {
+      "key": "revise-verb",
+      "lemma": "revise",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vis",
+      "formationTr": "re- (yeniden) + vis (görmek)",
+      "literalTr": "yeniden görmek",
+      "meaningsTr": [
+        "gözden geçirip düzeltmek",
+        "(sınava) tekrar yapmak"
+      ],
+      "examples": [
+        {
+          "en": "The author revised the book before the second edition.",
+          "tr": "Yazar ikinci baskıdan önce kitabı gözden geçirdi."
+        },
+        {
+          "en": "I need to revise for my history exam.",
+          "tr": "Tarih sınavım için tekrar yapmam gerek."
+        }
+      ],
+      "questions": [
+        {
+          "key": "revise-verb-q1",
+          "type": "vocabulary",
+          "prompt": "In the light of new data, the scientists had to ____ their earlier conclusions.",
+          "options": [
+            "rescue",
+            "advise",
+            "deceive",
+            "revise",
+            "surprise"
+          ],
+          "answer": "revise",
+          "explanationTr": "Yeni veriler eski sonuçların 'düzeltilmesini' gerektirir."
+        },
+        {
+          "key": "revise-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The bank has ____ its forecast from three per cent growth to only one.",
+          "options": [
+            "revised",
+            "promised",
+            "deceived",
+            "advised",
+            "despised"
+          ],
+          "answer": "revised",
+          "explanationTr": "Tahminin yüzde üçten bire inmesi 'düzeltildiğini' gösterir."
+        },
+        {
+          "key": "revise-verb-q3",
+          "type": "vocabulary",
+          "prompt": "She spent the whole weekend ____ for Monday's biology test.",
+          "options": [
+            "rescuing",
+            "rehearsing",
+            "advising",
+            "disguising",
+            "revising"
+          ],
+          "answer": "revising",
+          "explanationTr": "'revise for a test': sınav için tekrar yapmak."
+        }
+      ]
+    },
+    {
+      "key": "revision-noun",
+      "lemma": "revision",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "revise-verb",
+      "highlight": "vis",
+      "formationTr": "revis (yeniden görmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "düzeltme, gözden geçirme",
+        "(sınava) tekrar"
+      ],
+      "examples": [
+        {
+          "en": "The report needs revision.",
+          "tr": "Raporun gözden geçirilmesi gerekiyor."
+        },
+        {
+          "en": "He made some revisions to the plan.",
+          "tr": "Planda bazı düzeltmeler yaptı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "revision-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The first draft was full of errors and required careful ____.",
+          "options": [
+            "ambition",
+            "revision",
+            "permission",
+            "admission",
+            "television"
+          ],
+          "answer": "revision",
+          "explanationTr": "Hatalarla dolu taslak dikkatli bir 'düzeltme' ister."
+        },
+        {
+          "key": "revision-noun-q2",
+          "type": "vocabulary",
+          "prompt": "After several ____, the contract was finally acceptable to both sides.",
+          "options": [
+            "invasions",
+            "occasions",
+            "collisions",
+            "emissions",
+            "revisions"
+          ],
+          "answer": "revisions",
+          "explanationTr": "Sözleşme birkaç 'düzeltmeden' sonra kabul edilir hâle gelmiştir."
+        },
+        {
+          "key": "revision-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The city's building rules are under ____ and will change next year.",
+          "options": [
+            "revision",
+            "provision",
+            "supervision",
+            "division",
+            "television"
+          ],
+          "answer": "revision",
+          "explanationTr": "'under revision': gözden geçiriliyor. Gelecek yıl değişecek olması bunu gösterir."
+        }
+      ]
+    },
+    {
+      "key": "supervise-verb",
+      "lemma": "supervise",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vis",
+      "formationTr": "super- (üstten) + vis (görmek)",
+      "literalTr": "üstten bakmak",
+      "meaningsTr": [
+        "denetlemek, gözetmek"
+      ],
+      "examples": [
+        {
+          "en": "She supervises a team of ten nurses.",
+          "tr": "On hemşirelik bir ekibi denetliyor."
+        },
+        {
+          "en": "An adult must supervise children at the pool.",
+          "tr": "Havuzda çocukları bir yetişkin gözetmelidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "supervise-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Two teachers will ____ the exam to make sure that nobody cheats.",
+          "options": [
+            "advertise",
+            "criticise",
+            "supervise",
+            "surprise",
+            "memorise"
+          ],
+          "answer": "supervise",
+          "explanationTr": "Kopyayı önlemek için sınavı 'gözetirler'."
+        },
+        {
+          "key": "supervise-verb-q2",
+          "type": "vocabulary",
+          "prompt": "An experienced engineer was hired to ____ the construction of the tunnel.",
+          "options": [
+            "apologise",
+            "surrender",
+            "sympathise",
+            "supervise",
+            "memorise"
+          ],
+          "answer": "supervise",
+          "explanationTr": "Mühendis tünelin yapımını 'denetlemek' için işe alınmıştır."
+        },
+        {
+          "key": "supervise-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Young drivers may practise only if they are ____ by a licensed adult.",
+          "options": [
+            "supervised",
+            "surprised",
+            "advertised",
+            "despised",
+            "surrounded"
+          ],
+          "answer": "supervised",
+          "explanationTr": "Acemi sürücü ehliyetli bir yetişkince 'gözetilmelidir'."
+        }
+      ]
+    },
+    {
+      "key": "supervisor-noun",
+      "lemma": "supervisor",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "supervise-verb",
+      "highlight": "vis",
+      "formationTr": "supervis (üstten görmek) + -or (kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "amir, denetçi",
+        "tez danışmanı"
+      ],
+      "examples": [
+        {
+          "en": "Ask your supervisor before you leave early.",
+          "tr": "Erken çıkmadan önce amirine sor."
+        },
+        {
+          "en": "My thesis supervisor gave me useful advice.",
+          "tr": "Tez danışmanım bana yararlı öğütler verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "supervisor-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Factory workers must inform their ____ if a machine breaks down.",
+          "options": [
+            "competitor",
+            "supervisor",
+            "visitor",
+            "inventor",
+            "ancestor"
+          ],
+          "answer": "supervisor",
+          "explanationTr": "İşçiler arızayı 'amirlerine' bildirir."
+        },
+        {
+          "key": "supervisor-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The PhD student meets her ____ every month to discuss her research.",
+          "options": [
+            "ancestor",
+            "spectator",
+            "survivor",
+            "predecessor",
+            "supervisor"
+          ],
+          "answer": "supervisor",
+          "explanationTr": "Doktora öğrencisi araştırmasını 'danışmanıyla' görüşür."
+        },
+        {
+          "key": "supervisor-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He was promoted from salesman to ____ and now manages six people.",
+          "options": [
+            "spectator",
+            "survivor",
+            "supervisor",
+            "visitor",
+            "creditor"
+          ],
+          "answer": "supervisor",
+          "explanationTr": "Terfi edip altı kişiyi yöneten kişi 'amir' olmuştur."
+        }
+      ]
+    },
+    {
+      "key": "provide-verb",
+      "lemma": "provide",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vid",
+      "formationTr": "pro- (önceden) + vid (görmek)",
+      "literalTr": "önceden görüp hazırlamak",
+      "meaningsTr": [
+        "sağlamak, temin etmek"
+      ],
+      "examples": [
+        {
+          "en": "The hotel provides free breakfast.",
+          "tr": "Otel ücretsiz kahvaltı sağlar."
+        },
+        {
+          "en": "Trees provide shade in summer.",
+          "tr": "Ağaçlar yazın gölge sağlar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "provide-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The organisation ____ clean water to villages affected by the drought.",
+          "options": [
+            "collides",
+            "hides",
+            "divides",
+            "provides",
+            "prevents"
+          ],
+          "answer": "provides",
+          "explanationTr": "Kuruluş köylere temiz su 'sağlar'. divide 'bölmek' demektir."
+        },
+        {
+          "key": "provide-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Employers are required by law to ____ safety equipment for all workers.",
+          "options": [
+            "prevent",
+            "protest",
+            "avoid",
+            "divide",
+            "provide"
+          ],
+          "answer": "provide",
+          "explanationTr": "İşveren güvenlik donanımı 'sağlamak' zorundadır."
+        },
+        {
+          "key": "provide-verb-q3",
+          "type": "preposition",
+          "prompt": "The school provides every student ____ a laptop at the beginning of the year.",
+          "options": [
+            "from",
+            "at",
+            "of",
+            "with",
+            "for"
+          ],
+          "answer": "with",
+          "explanationTr": "'provide somebody with something': birine bir şey sağlamak."
+        }
+      ]
+    },
+    {
+      "key": "provider-noun",
+      "lemma": "provider",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "provide-verb",
+      "highlight": "vid",
+      "formationTr": "provide (sağlamak) + -er (kişi, kurum)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sağlayıcı"
+      ],
+      "examples": [
+        {
+          "en": "We changed our internet provider last month.",
+          "tr": "Geçen ay internet sağlayıcımızı değiştirdik."
+        },
+        {
+          "en": "The state is the main provider of health care.",
+          "tr": "Sağlık hizmetinin başlıca sağlayıcısı devlettir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "provider-noun-q1",
+          "type": "vocabulary",
+          "prompt": "If your connection keeps failing, contact your service ____.",
+          "options": [
+            "provider",
+            "consumer",
+            "composer",
+            "producer",
+            "customer"
+          ],
+          "answer": "provider",
+          "explanationTr": "'service provider': hizmet sağlayıcı. Bağlantı sorunu ona bildirilir."
+        },
+        {
+          "key": "provider-noun-q2",
+          "type": "vocabulary",
+          "prompt": "As the only ____ in the household, he could not afford to lose his job.",
+          "options": [
+            "learner",
+            "provider",
+            "stranger",
+            "consumer",
+            "intruder"
+          ],
+          "answer": "provider",
+          "explanationTr": "Evin geçimini 'sağlayan' tek kişi işini kaybetmeyi göze alamaz."
+        },
+        {
+          "key": "provider-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Private companies have become important ____ of education in many countries.",
+          "options": [
+            "outsiders",
+            "intruders",
+            "providers",
+            "prisoners",
+            "consumers"
+          ],
+          "answer": "providers",
+          "explanationTr": "Özel şirketler eğitim 'sağlayıcısı' olmuştur."
+        }
+      ]
+    },
+    {
+      "key": "provision-noun",
+      "lemma": "provision",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "provide-verb",
+      "highlight": "vis",
+      "formationTr": "pro- (önceden) + vis (görmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sağlama, temin",
+        "(yasada) hüküm",
+        "erzak"
+      ],
+      "examples": [
+        {
+          "en": "The provision of clean water is a basic duty of the state.",
+          "tr": "Temiz su sağlanması devletin temel görevidir."
+        },
+        {
+          "en": "The contract includes a provision on late payment.",
+          "tr": "Sözleşmede geç ödemeyle ilgili bir hüküm var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "provision-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The council is responsible for the ____ of housing for low-income families.",
+          "options": [
+            "provision",
+            "erosion",
+            "persuasion",
+            "precision",
+            "revision"
+          ],
+          "answer": "provision",
+          "explanationTr": "Belediye konut 'sağlanmasından' sorumludur."
+        },
+        {
+          "key": "provision-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Under a new ____ of the law, companies must publish the salaries of their directors.",
+          "options": [
+            "occasion",
+            "television",
+            "division",
+            "collision",
+            "provision"
+          ],
+          "answer": "provision",
+          "explanationTr": "Yasanın yeni bir 'hükmü' şirketlere yükümlülük getirir."
+        },
+        {
+          "key": "provision-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The explorers ran out of ____ and had to hunt for food.",
+          "options": [
+            "professions",
+            "revisions",
+            "provisions",
+            "decisions",
+            "divisions"
+          ],
+          "answer": "provisions",
+          "explanationTr": "Avlanmak zorunda kaldıklarına göre 'erzakları' bitmiştir."
+        }
+      ]
+    },
+    {
+      "key": "evident-adjective",
+      "lemma": "evident",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vid",
+      "formationTr": "e- (dışarı) + vid (görmek) + -ent (sıfat yapar)",
+      "literalTr": "dışarıdan görülen",
+      "meaningsTr": [
+        "açık, belli"
+      ],
+      "examples": [
+        {
+          "en": "It was evident that he was lying.",
+          "tr": "Yalan söylediği belliydi."
+        },
+        {
+          "en": "Her joy was evident to everyone.",
+          "tr": "Sevinci herkesçe açıkça görülüyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "evident-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "From the look on her face, it was ____ that she had not expected the news.",
+          "options": [
+            "innocent",
+            "evident",
+            "frequent",
+            "urgent",
+            "absent"
+          ],
+          "answer": "evident",
+          "explanationTr": "Yüzünden belli olduğuna göre haberi beklemediği 'açıktı'."
+        },
+        {
+          "key": "evident-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The benefits of the reform soon became ____ as unemployment began to fall.",
+          "options": [
+            "obedient",
+            "violent",
+            "patient",
+            "evident",
+            "absent"
+          ],
+          "answer": "evident",
+          "explanationTr": "İşsizlik düşünce reformun yararı 'belli' olmuştur."
+        },
+        {
+          "key": "evident-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "His lack of experience was ____ in the way he answered the simplest questions.",
+          "options": [
+            "efficient",
+            "evident",
+            "absent",
+            "sufficient",
+            "convenient"
+          ],
+          "answer": "evident",
+          "explanationTr": "En basit sorulardaki yanıtları deneyimsizliğini 'belli' etmiştir."
+        }
+      ]
+    },
+    {
+      "key": "evidence-noun",
+      "lemma": "evidence",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "evident-adjective",
+      "highlight": "vid",
+      "formationTr": "e- (dışarı) + vid (görmek) + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kanıt, delil"
+      ],
+      "examples": [
+        {
+          "en": "There is no evidence of life on the Moon.",
+          "tr": "Ay'da yaşam olduğuna dair kanıt yok."
+        },
+        {
+          "en": "The police found new evidence in the car.",
+          "tr": "Polis arabada yeni deliller buldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "evidence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The judge released the suspect because there was not enough ____ against him.",
+          "options": [
+            "absence",
+            "violence",
+            "evidence",
+            "influence",
+            "audience"
+          ],
+          "answer": "evidence",
+          "explanationTr": "Yeterli 'delil' olmadığı için şüpheli bırakılmıştır."
+        },
+        {
+          "key": "evidence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Fossils provide strong ____ that the region was once covered by the sea.",
+          "options": [
+            "patience",
+            "reference",
+            "difference",
+            "silence",
+            "evidence"
+          ],
+          "answer": "evidence",
+          "explanationTr": "Fosiller bölgenin deniz olduğuna 'kanıt' sunar."
+        },
+        {
+          "key": "evidence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Scientific claims must be based on ____ rather than personal opinion.",
+          "options": [
+            "evidence",
+            "coincidence",
+            "preference",
+            "innocence",
+            "obedience"
+          ],
+          "answer": "evidence",
+          "explanationTr": "Bilimsel iddia kişisel görüşe değil 'kanıta' dayanır."
+        }
+      ]
+    },
+    {
+      "key": "evidently-adverb",
+      "lemma": "evidently",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "evident-adjective",
+      "highlight": "vid",
+      "formationTr": "evident (açık) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "belli ki, açıkça"
+      ],
+      "examples": [
+        {
+          "en": "He was evidently tired after the journey.",
+          "tr": "Yolculuktan sonra yorgun olduğu belliydi."
+        },
+        {
+          "en": "Evidently, nobody had read the instructions.",
+          "tr": "Belli ki kimse yönergeyi okumamıştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "evidently-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The room was cold and full of dust; ____ no one had lived there for years.",
+          "options": [
+            "urgently",
+            "patiently",
+            "frequently",
+            "evidently",
+            "silently"
+          ],
+          "answer": "evidently",
+          "explanationTr": "Toz ve soğuk, 'belli ki' kimsenin yaşamadığını gösterir."
+        },
+        {
+          "key": "evidently-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "She was ____ upset, for her eyes were red and she refused to speak.",
+          "options": [
+            "annually",
+            "secondly",
+            "scarcely",
+            "evidently",
+            "rarely"
+          ],
+          "answer": "evidently",
+          "explanationTr": "Kızarmış gözler üzgün olduğunu 'açıkça' gösterir."
+        },
+        {
+          "key": "evidently-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The letter had ____ been opened, as the envelope was torn.",
+          "options": [
+            "evidently",
+            "politely",
+            "efficiently",
+            "permanently",
+            "innocently"
+          ],
+          "answer": "evidently",
+          "explanationTr": "Yırtık zarf mektubun 'belli ki' açıldığını gösterir."
+        }
+      ]
+    }
+  ]
+}

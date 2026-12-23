@@ -3,7 +3,7 @@ import { Platform, View, type StyleProp, type ViewStyle } from 'react-native';
 
 import { FAMILY_PAGE, widgetFamily, widgetWords, type WidgetWord } from '@/core/widget';
 import { useStore } from '@/data/store';
-import { Card, Chip, ContentGate, Screen, Section, Txt } from '@/ui/components';
+import { Card, Chip, Screen, Section, Txt } from '@/ui/components';
 import { font, onDeep, rootColor, useColors } from '@/ui/theme';
 
 type Phone = 'ios' | 'android';
@@ -48,7 +48,7 @@ export default function WidgetGuide() {
           <Chip label="Android" selected={phone === 'android'} onPress={() => setPhone('android')} />
         </View>
       ) : null}
-      <ContentGate>
+      <>
         {words.length > 0 && family ? (
           <Section title="Böyle görünecek" text={started ? 'Bunlar senin kelimelerin. Ekrandaki yazı tipi telefonuna göre biraz değişir.' : 'İlk dersinin kelimeleriyle bir örnek.'}>
             {phone === 'ios' ? <LockPreview word={words[0]} /> : null}
@@ -67,7 +67,7 @@ export default function WidgetGuide() {
             </Tile>
           </Section>
         ) : null}
-      </ContentGate>
+      </>
       {STEPS[phone].map(({ title, text, steps }) => (
         <Section key={title} title={title} text={text}>
           <Card style={{ gap: 14 }}>{steps.map((step, i) => <StepRow key={step} number={i + 1} text={step} />)}</Card>

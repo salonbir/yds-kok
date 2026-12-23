@@ -19,7 +19,7 @@ export function WeekDots({ days, now }: { days: Days; now: Date }) {
         const today = dayKey(date) === dayKey(now);
         return (
           <View key={dayKey(date)} accessible accessibilityLabel={`${NAMES[date.getDay()]}: ${done ? 'çalıştın' : 'çalışmadın'}`} style={{ alignItems: 'center', gap: 6 }}>
-            <View style={{ width: 36, height: 36, borderRadius: 18, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? color.green : color.sunk, borderWidth: today && !done ? 2 : 0, borderColor: color.green }}>
+            <View style={{ width: 36, height: 36, borderRadius: 18, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? color.green : color.card, borderWidth: today && !done ? 2 : 0, borderColor: color.green }}>
               {done ? <Ionicons name="checkmark" size={20} color={color.onGreen} /> : null}
             </View>
             <Txt variant="small" style={today && { color: color.ink, fontFamily: font.strong }}>{today ? 'Bugün' : NAMES[date.getDay()]}</Txt>

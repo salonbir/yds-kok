@@ -26,11 +26,11 @@ export default function RootScreen() {
     [{ word, depth }, ...root.words.filter((child) => child.parentKey === word.key).flatMap((child) => branch(child, depth + 1))];
   return (
     <Screen heroColor={deep} hero={(
-      <View style={{ backgroundColor: deep, borderBottomLeftRadius: 32, borderBottomRightRadius: 32, paddingTop: insets.top + 14, paddingBottom: 24, paddingHorizontal: 18, gap: 8 }}>
+      <View style={{ backgroundColor: deep, paddingTop: insets.top + 14, paddingBottom: 24, paddingHorizontal: 18, gap: 8 }}>
         <RoundButton icon="chevron-back" label="Geri" onPress={back} />
         <FamilyTree words={root.words} progress={progress} height={210} />
         <View style={{ alignItems: 'center' }}>
-          <Txt accessibilityRole="header" style={{ fontFamily: font.word, fontSize: 40, lineHeight: 56, color: onDeep.ink }}>{root.form}</Txt>
+          <Txt accessibilityRole="header" style={{ fontFamily: font.word, textAlign: 'center', fontSize: root.form.length > 12 ? 31 : 40, lineHeight: root.form.length > 12 ? 44 : 56, color: onDeep.ink }}>{root.form}</Txt>
           <Txt variant="heading" style={{ color: onDeep.ink }}>{root.meaningTr}</Txt>
           <Txt variant="soft" style={{ color: onDeep.soft, textAlign: 'center', marginVertical: 8 }}>{root.origin}</Txt>
         </View>

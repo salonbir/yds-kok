@@ -2,13 +2,12 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { useIsFocused } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect, type ComponentProps, type ReactNode } from 'react';
-import { ActivityIndicator, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View, type StyleProp, type TextProps, type ViewStyle } from 'react-native';
+import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View, type StyleProp, type TextProps, type ViewStyle } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Circle } from 'react-native-svg';
 
 import type { Stage, Word } from '@/core/types';
-import { refreshContent, useStore } from '@/data/store';
 
 import { speak, stopSpeaking, useIsPlaying } from './sound';
 import { font, onDeep, themed, useColors } from './theme';
@@ -74,17 +73,18 @@ export function Section({ title, text, children }: { title: string; text?: strin
   );
 }
 
-export function Button({ label, onPress, kind = 'primary', icon, disabled }: {
-  label: string; onPress: () => void; kind?: 'primary' | 'secondary' | 'light' | 'danger'; icon?: IconName; disabled?: boolean;
+/** `hint` is what a screen reader says for a button that shows only an icon. */
+export function Button({ label, hint, onPress, kind = 'primary', icon, disabled }: {
+  label: string; hint?: string; onPress: () => void; kind?: 'primary' | 'secondary' | 'light' | 'danger'; icon?: IconName; disabled?: boolean;
 }) {
   const color = useColors();
   const styles = useStyles();
   const ink = kind === 'primary' ? color.onGreen : kind === 'danger' ? color.wrongInk : kind === 'light' ? '#13211A' : color.link;
   return (
-    <Pressable accessibilityRole="button" accessibilityState={{ disabled }} disabled={disabled} onPress={onPress}
+    <Pressable accessibilityRole="button" accessibilityLabel={hint} accessibilityState={{ disabled }} disabled={disabled} onPress={onPress}
       style={({ pressed }) => [styles.button, styles[kind], disabled && { opacity: 0.4 }, pressed && { opacity: 0.85, transform: [{ scale: 0.98 }] }]}>
       {icon ? <Ionicons name={icon} size={20} color={ink} /> : null}
-      <Text style={[styles.buttonText, { color: ink }]}>{label}</Text>
+      {label ? <Text style={[styles.buttonText, { color: ink }]}>{label}</Text> : null}
     </Pressable>
   );
 }
@@ -235,22 +235,6 @@ export function RoundButton({ icon, label, onPress }: { icon: IconName; label: s
       style={{ width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(0,0,0,0.22)' }}>
       <Ionicons name={icon} size={22} color={onDeep.ink} />
     </Pressable>
-  );
-}
-
-/** Shown instead of a screen's content until it has been downloaded once. */
-export function ContentGate({ children, of = 'roots' }: { children: ReactNode; of?: 'roots' | 'grammar' }) {
-  const color = useColors();
-  const content = useStore((s) => s.content);
-  const empty = useStore((s) => s[of].length === 0);
-  if (!empty) return children;
-  if (content === 'loading') return <ActivityIndicator accessibilityLabel="Yükleniyor" color={color.green} size="large" style={{ marginTop: 80 }} />;
-  return (
-    <Card style={{ gap: 12 }}>
-      <Txt variant="heading">{content === 'failed' ? 'İçerik indirilemedi' : 'Henüz içerik yok'}</Txt>
-      <Txt variant="soft">{content === 'failed' ? 'İlk indirme için internet gerekiyor. Sonrasında uygulama çevrimdışı da çalışır.' : 'Yeni içerik hazırlanıyor.'}</Txt>
-      <Button label="Tekrar dene" onPress={() => void refreshContent()} />
-    </Card>
   );
 }
 

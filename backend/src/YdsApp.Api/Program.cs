@@ -24,6 +24,7 @@ builder.Services.AddScoped<ContentReader>();
 builder.Services.AddScoped<ContentImporter>();
 builder.Services.AddSingleton<AudioCatalog>();
 builder.Services.AddScoped<ContentExporter>();
+builder.Services.AddScoped<AppBundle>();
 builder.Services.AddScoped<ReviewService>();
 builder.Services.AddScoped<ReviewerService>();
 builder.Services.AddScoped<UserService>();
@@ -93,6 +94,11 @@ switch (args)
     case ["export", var directory]:
         await using (var scope = app.Services.CreateAsyncScope())
             Console.WriteLine($"{await scope.ServiceProvider.GetRequiredService<ContentExporter>().ExportAsync(directory)} files written.");
+        return 0;
+
+    case ["export-app", var directory]:
+        await using (var scope = app.Services.CreateAsyncScope())
+            Console.WriteLine(await scope.ServiceProvider.GetRequiredService<AppBundle>().WriteAsync(directory));
         return 0;
 
     case ["add-reviewer", var name]:

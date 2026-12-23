@@ -7,7 +7,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { currentRoot, rootProgress } from '@/core/session';
 import type { Root, Word } from '@/core/types';
 import { useStore } from '@/data/store';
-import { Bar, Card, ContentGate, LearnedTick, SearchField, Txt } from '@/ui/components';
+import { Bar, Card, LearnedTick, SearchField, Txt } from '@/ui/components';
 import { font, useColors } from '@/ui/theme';
 import { RootTile, WordRow } from '@/ui/word';
 
@@ -49,7 +49,7 @@ export default function Roots() {
         data={items}
         keyExtractor={(item) => (item.type === 'root' ? item.root.key : item.word.key)}
         renderItem={({ item }) => (item.type === 'root' ? <RootCard root={item.root} current={item.root === now} /> : <Card style={{ paddingVertical: 4 }}><WordRow word={item.word} /></Card>)}
-        ListEmptyComponent={<ContentGate><Txt variant="soft">Bu aramaya uyan kelime yok. Türkçe anlamla da arayabilirsin.</Txt></ContentGate>}
+        ListEmptyComponent={<Txt variant="soft">Bu aramaya uyan kelime yok. Türkçe anlamla da arayabilirsin.</Txt>}
         ListHeaderComponent={(
           <View style={{ gap: 14, paddingBottom: 4 }}>
             <View style={{ gap: 4 }}>
@@ -77,13 +77,16 @@ function RootCard({ root, current }: { root: Root; current: boolean }) {
   const progress = useStore((s) => s.progress);
   const { seen, learned, done } = rootProgress(root, progress);
   const total = root.words.length;
+  const [form, ...others] = root.form.split(' / ');
   return (
     <Pressable accessibilityRole="link" onPress={() => openRoot(root)} style={({ pressed }) => pressed && { opacity: 0.8 }}>
       <Card style={{ gap: 12 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
-          <RootTile root={root} size={root.form.length > 6 ? 18 : 24} />
+          {/* All forms side by side would leave no room for the meaning. */}
+          <View style={{ minWidth: 92 }}><RootTile root={{ key: root.key, form }} size={24} /></View>
           <View style={{ flex: 1 }}>
             <Txt variant="heading">{root.meaningTr}</Txt>
+            {others.length > 0 ? <Txt variant="small">{others.join(', ')} olarak da geçer</Txt> : null}
             <Txt variant="soft">{done ? `${total} kelimenin hepsini öğrendin` : learned > 0 ? `${learned} / ${total} kelime öğrendin` : seen > 0 ? `${total} kelime, ${seen} tanesini gördün` : `${total} kelime`}</Txt>
           </View>
           {done ? <LearnedTick size={28} /> : <Ionicons name="chevron-forward" size={20} color={color.soft} />}
