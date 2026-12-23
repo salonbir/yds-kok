@@ -1,0 +1,1265 @@
+{
+  "key": "fer",
+  "form": "fer",
+  "meaningTr": "taşımak",
+  "origin": "Latince ferre: taşımak, getirmek",
+  "order": 4,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "interfere",
+      "reasonTr": "Latince ferire (vurmak) fiilinden gelir. 'fer' burada taşımak değildir."
+    },
+    {
+      "word": "ferocious",
+      "reasonTr": "Latince ferus (vahşi) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "differ-verb",
+      "lemma": "differ",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fer",
+      "formationTr": "dif- (ayrı) + fer (taşımak)",
+      "literalTr": "ayrı yöne taşımak",
+      "meaningsTr": [
+        "farklı olmak",
+        "ayrılmak"
+      ],
+      "examples": [
+        {
+          "en": "The two languages differ in their word order.",
+          "tr": "İki dil, kelime sırası bakımından farklıdır."
+        },
+        {
+          "en": "Opinions differ about the cause of the disease.",
+          "tr": "Hastalığın nedeni konusunda görüşler farklıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "differ-verb-q1",
+          "type": "preposition",
+          "prompt": "Human language differs ____ animal communication in several important ways.",
+          "options": [
+            "by",
+            "from",
+            "into",
+            "at",
+            "for"
+          ],
+          "answer": "from",
+          "explanationTr": "'-den farklı olmak' için 'differ from' kullanılır."
+        },
+        {
+          "key": "differ-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Opinions ____ on how the money should be spent, so no decision has been made yet.",
+          "options": [
+            "suffer",
+            "agree",
+            "prefer",
+            "refer",
+            "differ"
+          ],
+          "answer": "differ",
+          "explanationTr": "Karar çıkmadığına göre görüşler 'ayrılıyor'. agree tersini söyler."
+        },
+        {
+          "key": "differ-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The twins look the same, but they ____ greatly in character.",
+          "options": [
+            "resemble",
+            "offer",
+            "confer",
+            "refer",
+            "differ"
+          ],
+          "answer": "differ",
+          "explanationTr": "'but' karşıtlık kurar: görünüşleri aynı, karakterleri çok 'farklı'."
+        }
+      ]
+    },
+    {
+      "key": "different-adjective",
+      "lemma": "different",
+      "pos": "adjective",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "differ-verb",
+      "highlight": "fer",
+      "formationTr": "differ + -ent (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "farklı",
+        "değişik"
+      ],
+      "examples": [
+        {
+          "en": "Twins can have very different personalities.",
+          "tr": "İkizlerin çok farklı kişilikleri olabilir."
+        },
+        {
+          "en": "The medicine is sold under different names.",
+          "tr": "İlaç değişik adlarla satılıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "different-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Although the two plants look alike, they belong to completely ____ species.",
+          "options": [
+            "difficult",
+            "delicate",
+            "decent",
+            "dependent",
+            "different"
+          ],
+          "answer": "different",
+          "explanationTr": "'Although' zıtlık kurar: bitkiler benziyor ama 'farklı' türlere ait."
+        },
+        {
+          "key": "different-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The results were quite ____ from what the scientists had expected, so they repeated the test.",
+          "options": [
+            "identical",
+            "different",
+            "indifferent",
+            "typical",
+            "similar"
+          ],
+          "answer": "different",
+          "explanationTr": "'different from' kalıbı ve testin tekrarlanması ipucudur. indifferent 'ilgisiz' demektir, 'farksız' değil."
+        },
+        {
+          "key": "different-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "She speaks five ____ languages, including Arabic and Japanese.",
+          "options": [
+            "identical",
+            "indifferent",
+            "single",
+            "different",
+            "similar"
+          ],
+          "answer": "different",
+          "explanationTr": "Arapça ve Japonca gibi beş 'farklı' dil konuşuyor."
+        }
+      ]
+    },
+    {
+      "key": "difference-noun",
+      "lemma": "difference",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "differ-verb",
+      "highlight": "fer",
+      "formationTr": "differ + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "fark",
+        "farklılık"
+      ],
+      "examples": [
+        {
+          "en": "There is a clear difference between the two groups.",
+          "tr": "İki grup arasında belirgin bir fark var."
+        },
+        {
+          "en": "The study examined cultural differences in eating habits.",
+          "tr": "Çalışma, yeme alışkanlıklarındaki kültürel farklılıkları inceledi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "difference-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Can you taste the ____ between fresh orange juice and juice from a bottle?",
+          "options": [
+            "confidence",
+            "difference",
+            "patience",
+            "experience",
+            "audience"
+          ],
+          "answer": "difference",
+          "explanationTr": "Taze ile şişelenmiş meyve suyu arasındaki 'fark' soruluyor: difference between."
+        },
+        {
+          "key": "difference-noun-q2",
+          "type": "vocabulary",
+          "prompt": "When you fly from Istanbul to Tokyo, the time ____ can leave you tired for several days.",
+          "options": [
+            "inference",
+            "preference",
+            "difference",
+            "conference",
+            "reference"
+          ],
+          "answer": "difference",
+          "explanationTr": "'time difference': saat farkı. Uzun uçuştan sonra yorgunluğa yol açar."
+        },
+        {
+          "key": "difference-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A few minutes can make a big ____ when a patient is having a heart attack.",
+          "options": [
+            "difference",
+            "preference",
+            "inference",
+            "sentence",
+            "reference"
+          ],
+          "answer": "difference",
+          "explanationTr": "'make a difference': fark yaratmak, önem taşımak. Kalp krizinde dakikalar önemlidir."
+        }
+      ]
+    },
+    {
+      "key": "differentiate-verb",
+      "lemma": "differentiate",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "different-adjective",
+      "highlight": "fer",
+      "formationTr": "different + -iate (fiil yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ayırt etmek",
+        "farklı kılmak"
+      ],
+      "examples": [
+        {
+          "en": "Young babies cannot differentiate between certain sounds.",
+          "tr": "Küçük bebekler bazı sesleri birbirinden ayırt edemez."
+        },
+        {
+          "en": "Good service differentiates the hotel from its rivals.",
+          "tr": "İyi hizmet, oteli rakiplerinden farklı kılıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "differentiate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "People who are colour-blind often cannot ____ between red and green.",
+          "options": [
+            "communicate",
+            "hesitate",
+            "cooperate",
+            "differentiate",
+            "negotiate"
+          ],
+          "answer": "differentiate",
+          "explanationTr": "Renk körleri kırmızı ile yeşili 'ayırt edemez': differentiate between A and B."
+        },
+        {
+          "key": "differentiate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "It is their ability to use complex language that ____ humans from other animals.",
+          "options": [
+            "differentiates",
+            "transfers",
+            "hesitates",
+            "proliferates",
+            "discourages"
+          ],
+          "answer": "differentiates",
+          "explanationTr": "'differentiate A from B': A'yı B'den farklı kılmak. İnsanı hayvandan ayıran dil yeteneğidir."
+        },
+        {
+          "key": "differentiate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The test helps doctors to ____ between a common cold and flu.",
+          "options": [
+            "alternate",
+            "hesitate",
+            "communicate",
+            "differentiate",
+            "negotiate"
+          ],
+          "answer": "differentiate",
+          "explanationTr": "'differentiate between A and B': ikisini ayırt etmek. Test nezle ile gribi ayırmaya yarar."
+        }
+      ]
+    },
+    {
+      "key": "indifferent-adjective",
+      "lemma": "indifferent",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "different-adjective",
+      "highlight": "fer",
+      "formationTr": "in- (olumsuz) + different",
+      "literalTr": "fark gözetmeyen",
+      "meaningsTr": [
+        "ilgisiz",
+        "kayıtsız"
+      ],
+      "examples": [
+        {
+          "en": "Many voters are indifferent to politics.",
+          "tr": "Birçok seçmen siyasete ilgisizdir."
+        },
+        {
+          "en": "He seemed indifferent when he heard the news.",
+          "tr": "Haberi duyduğunda kayıtsız görünüyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "indifferent-adjective-q1",
+          "type": "preposition",
+          "prompt": "The article claims that young people are indifferent ____ politics, but recent surveys show the opposite.",
+          "options": [
+            "in",
+            "to",
+            "of",
+            "at",
+            "from"
+          ],
+          "answer": "to",
+          "explanationTr": "'indifferent to' bir şeye ilgisiz, kayıtsız demektir. 'different'ın olumsuzu gibi çevirmeyin."
+        },
+        {
+          "key": "indifferent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "He seemed ____ to the criticism and went on working as if nothing had happened.",
+          "options": [
+            "grateful",
+            "different",
+            "indifferent",
+            "vulnerable",
+            "sensitive"
+          ],
+          "answer": "indifferent",
+          "explanationTr": "Hiçbir şey olmamış gibi devam etmesi eleştiriye 'kayıtsız' olduğunu gösterir."
+        },
+        {
+          "key": "indifferent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Voters have become ____: most of them say that they do not care who wins the election.",
+          "options": [
+            "curious",
+            "indifferent",
+            "ambitious",
+            "different",
+            "enthusiastic"
+          ],
+          "answer": "indifferent",
+          "explanationTr": "'do not care' umursamıyorlar demektir, yani 'ilgisiz'ler. indifferent, different'ın olumsuzu değildir."
+        }
+      ]
+    },
+    {
+      "key": "refer-verb",
+      "lemma": "refer",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fer",
+      "formationTr": "re- (geri) + fer (taşımak)",
+      "literalTr": "geri taşımak",
+      "meaningsTr": [
+        "atıfta bulunmak, kastetmek",
+        "(birine, bir yere) yönlendirmek"
+      ],
+      "examples": [
+        {
+          "en": "The term refers to a group of rare diseases.",
+          "tr": "Terim bir grup nadir hastalığı ifade eder."
+        },
+        {
+          "en": "Her doctor referred her to a specialist.",
+          "tr": "Doktoru onu bir uzmana yönlendirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "refer-verb-q1",
+          "type": "preposition",
+          "prompt": "In this article, the term 'migration' refers ____ the movement of people between countries.",
+          "options": [
+            "to",
+            "on",
+            "of",
+            "with",
+            "by"
+          ],
+          "answer": "to",
+          "explanationTr": "Bir terimin neyi ifade ettiği 'refer to' ile söylenir."
+        },
+        {
+          "key": "refer-verb-q2",
+          "type": "vocabulary",
+          "prompt": "If the bank cannot solve your problem, your complaint will be ____ to an independent committee.",
+          "options": [
+            "inferred",
+            "suffered",
+            "differed",
+            "preferred",
+            "referred"
+          ],
+          "answer": "referred",
+          "explanationTr": "'refer something to': bir konuyu yetkili bir yere 'yönlendirmek, havale etmek'."
+        },
+        {
+          "key": "refer-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The speaker frequently ____ to his notes in order to remember the exact figures.",
+          "options": [
+            "referred",
+            "objected",
+            "differed",
+            "conferred",
+            "preferred"
+          ],
+          "answer": "referred",
+          "explanationTr": "'refer to notes': notlara bakmak, başvurmak. Rakamları hatırlamak için yapılır."
+        }
+      ]
+    },
+    {
+      "key": "reference-noun",
+      "lemma": "reference",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "refer-verb",
+      "highlight": "fer",
+      "formationTr": "refer + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kaynak",
+        "atıf, gönderme"
+      ],
+      "examples": [
+        {
+          "en": "A list of references is given at the end of the article.",
+          "tr": "Makalenin sonunda bir kaynak listesi verilmiştir."
+        },
+        {
+          "en": "The poem contains several references to Greek myths.",
+          "tr": "Şiir, Yunan mitlerine birkaç gönderme içeriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reference-noun-q1",
+          "type": "vocabulary",
+          "prompt": "All the books and articles used in the thesis must be listed in the ____ section at the end.",
+          "options": [
+            "reference",
+            "residence",
+            "influence",
+            "audience",
+            "violence"
+          ],
+          "answer": "reference",
+          "explanationTr": "Kullanılan kitap ve makalelerin listelendiği yer 'kaynakça' bölümüdür: reference section."
+        },
+        {
+          "key": "reference-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The report makes no ____ to the accident, although everyone in the town knows about it.",
+          "options": [
+            "preference",
+            "reference",
+            "inference",
+            "conference",
+            "difference"
+          ],
+          "answer": "reference",
+          "explanationTr": "'make reference to': -den söz etmek. Raporda kazadan hiç bahsedilmiyor."
+        },
+        {
+          "key": "reference-noun-q3",
+          "type": "vocabulary",
+          "prompt": "For ease of ____, the tables are listed by page number at the beginning of the report.",
+          "options": [
+            "conference",
+            "inference",
+            "reference",
+            "residence",
+            "difference"
+          ],
+          "answer": "reference",
+          "explanationTr": "'for ease of reference': kolay bulunup bakılabilsin diye. Tabloların sayfa numarasıyla sıralanması ipucudur."
+        }
+      ]
+    },
+    {
+      "key": "prefer-verb",
+      "lemma": "prefer",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fer",
+      "formationTr": "pre- (öne) + fer (taşımak)",
+      "literalTr": "öne taşımak",
+      "meaningsTr": [
+        "tercih etmek"
+      ],
+      "examples": [
+        {
+          "en": "Most students prefer working in small groups.",
+          "tr": "Çoğu öğrenci küçük gruplarda çalışmayı tercih eder."
+        },
+        {
+          "en": "These plants prefer dry soil to wet soil.",
+          "tr": "Bu bitkiler kuru toprağı ıslak toprağa tercih eder."
+        }
+      ],
+      "questions": [
+        {
+          "key": "prefer-verb-q1",
+          "type": "preposition",
+          "prompt": "Many elderly people prefer living in their own homes ____ moving into a nursing home.",
+          "options": [
+            "to",
+            "than",
+            "by",
+            "from",
+            "of"
+          ],
+          "answer": "to",
+          "explanationTr": "'prefer A to B' kalıbı kullanılır. Karşılaştırma olsa da 'than' gelmez."
+        },
+        {
+          "key": "prefer-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Although coffee is available, most people in the region ____ tea.",
+          "options": [
+            "infer",
+            "differ",
+            "refer",
+            "prefer",
+            "defer"
+          ],
+          "answer": "prefer",
+          "explanationTr": "'Although' karşıtlık kurar: kahve var ama çoğu kişi çayı 'tercih eder'."
+        },
+        {
+          "key": "prefer-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Which would you ____: a short flight or a long but cheap train journey?",
+          "options": [
+            "confer",
+            "suffer",
+            "transfer",
+            "differ",
+            "prefer"
+          ],
+          "answer": "prefer",
+          "explanationTr": "İki seçenek sunuluyor, sorulan şey 'tercih'tir."
+        }
+      ]
+    },
+    {
+      "key": "preference-noun",
+      "lemma": "preference",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "prefer-verb",
+      "highlight": "fer",
+      "formationTr": "prefer + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tercih"
+      ],
+      "examples": [
+        {
+          "en": "The survey measured consumers' colour preferences.",
+          "tr": "Anket, tüketicilerin renk tercihlerini ölçtü."
+        },
+        {
+          "en": "Infants show a preference for their mother's voice.",
+          "tr": "Bebekler annelerinin sesine karşı bir tercih gösterir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "preference-noun-q1",
+          "type": "vocabulary",
+          "prompt": "When offered both drinks, most of the children showed a clear ____ for the sweeter one.",
+          "options": [
+            "sentence",
+            "conference",
+            "preference",
+            "violence",
+            "absence"
+          ],
+          "answer": "preference",
+          "explanationTr": "İki içecekten tatlı olanı seçmek 'tercih'i gösterir: a preference for."
+        },
+        {
+          "key": "preference-noun-q2",
+          "type": "vocabulary",
+          "prompt": "In job interviews, ____ is given to candidates who can speak a second language.",
+          "options": [
+            "reference",
+            "preference",
+            "difference",
+            "inference",
+            "conference"
+          ],
+          "answer": "preference",
+          "explanationTr": "'give preference to': -e öncelik tanımak. İkinci dil bilenler tercih edilir."
+        },
+        {
+          "key": "preference-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Please state your ____ for a window or an aisle seat when you book the ticket.",
+          "options": [
+            "preference",
+            "inference",
+            "difference",
+            "conference",
+            "influence"
+          ],
+          "answer": "preference",
+          "explanationTr": "Pencere ya da koridor arasında 'tercih' bildirilir: preference for."
+        }
+      ]
+    },
+    {
+      "key": "preferable-adjective",
+      "lemma": "preferable",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "prefer-verb",
+      "highlight": "fer",
+      "formationTr": "prefer + -able (-ebilir)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tercih edilir",
+        "daha uygun"
+      ],
+      "examples": [
+        {
+          "en": "For short distances, walking is preferable to driving.",
+          "tr": "Kısa mesafelerde yürümek araba kullanmaya tercih edilir."
+        },
+        {
+          "en": "A quiet place is preferable for this kind of test.",
+          "tr": "Bu tür bir test için sessiz bir yer daha uygundur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "preferable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Since surgery carries serious risks, treatment with drugs is usually ____ in mild cases.",
+          "options": [
+            "unbearable",
+            "vulnerable",
+            "preferable",
+            "miserable",
+            "irritable"
+          ],
+          "answer": "preferable",
+          "explanationTr": "Ameliyat riskli olduğu için hafif vakalarda ilaç tedavisi 'daha uygun'dur."
+        },
+        {
+          "key": "preferable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Most doctors agree that preventing a disease is ____ to treating it later at great cost.",
+          "options": [
+            "harmful",
+            "opposed",
+            "preferable",
+            "similar",
+            "inferior"
+          ],
+          "answer": "preferable",
+          "explanationTr": "'preferable to': -e tercih edilir. Hastalığı önlemek, sonradan pahalıya tedavi etmeye yeğdir."
+        },
+        {
+          "key": "preferable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "An honest 'I do not know' is ____ to a wrong answer given with confidence.",
+          "options": [
+            "allergic",
+            "inferior",
+            "identical",
+            "vulnerable",
+            "preferable"
+          ],
+          "answer": "preferable",
+          "explanationTr": "Dürüstçe bilmiyorum demek yanlış cevaba 'yeğdir'. preferable, than değil to alır."
+        }
+      ]
+    },
+    {
+      "key": "transfer-verb",
+      "lemma": "transfer",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fer",
+      "formationTr": "trans- (öteye) + fer (taşımak)",
+      "literalTr": "öteye taşımak",
+      "meaningsTr": [
+        "aktarmak, nakletmek"
+      ],
+      "examples": [
+        {
+          "en": "The patient was transferred to another hospital.",
+          "tr": "Hasta başka bir hastaneye nakledildi."
+        },
+        {
+          "en": "Heat is transferred from the engine to the water.",
+          "tr": "Isı motordan suya aktarılır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "transfer-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The club wants to ____ its best striker to an Italian team before the season starts.",
+          "options": [
+            "translate",
+            "tolerate",
+            "transfer",
+            "transform",
+            "terminate"
+          ],
+          "answer": "transfer",
+          "explanationTr": "Oyuncunun başka takıma geçmesi 'transfer edilmesi, aktarılması'dır."
+        },
+        {
+          "key": "transfer-verb-q2",
+          "type": "vocabulary",
+          "prompt": "You can ____ money from one account to another in a few seconds by using your phone.",
+          "options": [
+            "prefer",
+            "refer",
+            "confer",
+            "transfer",
+            "suffer"
+          ],
+          "answer": "transfer",
+          "explanationTr": "'transfer money from A to B': para aktarmak. trans- 'öbür tarafa', fer 'taşımak' demektir."
+        },
+        {
+          "key": "transfer-verb-q3",
+          "type": "vocabulary",
+          "prompt": "After two years in the Ankara office, she was ____ to the company's branch in London.",
+          "options": [
+            "preferred",
+            "transferred",
+            "inferred",
+            "conferred",
+            "suffered"
+          ],
+          "answer": "transferred",
+          "explanationTr": "Bir ofisten başka bir şubeye 'nakledilmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "infer-verb",
+      "lemma": "infer",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fer",
+      "formationTr": "in- (içine) + fer (taşımak)",
+      "literalTr": "içine taşımak",
+      "meaningsTr": [
+        "(ipucundan) sonuç çıkarmak"
+      ],
+      "examples": [
+        {
+          "en": "Readers can infer the writer's opinion from her tone.",
+          "tr": "Okuyucular yazarın görüşünü üslubundan çıkarabilir."
+        },
+        {
+          "en": "From the layers of ice, scientists infer past temperatures.",
+          "tr": "Bilim insanları buz katmanlarından geçmiş sıcaklıkları çıkarıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "infer-verb-q1",
+          "type": "vocabulary",
+          "prompt": "It can be ____ from the passage that the author does not approve of the new policy.",
+          "options": [
+            "insulted",
+            "infected",
+            "injured",
+            "inferred",
+            "invited"
+          ],
+          "answer": "inferred",
+          "explanationTr": "Parçadan 'çıkarılabilen' anlam: 'It can be inferred from the passage that...' paragraf sorularının kalıbıdır."
+        },
+        {
+          "key": "infer-verb-q2",
+          "type": "vocabulary",
+          "prompt": "From the dust on the furniture, the police ____ that nobody had lived there for months.",
+          "options": [
+            "preferred",
+            "offered",
+            "inferred",
+            "suffered",
+            "transferred"
+          ],
+          "answer": "inferred",
+          "explanationTr": "Tozdan yola çıkarak 'sonuç çıkarmışlardır': infer from something that."
+        },
+        {
+          "key": "infer-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The author does not say it openly, but readers can ____ that the king was murdered.",
+          "options": [
+            "infer",
+            "confer",
+            "defer",
+            "differ",
+            "refer"
+          ],
+          "answer": "infer",
+          "explanationTr": "Açıkça söylenmeyen şey ipuçlarından 'çıkarılır'. refer, that ile değil to ile kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "inference-noun",
+      "lemma": "inference",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "infer-verb",
+      "highlight": "fer",
+      "formationTr": "infer + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "çıkarım"
+      ],
+      "examples": [
+        {
+          "en": "The report draws inferences from limited data.",
+          "tr": "Rapor, sınırlı veriden çıkarımlar yapıyor."
+        },
+        {
+          "en": "That is a reasonable inference, but it is not proof.",
+          "tr": "Bu makul bir çıkarım ama kanıt değil."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inference-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The scientist warned that any ____ drawn from such a small sample would be unreliable.",
+          "options": [
+            "obedience",
+            "residence",
+            "audience",
+            "violence",
+            "inference"
+          ],
+          "answer": "inference",
+          "explanationTr": "Küçük bir örneklemden yapılan 'çıkarım' güvenilmezdir: draw an inference."
+        },
+        {
+          "key": "inference-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ that he was guilty was based only on his nervous behaviour, not on any evidence.",
+          "options": [
+            "preference",
+            "reference",
+            "difference",
+            "conference",
+            "inference"
+          ],
+          "answer": "inference",
+          "explanationTr": "Kanıta değil davranışa dayanan bir 'çıkarım'dır."
+        },
+        {
+          "key": "inference-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Good readers do not only find facts; they also make ____ about what is not directly stated.",
+          "options": [
+            "preferences",
+            "conferences",
+            "residences",
+            "inferences",
+            "sentences"
+          ],
+          "answer": "inferences",
+          "explanationTr": "'make inferences': doğrudan söylenmeyen şeyler hakkında çıkarım yapmak."
+        }
+      ]
+    },
+    {
+      "key": "confer-verb",
+      "lemma": "confer",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "fer",
+      "formationTr": "con- (birlikte) + fer (taşımak)",
+      "literalTr": "bir araya getirmek",
+      "meaningsTr": [
+        "görüşmek, danışmak",
+        "(hak, unvan) vermek"
+      ],
+      "examples": [
+        {
+          "en": "The judges conferred for an hour before announcing the winner.",
+          "tr": "Jüri üyeleri kazananı açıklamadan önce bir saat görüştü."
+        },
+        {
+          "en": "The university conferred an honorary degree on the writer.",
+          "tr": "Üniversite yazara fahri unvan verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "confer-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The lawyer asked for a short break so that she could ____ with her client in private.",
+          "options": [
+            "confess",
+            "compete",
+            "collide",
+            "confer",
+            "coincide"
+          ],
+          "answer": "confer",
+          "explanationTr": "Avukat ara isteyip müvekkiliyle özel olarak 'görüşmek' istemiştir: confer with somebody."
+        },
+        {
+          "key": "confer-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The surgeons stepped outside to ____ with their colleagues before deciding whether to operate.",
+          "options": [
+            "transfer",
+            "suffer",
+            "confer",
+            "prefer",
+            "infer"
+          ],
+          "answer": "confer",
+          "explanationTr": "'confer with somebody': birine danışmak, biriyle görüşmek. con- 'birlikte' demektir."
+        },
+        {
+          "key": "confer-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The new constitution ____ equal rights on all citizens, regardless of their religion.",
+          "options": [
+            "inferred",
+            "conferred",
+            "suffered",
+            "preferred",
+            "differed"
+          ],
+          "answer": "conferred",
+          "explanationTr": "'confer a right on somebody': birine hak vermek, tanımak. on edatı ipucudur."
+        }
+      ]
+    },
+    {
+      "key": "conference-noun",
+      "lemma": "conference",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "confer-verb",
+      "highlight": "fer",
+      "formationTr": "confer + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "konferans",
+        "toplantı"
+      ],
+      "examples": [
+        {
+          "en": "She presented her findings at an international conference.",
+          "tr": "Bulgularını uluslararası bir konferansta sundu."
+        },
+        {
+          "en": "The minister held a press conference after the meeting.",
+          "tr": "Bakan, toplantının ardından basın toplantısı düzenledi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conference-noun-q1",
+          "type": "vocabulary",
+          "prompt": "More than three hundred doctors from forty countries attended the annual ____ on heart disease.",
+          "options": [
+            "conscience",
+            "consequence",
+            "conference",
+            "confidence",
+            "coincidence"
+          ],
+          "answer": "conference",
+          "explanationTr": "Kırk ülkeden doktorun katıldığı yıllık etkinlik bir 'konferans'tır."
+        },
+        {
+          "key": "conference-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Hotels in the city are full this week because of an international ____ on climate change.",
+          "options": [
+            "reference",
+            "inference",
+            "preference",
+            "difference",
+            "conference"
+          ],
+          "answer": "conference",
+          "explanationTr": "Otelleri dolduran, iklim değişikliği üzerine yapılan uluslararası etkinlik 'konferans'tır."
+        },
+        {
+          "key": "conference-noun-q3",
+          "type": "vocabulary",
+          "prompt": "World leaders met at a climate ____ in Paris to discuss how to limit rising temperatures.",
+          "options": [
+            "difference",
+            "reference",
+            "sentence",
+            "conference",
+            "preference"
+          ],
+          "answer": "conference",
+          "explanationTr": "Liderlerin bir konuyu görüşmek için buluştuğu yer 'konferans'tır: a climate conference."
+        }
+      ]
+    },
+    {
+      "key": "suffer-verb",
+      "lemma": "suffer",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fer",
+      "formationTr": "suf- (altından) + fer (taşımak)",
+      "literalTr": "yükü alttan taşımak",
+      "meaningsTr": [
+        "acı çekmek",
+        "(hastalıktan) muzdarip olmak"
+      ],
+      "examples": [
+        {
+          "en": "Millions of people suffer from back pain.",
+          "tr": "Milyonlarca insan sırt ağrısı çekiyor."
+        },
+        {
+          "en": "The region suffered greatly during the war.",
+          "tr": "Bölge savaş sırasında çok acı çekti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "suffer-verb-q1",
+          "type": "preposition",
+          "prompt": "About one in ten adults suffers ____ some form of sleep disorder.",
+          "options": [
+            "at",
+            "by",
+            "from",
+            "on",
+            "with"
+          ],
+          "answer": "from",
+          "explanationTr": "Bir hastalıktan muzdarip olmak 'suffer from' ile söylenir."
+        },
+        {
+          "key": "suffer-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The local economy ____ badly when the region's only factory was shut down.",
+          "options": [
+            "suffered",
+            "improved",
+            "offered",
+            "preferred",
+            "conferred"
+          ],
+          "answer": "suffered",
+          "explanationTr": "Tek fabrika kapanınca ekonomi 'zarar görmüştür': suffer badly."
+        },
+        {
+          "key": "suffer-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The team ____ a heavy defeat in the final, losing by five goals.",
+          "options": [
+            "preferred",
+            "offered",
+            "celebrated",
+            "suffered",
+            "inferred"
+          ],
+          "answer": "suffered",
+          "explanationTr": "'suffer a defeat': yenilgi almak. Beş farkla kaybetmişlerdir."
+        }
+      ]
+    },
+    {
+      "key": "defer-verb",
+      "lemma": "defer",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "fer",
+      "formationTr": "de- (dif-, ayrı) + fer (taşımak)",
+      "literalTr": "başka zamana taşımak",
+      "meaningsTr": [
+        "ertelemek"
+      ],
+      "examples": [
+        {
+          "en": "The committee deferred its decision until May.",
+          "tr": "Komite kararını mayısa erteledi."
+        },
+        {
+          "en": "Students may defer their payments for six months.",
+          "tr": "Öğrenciler ödemelerini altı ay erteleyebilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "defer-verb-q1",
+          "type": "vocabulary",
+          "prompt": "As some members were absent, the board decided to ____ the vote until the following week.",
+          "options": [
+            "defeat",
+            "defer",
+            "describe",
+            "deceive",
+            "deserve"
+          ],
+          "answer": "defer",
+          "explanationTr": "Üyeler eksik olduğu için oylama gelecek haftaya 'ertelenmiştir'."
+        },
+        {
+          "key": "defer-verb-q2",
+          "type": "vocabulary",
+          "prompt": "She decided to ____ her university place for a year so that she could travel first.",
+          "options": [
+            "infer",
+            "confer",
+            "defer",
+            "refer",
+            "prefer"
+          ],
+          "answer": "defer",
+          "explanationTr": "Önce gezmek için kaydını bir yıl 'ertelemiştir'."
+        },
+        {
+          "key": "defer-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Customers can buy the furniture now and ____ payment until next January.",
+          "options": [
+            "suffer",
+            "confer",
+            "refer",
+            "demand",
+            "defer"
+          ],
+          "answer": "defer",
+          "explanationTr": "'until next January' ödemenin 'ertelendiğini' gösterir."
+        }
+      ]
+    },
+    {
+      "key": "proliferate-verb",
+      "lemma": "proliferate",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "fer",
+      "formationTr": "proles (soy, yavru) + fer (taşımak)",
+      "literalTr": "yavru getirmek",
+      "meaningsTr": [
+        "hızla çoğalmak",
+        "yaygınlaşmak"
+      ],
+      "examples": [
+        {
+          "en": "Cancer cells proliferate rapidly.",
+          "tr": "Kanser hücreleri hızla çoğalır."
+        },
+        {
+          "en": "Private language schools have proliferated in recent years.",
+          "tr": "Son yıllarda özel dil okulları hızla yaygınlaştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "proliferate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Social media platforms have ____ over the last decade, growing from a handful to hundreds.",
+          "options": [
+            "collapsed",
+            "hesitated",
+            "evaporated",
+            "apologised",
+            "proliferated"
+          ],
+          "answer": "proliferated",
+          "explanationTr": "Bir avuçtan yüzlerceye çıkmak 'hızla çoğalmak'tır."
+        },
+        {
+          "key": "proliferate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Weeds ____ quickly in the untouched garden and soon covered the paths.",
+          "options": [
+            "proliferated",
+            "differentiated",
+            "hesitated",
+            "vanished",
+            "retreated"
+          ],
+          "answer": "proliferated",
+          "explanationTr": "Yolları kapladığına göre yabani otlar 'hızla çoğalmıştır'."
+        },
+        {
+          "key": "proliferate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "As cheap smartphones became available, mobile games began to ____, and thousands of new ones now appear every month.",
+          "options": [
+            "differentiate",
+            "proliferate",
+            "evaporate",
+            "disappear",
+            "hesitate"
+          ],
+          "answer": "proliferate",
+          "explanationTr": "Her ay binlerce yenisi çıkıyorsa oyunlar 'hızla çoğalıyor' demektir."
+        }
+      ]
+    }
+  ]
+}

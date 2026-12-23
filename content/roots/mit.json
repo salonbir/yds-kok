@@ -1,0 +1,1266 @@
+{
+  "key": "mit",
+  "form": "mit / miss",
+  "meaningTr": "göndermek",
+  "origin": "Latince mittere: göndermek, bırakmak",
+  "order": 5,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "limit",
+      "reasonTr": "Latince limes (sınır) kelimesinden gelir. 'mit' burada kök değildir."
+    },
+    {
+      "word": "imitate",
+      "reasonTr": "Latince imitari (taklit etmek) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "admit-verb",
+      "lemma": "admit",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mit",
+      "formationTr": "ad- (-e doğru) + mit (göndermek)",
+      "literalTr": "içeri göndermek",
+      "meaningsTr": [
+        "kabul etmek, itiraf etmek",
+        "içeri almak"
+      ],
+      "examples": [
+        {
+          "en": "The minister admitted that mistakes had been made.",
+          "tr": "Bakan, hatalar yapıldığını kabul etti."
+        },
+        {
+          "en": "The patient was admitted to hospital last night.",
+          "tr": "Hasta dün gece hastaneye yatırıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "admit-verb-q1",
+          "type": "vocabulary",
+          "prompt": "After hours of questioning, the suspect finally ____ that he had stolen the documents.",
+          "options": [
+            "advertised",
+            "adopted",
+            "admitted",
+            "admired",
+            "adjusted"
+          ],
+          "answer": "admitted",
+          "explanationTr": "Sorgudan sonra çaldığını 'itiraf etmiştir': admit that."
+        },
+        {
+          "key": "admit-verb-q2",
+          "type": "vocabulary",
+          "prompt": "He refused to ____ his mistake, even after he was shown the evidence.",
+          "options": [
+            "admit",
+            "permit",
+            "emit",
+            "omit",
+            "submit"
+          ],
+          "answer": "admit",
+          "explanationTr": "Kanıta rağmen hatasını 'kabul etmemiştir'. omit 'atlamak', submit 'sunmak' demektir."
+        },
+        {
+          "key": "admit-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Each year the college ____ about two hundred new students out of three thousand applicants.",
+          "options": [
+            "commits",
+            "emits",
+            "omits",
+            "transmits",
+            "admits"
+          ],
+          "answer": "admits",
+          "explanationTr": "Okul, başvuranlar arasından iki yüz öğrenciyi 'kabul eder, alır'. admit bu anlamda okul ve hastane için kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "admission-noun",
+      "lemma": "admission",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "admit-verb",
+      "highlight": "miss",
+      "formationTr": "ad- (-e doğru) + miss (gönderilmiş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kabul, giriş",
+        "itiraf"
+      ],
+      "examples": [
+        {
+          "en": "Admission to the museum is free on Sundays.",
+          "tr": "Müzeye giriş pazar günleri ücretsizdir."
+        },
+        {
+          "en": "Hospital admissions rose sharply during the winter.",
+          "tr": "Hastaneye yatışlar kış boyunca hızla arttı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "admission-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The university requires a high test score for ____ to its medical school.",
+          "options": [
+            "ambition",
+            "tradition",
+            "addition",
+            "emission",
+            "admission"
+          ],
+          "answer": "admission",
+          "explanationTr": "Yüksek puan, tıp fakültesine 'kabul' için istenir: admission to."
+        },
+        {
+          "key": "admission-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Visitors under the age of twelve do not have to pay for ____ to the castle.",
+          "options": [
+            "submission",
+            "mission",
+            "emission",
+            "admission",
+            "omission"
+          ],
+          "answer": "admission",
+          "explanationTr": "'admission to': -e giriş. On iki yaşından küçükler kaleye giriş ücreti ödemez."
+        },
+        {
+          "key": "admission-noun-q3",
+          "type": "vocabulary",
+          "prompt": "His silence was seen as an ____ of guilt.",
+          "options": [
+            "ambition",
+            "omission",
+            "admission",
+            "explosion",
+            "emission"
+          ],
+          "answer": "admission",
+          "explanationTr": "'admission of guilt': suçu kabul etme, itiraf."
+        }
+      ]
+    },
+    {
+      "key": "admittedly-adverb",
+      "lemma": "admittedly",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "admit-verb",
+      "highlight": "mit",
+      "formationTr": "admitted + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kabul etmek gerekir ki",
+        "doğrusu"
+      ],
+      "examples": [
+        {
+          "en": "Admittedly, the sample was small, but the results are clear.",
+          "tr": "Kabul etmek gerekir ki örneklem küçüktü ama sonuçlar açık."
+        },
+        {
+          "en": "The method is admittedly expensive.",
+          "tr": "Yöntem doğrusu pahalı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "admittedly-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "____, the treatment is expensive, but it is the only one that offers patients any real hope.",
+          "options": [
+            "Admittedly",
+            "Consequently",
+            "Similarly",
+            "Accidentally",
+            "Fortunately"
+          ],
+          "answer": "Admittedly",
+          "explanationTr": "Yazar önce bir olumsuzluğu kabul edip sonra 'but' ile karşı çıkıyor: 'kabul etmek gerekir ki'."
+        },
+        {
+          "key": "admittedly-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "____, the exam was difficult, but that does not explain why so many students failed to answer the easiest question.",
+          "options": [
+            "Gradually",
+            "Admittedly",
+            "Consequently",
+            "Therefore",
+            "Secretly"
+          ],
+          "answer": "Admittedly",
+          "explanationTr": "'Admittedly ..., but ...': 'kabul, zordu ama...' Sonradan gelen but en güçlü ipucudur."
+        },
+        {
+          "key": "admittedly-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The flat is small, ____, but it is close to work and very cheap.",
+          "options": [
+            "admittedly",
+            "eventually",
+            "accidentally",
+            "consequently",
+            "similarly"
+          ],
+          "answer": "admittedly",
+          "explanationTr": "Olumsuz yan 'doğrusu, kabul' diye söyleniyor, ardından but ile iyi yanlar geliyor."
+        }
+      ]
+    },
+    {
+      "key": "commit-verb",
+      "lemma": "commit",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mit",
+      "formationTr": "com- (birlikte) + mit (göndermek)",
+      "literalTr": "bir işe teslim etmek",
+      "meaningsTr": [
+        "(suç) işlemek",
+        "kendini adamak, taahhüt etmek"
+      ],
+      "examples": [
+        {
+          "en": "He committed the crime when he was only sixteen.",
+          "tr": "Suçu daha on altı yaşındayken işledi."
+        },
+        {
+          "en": "The company is committed to reducing waste.",
+          "tr": "Şirket atığı azaltmayı taahhüt etmektedir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "commit-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The study suggests that young people who drop out of school are more likely to ____ crimes.",
+          "options": [
+            "complain",
+            "commit",
+            "compose",
+            "command",
+            "commute"
+          ],
+          "answer": "commit",
+          "explanationTr": "Suç 'işlemek' için 'commit a crime' denir; 'do' ya da 'make' kullanılmaz."
+        },
+        {
+          "key": "commit-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The government has ____ itself to cutting unemployment by half within five years.",
+          "options": [
+            "permitted",
+            "emitted",
+            "omitted",
+            "committed",
+            "admitted"
+          ],
+          "answer": "committed",
+          "explanationTr": "'commit oneself to doing': bir şeyi yapacağına söz vermek, 'taahhüt etmek'."
+        },
+        {
+          "key": "commit-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Police believe that both robberies were ____ by the same person.",
+          "options": [
+            "committed",
+            "composed",
+            "emitted",
+            "translated",
+            "commuted"
+          ],
+          "answer": "committed",
+          "explanationTr": "'commit a robbery': soygun yapmak. Suç bildiren isimlerle commit kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "commitment-noun",
+      "lemma": "commitment",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "commit-verb",
+      "highlight": "mit",
+      "formationTr": "commit + -ment (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bağlılık",
+        "taahhüt"
+      ],
+      "examples": [
+        {
+          "en": "The teachers showed great commitment to their students.",
+          "tr": "Öğretmenler öğrencilerine büyük bağlılık gösterdi."
+        },
+        {
+          "en": "The government renewed its commitment to free education.",
+          "tr": "Hükümet ücretsiz eğitim taahhüdünü yineledi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "commitment-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Learning a musical instrument requires years of ____, as progress comes only with daily practice.",
+          "options": [
+            "retirement",
+            "apartment",
+            "commitment",
+            "punishment",
+            "argument"
+          ],
+          "answer": "commitment",
+          "explanationTr": "Yıllarca her gün çalışmak 'bağlılık, adanmışlık' gerektirir."
+        },
+        {
+          "key": "commitment-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The company has not kept its ____ to pay all its workers by the end of June.",
+          "options": [
+            "equipment",
+            "commitment",
+            "retirement",
+            "achievement",
+            "apartment"
+          ],
+          "answer": "commitment",
+          "explanationTr": "'keep a commitment': verdiği sözü tutmak."
+        },
+        {
+          "key": "commitment-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Her ____ to children's rights is clear: she has worked for the same charity for thirty years.",
+          "options": [
+            "objection",
+            "admission",
+            "commitment",
+            "punishment",
+            "indifference"
+          ],
+          "answer": "commitment",
+          "explanationTr": "Otuz yıl aynı dernekte çalışmak bu davaya 'bağlılığını' gösterir."
+        }
+      ]
+    },
+    {
+      "key": "commission-noun",
+      "lemma": "commission",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "commit-verb",
+      "highlight": "miss",
+      "formationTr": "com- (birlikte) + miss (gönderilmiş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "komisyon, kurul",
+        "(satıştan) pay"
+      ],
+      "examples": [
+        {
+          "en": "A special commission was set up to investigate the accident.",
+          "tr": "Kazayı araştırmak için özel bir kurul oluşturuldu."
+        },
+        {
+          "en": "Agents earn a commission on every house they sell.",
+          "tr": "Emlakçılar sattıkları her evden komisyon alır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "commission-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The European ____ proposes new laws and checks that member states follow them.",
+          "options": [
+            "Conclusion",
+            "Comparison",
+            "Commission",
+            "Confusion",
+            "Collision"
+          ],
+          "answer": "Commission",
+          "explanationTr": "'European Commission': Avrupa Komisyonu. Yasa öneren kuruldur."
+        },
+        {
+          "key": "commission-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Because he works on ____, his income depends on how much he sells.",
+          "options": [
+            "admission",
+            "permission",
+            "submission",
+            "mission",
+            "commission"
+          ],
+          "answer": "commission",
+          "explanationTr": "'work on commission': satıştan alınan payla çalışmak. Geliri satışa bağlı olması ipucudur."
+        },
+        {
+          "key": "commission-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The election ____ announced that the votes would be counted again.",
+          "options": [
+            "permission",
+            "emission",
+            "admission",
+            "omission",
+            "commission"
+          ],
+          "answer": "commission",
+          "explanationTr": "Oyların yeniden sayılacağını açıklayan, seçim 'kurulu'dur."
+        }
+      ]
+    },
+    {
+      "key": "permit-verb",
+      "lemma": "permit",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mit",
+      "formationTr": "per- (içinden) + mit (göndermek)",
+      "literalTr": "geçmesine izin vermek",
+      "meaningsTr": [
+        "izin vermek"
+      ],
+      "examples": [
+        {
+          "en": "Visitors are not permitted to take photographs.",
+          "tr": "Ziyaretçilerin fotoğraf çekmesine izin verilmez."
+        },
+        {
+          "en": "The new law permits shops to open on Sundays.",
+          "tr": "Yeni yasa dükkânların pazar günleri açılmasına izin veriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "permit-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Passengers are not ____ to use their phones while the plane is taking off.",
+          "options": [
+            "persuaded",
+            "performed",
+            "permitted",
+            "perceived",
+            "preserved"
+          ],
+          "answer": "permitted",
+          "explanationTr": "Kalkışta telefon kullanımına 'izin verilmez': be permitted to do."
+        },
+        {
+          "key": "permit-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Smoking is not ____ anywhere in the hospital, including the garden.",
+          "options": [
+            "omitted",
+            "permitted",
+            "emitted",
+            "submitted",
+            "committed"
+          ],
+          "answer": "permitted",
+          "explanationTr": "Hastanede sigaraya 'izin verilmez'."
+        },
+        {
+          "key": "permit-verb-q3",
+          "type": "vocabulary",
+          "prompt": "We will have lunch in the garden, weather ____.",
+          "options": [
+            "submitting",
+            "committing",
+            "omitting",
+            "permitting",
+            "admitting"
+          ],
+          "answer": "permitting",
+          "explanationTr": "'weather permitting': hava izin verirse. Kalıp olarak öğren."
+        }
+      ]
+    },
+    {
+      "key": "permission-noun",
+      "lemma": "permission",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "permit-verb",
+      "highlight": "miss",
+      "formationTr": "per- (içinden) + miss (gönderilmiş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "izin"
+      ],
+      "examples": [
+        {
+          "en": "You need written permission to copy these pages.",
+          "tr": "Bu sayfaları kopyalamak için yazılı izin gerekir."
+        },
+        {
+          "en": "They entered the building without permission.",
+          "tr": "Binaya izinsiz girdiler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "permission-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Researchers must obtain written ____ from the parents before interviewing any child.",
+          "options": [
+            "impression",
+            "possession",
+            "profession",
+            "discussion",
+            "permission"
+          ],
+          "answer": "permission",
+          "explanationTr": "Çocuklarla görüşmeden önce ailelerden yazılı 'izin' alınır."
+        },
+        {
+          "key": "permission-noun-q2",
+          "type": "vocabulary",
+          "prompt": "You cannot take photographs in the gallery without ____ from the manager.",
+          "options": [
+            "submission",
+            "emission",
+            "permission",
+            "omission",
+            "admission"
+          ],
+          "answer": "permission",
+          "explanationTr": "'without permission from': birinden izin almadan. admission 'giriş' demektir."
+        },
+        {
+          "key": "permission-noun-q3",
+          "type": "vocabulary",
+          "prompt": "She asked for ____ to leave the meeting early because her son was ill.",
+          "options": [
+            "permission",
+            "mission",
+            "profession",
+            "possession",
+            "emission"
+          ],
+          "answer": "permission",
+          "explanationTr": "'ask for permission to do something': bir şey yapmak için izin istemek."
+        }
+      ]
+    },
+    {
+      "key": "permissible-adjective",
+      "lemma": "permissible",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "permit-verb",
+      "highlight": "miss",
+      "formationTr": "per- (içinden) + miss (gönderilmiş) + -ible (-ebilir)",
+      "literalTr": null,
+      "meaningsTr": [
+        "izin verilen",
+        "kabul edilebilir"
+      ],
+      "examples": [
+        {
+          "en": "Lead in the water exceeded the permissible level.",
+          "tr": "Sudaki kurşun, izin verilen düzeyi aştı."
+        },
+        {
+          "en": "It is not permissible to discuss the case in public.",
+          "tr": "Davayı kamuya açık yerde konuşmaya izin verilmez."
+        }
+      ],
+      "questions": [
+        {
+          "key": "permissible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The amount of mercury in the fish was three times higher than the maximum ____ level.",
+          "options": [
+            "permissible",
+            "invisible",
+            "sensible",
+            "flexible",
+            "incredible"
+          ],
+          "answer": "permissible",
+          "explanationTr": "Aşılan şey 'izin verilen' en yüksek düzeydir: permissible level."
+        },
+        {
+          "key": "permissible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "It is not ____ to use a dictionary during the exam; students who do so will be sent out.",
+          "options": [
+            "inevitable",
+            "visible",
+            "credible",
+            "permissible",
+            "audible"
+          ],
+          "answer": "permissible",
+          "explanationTr": "Kullanan dışarı çıkarılıyorsa sözlüğe 'izin verilmiyor' demektir."
+        },
+        {
+          "key": "permissible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Under the old law, it was ____ to make children work twelve hours a day, something that is now a crime.",
+          "options": [
+            "forbidden",
+            "invisible",
+            "illegal",
+            "impossible",
+            "permissible"
+          ],
+          "answer": "permissible",
+          "explanationTr": "'now a crime' ile karşıtlık var: eskiden 'izin verilen' bir şeydi."
+        }
+      ]
+    },
+    {
+      "key": "submit-verb",
+      "lemma": "submit",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mit",
+      "formationTr": "sub- (altına) + mit (göndermek)",
+      "literalTr": "altına göndermek",
+      "meaningsTr": [
+        "sunmak, teslim etmek",
+        "boyun eğmek"
+      ],
+      "examples": [
+        {
+          "en": "Applicants must submit the form before Friday.",
+          "tr": "Başvuranlar formu cumadan önce teslim etmelidir."
+        },
+        {
+          "en": "The rebels refused to submit to the king.",
+          "tr": "İsyancılar krala boyun eğmeyi reddetti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "submit-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Candidates are required to ____ their applications online by the end of March.",
+          "options": [
+            "submit",
+            "suspect",
+            "suffer",
+            "survive",
+            "surrender"
+          ],
+          "answer": "submit",
+          "explanationTr": "Başvurular mart sonuna kadar 'teslim edilir': submit an application."
+        },
+        {
+          "key": "submit-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The architect has ____ three different designs to the council, which will choose one of them next month.",
+          "options": [
+            "emitted",
+            "omitted",
+            "submitted",
+            "admitted",
+            "permitted"
+          ],
+          "answer": "submitted",
+          "explanationTr": "'submit something to': bir yere sunmak. Belediye sunulan tasarımlardan birini seçecektir."
+        },
+        {
+          "key": "submit-verb-q3",
+          "type": "vocabulary",
+          "prompt": "After a siege of two months, the starving city was forced to ____ to the enemy.",
+          "options": [
+            "permit",
+            "submit",
+            "omit",
+            "object",
+            "emit"
+          ],
+          "answer": "submit",
+          "explanationTr": "Aç kalan şehir düşmana 'boyun eğmek' zorunda kalmıştır: submit to somebody."
+        }
+      ]
+    },
+    {
+      "key": "submission-noun",
+      "lemma": "submission",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "submit-verb",
+      "highlight": "miss",
+      "formationTr": "sub- (altına) + miss (gönderilmiş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "teslim etme, sunma",
+        "boyun eğme"
+      ],
+      "examples": [
+        {
+          "en": "The deadline for the submission of papers is 1 June.",
+          "tr": "Bildirilerin teslimi için son tarih 1 Haziran."
+        },
+        {
+          "en": "The army forced the city into submission.",
+          "tr": "Ordu, şehri boyun eğmeye zorladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "submission-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The deadline for the ____ of project proposals has been extended by two weeks.",
+          "options": [
+            "depression",
+            "confusion",
+            "submission",
+            "explosion",
+            "possession"
+          ],
+          "answer": "submission",
+          "explanationTr": "Uzatılan son tarih, proje önerilerinin 'teslimi' içindir."
+        },
+        {
+          "key": "submission-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The online system confirms the ____ of your form by sending you an e-mail.",
+          "options": [
+            "submission",
+            "explosion",
+            "mission",
+            "permission",
+            "emission"
+          ],
+          "answer": "submission",
+          "explanationTr": "Sistem formun 'gönderildiğini, teslim edildiğini' e-postayla onaylar."
+        },
+        {
+          "key": "submission-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The magazine received more than two hundred ____ from young poets for its spring issue.",
+          "options": [
+            "submissions",
+            "omissions",
+            "admissions",
+            "emissions",
+            "permissions"
+          ],
+          "answer": "submissions",
+          "explanationTr": "Şairlerin dergiye gönderdiği eserler: submissions, yani 'sunulan çalışmalar'."
+        }
+      ]
+    },
+    {
+      "key": "transmit-verb",
+      "lemma": "transmit",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mit",
+      "formationTr": "trans- (öteye) + mit (göndermek)",
+      "literalTr": "öteye göndermek",
+      "meaningsTr": [
+        "iletmek",
+        "(hastalık) bulaştırmak"
+      ],
+      "examples": [
+        {
+          "en": "The satellite transmits images to Earth every hour.",
+          "tr": "Uydu her saat Dünya'ya görüntü iletiyor."
+        },
+        {
+          "en": "Malaria is transmitted by mosquitoes.",
+          "tr": "Sıtma sivrisineklerle bulaşır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "transmit-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The disease is ____ to humans through the bite of infected mosquitoes.",
+          "options": [
+            "transmitted",
+            "tempted",
+            "transported",
+            "translated",
+            "threatened"
+          ],
+          "answer": "transmitted",
+          "explanationTr": "Hastalık sivrisinek ısırığıyla 'bulaşır': be transmitted to."
+        },
+        {
+          "key": "transmit-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Nerves ____ signals from the skin to the brain in a fraction of a second.",
+          "options": [
+            "commit",
+            "omit",
+            "admit",
+            "permit",
+            "transmit"
+          ],
+          "answer": "transmit",
+          "explanationTr": "Sinirler sinyali deriden beyne 'iletir'. trans- 'öbür tarafa', mit 'göndermek' demektir."
+        },
+        {
+          "key": "transmit-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Malaria cannot be ____ by shaking hands with an infected person.",
+          "options": [
+            "dismissed",
+            "omitted",
+            "transmitted",
+            "submitted",
+            "committed"
+          ],
+          "answer": "transmitted",
+          "explanationTr": "Hastalıklar için transmit 'bulaştırmak' demektir. Sıtma el sıkışmayla bulaşmaz."
+        }
+      ]
+    },
+    {
+      "key": "transmission-noun",
+      "lemma": "transmission",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "transmit-verb",
+      "highlight": "miss",
+      "formationTr": "trans- (öteye) + miss (gönderilmiş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "iletim",
+        "bulaşma"
+      ],
+      "examples": [
+        {
+          "en": "Masks reduce the transmission of the virus.",
+          "tr": "Maskeler virüsün bulaşmasını azaltır."
+        },
+        {
+          "en": "Data transmission is much faster through these cables.",
+          "tr": "Bu kablolarla veri iletimi çok daha hızlıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "transmission-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Washing hands regularly slows down the ____ of the virus from one person to another.",
+          "options": [
+            "profession",
+            "transmission",
+            "television",
+            "permission",
+            "translation"
+          ],
+          "answer": "transmission",
+          "explanationTr": "El yıkamak virüsün kişiden kişiye 'bulaşmasını' yavaşlatır."
+        },
+        {
+          "key": "transmission-noun-q2",
+          "type": "vocabulary",
+          "prompt": "A storm interrupted the ____ of the match, and viewers saw only a black screen.",
+          "options": [
+            "permission",
+            "transmission",
+            "omission",
+            "submission",
+            "admission"
+          ],
+          "answer": "transmission",
+          "explanationTr": "İzleyiciler siyah ekran gördüyse maçın 'yayını, iletimi' kesilmiştir."
+        },
+        {
+          "key": "transmission-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Wearing masks is intended to prevent the airborne ____ of the disease.",
+          "options": [
+            "admission",
+            "profession",
+            "permission",
+            "transmission",
+            "commission"
+          ],
+          "answer": "transmission",
+          "explanationTr": "Maske hastalığın hava yoluyla 'bulaşmasını' önlemek içindir."
+        }
+      ]
+    },
+    {
+      "key": "emit-verb",
+      "lemma": "emit",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "mit",
+      "formationTr": "e- (dışarı) + mit (göndermek)",
+      "literalTr": "dışarı göndermek",
+      "meaningsTr": [
+        "(gaz, ışık, ses) yaymak, salmak"
+      ],
+      "examples": [
+        {
+          "en": "Old engines emit large amounts of carbon dioxide.",
+          "tr": "Eski motorlar büyük miktarda karbondioksit salar."
+        },
+        {
+          "en": "Some deep-sea fish emit light.",
+          "tr": "Bazı derin deniz balıkları ışık yayar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "emit-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Coal-burning power stations ____ large quantities of harmful gases into the atmosphere.",
+          "options": [
+            "enjoy",
+            "elect",
+            "edit",
+            "emit",
+            "employ"
+          ],
+          "answer": "emit",
+          "explanationTr": "Kömür santralleri atmosfere zararlı gaz 'salar'."
+        },
+        {
+          "key": "emit-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The stove is dangerous because it ____ a colourless, poisonous gas when it burns.",
+          "options": [
+            "omits",
+            "emits",
+            "submits",
+            "admits",
+            "permits"
+          ],
+          "answer": "emits",
+          "explanationTr": "Soba yanarken zehirli gaz 'yayar'. e- 'dışarı', mit 'göndermek' demektir."
+        },
+        {
+          "key": "emit-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The lamp ____ a soft yellow light that does not tire the eyes.",
+          "options": [
+            "emits",
+            "omits",
+            "submits",
+            "commits",
+            "dismisses"
+          ],
+          "answer": "emits",
+          "explanationTr": "Lamba ışık 'yayar'. emit; ışık, gaz, ısı ve sesle kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "emission-noun",
+      "lemma": "emission",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "emit-verb",
+      "highlight": "miss",
+      "formationTr": "e- (dışarı) + miss (gönderilmiş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "salım, emisyon"
+      ],
+      "examples": [
+        {
+          "en": "The country aims to cut carbon emissions by half.",
+          "tr": "Ülke, karbon salımını yarıya indirmeyi hedefliyor."
+        },
+        {
+          "en": "Emissions from ships also pollute the air.",
+          "tr": "Gemilerden çıkan gazlar da havayı kirletir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "emission-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Electric cars help to reduce carbon ____, which are a major cause of global warming.",
+          "options": [
+            "elections",
+            "emotions",
+            "emissions",
+            "explosions",
+            "editions"
+          ],
+          "answer": "emissions",
+          "explanationTr": "Küresel ısınmaya yol açan ve elektrikli araçlarla azalan şey karbon 'salımı'dır."
+        },
+        {
+          "key": "emission-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The law limits the ____ of harmful gases from factory chimneys.",
+          "options": [
+            "submission",
+            "omission",
+            "admission",
+            "permission",
+            "emission"
+          ],
+          "answer": "emission",
+          "explanationTr": "Bacalardan zararlı gazların 'salımı' sınırlanıyor."
+        },
+        {
+          "key": "emission-noun-q3",
+          "type": "vocabulary",
+          "prompt": "New filters fitted to lorries have halved their ____ of poisonous gases.",
+          "options": [
+            "omission",
+            "admission",
+            "submission",
+            "emission",
+            "commission"
+          ],
+          "answer": "emission",
+          "explanationTr": "Filtreler kamyonların zehirli gaz 'salımını' yarıya indirmiştir."
+        }
+      ]
+    },
+    {
+      "key": "omit-verb",
+      "lemma": "omit",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "mit",
+      "formationTr": "o- (ob-, uzağa) + mit (göndermek)",
+      "literalTr": "bırakıp göndermek",
+      "meaningsTr": [
+        "atlamak, dahil etmemek"
+      ],
+      "examples": [
+        {
+          "en": "Her name was accidentally omitted from the list.",
+          "tr": "Adı yanlışlıkla listeden atlandı."
+        },
+        {
+          "en": "You may omit the last question.",
+          "tr": "Son soruyu atlayabilirsiniz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "omit-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The editor noticed that an important date had been ____ from the text and asked the author to add it.",
+          "options": [
+            "offered",
+            "organised",
+            "omitted",
+            "occupied",
+            "obeyed"
+          ],
+          "answer": "omitted",
+          "explanationTr": "Sonradan eklenmesi istendiğine göre tarih metinde 'atlanmıştır'."
+        },
+        {
+          "key": "omit-verb-q2",
+          "type": "vocabulary",
+          "prompt": "If you do not have a middle name, you may ____ this part of the form.",
+          "options": [
+            "admit",
+            "emit",
+            "omit",
+            "permit",
+            "commit"
+          ],
+          "answer": "omit",
+          "explanationTr": "İkinci adı olmayan kişi bu bölümü 'atlayabilir'."
+        },
+        {
+          "key": "omit-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The translator ____ two paragraphs by mistake, so the Turkish version of the story is shorter.",
+          "options": [
+            "submitted",
+            "omitted",
+            "emitted",
+            "permitted",
+            "admitted"
+          ],
+          "answer": "omitted",
+          "explanationTr": "Çeviri daha kısa olduğuna göre iki paragraf yanlışlıkla 'atlanmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "dismiss-verb",
+      "lemma": "dismiss",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "miss",
+      "formationTr": "dis- (ayrı, uzağa) + miss (göndermek)",
+      "literalTr": "uzağa göndermek",
+      "meaningsTr": [
+        "önemsemeyip reddetmek",
+        "işten çıkarmak"
+      ],
+      "examples": [
+        {
+          "en": "Experts dismissed the theory as nonsense.",
+          "tr": "Uzmanlar kuramı saçma bularak reddetti."
+        },
+        {
+          "en": "Twenty workers were dismissed without warning.",
+          "tr": "Yirmi işçi uyarılmadan işten çıkarıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "dismiss-verb-q1",
+          "type": "vocabulary",
+          "prompt": "At first, scientists ____ the idea as impossible, but later evidence proved it correct.",
+          "options": [
+            "distributed",
+            "displayed",
+            "dismissed",
+            "discovered",
+            "disturbed"
+          ],
+          "answer": "dismissed",
+          "explanationTr": "İlk başta imkânsız sayılan fikir 'reddedilmiştir': dismiss something as."
+        },
+        {
+          "key": "dismiss-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Three workers were ____ for stealing goods from the warehouse.",
+          "options": [
+            "employed",
+            "promoted",
+            "admitted",
+            "dismissed",
+            "transmitted"
+          ],
+          "answer": "dismissed",
+          "explanationTr": "Hırsızlık yapan işçiler 'işten çıkarılır': be dismissed for."
+        },
+        {
+          "key": "dismiss-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The judge ____ the case because there was not enough evidence.",
+          "options": [
+            "submitted",
+            "emitted",
+            "dismissed",
+            "committed",
+            "omitted"
+          ],
+          "answer": "dismissed",
+          "explanationTr": "'dismiss a case': davayı reddetmek. Kanıt yetersizdir."
+        }
+      ]
+    },
+    {
+      "key": "mission-noun",
+      "lemma": "mission",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "miss",
+      "formationTr": "miss (gönderilmiş) + -ion (isim yapar)",
+      "literalTr": "gönderilme",
+      "meaningsTr": [
+        "görev",
+        "misyon"
+      ],
+      "examples": [
+        {
+          "en": "The space mission will last for two years.",
+          "tr": "Uzay görevi iki yıl sürecek."
+        },
+        {
+          "en": "The mission of the charity is to help homeless children.",
+          "tr": "Derneğin misyonu evsiz çocuklara yardım etmektir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "mission-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The astronauts returned safely to Earth after completing a six-month ____ on the space station.",
+          "options": [
+            "mirror",
+            "mistake",
+            "mission",
+            "message",
+            "mixture"
+          ],
+          "answer": "mission",
+          "explanationTr": "Astronotların uzay istasyonunda tamamladığı şey altı aylık bir 'görev'dir."
+        },
+        {
+          "key": "mission-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The UN sent a peacekeeping ____ to the region after the fighting had stopped.",
+          "options": [
+            "mission",
+            "emission",
+            "omission",
+            "permission",
+            "admission"
+          ],
+          "answer": "mission",
+          "explanationTr": "'peacekeeping mission': barışı koruma görevi. Bölgeye gönderilen odur."
+        },
+        {
+          "key": "mission-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The main ____ of the organisation is to provide clean water for every village.",
+          "options": [
+            "emission",
+            "omission",
+            "permission",
+            "confession",
+            "mission"
+          ],
+          "answer": "mission",
+          "explanationTr": "Kuruluşun temel 'görevi, amacı' her köye temiz su ulaştırmaktır."
+        }
+      ]
+    }
+  ]
+}

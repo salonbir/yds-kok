@@ -1,0 +1,438 @@
+{
+  "key": "isim-cumleleri",
+  "order": 6,
+  "title": "İsim cümleleri ve aktarma",
+  "summaryTr": "Bir cümlenin başka bir cümlede özne ya da nesne olması.",
+  "topics": [
+    {
+      "key": "that-clauses",
+      "title": "that ile kurulan isim cümlesi",
+      "summaryTr": "Tam bir cümleyi isim gibi kullanmak.",
+      "cards": [
+        {
+          "key": "that-object",
+          "title": "Nesne olarak that",
+          "pattern": "think, believe, show, suggest, claim + (that) + tam cümle",
+          "textTr": "\"that\" burada \"-dığı, -diği\" demektir ve arkasından eksiksiz bir cümle gelir.",
+          "examples": [
+            {
+              "en": "Studies show *that sleep improves memory*.",
+              "tr": "Çalışmalar uykunun hafızayı geliştirdiğini gösteriyor."
+            },
+            {
+              "en": "He believes *that the plan will work*.",
+              "tr": "Planın işe yarayacağına inanıyor."
+            }
+          ]
+        },
+        {
+          "key": "that-subject",
+          "title": "Özne olarak that ve It is ... that",
+          "pattern": "That + cümle + tekil fiil\nIt is + sıfat + that + cümle",
+          "textTr": "Uzun özne çoğu zaman sona atılır, başa boş bir \"it\" konur.",
+          "examples": [
+            {
+              "en": "*That the climate is changing* is clear.",
+              "tr": "İklimin değiştiği açık."
+            },
+            {
+              "en": "*It is clear that* the climate is changing.",
+              "tr": "İklimin değiştiği açık."
+            }
+          ]
+        },
+        {
+          "key": "fact-that",
+          "title": "the fact that ve isim + that",
+          "pattern": "the fact / idea / belief / claim / evidence + that + tam cümle",
+          "textTr": "\"that\" ismin içeriğini açıklar. Edattan sonra \"that\" gelemeyeceği için araya \"the fact\" konur.",
+          "examples": [
+            {
+              "en": "*The fact that* he apologised surprised everyone.",
+              "tr": "Özür dilemesi herkesi şaşırttı."
+            },
+            {
+              "en": "*Despite the fact that* it was raining, they went out.",
+              "tr": "Yağmur yağmasına rağmen dışarı çıktılar."
+            }
+          ],
+          "warningTr": "İsimden sonraki \"that\"ın arkası tam cümleyse açıklama, eksik cümleyse sıfat cümlesidir: \"the idea that he had\" (sahip olduğu fikir)."
+        }
+      ],
+      "questions": [
+        {
+          "key": "that-clauses-q1",
+          "prompt": "Recent research suggests ____ drinking coffee may protect the liver.",
+          "options": [
+            "what",
+            "which",
+            "that",
+            "whose",
+            "whom"
+          ],
+          "answer": "that",
+          "explanationTr": "Boşluktan sonra eksiksiz bir cümle var, bu yüzden that gerekir."
+        },
+        {
+          "key": "that-clauses-q2",
+          "prompt": "____ the Earth is round was known to the ancient Greeks.",
+          "options": [
+            "What",
+            "Which",
+            "Because",
+            "If only",
+            "That"
+          ],
+          "answer": "That",
+          "explanationTr": "Bütün cümle özne olmuş ve içi eksiksiz; that ile başlar."
+        },
+        {
+          "key": "that-clauses-q3",
+          "prompt": "There is no evidence ____ this herb cures cancer.",
+          "options": [
+            "what",
+            "that",
+            "whose",
+            "where",
+            "whom"
+          ],
+          "answer": "that",
+          "explanationTr": "\"evidence\" isminin içeriği tam bir cümleyle açıklanıyor."
+        }
+      ]
+    },
+    {
+      "key": "wh-clauses",
+      "title": "what, whether, how ile isim cümlesi",
+      "summaryTr": "Soru kelimesi var ama soru yok.",
+      "cards": [
+        {
+          "key": "wh-word-order",
+          "title": "Düz cümle sırası",
+          "pattern": "soru kelimesi + özne + fiil",
+          "textTr": "İsim cümlesinde soru sırası kullanılmaz: \"do, does, did\" gelmez.",
+          "examples": [
+            {
+              "en": "Nobody knows *where the king was buried*.",
+              "tr": "Kralın nereye gömüldüğünü kimse bilmiyor."
+            },
+            {
+              "en": "The book explains *how volcanoes form*.",
+              "tr": "Kitap yanardağların nasıl oluştuğunu anlatıyor."
+            }
+          ]
+        },
+        {
+          "key": "what-vs-that",
+          "title": "what ve that farkı",
+          "pattern": "what + eksik cümle\nthat + tam cümle",
+          "textTr": "\"what\" (-dığı şey) cümlenin öznesi ya da nesnesi yerine geçer, bu yüzden arkasındaki cümlede bir parça eksiktir.",
+          "examples": [
+            {
+              "en": "*What surprised us* was the price.",
+              "tr": "Bizi şaşırtan şey fiyattı."
+            },
+            {
+              "en": "I remember *what she said*.",
+              "tr": "Ne söylediğini hatırlıyorum."
+            }
+          ],
+          "warningTr": "Boşluktan sonraki cümleyi tek başına oku. Eksikse what, tamsa that."
+        },
+        {
+          "key": "whether-if",
+          "title": "whether ve if",
+          "pattern": "whether / if + düz cümle (or not)",
+          "textTr": "\"-ip -mediği\" anlamı verir. Özne olarak, edattan sonra ve \"to V1\" önünde yalnızca \"whether\" kullanılır.",
+          "examples": [
+            {
+              "en": "It is not clear *whether* the treatment works.",
+              "tr": "Tedavinin işe yarayıp yaramadığı belli değil."
+            },
+            {
+              "en": "They are discussing *whether to sell* the house.",
+              "tr": "Evi satıp satmamayı konuşuyorlar."
+            }
+          ]
+        },
+        {
+          "key": "ever-words",
+          "title": "whoever, whatever, whichever",
+          "pattern": "whoever: kim ... ise\nwhatever: her ne\nwhichever: hangisi",
+          "textTr": "\"Her kim, her ne\" anlamıyla cümlenin öznesi ya da nesnesi olur.",
+          "examples": [
+            {
+              "en": "*Whoever breaks* the rule will pay a fine.",
+              "tr": "Kuralı kim çiğnerse ceza ödeyecek."
+            },
+            {
+              "en": "You can choose *whatever you want*.",
+              "tr": "Ne istersen seçebilirsin."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "wh-clauses-q1",
+          "prompt": "____ the scientists found in the cave changed our view of history.",
+          "options": [
+            "That",
+            "Whether",
+            "What",
+            "Where",
+            "How"
+          ],
+          "answer": "What",
+          "explanationTr": "\"found\" fiilinin nesnesi eksik, bu yüzden what gerekir."
+        },
+        {
+          "key": "wh-clauses-q2",
+          "prompt": "Doctors are still not sure ____ the virus can spread through water.",
+          "options": [
+            "what",
+            "which",
+            "whose",
+            "whom",
+            "whether"
+          ],
+          "answer": "whether",
+          "explanationTr": "\"not sure\" ve tam cümle var; \"-ip -mediği\" anlamını whether verir."
+        },
+        {
+          "key": "wh-clauses-q3",
+          "prompt": "The report describes how ____ during the storm.",
+          "options": [
+            "did the bridge collapse",
+            "the bridge collapsed",
+            "collapsed the bridge",
+            "was the bridge collapsing",
+            "does the bridge collapse"
+          ],
+          "answer": "the bridge collapsed",
+          "explanationTr": "İsim cümlesinde düz sıra kullanılır: özne + fiil."
+        }
+      ]
+    },
+    {
+      "key": "reported-speech",
+      "title": "Dolaylı anlatım",
+      "summaryTr": "Birinin söylediğini kendi cümlenle aktarmak.",
+      "cards": [
+        {
+          "key": "tense-shift",
+          "title": "Zaman bir basamak geriye gider",
+          "pattern": "said + (that) + bir basamak geçmiş",
+          "textTr": "Aktaran fiil geçmişse (said, told, claimed) içteki fiil geri kayar.",
+          "points": [
+            "am / is / are: was / were",
+            "V1: V2",
+            "have / has V3 ve V2: had V3",
+            "will: would, can: could, may: might, must: had to"
+          ],
+          "examples": [
+            {
+              "en": "She said, \"I *am* tired.\" She said that she *was* tired.",
+              "tr": "Yorgun olduğunu söyledi."
+            },
+            {
+              "en": "He said that he *would call* me *the next day*.",
+              "tr": "Ertesi gün beni arayacağını söyledi."
+            }
+          ]
+        },
+        {
+          "key": "say-tell",
+          "title": "say ve tell farkı",
+          "pattern": "say (to kişi) that\ntell + kişi + that",
+          "textTr": "\"tell\" kişiyi hemen yanına alır, \"say\" almaz.",
+          "examples": [
+            {
+              "en": "The guide *told us that* the castle was closed.",
+              "tr": "Rehber bize kalenin kapalı olduğunu söyledi."
+            },
+            {
+              "en": "The guide *said that* the castle was closed.",
+              "tr": "Rehber kalenin kapalı olduğunu söyledi."
+            }
+          ]
+        },
+        {
+          "key": "reported-questions",
+          "title": "Soruyu ve isteği aktarmak",
+          "pattern": "asked + if / whether / soru kelimesi + düz cümle\ntold, asked + kişi + (not) to V1",
+          "textTr": "Sorular düz cümleye döner, emirler \"to\" alır.",
+          "examples": [
+            {
+              "en": "He asked me *where I lived*.",
+              "tr": "Bana nerede yaşadığımı sordu."
+            },
+            {
+              "en": "The doctor *told him not to smoke*.",
+              "tr": "Doktor ona sigara içmemesini söyledi."
+            }
+          ]
+        },
+        {
+          "key": "reporting-verbs",
+          "title": "Aktarma fiilleri ve yapıları",
+          "points": [
+            "+ to V1: agree, offer, promise, refuse, threaten",
+            "+ kişi + to V1: advise, warn, remind, invite, urge",
+            "+ V-ing: admit, deny, suggest, recommend",
+            "+ kişi + edat + V-ing: accuse of, blame for, congratulate on"
+          ],
+          "examples": [
+            {
+              "en": "She *offered to help* us.",
+              "tr": "Bize yardım etmeyi teklif etti."
+            },
+            {
+              "en": "They *accused him of lying*.",
+              "tr": "Onu yalan söylemekle suçladılar."
+            }
+          ],
+          "warningTr": "Restatement sorularında tırnak içindeki söz çoğu zaman bu fiillerden biriyle anlatılır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reported-speech-q1",
+          "prompt": "The witness said that he ____ the man before.",
+          "options": [
+            "has never seen",
+            "never sees",
+            "will never see",
+            "had never seen",
+            "is never seeing"
+          ],
+          "answer": "had never seen",
+          "explanationTr": "\"said\" geçmiştir; önceki deneyim had V3 olarak aktarılır."
+        },
+        {
+          "key": "reported-speech-q2",
+          "prompt": "The tourist asked the policeman ____.",
+          "options": [
+            "where the station was",
+            "where was the station",
+            "where is the station",
+            "where the station were",
+            "the station where was"
+          ],
+          "answer": "where the station was",
+          "explanationTr": "Aktarılan soruda düz cümle sırası kullanılır."
+        },
+        {
+          "key": "reported-speech-q3",
+          "prompt": "The coach warned the players ____ late for the training.",
+          "options": [
+            "not being",
+            "do not be",
+            "not to be",
+            "to not being",
+            "were not"
+          ],
+          "answer": "not to be",
+          "explanationTr": "\"warn + kişi\" yapısı (not) to V1 alır."
+        }
+      ]
+    },
+    {
+      "key": "subjunctive",
+      "title": "Subjunctive: suggest that he go",
+      "summaryTr": "Öneri ve gereklilik bildiren özel yapı.",
+      "cards": [
+        {
+          "key": "subjunctive-verbs",
+          "title": "Fiilden sonra",
+          "pattern": "suggest, recommend, demand, insist, propose, request + that + özne + (should) V1",
+          "textTr": "Fiil bütün öznelerle yalın kalır: \"-s\" almaz, geçmişe gitmez.",
+          "examples": [
+            {
+              "en": "The committee *recommended that* the law *be changed*.",
+              "tr": "Komite yasanın değiştirilmesini önerdi."
+            },
+            {
+              "en": "She *insisted that* he *apologise*.",
+              "tr": "Özür dilemesi için ısrar etti."
+            }
+          ]
+        },
+        {
+          "key": "subjunctive-adjectives",
+          "title": "Sıfattan sonra",
+          "pattern": "It is essential, vital, important, necessary + that + özne + (should) V1",
+          "textTr": "Gereklilik bildiren sıfatlar da aynı yapıyı ister.",
+          "examples": [
+            {
+              "en": "*It is vital that* every child *receive* education.",
+              "tr": "Her çocuğun eğitim alması hayati önem taşır."
+            },
+            {
+              "en": "*It is essential that* the wound *be kept* clean.",
+              "tr": "Yaranın temiz tutulması şarttır."
+            }
+          ]
+        },
+        {
+          "key": "subjunctive-negative",
+          "title": "Olumsuz ve edilgen",
+          "pattern": "that + özne + not + V1\nthat + özne + be + V3",
+          "textTr": "Olumsuzda \"do not\" gelmez, sadece \"not\" konur.",
+          "examples": [
+            {
+              "en": "Doctors advise that he *not travel* this month.",
+              "tr": "Doktorlar bu ay seyahat etmemesini öneriyor."
+            },
+            {
+              "en": "The judge ordered that the man *be released*.",
+              "tr": "Yargıç adamın serbest bırakılmasını emretti."
+            }
+          ],
+          "warningTr": "\"suggest\" ve \"insist\" gerçek bir bilgiyi aktarıyorsa normal zaman alır: \"The results suggest that he is ill.\""
+        }
+      ],
+      "questions": [
+        {
+          "key": "subjunctive-q1",
+          "prompt": "The board demanded that the manager ____ immediately.",
+          "options": [
+            "resigns",
+            "resigned",
+            "had resigned",
+            "is resigning",
+            "resign"
+          ],
+          "answer": "resign",
+          "explanationTr": "\"demand that\" yapısından sonra fiil yalın kalır."
+        },
+        {
+          "key": "subjunctive-q2",
+          "prompt": "It is important that these samples ____ at low temperatures.",
+          "options": [
+            "are storing",
+            "be stored",
+            "stored",
+            "store",
+            "have stored"
+          ],
+          "answer": "be stored",
+          "explanationTr": "Gereklilik sıfatından sonra edilgen \"be V3\" gelir."
+        },
+        {
+          "key": "subjunctive-q3",
+          "prompt": "The doctor recommended that she ____ any heavy objects for a month.",
+          "options": [
+            "does not lift",
+            "did not lift",
+            "not to lift",
+            "not lift",
+            "not lifting"
+          ],
+          "answer": "not lift",
+          "explanationTr": "Olumsuz subjunctive \"not + V1\" ile kurulur."
+        }
+      ]
+    }
+  ]
+}

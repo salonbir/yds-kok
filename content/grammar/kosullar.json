@@ -1,0 +1,524 @@
+{
+  "key": "kosullar",
+  "order": 4,
+  "title": "Koşul ve dilek cümleleri",
+  "summaryTr": "Gerçek mi, hayal mi, geçmişe dönük pişmanlık mı?",
+  "topics": [
+    {
+      "key": "real-conditionals",
+      "title": "Gerçek koşullar: Type 0 ve Type 1",
+      "summaryTr": "Olan ya da olabilecek durumlar.",
+      "cards": [
+        {
+          "key": "type-zero",
+          "title": "Type 0: her zaman böyle",
+          "pattern": "If + V1, V1",
+          "textTr": "Bilimsel gerçekler ve genel kurallar için kullanılır.",
+          "examples": [
+            {
+              "en": "If you *heat* ice, it *melts*.",
+              "tr": "Buzu ısıtırsan erir."
+            },
+            {
+              "en": "If a company *loses* its customers, it *fails*.",
+              "tr": "Bir şirket müşterilerini kaybederse batar."
+            }
+          ]
+        },
+        {
+          "key": "type-one",
+          "title": "Type 1: olabilir",
+          "pattern": "If + V1, will / can / may / should + V1",
+          "textTr": "Gelecekte gerçekleşmesi mümkün durumlar için kullanılır.",
+          "examples": [
+            {
+              "en": "If temperatures *continue* to rise, many species *will disappear*.",
+              "tr": "Sıcaklıklar artmaya devam ederse birçok tür yok olacak."
+            },
+            {
+              "en": "If you *need* help, you *can call* this number.",
+              "tr": "Yardıma ihtiyacın olursa bu numarayı arayabilirsin."
+            }
+          ],
+          "warningTr": "\"if\" cümlesinin içinde gelecek anlamlı \"will\" kullanılmaz."
+        },
+        {
+          "key": "if-whether-when",
+          "title": "if ve when farkı",
+          "textTr": "\"if\" belirsizdir, belki olur. \"when\" kesindir, yalnızca zamanı bekleriz.",
+          "examples": [
+            {
+              "en": "*If* it rains, we will stay inside.",
+              "tr": "Yağmur yağarsa içeride kalacağız."
+            },
+            {
+              "en": "*When* the sun sets, the temperature drops quickly.",
+              "tr": "Güneş batınca sıcaklık hızla düşer."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "real-conditionals-q1",
+          "prompt": "If the government ____ new measures soon, the crisis will get worse.",
+          "options": [
+            "will not take",
+            "did not take",
+            "had not taken",
+            "would not take",
+            "does not take"
+          ],
+          "answer": "does not take",
+          "explanationTr": "Ana cümlede will var, yani Type 1; if cümlesi Present Simple ister."
+        },
+        {
+          "key": "real-conditionals-q2",
+          "prompt": "If water is cooled below zero, it ____ into ice.",
+          "options": [
+            "turned",
+            "turns",
+            "would turn",
+            "had turned",
+            "would have turned"
+          ],
+          "answer": "turns",
+          "explanationTr": "Her zaman doğru olan bilimsel gerçek Type 0 ile kurulur."
+        },
+        {
+          "key": "real-conditionals-q3",
+          "prompt": "You may lose your job if you ____ late every day.",
+          "options": [
+            "will arrive",
+            "arrived",
+            "had arrived",
+            "arrive",
+            "would arrive"
+          ],
+          "answer": "arrive",
+          "explanationTr": "Ana cümledeki \"may lose\" gerçek bir olasılıktır, if cümlesi V1 alır."
+        }
+      ]
+    },
+    {
+      "key": "unreal-conditionals",
+      "title": "Hayalî koşullar: Type 2 ve Type 3",
+      "summaryTr": "Şu an gerçek olmayan ve geçmişte kaçan.",
+      "cards": [
+        {
+          "key": "type-two",
+          "title": "Type 2: şu an gerçek değil",
+          "pattern": "If + V2, would / could / might + V1",
+          "textTr": "Bugün ya da gelecek için hayalî bir durumdur. \"be\" fiili bütün öznelerle \"were\" olabilir.",
+          "examples": [
+            {
+              "en": "If I *were* you, I *would accept* the offer.",
+              "tr": "Yerinde olsam teklifi kabul ederdim."
+            },
+            {
+              "en": "If people *used* less plastic, the oceans *would be* cleaner.",
+              "tr": "İnsanlar daha az plastik kullansa okyanuslar daha temiz olurdu."
+            }
+          ]
+        },
+        {
+          "key": "type-three",
+          "title": "Type 3: geçmişte olmadı",
+          "pattern": "If + had V3, would / could / might have V3",
+          "textTr": "Olmuş bir şeyin tersini hayal eder. Artık değiştirilemez.",
+          "examples": [
+            {
+              "en": "If they *had left* earlier, they *would have caught* the train.",
+              "tr": "Daha erken çıksalardı treni yakalarlardı."
+            },
+            {
+              "en": "If the ship *had carried* enough lifeboats, more people *might have survived*.",
+              "tr": "Gemide yeterince filika olsaydı daha çok insan hayatta kalabilirdi."
+            }
+          ]
+        },
+        {
+          "key": "mixed-type",
+          "title": "Karma tip: geçmişin bugüne etkisi",
+          "pattern": "If + had V3, would + V1\nIf + V2, would have V3",
+          "textTr": "Koşul geçmişte, sonuç bugündeyse iki tip karışır. \"now\" ve \"today\" en iyi ipucudur.",
+          "examples": [
+            {
+              "en": "If he *had studied* medicine, he *would be* a doctor *now*.",
+              "tr": "Tıp okusaydı şimdi doktor olurdu."
+            },
+            {
+              "en": "If she *were* more careful, she *would not have made* that mistake.",
+              "tr": "Daha dikkatli biri olsaydı o hatayı yapmazdı."
+            }
+          ],
+          "warningTr": "Şıklarda \"would\" ve \"would have\" birlikte varsa önce now / today / yesterday gibi zaman kelimelerini ara."
+        }
+      ],
+      "questions": [
+        {
+          "key": "unreal-conditionals-q1",
+          "prompt": "If the patient had been treated earlier, he ____.",
+          "options": [
+            "will recover",
+            "would have recovered",
+            "recovers",
+            "had recovered",
+            "recovered"
+          ],
+          "answer": "would have recovered",
+          "explanationTr": "\"had been treated\" Type 3 koşuldur, sonuç would have V3 olur."
+        },
+        {
+          "key": "unreal-conditionals-q2",
+          "prompt": "If solar energy ____ cheaper, more people would use it in their homes.",
+          "options": [
+            "is",
+            "will be",
+            "has been",
+            "were",
+            "would be"
+          ],
+          "answer": "were",
+          "explanationTr": "\"would use\" Type 2 sonucudur, if cümlesi V2 (were) ister."
+        },
+        {
+          "key": "unreal-conditionals-q3",
+          "prompt": "If our ancestors had not discovered fire, life ____ very different today.",
+          "options": [
+            "would be",
+            "would have been",
+            "will be",
+            "had been",
+            "is"
+          ],
+          "answer": "would be",
+          "explanationTr": "Koşul geçmişte ama sonuç \"today\"; karma tipte would + V1 gerekir."
+        }
+      ]
+    },
+    {
+      "key": "conditional-links",
+      "title": "if yerine geçenler",
+      "summaryTr": "unless, provided that, as long as, otherwise, but for",
+      "cards": [
+        {
+          "key": "unless",
+          "title": "unless: -medikçe",
+          "pattern": "unless + olumlu cümle = if ... not",
+          "textTr": "Zaten olumsuz anlam taşır, bu yüzden içine bir \"not\" daha konmaz.",
+          "examples": [
+            {
+              "en": "*Unless* we act now, the damage will be permanent.",
+              "tr": "Şimdi harekete geçmezsek zarar kalıcı olacak."
+            },
+            {
+              "en": "The plant dies *unless* it gets enough light.",
+              "tr": "Bitki yeterince ışık almazsa ölür."
+            }
+          ]
+        },
+        {
+          "key": "provided-that",
+          "title": "Yalnızca o koşulla",
+          "pattern": "provided (that), providing (that), as long as, on condition that, only if",
+          "textTr": "Hepsi \"ancak şu koşulla\" anlamı verir.",
+          "examples": [
+            {
+              "en": "You may borrow the book *provided that* you return it on time.",
+              "tr": "Zamanında geri getirmen koşuluyla kitabı ödünç alabilirsin."
+            },
+            {
+              "en": "The treatment is safe *as long as* it is supervised by a doctor.",
+              "tr": "Bir doktor gözetiminde olduğu sürece tedavi güvenlidir."
+            }
+          ]
+        },
+        {
+          "key": "in-case",
+          "title": "in case: ne olur ne olmaz",
+          "pattern": "in case + cümle\nin case of + isim",
+          "textTr": "Önlem bildirir. \"if\" gibi değildir: olay olsun olmasın önlem önceden alınır.",
+          "examples": [
+            {
+              "en": "Take an umbrella *in case* it rains.",
+              "tr": "Yağmur yağabilir diye şemsiye al."
+            },
+            {
+              "en": "*In case of* fire, use the stairs.",
+              "tr": "Yangın durumunda merdivenleri kullanın."
+            }
+          ]
+        },
+        {
+          "key": "otherwise-but-for",
+          "title": "otherwise, but for, suppose",
+          "pattern": "cümle; otherwise, cümle\nbut for + isim\nsuppose (that) + cümle",
+          "textTr": "\"otherwise\" yoksa, \"but for\" ise \"olmasaydı\" demektir. \"but for\" yanında would'lu bir sonuç ister.",
+          "examples": [
+            {
+              "en": "Wear a mask; *otherwise*, you may get ill.",
+              "tr": "Maske tak, yoksa hastalanabilirsin."
+            },
+            {
+              "en": "*But for* your help, I would have failed.",
+              "tr": "Yardımın olmasaydı başarısız olurdum."
+            }
+          ],
+          "warningTr": "\"whether or not\" (olsa da olmasa da) sonucu değiştirmeyen koşullarda kullanılır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conditional-links-q1",
+          "prompt": "The company will go bankrupt ____ it finds a new investor.",
+          "options": [
+            "provided that",
+            "in case",
+            "as long as",
+            "so that",
+            "unless"
+          ],
+          "answer": "unless",
+          "explanationTr": "Yatırımcı bulmazsa batacak; \"-medikçe\" anlamını unless verir."
+        },
+        {
+          "key": "conditional-links-q2",
+          "prompt": "You can stay here ____ you keep the room clean.",
+          "options": [
+            "unless",
+            "as long as",
+            "in case",
+            "otherwise",
+            "but for"
+          ],
+          "answer": "as long as",
+          "explanationTr": "Kalma izni bir koşula bağlı; \"-diği sürece\" anlamı gerekir."
+        },
+        {
+          "key": "conditional-links-q3",
+          "prompt": "____ the early warning system, thousands would have died in the storm.",
+          "options": [
+            "Unless",
+            "In case",
+            "Provided that",
+            "But for",
+            "Otherwise"
+          ],
+          "answer": "But for",
+          "explanationTr": "Boşluktan sonra isim var ve sonuç Type 3; \"olmasaydı\" anlamını but for verir."
+        }
+      ]
+    },
+    {
+      "key": "conditional-inversion",
+      "title": "if'in düştüğü devrik koşullar",
+      "summaryTr": "Should, Were, Had cümle başına geçer.",
+      "cards": [
+        {
+          "key": "should-inversion",
+          "title": "Should you need...",
+          "pattern": "Should + özne + V1, will / emir",
+          "textTr": "Type 1'in resmî hâlidir. \"olur da\" anlamı katar.",
+          "examples": [
+            {
+              "en": "*Should you need* further information, please contact us.",
+              "tr": "Daha fazla bilgiye ihtiyacınız olursa lütfen bize ulaşın."
+            },
+            {
+              "en": "*Should the pain continue*, stop taking the medicine.",
+              "tr": "Ağrı sürerse ilacı almayı bırakın."
+            }
+          ]
+        },
+        {
+          "key": "were-inversion",
+          "title": "Were the plan to fail...",
+          "pattern": "Were + özne + ..., would V1",
+          "textTr": "Type 2'nin resmî hâlidir. Fiil varsa \"Were + özne + to V1\" kurulur.",
+          "examples": [
+            {
+              "en": "*Were she* here, she would agree with us.",
+              "tr": "Burada olsaydı bizimle aynı fikirde olurdu."
+            },
+            {
+              "en": "*Were the ice to melt* completely, many cities would disappear.",
+              "tr": "Buzlar tamamen erise birçok şehir yok olurdu."
+            }
+          ]
+        },
+        {
+          "key": "had-inversion",
+          "title": "Had they known...",
+          "pattern": "Had + özne + V3, would have V3",
+          "textTr": "Type 3'ün resmî hâlidir. Sınavda en çok çıkan devrik koşul budur.",
+          "examples": [
+            {
+              "en": "*Had they known* the danger, they would have left the village.",
+              "tr": "Tehlikeyi bilselerdi köyden ayrılırlardı."
+            },
+            {
+              "en": "*Had it not been for* the rain, the harvest would have failed.",
+              "tr": "Yağmur olmasaydı hasat kötü geçerdi."
+            }
+          ],
+          "warningTr": "Olumsuzda \"not\" öznenin arkasında kalır: \"Had he not called\", \"Hadn't he called\" değil."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conditional-inversion-q1",
+          "prompt": "____ the doctors noticed the symptoms earlier, the patient could have been saved.",
+          "options": [
+            "If",
+            "Should",
+            "Were",
+            "Had",
+            "Unless"
+          ],
+          "answer": "Had",
+          "explanationTr": "Sonuç could have V3 ve fiil V3; if düşünce Had başa geçer."
+        },
+        {
+          "key": "conditional-inversion-q2",
+          "prompt": "____ you change your mind, let us know before Friday.",
+          "options": [
+            "Should",
+            "Had",
+            "Were",
+            "Would",
+            "Did"
+          ],
+          "answer": "Should",
+          "explanationTr": "Sonuç emir cümlesi ve fiil V1; Type 1 devrik yapı Should ile kurulur."
+        },
+        {
+          "key": "conditional-inversion-q3",
+          "prompt": "Were the government ____ taxes, small businesses would suffer.",
+          "options": [
+            "raise",
+            "raised",
+            "to raise",
+            "raising to",
+            "had raised"
+          ],
+          "answer": "to raise",
+          "explanationTr": "\"Were + özne\" yapısında fiil to V1 olur."
+        }
+      ]
+    },
+    {
+      "key": "wish-if-only",
+      "title": "wish, if only, as if, it's time",
+      "summaryTr": "Gerçeğin bir adım gerisine git.",
+      "cards": [
+        {
+          "key": "wish-present",
+          "title": "Şu ana dair dilek",
+          "pattern": "wish / if only + V2",
+          "textTr": "Şu anki durumdan memnun değilsin. Fiil bir basamak geçmişe gider.",
+          "examples": [
+            {
+              "en": "I *wish* I *had* more free time.",
+              "tr": "Keşke daha çok boş zamanım olsa."
+            },
+            {
+              "en": "*If only* the test *were* easier.",
+              "tr": "Keşke sınav daha kolay olsa."
+            }
+          ]
+        },
+        {
+          "key": "wish-past",
+          "title": "Geçmişe pişmanlık",
+          "pattern": "wish / if only + had V3",
+          "textTr": "Olmuş bitmiş bir şey için üzülürsün.",
+          "examples": [
+            {
+              "en": "She *wishes* she *had chosen* another career.",
+              "tr": "Keşke başka bir meslek seçseydim diyor."
+            },
+            {
+              "en": "*If only* we *had listened* to the warnings.",
+              "tr": "Keşke uyarıları dinleseydik."
+            }
+          ]
+        },
+        {
+          "key": "wish-would",
+          "title": "Şikâyet ve değişim isteği",
+          "pattern": "wish + başka özne + would V1",
+          "textTr": "Başkasının davranışının değişmesini istersin.",
+          "examples": [
+            {
+              "en": "I *wish* my neighbours *would be* quieter.",
+              "tr": "Keşke komşularım daha sessiz olsa."
+            },
+            {
+              "en": "He *wishes* it *would stop* raining.",
+              "tr": "Keşke yağmur dursa diyor."
+            }
+          ]
+        },
+        {
+          "key": "as-if-its-time",
+          "title": "as if ve it's time",
+          "pattern": "as if / as though + V2, had V3\nit's (high) time + özne + V2",
+          "textTr": "\"as if\" gerçek olmayan bir benzetmede aynı basamak kuralına uyar. \"It's time\" ise geç kalmış bir iş için V2 ister.",
+          "examples": [
+            {
+              "en": "He talks *as if* he *knew* everything.",
+              "tr": "Her şeyi biliyormuş gibi konuşuyor."
+            },
+            {
+              "en": "*It is high time* we *protected* our forests.",
+              "tr": "Ormanlarımızı korumamızın vakti geldi de geçiyor."
+            }
+          ],
+          "warningTr": "\"as if\" gerçek bir izlenimi anlatıyorsa normal zaman alır: \"It looks as if it is going to rain.\""
+        }
+      ],
+      "questions": [
+        {
+          "key": "wish-if-only-q1",
+          "prompt": "He regrets leaving school and wishes he ____ his education.",
+          "options": [
+            "completes",
+            "has completed",
+            "had completed",
+            "will complete",
+            "would have been completed"
+          ],
+          "answer": "had completed",
+          "explanationTr": "Geçmişe dönük pişmanlık had V3 ister."
+        },
+        {
+          "key": "wish-if-only-q2",
+          "prompt": "It is high time the authorities ____ something about air pollution.",
+          "options": [
+            "do",
+            "have done",
+            "will do",
+            "had done",
+            "did"
+          ],
+          "answer": "did",
+          "explanationTr": "\"It is high time + özne\" yapısından sonra V2 gelir."
+        },
+        {
+          "key": "wish-if-only-q3",
+          "prompt": "She treats her adult son as if he ____ a child.",
+          "options": [
+            "will be",
+            "were",
+            "has been",
+            "would be",
+            "be"
+          ],
+          "answer": "were",
+          "explanationTr": "Oğlu çocuk değil; gerçek olmayan benzetmede V2 (were) kullanılır."
+        }
+      ]
+    }
+  ]
+}

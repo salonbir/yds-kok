@@ -1,0 +1,874 @@
+{
+  "key": "edatlar",
+  "order": 9,
+  "title": "Edatlar (Prepositions)",
+  "summaryTr": "at, in, on ile başlayıp kalıplara kadar.",
+  "topics": [
+    {
+      "key": "time-prepositions",
+      "title": "Zaman edatları",
+      "summaryTr": "at, on, in, by, until, during, for",
+      "cards": [
+        {
+          "key": "at-on-in-time",
+          "title": "at, on, in",
+          "pattern": "at: saat, an\non: gün, tarih\nin: ay, yıl, mevsim, yüzyıl",
+          "textTr": "Küçükten büyüğe düşün: at en dar, in en geniş zamandır.",
+          "points": [
+            "at noon, at midnight, at the weekend, at the end of",
+            "on Monday, on 5 May, on a cold morning",
+            "in July, in 1923, in the 19th century, in the morning"
+          ],
+          "examples": [
+            {
+              "en": "The meeting starts *at* nine *on* Monday.",
+              "tr": "Toplantı pazartesi saat dokuzda başlıyor."
+            },
+            {
+              "en": "The Republic was founded *in* 1923.",
+              "tr": "Cumhuriyet 1923'te kuruldu."
+            }
+          ]
+        },
+        {
+          "key": "by-until",
+          "title": "by ve until",
+          "pattern": "by: en geç\nuntil: o ana kadar sürekli",
+          "textTr": "\"by\" bitiş sınırı, \"until\" süren bir eylemdir.",
+          "examples": [
+            {
+              "en": "Send me the file *by* Friday.",
+              "tr": "Dosyayı bana en geç cumaya kadar gönder."
+            },
+            {
+              "en": "The shop is open *until* midnight.",
+              "tr": "Dükkân gece yarısına kadar açık."
+            }
+          ]
+        },
+        {
+          "key": "during-for-within",
+          "title": "during, for, within, throughout",
+          "pattern": "during + olay\nfor + süre\nwithin + süre: içinde\nthroughout: boyunca",
+          "textTr": "\"during\" ne zaman, \"for\" ne kadar sorusunu cevaplar.",
+          "examples": [
+            {
+              "en": "He fell asleep *during* the film.",
+              "tr": "Film sırasında uyuyakaldı."
+            },
+            {
+              "en": "They waited *for* two hours.",
+              "tr": "İki saat beklediler."
+            },
+            {
+              "en": "The wound will heal *within* a week.",
+              "tr": "Yara bir hafta içinde iyileşecek."
+            }
+          ],
+          "warningTr": "\"in two weeks\" iki hafta sonra, \"within two weeks\" iki hafta dolmadan demektir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "time-prepositions-q1",
+          "prompt": "All applications must reach the office ____ the end of this month at the latest.",
+          "options": [
+            "by",
+            "until",
+            "during",
+            "for",
+            "since"
+          ],
+          "answer": "by",
+          "explanationTr": "\"at the latest\" en geç demektir; son sınırı by gösterir."
+        },
+        {
+          "key": "time-prepositions-q2",
+          "prompt": "Many soldiers lost their lives ____ the First World War.",
+          "options": [
+            "while",
+            "for",
+            "during",
+            "until",
+            "at"
+          ],
+          "answer": "during",
+          "explanationTr": "Arkasında olay adı var; \"sırasında\" anlamını during verir."
+        },
+        {
+          "key": "time-prepositions-q3",
+          "prompt": "The first railway in the country was opened ____ the nineteenth century.",
+          "options": [
+            "on",
+            "at",
+            "by",
+            "for",
+            "in"
+          ],
+          "answer": "in",
+          "explanationTr": "Yüzyıllarla in kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "place-prepositions",
+      "title": "Yer ve hareket edatları",
+      "summaryTr": "in, on, at, between, among, through, across",
+      "cards": [
+        {
+          "key": "at-on-in-place",
+          "title": "at, on, in",
+          "pattern": "at: nokta\non: yüzey\nin: içi",
+          "textTr": "Adres, kurum ve buluşma noktası için \"at\", yüzey için \"on\", kapalı alan, şehir ve ülke için \"in\" kullanılır.",
+          "examples": [
+            {
+              "en": "She studies *at* university.",
+              "tr": "Üniversitede okuyor."
+            },
+            {
+              "en": "There is a map *on* the wall.",
+              "tr": "Duvarda bir harita var."
+            },
+            {
+              "en": "Fish live *in* water.",
+              "tr": "Balıklar suda yaşar."
+            }
+          ]
+        },
+        {
+          "key": "between-among",
+          "title": "between ve among",
+          "pattern": "between: tek tek belli olanlar\namong: bir grubun içinde",
+          "textTr": "İki şey arasında \"between\", kalabalık içinde \"among\" gelir.",
+          "examples": [
+            {
+              "en": "The river flows *between* two mountains.",
+              "tr": "Nehir iki dağın arasından akar."
+            },
+            {
+              "en": "This song is popular *among* teenagers.",
+              "tr": "Bu şarkı gençler arasında popüler."
+            }
+          ]
+        },
+        {
+          "key": "movement",
+          "title": "Hareket bildirenler",
+          "pattern": "into, onto, out of, through, across, along, over, towards",
+          "textTr": "\"through\" bir şeyin içinden, \"across\" bir yüzeyin karşısına, \"along\" boyunca anlatır.",
+          "examples": [
+            {
+              "en": "The train went *through* a tunnel.",
+              "tr": "Tren tünelin içinden geçti."
+            },
+            {
+              "en": "They swam *across* the lake.",
+              "tr": "Gölü yüzerek geçtiler."
+            },
+            {
+              "en": "We walked *along* the river.",
+              "tr": "Nehir boyunca yürüdük."
+            }
+          ]
+        },
+        {
+          "key": "above-below",
+          "title": "above, over, below, under, beyond",
+          "pattern": "above / below: seviye\nover / under: tam üstü, tam altı\nbeyond: ötesi",
+          "textTr": "Sayı ve derece söylerken \"above / below\" ve \"over / under\" sık kullanılır.",
+          "examples": [
+            {
+              "en": "The temperature fell *below* zero.",
+              "tr": "Sıcaklık sıfırın altına düştü."
+            },
+            {
+              "en": "The problem is *beyond* our control.",
+              "tr": "Sorun bizim kontrolümüzün ötesinde."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "place-prepositions-q1",
+          "prompt": "Football is the most popular sport ____ young people in this country.",
+          "options": [
+            "between",
+            "among",
+            "through",
+            "along",
+            "across"
+          ],
+          "answer": "among",
+          "explanationTr": "Kalabalık bir grubun içinde anlamı among ile verilir."
+        },
+        {
+          "key": "place-prepositions-q2",
+          "prompt": "Sunlight passes ____ the glass and heats the room.",
+          "options": [
+            "among",
+            "along",
+            "onto",
+            "through",
+            "between"
+          ],
+          "answer": "through",
+          "explanationTr": "Işık camın içinden geçer: through."
+        },
+        {
+          "key": "place-prepositions-q3",
+          "prompt": "The village lies 200 metres ____ sea level, so it is often flooded.",
+          "options": [
+            "below",
+            "onto",
+            "among",
+            "along",
+            "through"
+          ],
+          "answer": "below",
+          "explanationTr": "Su basması deniz seviyesinin altında olduğunu gösterir."
+        }
+      ]
+    },
+    {
+      "key": "verb-preposition",
+      "title": "Fiil + edat",
+      "summaryTr": "depend on, consist of, result in",
+      "cards": [
+        {
+          "key": "verb-on-in",
+          "title": "on ve in alanlar",
+          "points": [
+            "depend on, rely on: bağlı olmak, güvenmek",
+            "focus on, concentrate on: odaklanmak",
+            "insist on: ısrar etmek",
+            "result in: yol açmak",
+            "succeed in: başarmak",
+            "participate in, take part in: katılmak"
+          ],
+          "examples": [
+            {
+              "en": "Plants *depend on* sunlight.",
+              "tr": "Bitkiler güneş ışığına bağlıdır."
+            },
+            {
+              "en": "She *succeeded in* passing the exam.",
+              "tr": "Sınavı geçmeyi başardı."
+            }
+          ]
+        },
+        {
+          "key": "verb-to-for",
+          "title": "to ve for alanlar",
+          "points": [
+            "contribute to: katkıda bulunmak",
+            "adapt to: uyum sağlamak",
+            "refer to: söz etmek, gönderme yapmak",
+            "belong to: ait olmak",
+            "account for: açıklamak, oranını oluşturmak",
+            "apply for: başvurmak",
+            "search for, look for: aramak"
+          ],
+          "examples": [
+            {
+              "en": "Smoking *contributes to* heart disease.",
+              "tr": "Sigara kalp hastalığına katkıda bulunur."
+            },
+            {
+              "en": "Tourism *accounts for* ten per cent of the economy.",
+              "tr": "Turizm ekonominin yüzde onunu oluşturur."
+            }
+          ]
+        },
+        {
+          "key": "verb-of-from-with",
+          "title": "of, from ve with alanlar",
+          "points": [
+            "consist of: -den oluşmak",
+            "approve of: onaylamak",
+            "suffer from: -den çekmek",
+            "result from: -den kaynaklanmak",
+            "benefit from: yararlanmak",
+            "cope with, deal with: başa çıkmak",
+            "comply with: uymak"
+          ],
+          "examples": [
+            {
+              "en": "Water *consists of* hydrogen and oxygen.",
+              "tr": "Su, hidrojen ve oksijenden oluşur."
+            },
+            {
+              "en": "Millions of people *suffer from* back pain.",
+              "tr": "Milyonlarca insan sırt ağrısı çekiyor."
+            }
+          ]
+        },
+        {
+          "key": "verb-object-preposition",
+          "title": "Nesneden sonra edat",
+          "points": [
+            "prevent, stop, protect A from B",
+            "accuse A of B, blame A for B",
+            "provide, supply A with B",
+            "replace A with B",
+            "attribute A to B: B'ye bağlamak",
+            "distinguish A from B"
+          ],
+          "examples": [
+            {
+              "en": "The mask *prevents* dust *from entering* the lungs.",
+              "tr": "Maske tozun akciğerlere girmesini engeller."
+            },
+            {
+              "en": "Experts *attribute* the rise *to* climate change.",
+              "tr": "Uzmanlar artışı iklim değişikliğine bağlıyor."
+            }
+          ],
+          "warningTr": "Bu fiilleri tek kelime değil, edatıyla birlikte tek parça olarak ezberle."
+        }
+      ],
+      "questions": [
+        {
+          "key": "verb-preposition-q1",
+          "prompt": "Local people rely ____ fishing for their income.",
+          "options": [
+            "on",
+            "in",
+            "to",
+            "of",
+            "with"
+          ],
+          "answer": "on",
+          "explanationTr": "\"rely on\" güvenmek, bağlı olmak demektir."
+        },
+        {
+          "key": "verb-preposition-q2",
+          "prompt": "The organisation provides refugees ____ food and shelter.",
+          "options": [
+            "for",
+            "to",
+            "with",
+            "of",
+            "from"
+          ],
+          "answer": "with",
+          "explanationTr": "\"provide + kişi + with + şey\" kalıbıdır."
+        },
+        {
+          "key": "verb-preposition-q3",
+          "prompt": "Good hygiene prevents bacteria ____ spreading.",
+          "options": [
+            "of",
+            "with",
+            "to",
+            "at",
+            "from"
+          ],
+          "answer": "from",
+          "explanationTr": "\"prevent + nesne + from + V-ing\" kalıbıdır."
+        }
+      ]
+    },
+    {
+      "key": "adjective-preposition",
+      "title": "Sıfat + edat",
+      "summaryTr": "aware of, responsible for, similar to",
+      "cards": [
+        {
+          "key": "adjective-of",
+          "title": "of alanlar",
+          "points": [
+            "aware of: farkında",
+            "capable of: yapabilir",
+            "afraid of: korkan",
+            "full of: dolu",
+            "typical of: özgü",
+            "tired of: bıkmış"
+          ],
+          "examples": [
+            {
+              "en": "Few people are *aware of* the danger.",
+              "tr": "Tehlikenin çok az kişi farkında."
+            },
+            {
+              "en": "The robot is *capable of* learning.",
+              "tr": "Robot öğrenme yeteneğine sahip."
+            }
+          ]
+        },
+        {
+          "key": "adjective-to-for",
+          "title": "to ve for alanlar",
+          "points": [
+            "similar to: benzer",
+            "related to: ilişkili",
+            "sensitive to: duyarlı",
+            "resistant to: dirençli",
+            "responsible for: sorumlu",
+            "famous for: ünlü",
+            "suitable for: uygun"
+          ],
+          "examples": [
+            {
+              "en": "Some bacteria are *resistant to* antibiotics.",
+              "tr": "Bazı bakteriler antibiyotiklere dirençlidir."
+            },
+            {
+              "en": "The heart is *responsible for* pumping blood.",
+              "tr": "Kalp kan pompalamaktan sorumludur."
+            }
+          ]
+        },
+        {
+          "key": "adjective-in-with-from",
+          "title": "in, with, from, at, on alanlar",
+          "points": [
+            "interested in: ilgili",
+            "rich in: açısından zengin",
+            "familiar with: aşina",
+            "satisfied with: memnun",
+            "different from: farklı",
+            "good at: iyi",
+            "dependent on: bağımlı"
+          ],
+          "examples": [
+            {
+              "en": "Spinach is *rich in* iron.",
+              "tr": "Ispanak demir açısından zengindir."
+            },
+            {
+              "en": "Her results are *different from* mine.",
+              "tr": "Onun sonuçları benimkinden farklı."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "adjective-preposition-q1",
+          "prompt": "Many developing countries are still dependent ____ foreign aid.",
+          "options": [
+            "of",
+            "from",
+            "on",
+            "with",
+            "at"
+          ],
+          "answer": "on",
+          "explanationTr": "\"dependent on\" kalıbıdır."
+        },
+        {
+          "key": "adjective-preposition-q2",
+          "prompt": "The new drug seems to be capable ____ slowing down the disease.",
+          "options": [
+            "to",
+            "for",
+            "in",
+            "at",
+            "of"
+          ],
+          "answer": "of",
+          "explanationTr": "\"capable of + V-ing\" kalıbıdır."
+        },
+        {
+          "key": "adjective-preposition-q3",
+          "prompt": "This type of soil is not suitable ____ growing wheat.",
+          "options": [
+            "of",
+            "for",
+            "with",
+            "at",
+            "from"
+          ],
+          "answer": "for",
+          "explanationTr": "\"suitable for\" kalıbıdır."
+        }
+      ]
+    },
+    {
+      "key": "noun-preposition",
+      "title": "İsim + edat",
+      "summaryTr": "increase in, solution to, reason for",
+      "cards": [
+        {
+          "key": "noun-in",
+          "title": "in alanlar",
+          "points": [
+            "increase, rise, decrease, fall in: -de artış, düşüş",
+            "change in: -de değişiklik",
+            "interest in: -e ilgi",
+            "role in: -de rol"
+          ],
+          "examples": [
+            {
+              "en": "There has been a sharp *increase in* food prices.",
+              "tr": "Gıda fiyatlarında keskin bir artış oldu."
+            },
+            {
+              "en": "Diet plays a key *role in* health.",
+              "tr": "Beslenme sağlıkta önemli bir rol oynar."
+            }
+          ]
+        },
+        {
+          "key": "noun-to",
+          "title": "to alanlar",
+          "points": [
+            "solution to: çözüm",
+            "answer to: cevap",
+            "access to: erişim",
+            "threat to: tehdit",
+            "approach to: yaklaşım",
+            "damage to: zarar"
+          ],
+          "examples": [
+            {
+              "en": "Scientists are looking for a *solution to* this problem.",
+              "tr": "Bilim insanları bu soruna çözüm arıyor."
+            },
+            {
+              "en": "Not everyone has *access to* clean water.",
+              "tr": "Herkesin temiz suya erişimi yok."
+            }
+          ]
+        },
+        {
+          "key": "noun-for-of-on",
+          "title": "for, of ve on alanlar",
+          "points": [
+            "reason for, need for, demand for: neden, ihtiyaç, talep",
+            "cause of, lack of, advantage of: neden, eksiklik, avantaj",
+            "effect on, impact on, influence on: etki",
+            "research on / into: araştırma"
+          ],
+          "examples": [
+            {
+              "en": "The main *cause of* the fire is unknown.",
+              "tr": "Yangının asıl nedeni bilinmiyor."
+            },
+            {
+              "en": "Social media has a strong *effect on* teenagers.",
+              "tr": "Sosyal medyanın gençler üzerinde güçlü bir etkisi var."
+            }
+          ],
+          "warningTr": "\"affect\" fiildir ve edat almaz, \"effect\" isimdir ve \"on\" alır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "noun-preposition-q1",
+          "prompt": "There is a growing demand ____ organic products.",
+          "options": [
+            "of",
+            "on",
+            "for",
+            "at",
+            "from"
+          ],
+          "answer": "for",
+          "explanationTr": "\"demand for\" kalıbıdır."
+        },
+        {
+          "key": "noun-preposition-q2",
+          "prompt": "Lack of sleep has a negative impact ____ our immune system.",
+          "options": [
+            "to",
+            "at",
+            "for",
+            "from",
+            "on"
+          ],
+          "answer": "on",
+          "explanationTr": "\"impact on\" kalıbıdır."
+        },
+        {
+          "key": "noun-preposition-q3",
+          "prompt": "Researchers have not yet found an effective solution ____ this problem.",
+          "options": [
+            "of",
+            "to",
+            "on",
+            "at",
+            "from"
+          ],
+          "answer": "to",
+          "explanationTr": "\"solution to\" kalıbıdır."
+        }
+      ]
+    },
+    {
+      "key": "prepositional-phrases",
+      "title": "Edat kalıpları",
+      "summaryTr": "in terms of, on behalf of, regardless of",
+      "cards": [
+        {
+          "key": "phrases-relation",
+          "title": "İlgi ve bakış açısı",
+          "points": [
+            "in terms of: açısından",
+            "with regard to, regarding, concerning: ile ilgili",
+            "according to: -e göre",
+            "in accordance with: uygun olarak",
+            "in relation to: ile ilişkili olarak"
+          ],
+          "examples": [
+            {
+              "en": "The city is rich *in terms of* history.",
+              "tr": "Şehir tarih açısından zengin."
+            },
+            {
+              "en": "*According to* the report, crime has fallen.",
+              "tr": "Rapora göre suç oranı düştü."
+            }
+          ]
+        },
+        {
+          "key": "phrases-instead",
+          "title": "Yerine, adına, dışında",
+          "points": [
+            "instead of, rather than: yerine",
+            "on behalf of: adına",
+            "apart from, except for: dışında",
+            "in favour of: -den yana",
+            "regardless of: -e bakmaksızın",
+            "at the expense of: pahasına"
+          ],
+          "examples": [
+            {
+              "en": "He spoke *on behalf of* the workers.",
+              "tr": "İşçiler adına konuştu."
+            },
+            {
+              "en": "Everyone is welcome, *regardless of* age.",
+              "tr": "Yaşına bakılmaksızın herkes davetlidir."
+            }
+          ]
+        },
+        {
+          "key": "phrases-situation",
+          "title": "Durum bildirenler",
+          "points": [
+            "in charge of: -den sorumlu",
+            "in danger of: tehlikesinde",
+            "on the verge of, on the brink of: eşiğinde",
+            "in need of: muhtaç",
+            "in the absence of: yokluğunda",
+            "by means of: aracılığıyla"
+          ],
+          "examples": [
+            {
+              "en": "Many languages are *on the verge of* disappearing.",
+              "tr": "Birçok dil yok olmanın eşiğinde."
+            },
+            {
+              "en": "Whales communicate *by means of* sounds.",
+              "tr": "Balinalar sesler aracılığıyla iletişim kurar."
+            }
+          ]
+        },
+        {
+          "key": "phrases-fixed",
+          "title": "Tek parça kalıplar",
+          "points": [
+            "on purpose: bilerek",
+            "by accident, by chance: kazara, tesadüfen",
+            "at risk: risk altında",
+            "in advance: önceden",
+            "in common: ortak",
+            "under control: kontrol altında",
+            "out of date: modası geçmiş"
+          ],
+          "examples": [
+            {
+              "en": "Penicillin was discovered *by accident*.",
+              "tr": "Penisilin tesadüfen keşfedildi."
+            },
+            {
+              "en": "You should book your ticket *in advance*.",
+              "tr": "Biletini önceden ayırtmalısın."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "prepositional-phrases-q1",
+          "prompt": "The right to education should be given to all children, ____ their gender or race.",
+          "options": [
+            "on behalf of",
+            "in charge of",
+            "regardless of",
+            "by means of",
+            "in terms with"
+          ],
+          "answer": "regardless of",
+          "explanationTr": "\"-e bakmaksızın\" anlamı gerekir."
+        },
+        {
+          "key": "prepositional-phrases-q2",
+          "prompt": "The lawyer made a statement ____ her client, who was in hospital.",
+          "options": [
+            "in spite of",
+            "instead with",
+            "in case of",
+            "by means of",
+            "on behalf of"
+          ],
+          "answer": "on behalf of",
+          "explanationTr": "Müvekkili adına konuşuyor: on behalf of."
+        },
+        {
+          "key": "prepositional-phrases-q3",
+          "prompt": "Without protection, the species is ____ dying out completely.",
+          "options": [
+            "in favour of",
+            "in danger of",
+            "in charge of",
+            "in search of",
+            "on behalf of"
+          ],
+          "answer": "in danger of",
+          "explanationTr": "\"yok olma tehlikesinde\" anlamı gerekir."
+        }
+      ]
+    },
+    {
+      "key": "phrasal-verbs",
+      "title": "Deyimsel fiiller (Phrasal verbs)",
+      "summaryTr": "Fiil aynı, edat anlamı değiştirir.",
+      "cards": [
+        {
+          "key": "phrasal-out-up",
+          "title": "out ve up ile",
+          "points": [
+            "carry out: yürütmek, yapmak",
+            "find out: öğrenmek",
+            "point out: belirtmek",
+            "rule out: olasılık dışı bırakmak",
+            "run out of: tüketmek",
+            "set up: kurmak",
+            "give up: vazgeçmek",
+            "make up: oluşturmak, uydurmak",
+            "bring up: büyütmek, gündeme getirmek"
+          ],
+          "examples": [
+            {
+              "en": "Scientists *carried out* an experiment.",
+              "tr": "Bilim insanları bir deney yaptı."
+            },
+            {
+              "en": "The world may *run out of* oil.",
+              "tr": "Dünyanın petrolü tükenebilir."
+            }
+          ]
+        },
+        {
+          "key": "phrasal-off-down",
+          "title": "off, down ve away ile",
+          "points": [
+            "put off, call off: ertelemek, iptal etmek",
+            "take off: havalanmak",
+            "break down: bozulmak",
+            "cut down on: azaltmak",
+            "turn down: reddetmek",
+            "wipe out: yok etmek",
+            "do away with: ortadan kaldırmak",
+            "pass away: vefat etmek"
+          ],
+          "examples": [
+            {
+              "en": "The match was *called off* because of the rain.",
+              "tr": "Maç yağmur nedeniyle iptal edildi."
+            },
+            {
+              "en": "You should *cut down on* salt.",
+              "tr": "Tuzu azaltmalısın."
+            }
+          ]
+        },
+        {
+          "key": "phrasal-on-with",
+          "title": "on, with, for ve into ile",
+          "points": [
+            "go on, carry on: devam etmek",
+            "take on: üstlenmek",
+            "come up with: bulmak, üretmek",
+            "put up with: katlanmak",
+            "keep up with: ayak uydurmak",
+            "look into: araştırmak",
+            "look after: bakmak",
+            "get over: atlatmak",
+            "stand for: anlamına gelmek"
+          ],
+          "examples": [
+            {
+              "en": "She *came up with* a brilliant idea.",
+              "tr": "Harika bir fikir buldu."
+            },
+            {
+              "en": "The police are *looking into* the case.",
+              "tr": "Polis olayı araştırıyor."
+            }
+          ]
+        },
+        {
+          "key": "phrasal-guess",
+          "title": "Bilmediğinde nasıl tahmin edersin?",
+          "textTr": "Edatın genel yönü ipucu verir: \"up\" tamamlama ya da artış, \"down\" azalma, \"out\" ortaya çıkma ya da bitme, \"off\" ayrılma, \"on\" devam.",
+          "examples": [
+            {
+              "en": "Prices *went up* and sales *went down*.",
+              "tr": "Fiyatlar yükseldi, satışlar düştü."
+            },
+            {
+              "en": "The truth finally *came out*.",
+              "tr": "Gerçek sonunda ortaya çıktı."
+            }
+          ],
+          "warningTr": "Yakın görünenleri karıştırma: look for aramak, look after bakmak, look into araştırmak, look up sözlükte aramak."
+        }
+      ],
+      "questions": [
+        {
+          "key": "phrasal-verbs-q1",
+          "prompt": "The committee was ____ to investigate the causes of the accident.",
+          "options": [
+            "set up",
+            "given up",
+            "turned down",
+            "run out",
+            "put off"
+          ],
+          "answer": "set up",
+          "explanationTr": "Komite kurulur: set up."
+        },
+        {
+          "key": "phrasal-verbs-q2",
+          "prompt": "Doctors have ____ the possibility of infection after a series of tests.",
+          "options": [
+            "taken off",
+            "brought up",
+            "ruled out",
+            "broken down",
+            "carried on"
+          ],
+          "answer": "ruled out",
+          "explanationTr": "Testlerden sonra olasılığı dışlamak: rule out."
+        },
+        {
+          "key": "phrasal-verbs-q3",
+          "prompt": "Small shops find it hard to ____ the rapid changes in technology.",
+          "options": [
+            "look down on",
+            "run out of",
+            "do away with",
+            "make up for",
+            "keep up with"
+          ],
+          "answer": "keep up with",
+          "explanationTr": "\"ayak uydurmak\" anlamı gerekir."
+        }
+      ]
+    }
+  ]
+}

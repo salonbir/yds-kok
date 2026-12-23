@@ -1,0 +1,1258 @@
+{
+  "key": "cept",
+  "form": "cept / ceive",
+  "meaningTr": "almak",
+  "origin": "Latince capere: almak, yakalamak",
+  "order": 11,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "recede",
+      "reasonTr": "Latince cedere (gitmek) fiilinden gelir. Başı 'receive' gibidir ama almakla ilgisi yoktur."
+    }
+  ],
+  "words": [
+    {
+      "key": "receive-verb",
+      "lemma": "receive",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ceive",
+      "formationTr": "re- (geri) + ceive (almak)",
+      "literalTr": "geri almak",
+      "meaningsTr": [
+        "almak",
+        "kabul etmek, karşılamak"
+      ],
+      "examples": [
+        {
+          "en": "She received a letter from the bank.",
+          "tr": "Bankadan bir mektup aldı."
+        },
+        {
+          "en": "All employees receive a bonus in December.",
+          "tr": "Bütün çalışanlar aralıkta ikramiye alır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "receive-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Every child in the village ____ free vaccinations against measles last spring.",
+          "options": [
+            "deceived",
+            "perceived",
+            "conceived",
+            "received",
+            "invented"
+          ],
+          "answer": "received",
+          "explanationTr": "Köydeki çocuklar ücretsiz aşı 'aldı', yani aşılandı. deceive 'aldatmak', perceive 'algılamak' demektir."
+        },
+        {
+          "key": "receive-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Applicants who do not ____ a reply within ten days should contact the office.",
+          "options": [
+            "rescue",
+            "receive",
+            "invent",
+            "damage",
+            "forbid"
+          ],
+          "answer": "receive",
+          "explanationTr": "Yanıt 'alamayan' başvuru sahipleri ofisle iletişime geçmelidir."
+        },
+        {
+          "key": "receive-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The film ____ mixed reviews: some critics loved it, while others found it boring.",
+          "options": [
+            "received",
+            "borrowed",
+            "deceived",
+            "prevented",
+            "punished"
+          ],
+          "answer": "received",
+          "explanationTr": "'receive reviews': eleştiri almak. İki noktadan sonrası eleştirilerin karışık olduğunu açıklar."
+        }
+      ]
+    },
+    {
+      "key": "receipt-noun",
+      "lemma": "receipt",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "receive-verb",
+      "highlight": "ceipt",
+      "formationTr": "re- (geri) + ceipt (alma)",
+      "literalTr": null,
+      "meaningsTr": [
+        "fiş, makbuz",
+        "teslim alma"
+      ],
+      "examples": [
+        {
+          "en": "Keep the receipt in case you need to return the shoes.",
+          "tr": "Ayakkabıları iade etmen gerekebilir diye fişi sakla."
+        },
+        {
+          "en": "We will send the book on receipt of your payment.",
+          "tr": "Ödemenizi aldığımızda kitabı göndereceğiz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "receipt-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Without a ____, the shop cannot prove when or where you bought the item.",
+          "options": [
+            "reception",
+            "passport",
+            "meeting",
+            "recipe",
+            "receipt"
+          ],
+          "answer": "receipt",
+          "explanationTr": "Ürünün ne zaman ve nereden alındığını kanıtlayan şey 'fiş'tir. recipe 'yemek tarifi' demektir."
+        },
+        {
+          "key": "receipt-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The taxi driver printed a ____ so that she could claim the fare back from her company.",
+          "options": [
+            "vehicle",
+            "ceremony",
+            "receipt",
+            "concept",
+            "recipe"
+          ],
+          "answer": "receipt",
+          "explanationTr": "Şirketten yol parasını geri istemek için 'fiş' gerekir."
+        },
+        {
+          "key": "receipt-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Please confirm ____ of this email so that we know it has reached you.",
+          "options": [
+            "receipt",
+            "concept",
+            "recession",
+            "exception",
+            "deceit"
+          ],
+          "answer": "receipt",
+          "explanationTr": "'confirm receipt': teslim alındığını doğrulamak. E-postanın ulaştığı böyle anlaşılır."
+        }
+      ]
+    },
+    {
+      "key": "reception-noun",
+      "lemma": "reception",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "receive-verb",
+      "highlight": "cept",
+      "formationTr": "re- (geri) + cept (almak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "resepsiyon",
+        "karşılama",
+        "davet",
+        "(telefon, radyo) çekim"
+      ],
+      "examples": [
+        {
+          "en": "Leave your key at reception when you go out.",
+          "tr": "Dışarı çıkarken anahtarınızı resepsiyona bırakın."
+        },
+        {
+          "en": "The new plan got a cool reception from the staff.",
+          "tr": "Yeni plan çalışanlarca soğuk karşılandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reception-noun-q1",
+          "type": "vocabulary",
+          "prompt": "After the wedding ceremony, two hundred guests attended the ____ in the hotel garden.",
+          "options": [
+            "prescription",
+            "depression",
+            "perception",
+            "receipt",
+            "reception"
+          ],
+          "answer": "reception",
+          "explanationTr": "Düğün töreninden sonra otel bahçesinde yapılan 'davet'tir. receipt 'fiş', perception 'algı' demektir."
+        },
+        {
+          "key": "reception-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Mobile phone ____ is poor in the mountains, so hikers should carry a paper map.",
+          "options": [
+            "deception",
+            "exception",
+            "prescription",
+            "reception",
+            "invention"
+          ],
+          "answer": "reception",
+          "explanationTr": "Dağlarda telefonun 'çekmesi' zayıftır. Burada reception 'çekim' anlamındadır."
+        },
+        {
+          "key": "reception-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The singer was given a warm ____ by thousands of fans waiting at the airport.",
+          "options": [
+            "receipt",
+            "temperature",
+            "reception",
+            "conception",
+            "concept"
+          ],
+          "answer": "reception",
+          "explanationTr": "'a warm reception': sıcak bir karşılama. Karşılayanlar havaalanında bekleyen hayranlardır."
+        }
+      ]
+    },
+    {
+      "key": "recipient-noun",
+      "lemma": "recipient",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "receive-verb",
+      "highlight": "cip",
+      "formationTr": "re- (geri) + cip (almak) + -ent (kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "alıcı, alan kişi"
+      ],
+      "examples": [
+        {
+          "en": "The recipient must sign for the package.",
+          "tr": "Alıcı, paket için imza atmalıdır."
+        },
+        {
+          "en": "She was the youngest recipient of the science award.",
+          "tr": "Bilim ödülünü alan en genç kişiydi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "recipient-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Blood must be carefully matched, or the ____ of the transfusion may become seriously ill.",
+          "options": [
+            "ancestor",
+            "recipient",
+            "spectator",
+            "receptionist",
+            "merchant"
+          ],
+          "answer": "recipient",
+          "explanationTr": "Kan naklinde kanı 'alan kişi' recipient'tır. Kan uyuşmazsa hastalanan da odur."
+        },
+        {
+          "key": "recipient-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Check the address of the ____ before you press the send button.",
+          "options": [
+            "accident",
+            "opponent",
+            "incident",
+            "recipient",
+            "ingredient"
+          ],
+          "answer": "recipient",
+          "explanationTr": "Göndermeden önce 'alıcının' adresi kontrol edilir."
+        },
+        {
+          "key": "recipient-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Low-income families were the main ____ of the government's housing aid, which paid half of their rent.",
+          "options": [
+            "recipients",
+            "opponents",
+            "critics",
+            "suspects",
+            "inventors"
+          ],
+          "answer": "recipients",
+          "explanationTr": "Konut yardımını 'alan kişiler' düşük gelirli ailelerdir."
+        }
+      ]
+    },
+    {
+      "key": "accept-verb",
+      "lemma": "accept",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cept",
+      "formationTr": "ac- (-e doğru) + cept (almak)",
+      "literalTr": "kendine almak",
+      "meaningsTr": [
+        "kabul etmek"
+      ],
+      "examples": [
+        {
+          "en": "He accepted the job without hesitation.",
+          "tr": "İşi tereddüt etmeden kabul etti."
+        },
+        {
+          "en": "Most shops here accept credit cards.",
+          "tr": "Buradaki dükkânların çoğu kredi kartı kabul eder."
+        }
+      ],
+      "questions": [
+        {
+          "key": "accept-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The university can ____ only fifty of the eight hundred students who applied.",
+          "options": [
+            "except",
+            "perceive",
+            "accept",
+            "deceive",
+            "interrupt"
+          ],
+          "answer": "accept",
+          "explanationTr": "Üniversite başvuranlardan yalnızca ellisini 'kabul edebilir'. except 'dışında tutmak' demektir."
+        },
+        {
+          "key": "accept-verb-q2",
+          "type": "vocabulary",
+          "prompt": "She apologised sincerely, but he refused to ____ her apology.",
+          "options": [
+            "expect",
+            "accept",
+            "inspect",
+            "commit",
+            "produce"
+          ],
+          "answer": "accept",
+          "explanationTr": "'accept an apology': özrü kabul etmek. refused bunu yapmadığını anlatır."
+        },
+        {
+          "key": "accept-verb-q3",
+          "type": "vocabulary",
+          "prompt": "It took years before scientists ____ the theory that continents move.",
+          "options": [
+            "deceived",
+            "received",
+            "excepted",
+            "interrupted",
+            "accepted"
+          ],
+          "answer": "accepted",
+          "explanationTr": "Bilim insanlarının kuramı 'kabul etmesi' yıllar sürdü. received 'aldı' demektir, bir kuram için kullanılmaz."
+        }
+      ]
+    },
+    {
+      "key": "acceptable-adjective",
+      "lemma": "acceptable",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "accept-verb",
+      "highlight": "cept",
+      "formationTr": "accept + -able (-ebilir)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kabul edilebilir"
+      ],
+      "examples": [
+        {
+          "en": "The quality of the work was acceptable.",
+          "tr": "İşin kalitesi kabul edilebilir düzeydeydi."
+        },
+        {
+          "en": "We need a solution that is acceptable to both sides.",
+          "tr": "İki tarafın da kabul edebileceği bir çözüme ihtiyacımız var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "acceptable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "In some cultures it is perfectly ____ to arrive an hour late for dinner.",
+          "options": [
+            "acceptable",
+            "available",
+            "considerable",
+            "inevitable",
+            "accidental"
+          ],
+          "answer": "acceptable",
+          "explanationTr": "Bazı kültürlerde yemeğe geç gitmek 'kabul edilebilir', yani ayıp değildir."
+        },
+        {
+          "key": "acceptable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Tests show that the level of lead in the water is within ____ limits.",
+          "options": [
+            "fashionable",
+            "exceptional",
+            "reluctant",
+            "acceptable",
+            "accidental"
+          ],
+          "answer": "acceptable",
+          "explanationTr": "'within acceptable limits': kabul edilebilir sınırlar içinde."
+        },
+        {
+          "key": "acceptable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Jeans may be ____ at a small start-up, but not at a formal court hearing.",
+          "options": [
+            "countable",
+            "acceptable",
+            "susceptible",
+            "edible",
+            "reliable"
+          ],
+          "answer": "acceptable",
+          "explanationTr": "Kot pantolon bir yerde 'uygun, kabul edilebilir', resmî bir yerde değildir."
+        }
+      ]
+    },
+    {
+      "key": "unacceptable-adjective",
+      "lemma": "unacceptable",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "acceptable-adjective",
+      "highlight": "cept",
+      "formationTr": "un- (olumsuz) + acceptable",
+      "literalTr": null,
+      "meaningsTr": [
+        "kabul edilemez"
+      ],
+      "examples": [
+        {
+          "en": "Such rude behaviour is unacceptable.",
+          "tr": "Böyle kaba bir davranış kabul edilemez."
+        },
+        {
+          "en": "The delay is unacceptable to our customers.",
+          "tr": "Gecikme müşterilerimiz için kabul edilemez."
+        }
+      ],
+      "questions": [
+        {
+          "key": "unacceptable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The factory was closed because it posed an ____ risk to the health of its workers.",
+          "options": [
+            "uneducated",
+            "unemployed",
+            "unacceptable",
+            "unconscious",
+            "unanimous"
+          ],
+          "answer": "unacceptable",
+          "explanationTr": "Fabrika kapatıldığına göre risk 'kabul edilemez' düzeydeydi."
+        },
+        {
+          "key": "unacceptable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The union rejected the offer at once, calling the proposed pay cut completely ____.",
+          "options": [
+            "acceptable",
+            "beneficial",
+            "exceptional",
+            "affordable",
+            "unacceptable"
+          ],
+          "answer": "unacceptable",
+          "explanationTr": "Sendika teklifi hemen reddettiğine göre onu 'kabul edilemez' bulmuştur."
+        },
+        {
+          "key": "unacceptable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Making jokes about a colleague's accent is ____ and may lead to dismissal.",
+          "options": [
+            "unacceptable",
+            "unforeseen",
+            "uncountable",
+            "unbreakable",
+            "undecided"
+          ],
+          "answer": "unacceptable",
+          "explanationTr": "İşten çıkarılmaya yol açabilen davranış 'kabul edilemez' bir davranıştır."
+        }
+      ]
+    },
+    {
+      "key": "perceive-verb",
+      "lemma": "perceive",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ceive",
+      "formationTr": "per- (tamamen) + ceive (almak)",
+      "literalTr": "bütünüyle almak",
+      "meaningsTr": [
+        "algılamak",
+        "fark etmek"
+      ],
+      "examples": [
+        {
+          "en": "Dogs perceive sounds that humans cannot hear.",
+          "tr": "Köpekler insanların duyamadığı sesleri algılar."
+        },
+        {
+          "en": "He is widely perceived as a strong leader.",
+          "tr": "Yaygın olarak güçlü bir lider diye algılanır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "perceive-verb-q1",
+          "type": "vocabulary",
+          "prompt": "People often ____ the same event differently, depending on their past experiences.",
+          "options": [
+            "imitate",
+            "receive",
+            "postpone",
+            "deceive",
+            "perceive"
+          ],
+          "answer": "perceive",
+          "explanationTr": "Aynı olayı farklı 'algılamak' geçmiş deneyimlere bağlıdır. deceive 'aldatmak' demektir."
+        },
+        {
+          "key": "perceive-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The change in temperature was so slight that nobody ____ it.",
+          "options": [
+            "received",
+            "perceived",
+            "deceived",
+            "conceived",
+            "attended"
+          ],
+          "answer": "perceived",
+          "explanationTr": "Değişim çok küçük olduğu için kimse 'fark etmedi'."
+        },
+        {
+          "key": "perceive-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Although flying is ____ as dangerous, it is statistically safer than driving.",
+          "options": [
+            "postponed",
+            "prescribed",
+            "perceived",
+            "manufactured",
+            "deceived"
+          ],
+          "answer": "perceived",
+          "explanationTr": "'be perceived as': olarak algılanmak. Although, algı ile gerçeğin farklı olduğunu gösterir."
+        }
+      ]
+    },
+    {
+      "key": "perception-noun",
+      "lemma": "perception",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "perceive-verb",
+      "highlight": "cept",
+      "formationTr": "per- (tamamen) + cept (almak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "algı, algılama"
+      ],
+      "examples": [
+        {
+          "en": "The drug affects the perception of time.",
+          "tr": "İlaç zaman algısını etkiler."
+        },
+        {
+          "en": "Public perception of the police has improved.",
+          "tr": "Halkın polise ilişkin algısı iyileşti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "perception-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Colour ____ varies among animals; bees, for instance, can see ultraviolet light.",
+          "options": [
+            "production",
+            "exception",
+            "deception",
+            "perception",
+            "reception"
+          ],
+          "answer": "perception",
+          "explanationTr": "Arıların morötesi ışığı görmesi renk 'algısı' ile ilgilidir."
+        },
+        {
+          "key": "perception-noun-q2",
+          "type": "vocabulary",
+          "prompt": "There is a common ____ that older workers are slow to learn, but studies do not support it.",
+          "options": [
+            "permission",
+            "destination",
+            "reception",
+            "receipt",
+            "perception"
+          ],
+          "answer": "perception",
+          "explanationTr": "Araştırmaların desteklemediği yaygın 'algı, kanı'dan söz ediliyor."
+        },
+        {
+          "key": "perception-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Advertising can shape consumers' ____ of a brand long before they try it.",
+          "options": [
+            "destinations",
+            "receptions",
+            "perceptions",
+            "recipients",
+            "receipts"
+          ],
+          "answer": "perceptions",
+          "explanationTr": "Reklam, tüketicilerin marka hakkındaki 'algılarını' biçimlendirir."
+        }
+      ]
+    },
+    {
+      "key": "conceive-verb",
+      "lemma": "conceive",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ceive",
+      "formationTr": "con- (birlikte) + ceive (almak)",
+      "literalTr": "içine almak",
+      "meaningsTr": [
+        "(fikir) tasarlamak, düşünmek",
+        "gebe kalmak"
+      ],
+      "examples": [
+        {
+          "en": "The plan was conceived during a train journey.",
+          "tr": "Plan bir tren yolculuğu sırasında tasarlandı."
+        },
+        {
+          "en": "I cannot conceive of a better solution.",
+          "tr": "Daha iyi bir çözüm düşünemiyorum."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conceive-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The engineer ____ the idea of the bridge in 1950, but it was not built until 1973.",
+          "options": [
+            "conceived",
+            "received",
+            "perceived",
+            "demolished",
+            "deceived"
+          ],
+          "answer": "conceived",
+          "explanationTr": "Köprü 1973'te yapıldı ama fikri 1950'de 'tasarlandı'. deceive 'aldatmak' demektir."
+        },
+        {
+          "key": "conceive-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Doctors help couples who have been unable to ____ a child naturally.",
+          "options": [
+            "concede",
+            "receive",
+            "deceive",
+            "conceive",
+            "persuade"
+          ],
+          "answer": "conceive",
+          "explanationTr": "'conceive a child': çocuk sahibi olmak için gebe kalmak."
+        },
+        {
+          "key": "conceive-verb-q3",
+          "type": "preposition",
+          "prompt": "In the 1980s, few people could conceive ____ a world connected by the internet.",
+          "options": [
+            "at",
+            "of",
+            "among",
+            "off",
+            "against"
+          ],
+          "answer": "of",
+          "explanationTr": "'conceive of something': bir şeyi hayal etmek, düşünmek. Bu fiil of ile kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "concept-noun",
+      "lemma": "concept",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "conceive-verb",
+      "highlight": "cept",
+      "formationTr": "con- (birlikte) + cept (alınmış)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kavram, düşünce"
+      ],
+      "examples": [
+        {
+          "en": "Zero was a difficult concept for early mathematicians.",
+          "tr": "Sıfır, ilk matematikçiler için zor bir kavramdı."
+        },
+        {
+          "en": "The teacher explained the basic concepts of physics.",
+          "tr": "Öğretmen fiziğin temel kavramlarını açıkladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "concept-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Young children do not fully understand the ____ of death and may expect the person to return.",
+          "options": [
+            "contract",
+            "concept",
+            "conflict",
+            "recipient",
+            "receipt"
+          ],
+          "answer": "concept",
+          "explanationTr": "Küçük çocukların anlamadığı şey ölüm 'kavramı'dır."
+        },
+        {
+          "key": "concept-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Democracy is a ____ that has meant different things in different centuries.",
+          "options": [
+            "receipt",
+            "recipient",
+            "container",
+            "conductor",
+            "concept"
+          ],
+          "answer": "concept",
+          "explanationTr": "Demokrasi, yüzyıllara göre anlamı değişen bir 'kavram'dır."
+        },
+        {
+          "key": "concept-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The designers have only a rough ____ at this stage; the details will be decided later.",
+          "options": [
+            "concept",
+            "concern",
+            "congress",
+            "contest",
+            "receipt"
+          ],
+          "answer": "concept",
+          "explanationTr": "Ayrıntılar sonra belirleneceğine göre elde yalnızca kaba bir 'fikir, tasarı' var."
+        }
+      ]
+    },
+    {
+      "key": "misconception-noun",
+      "lemma": "misconception",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "concept-noun",
+      "highlight": "cept",
+      "formationTr": "mis- (yanlış) + conception (kavrayış)",
+      "literalTr": "yanlış kavrayış",
+      "meaningsTr": [
+        "yanlış kanı, yanılgı"
+      ],
+      "examples": [
+        {
+          "en": "It is a misconception that sugar makes children hyperactive.",
+          "tr": "Şekerin çocukları aşırı hareketli yaptığı bir yanılgıdır."
+        },
+        {
+          "en": "The book corrects many misconceptions about the Vikings.",
+          "tr": "Kitap, Vikingler hakkındaki birçok yanlış kanıyı düzeltiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "misconception-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A common ____ is that bats are blind; in fact, most of them see quite well.",
+          "options": [
+            "miracle",
+            "misfortune",
+            "mixture",
+            "misconception",
+            "mission"
+          ],
+          "answer": "misconception",
+          "explanationTr": "'in fact' ile doğrusu söyleniyor. Yarasaların kör olduğu yaygın bir 'yanılgı'dır."
+        },
+        {
+          "key": "misconception-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The website aims to clear up ____ about vaccines by presenting reliable evidence.",
+          "options": [
+            "recipients",
+            "receptions",
+            "misconceptions",
+            "receipts",
+            "prescriptions"
+          ],
+          "answer": "misconceptions",
+          "explanationTr": "Güvenilir kanıtla giderilen şey 'yanlış kanılar'dır."
+        },
+        {
+          "key": "misconception-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Contrary to a widespread ____, reading in dim light does not permanently damage the eyes.",
+          "options": [
+            "commission",
+            "misconception",
+            "reception",
+            "permission",
+            "concession"
+          ],
+          "answer": "misconception",
+          "explanationTr": "'Contrary to' tersine demektir. Yaygın 'yanlış kanının' tersine göz bozulmaz."
+        }
+      ]
+    },
+    {
+      "key": "deceive-verb",
+      "lemma": "deceive",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ceive",
+      "formationTr": "de- (-den uzağa) + ceive (almak)",
+      "literalTr": "tuzağa almak",
+      "meaningsTr": [
+        "aldatmak, kandırmak"
+      ],
+      "examples": [
+        {
+          "en": "He deceived his customers for years.",
+          "tr": "Müşterilerini yıllarca aldattı."
+        },
+        {
+          "en": "Do not be deceived by the low price.",
+          "tr": "Düşük fiyata aldanmayın."
+        }
+      ],
+      "questions": [
+        {
+          "key": "deceive-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The seller ____ the buyers by telling them that the old painting was an original.",
+          "options": [
+            "perceived",
+            "received",
+            "conceived",
+            "rewarded",
+            "deceived"
+          ],
+          "answer": "deceived",
+          "explanationTr": "Kopya tabloyu özgün diye satan kişi alıcıları 'aldatmıştır'."
+        },
+        {
+          "key": "deceive-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Some insects ____ their enemies by looking exactly like dry leaves.",
+          "options": [
+            "receive",
+            "nourish",
+            "deceive",
+            "perceive",
+            "invite"
+          ],
+          "answer": "deceive",
+          "explanationTr": "Kuru yaprağa benzeyerek düşmanlarını 'kandırırlar'."
+        },
+        {
+          "key": "deceive-verb-q3",
+          "type": "vocabulary",
+          "prompt": "You are only ____ yourself if you think you can pass without studying.",
+          "options": [
+            "accepting",
+            "perceiving",
+            "introducing",
+            "deceiving",
+            "receiving"
+          ],
+          "answer": "deceiving",
+          "explanationTr": "'deceive oneself': kendini kandırmak. Çalışmadan geçeceğini sanan kişi bunu yapar."
+        }
+      ]
+    },
+    {
+      "key": "deceptive-adjective",
+      "lemma": "deceptive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "deceive-verb",
+      "highlight": "cept",
+      "formationTr": "de- (-den uzağa) + cept (almak) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "aldatıcı, yanıltıcı"
+      ],
+      "examples": [
+        {
+          "en": "Appearances can be deceptive.",
+          "tr": "Görünüş aldatıcı olabilir."
+        },
+        {
+          "en": "The company was fined for deceptive advertising.",
+          "tr": "Şirket, yanıltıcı reklam nedeniyle para cezası aldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "deceptive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The river looks calm, but this is ____, as there are strong currents beneath the surface.",
+          "options": [
+            "deceptive",
+            "receptive",
+            "productive",
+            "protective",
+            "perceptive"
+          ],
+          "answer": "deceptive",
+          "explanationTr": "Sakin görünen nehrin altında güçlü akıntı var. Demek ki görünüş 'aldatıcı'dır."
+        },
+        {
+          "key": "deceptive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The label was judged ____ because it said \"natural\" although the juice contained artificial colours.",
+          "options": [
+            "attractive",
+            "extensive",
+            "deceptive",
+            "receptive",
+            "expensive"
+          ],
+          "answer": "deceptive",
+          "explanationTr": "Yapay renk içeren ürüne 'natural' yazmak 'yanıltıcı'dır."
+        },
+        {
+          "key": "deceptive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Her quiet voice is ____; she is in fact one of the toughest negotiators in the firm.",
+          "options": [
+            "respective",
+            "deceptive",
+            "collective",
+            "constructive",
+            "defective"
+          ],
+          "answer": "deceptive",
+          "explanationTr": "'in fact' gerçeğin farklı olduğunu gösterir. Sakin sesi 'yanıltıcı'dır."
+        }
+      ]
+    },
+    {
+      "key": "exception-noun",
+      "lemma": "exception",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cept",
+      "formationTr": "ex- (dışarı) + cept (almak) + -ion (isim yapar)",
+      "literalTr": "dışarıda tutma",
+      "meaningsTr": [
+        "istisna"
+      ],
+      "examples": [
+        {
+          "en": "Everyone must wear a helmet, with no exceptions.",
+          "tr": "İstisnasız herkes kask takmalıdır."
+        },
+        {
+          "en": "Most birds can fly, but the penguin is an exception.",
+          "tr": "Kuşların çoğu uçabilir ama penguen bir istisnadır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "exception-noun-q1",
+          "type": "vocabulary",
+          "prompt": "English nouns usually form the plural with -s, but there are ____, such as \"children\".",
+          "options": [
+            "expectations",
+            "expenses",
+            "perceptions",
+            "receptions",
+            "exceptions"
+          ],
+          "answer": "exceptions",
+          "explanationTr": "\"children\" kurala uymayan bir örnektir, yani 'istisna'dır. expectation 'beklenti' demektir."
+        },
+        {
+          "key": "exception-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The museum is closed on Mondays, but the director made an ____ for the visiting professor.",
+          "options": [
+            "exception",
+            "election",
+            "explosion",
+            "invention",
+            "expense"
+          ],
+          "answer": "exception",
+          "explanationTr": "'make an exception': istisna yapmak. Kapalı günde profesör içeri alınmıştır."
+        },
+        {
+          "key": "exception-noun-q3",
+          "type": "vocabulary",
+          "prompt": "All the members voted for the proposal, with the ____ of Mr Hale, who was abroad.",
+          "options": [
+            "attention",
+            "intention",
+            "perception",
+            "exception",
+            "reception"
+          ],
+          "answer": "exception",
+          "explanationTr": "'with the exception of': dışında. Yurt dışındaki üye oy vermemiştir."
+        }
+      ]
+    },
+    {
+      "key": "exceptional-adjective",
+      "lemma": "exceptional",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "exception-noun",
+      "highlight": "cept",
+      "formationTr": "exception + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "olağanüstü, çok başarılı",
+        "istisnai"
+      ],
+      "examples": [
+        {
+          "en": "She has an exceptional memory for faces.",
+          "tr": "Yüzler konusunda olağanüstü bir hafızası var."
+        },
+        {
+          "en": "Extra time is given only in exceptional cases.",
+          "tr": "Ek süre yalnızca istisnai durumlarda verilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "exceptional-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Mozart showed ____ talent, composing his first pieces at the age of five.",
+          "options": [
+            "exceptional",
+            "average",
+            "accidental",
+            "ordinary",
+            "artificial"
+          ],
+          "answer": "exceptional",
+          "explanationTr": "Beş yaşında beste yapmak 'olağanüstü' bir yetenektir. ordinary ve average tersini söyler."
+        },
+        {
+          "key": "exceptional-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Visits outside these hours are allowed only in ____ circumstances, such as a medical emergency.",
+          "options": [
+            "typical",
+            "exceptional",
+            "familiar",
+            "regular",
+            "frequent"
+          ],
+          "answer": "exceptional",
+          "explanationTr": "Tıbbi acil durum gibi 'istisnai' koşullardan söz ediliyor. Diğerleri 'olağan' anlamı verir."
+        },
+        {
+          "key": "exceptional-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The rescue team was praised for the ____ courage it showed during the flood.",
+          "options": [
+            "accidental",
+            "occasional",
+            "commercial",
+            "exceptional",
+            "artificial"
+          ],
+          "answer": "exceptional",
+          "explanationTr": "Övgü alan ekip 'olağanüstü' bir cesaret göstermiştir. occasional 'ara sıra olan' demektir."
+        }
+      ]
+    },
+    {
+      "key": "susceptible-adjective",
+      "lemma": "susceptible",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "cept",
+      "formationTr": "sus- (alttan) + cept (almak) + -ible (-ebilir)",
+      "literalTr": "alttan alabilen",
+      "meaningsTr": [
+        "(bir şeye) yatkın, kolay etkilenen"
+      ],
+      "examples": [
+        {
+          "en": "Babies are more susceptible to infections.",
+          "tr": "Bebekler enfeksiyonlara daha yatkındır."
+        },
+        {
+          "en": "These plants are susceptible to frost.",
+          "tr": "Bu bitkiler dondan kolay etkilenir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "susceptible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Lack of sleep weakens the immune system and makes people more ____ to colds.",
+          "options": [
+            "superior",
+            "resistant",
+            "susceptible",
+            "grateful",
+            "indifferent"
+          ],
+          "answer": "susceptible",
+          "explanationTr": "Bağışıklık zayıflayınca kişi soğuk algınlığına daha 'yatkın' olur. resistant 'dirençli' tersidir."
+        },
+        {
+          "key": "susceptible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Older computer systems are particularly ____ to attack because they no longer receive updates.",
+          "options": [
+            "acceptable",
+            "immune",
+            "loyal",
+            "similar",
+            "susceptible"
+          ],
+          "answer": "susceptible",
+          "explanationTr": "Güncelleme almayan sistemler saldırıya 'açık'tır. immune 'bağışık' tersini söyler."
+        },
+        {
+          "key": "susceptible-adjective-q3",
+          "type": "preposition",
+          "prompt": "Buildings made of unreinforced brick are highly susceptible ____ earthquake damage.",
+          "options": [
+            "of",
+            "with",
+            "from",
+            "for",
+            "to"
+          ],
+          "answer": "to",
+          "explanationTr": "'susceptible to something': bir şeye karşı dayanıksız, yatkın. Bu sıfat to ile kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "anticipate-verb",
+      "lemma": "anticipate",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cip",
+      "formationTr": "anti- (önce) + cip (almak) + -ate (fiil yapar)",
+      "literalTr": "önceden almak",
+      "meaningsTr": [
+        "beklemek, önceden tahmin etmek"
+      ],
+      "examples": [
+        {
+          "en": "We do not anticipate any problems.",
+          "tr": "Herhangi bir sorun beklemiyoruz."
+        },
+        {
+          "en": "A good chess player anticipates the next moves.",
+          "tr": "İyi bir satranç oyuncusu sonraki hamleleri önceden tahmin eder."
+        }
+      ],
+      "questions": [
+        {
+          "key": "anticipate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The organisers had not ____ such a large crowd, and food ran out within an hour.",
+          "options": [
+            "anticipated",
+            "concentrated",
+            "participated",
+            "accepted",
+            "deceived"
+          ],
+          "answer": "anticipated",
+          "explanationTr": "Yemek bittiğine göre bu kadar kalabalık 'beklememişlerdi'. participate 'katılmak' demektir."
+        },
+        {
+          "key": "anticipate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Economists ____ that prices will rise sharply next year if the drought continues.",
+          "options": [
+            "forbid",
+            "anticipate",
+            "receive",
+            "imitate",
+            "participate"
+          ],
+          "answer": "anticipate",
+          "explanationTr": "Ekonomistler fiyatların artacağını 'öngörüyor'. Arkasından that cümlesi gelir."
+        },
+        {
+          "key": "anticipate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Good teachers ____ the questions students will ask and prepare clear answers beforehand.",
+          "options": [
+            "deceive",
+            "accelerate",
+            "eliminate",
+            "anticipate",
+            "neglect"
+          ],
+          "answer": "anticipate",
+          "explanationTr": "'beforehand' önceden demektir. İyi öğretmen soruları 'önceden tahmin eder'."
+        }
+      ]
+    }
+  ]
+}

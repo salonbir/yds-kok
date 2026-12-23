@@ -1,0 +1,1185 @@
+{
+  "key": "tract",
+  "form": "tract",
+  "meaningTr": "çekmek",
+  "origin": "Latince trahere: çekmek",
+  "order": 10,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "contact",
+      "reasonTr": "Latince tangere (dokunmak) fiilinden gelir. 'contract' ile yalnızca bir harf farkı vardır ama kökü başkadır."
+    }
+  ],
+  "words": [
+    {
+      "key": "attract-verb",
+      "lemma": "attract",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tract",
+      "formationTr": "at- (ad-, -e doğru) + tract (çekmek)",
+      "literalTr": "kendine çekmek",
+      "meaningsTr": [
+        "çekmek, cezbetmek"
+      ],
+      "examples": [
+        {
+          "en": "The festival attracts visitors from all over the world.",
+          "tr": "Festival dünyanın her yerinden ziyaretçi çekiyor."
+        },
+        {
+          "en": "Bright flowers attract bees.",
+          "tr": "Parlak renkli çiçekler arıları çeker."
+        }
+      ],
+      "questions": [
+        {
+          "key": "attract-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The city's ancient ruins ____ more than two million tourists every year.",
+          "options": [
+            "attract",
+            "attempt",
+            "attack",
+            "attach",
+            "attend"
+          ],
+          "answer": "attract",
+          "explanationTr": "Harabeler turist 'çeker'. İlk harfleri benzeyen fiiller sınavda sık çeldirici olur."
+        },
+        {
+          "key": "attract-verb-q2",
+          "type": "vocabulary",
+          "prompt": "A magnet will ____ iron and steel but not wood or plastic.",
+          "options": [
+            "distract",
+            "attract",
+            "extract",
+            "contract",
+            "subtract"
+          ],
+          "answer": "attract",
+          "explanationTr": "Mıknatıs demiri 'çeker'. distract 'dikkatini dağıtmak' demektir."
+        },
+        {
+          "key": "attract-verb-q3",
+          "type": "vocabulary",
+          "prompt": "By offering low taxes, the region hopes to ____ foreign companies.",
+          "options": [
+            "attract",
+            "subtract",
+            "detract",
+            "distract",
+            "extract"
+          ],
+          "answer": "attract",
+          "explanationTr": "Düşük vergi yabancı şirketleri 'çekmek' içindir."
+        }
+      ]
+    },
+    {
+      "key": "attraction-noun",
+      "lemma": "attraction",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "attract-verb",
+      "highlight": "tract",
+      "formationTr": "attract + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "çekim",
+        "ilgi çekici yer"
+      ],
+      "examples": [
+        {
+          "en": "The castle is the town's main tourist attraction.",
+          "tr": "Kale, kasabanın başlıca turistik yeridir."
+        },
+        {
+          "en": "The attraction between the two magnets is strong.",
+          "tr": "İki mıknatıs arasındaki çekim güçlüdür."
+        }
+      ],
+      "questions": [
+        {
+          "key": "attraction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The old lighthouse is the island's most popular tourist ____, with thousands of visitors each summer.",
+          "options": [
+            "application",
+            "attention",
+            "attraction",
+            "addiction",
+            "ambition"
+          ],
+          "answer": "attraction",
+          "explanationTr": "Binlerce kişinin gezdiği yer 'turistik yer'dir: tourist attraction."
+        },
+        {
+          "key": "attraction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "For many young people, the main ____ of city life is the variety of jobs available.",
+          "options": [
+            "reaction",
+            "extraction",
+            "construction",
+            "attraction",
+            "contraction"
+          ],
+          "answer": "attraction",
+          "explanationTr": "İş çeşitliliği şehir yaşamının 'çekici yanı'dır."
+        },
+        {
+          "key": "attraction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The force of ____ between the Earth and the Moon causes the tides.",
+          "options": [
+            "rejection",
+            "extraction",
+            "attraction",
+            "distraction",
+            "contraction"
+          ],
+          "answer": "attraction",
+          "explanationTr": "İki gök cismi arasındaki 'çekim' kuvveti gelgite neden olur."
+        }
+      ]
+    },
+    {
+      "key": "attractive-adjective",
+      "lemma": "attractive",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "attract-verb",
+      "highlight": "tract",
+      "formationTr": "attract + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "çekici, cazip"
+      ],
+      "examples": [
+        {
+          "en": "Low taxes make the country attractive to investors.",
+          "tr": "Düşük vergiler ülkeyi yatırımcılar için cazip kılıyor."
+        },
+        {
+          "en": "They live in an attractive old house.",
+          "tr": "Çekici, eski bir evde yaşıyorlar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "attractive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Low rents make the area ____ to students, many of whom move there every autumn.",
+          "options": [
+            "aggressive",
+            "abusive",
+            "attractive",
+            "passive",
+            "addictive"
+          ],
+          "answer": "attractive",
+          "explanationTr": "Öğrencilerin oraya taşınması düşük kiraların bölgeyi 'cazip' kıldığını gösterir."
+        },
+        {
+          "key": "attractive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The company made her an ____ offer, with a high salary and long holidays, and she accepted it.",
+          "options": [
+            "abstract",
+            "inactive",
+            "addictive",
+            "attractive",
+            "unattractive"
+          ],
+          "answer": "attractive",
+          "explanationTr": "Yüksek maaş ve uzun tatil teklifi 'cazip' yapar. Kabul etmesi de bunu gösterir."
+        },
+        {
+          "key": "attractive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The town looks far more ____ since the old factories were pulled down and trees were planted.",
+          "options": [
+            "addictive",
+            "abstract",
+            "attractive",
+            "protracted",
+            "destructive"
+          ],
+          "answer": "attractive",
+          "explanationTr": "Ağaç dikilen kasaba daha 'çekici' görünür."
+        }
+      ]
+    },
+    {
+      "key": "unattractive-adjective",
+      "lemma": "unattractive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "attractive-adjective",
+      "highlight": "tract",
+      "formationTr": "un- (olumsuz) + attractive",
+      "literalTr": null,
+      "meaningsTr": [
+        "çekici olmayan",
+        "cazip olmayan"
+      ],
+      "examples": [
+        {
+          "en": "The offer was financially unattractive.",
+          "tr": "Teklif mali açıdan cazip değildi."
+        },
+        {
+          "en": "The building is large, grey and unattractive.",
+          "tr": "Bina büyük, gri ve çekicilikten uzak."
+        }
+      ],
+      "questions": [
+        {
+          "key": "unattractive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Long hours and low pay make the job ____, so the hospital cannot find enough staff.",
+          "options": [
+            "unattractive",
+            "unlimited",
+            "unforgettable",
+            "unanimous",
+            "unconscious"
+          ],
+          "answer": "unattractive",
+          "explanationTr": "Uzun mesai ve düşük ücret işi 'cazip olmaktan çıkarır'."
+        },
+        {
+          "key": "unattractive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The hotel was ____ from the outside, but its rooms were surprisingly beautiful.",
+          "options": [
+            "attractive",
+            "unlimited",
+            "undecided",
+            "unemployed",
+            "unattractive"
+          ],
+          "answer": "unattractive",
+          "explanationTr": "'but' karşıtlık kurar: odalar güzel, dış görünüş 'çekici değil'."
+        },
+        {
+          "key": "unattractive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "High interest rates have made borrowing ____ to small businesses, so few of them are taking out loans.",
+          "options": [
+            "unattractive",
+            "unfamiliar",
+            "unanimous",
+            "attractive",
+            "unconscious"
+          ],
+          "answer": "unattractive",
+          "explanationTr": "Az işletme kredi çektiğine göre faizler borçlanmayı 'cazip olmaktan çıkarmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "extract-verb",
+      "lemma": "extract",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tract",
+      "formationTr": "ex- (dışarı) + tract (çekmek)",
+      "literalTr": "dışarı çekmek",
+      "meaningsTr": [
+        "çıkarmak, elde etmek"
+      ],
+      "examples": [
+        {
+          "en": "Oil is extracted from the seeds.",
+          "tr": "Yağ tohumlardan çıkarılır."
+        },
+        {
+          "en": "The dentist had to extract two teeth.",
+          "tr": "Diş hekimi iki diş çekmek zorunda kaldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "extract-verb-q1",
+          "type": "preposition",
+          "prompt": "Scientists have managed to extract DNA ____ a bone that is 400,000 years old.",
+          "options": [
+            "from",
+            "by",
+            "to",
+            "at",
+            "with"
+          ],
+          "answer": "from",
+          "explanationTr": "Bir şeyin içinden çıkarmak 'extract from' ile söylenir."
+        },
+        {
+          "key": "extract-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Olive oil is ____ by pressing the olives soon after they are picked.",
+          "options": [
+            "subtracted",
+            "extracted",
+            "attracted",
+            "distracted",
+            "contracted"
+          ],
+          "answer": "extracted",
+          "explanationTr": "Zeytin sıkılarak yağ 'çıkarılır'. ex- 'dışarı', tract 'çekmek' demektir."
+        },
+        {
+          "key": "extract-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Special machines are used to ____ salt from sea water so that it can be drunk.",
+          "options": [
+            "attract",
+            "extract",
+            "distract",
+            "contract",
+            "detract"
+          ],
+          "answer": "extract",
+          "explanationTr": "Tuz deniz suyundan 'çıkarılır, ayrıştırılır': extract something from."
+        }
+      ]
+    },
+    {
+      "key": "extraction-noun",
+      "lemma": "extraction",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "extract-verb",
+      "highlight": "tract",
+      "formationTr": "extract + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "çıkarma, elde etme"
+      ],
+      "examples": [
+        {
+          "en": "The extraction of gold pollutes nearby rivers.",
+          "tr": "Altın çıkarılması yakındaki nehirleri kirletiyor."
+        },
+        {
+          "en": "Tooth extraction is a common procedure.",
+          "tr": "Diş çekimi yaygın bir işlemdir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "extraction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of coal from deep mines is both expensive and dangerous for workers.",
+          "options": [
+            "expectation",
+            "exaggeration",
+            "explanation",
+            "extraction",
+            "exhibition"
+          ],
+          "answer": "extraction",
+          "explanationTr": "Derin madenlerde pahalı ve tehlikeli olan şey kömürün 'çıkarılması'dır."
+        },
+        {
+          "key": "extraction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ of oil from olives was once done by hand with heavy stones.",
+          "options": [
+            "contraction",
+            "distraction",
+            "reaction",
+            "extraction",
+            "attraction"
+          ],
+          "answer": "extraction",
+          "explanationTr": "Zeytinden yağ 'çıkarma' işlemi anlatılıyor: extraction of ... from."
+        },
+        {
+          "key": "extraction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "After the ____ of a tooth, patients should avoid hot drinks for a day.",
+          "options": [
+            "distraction",
+            "attraction",
+            "contraction",
+            "abstraction",
+            "extraction"
+          ],
+          "answer": "extraction",
+          "explanationTr": "'the extraction of a tooth': diş çekimi."
+        }
+      ]
+    },
+    {
+      "key": "contract-noun",
+      "lemma": "contract",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tract",
+      "formationTr": "con- (birlikte) + tract (çekmek)",
+      "literalTr": "tarafları bir araya çeken",
+      "meaningsTr": [
+        "sözleşme"
+      ],
+      "examples": [
+        {
+          "en": "Both sides signed the contract yesterday.",
+          "tr": "İki taraf dün sözleşmeyi imzaladı."
+        },
+        {
+          "en": "She works on a two-year contract.",
+          "tr": "İki yıllık sözleşmeyle çalışıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "contract-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Before starting the job, read the ____ carefully and sign it only if you accept its terms.",
+          "options": [
+            "concert",
+            "contract",
+            "conduct",
+            "contact",
+            "contrast"
+          ],
+          "answer": "contract",
+          "explanationTr": "Şartları kabul edilip imzalanan belge 'sözleşme'dir. 'contact' ve 'contrast' ile karıştırmayın."
+        },
+        {
+          "key": "contract-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The builder broke the ____ by failing to finish the work on time, so he had to pay a fine.",
+          "options": [
+            "contract",
+            "contact",
+            "contrast",
+            "extract",
+            "abstract"
+          ],
+          "answer": "contract",
+          "explanationTr": "'break a contract': sözleşmeyi bozmak. Ceza ödemesi ipucudur."
+        },
+        {
+          "key": "contract-noun-q3",
+          "type": "vocabulary",
+          "prompt": "She has signed a two-year ____ with a publishing company.",
+          "options": [
+            "abstract",
+            "extract",
+            "contract",
+            "contrast",
+            "contact"
+          ],
+          "answer": "contract",
+          "explanationTr": "İmzalanan ve iki yıl süren şey 'sözleşme'dir."
+        }
+      ]
+    },
+    {
+      "key": "contract-verb",
+      "lemma": "contract",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "tract",
+      "formationTr": "con- (birlikte) + tract (çekmek)",
+      "literalTr": "bir araya çekilmek",
+      "meaningsTr": [
+        "büzülmek, küçülmek",
+        "(hastalığa) yakalanmak"
+      ],
+      "examples": [
+        {
+          "en": "Metals contract when they cool.",
+          "tr": "Metaller soğuyunca büzülür."
+        },
+        {
+          "en": "He contracted malaria during his trip.",
+          "tr": "Yolculuğu sırasında sıtmaya yakalandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "contract-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The pupils of your eyes ____ in bright light so that less light can enter.",
+          "options": [
+            "confess",
+            "complain",
+            "compete",
+            "conclude",
+            "contract"
+          ],
+          "answer": "contract",
+          "explanationTr": "Işık az girsin diye göz bebeği 'küçülür, büzülür'."
+        },
+        {
+          "key": "contract-verb-q2",
+          "type": "vocabulary",
+          "prompt": "During the crisis, the economy ____ by six per cent, and thousands of firms closed.",
+          "options": [
+            "subtracted",
+            "attracted",
+            "distracted",
+            "expanded",
+            "contracted"
+          ],
+          "answer": "contracted",
+          "explanationTr": "Binlerce firma kapandığına göre ekonomi 'küçülmüştür'. expand 'büyümek' tersidir."
+        },
+        {
+          "key": "contract-verb-q3",
+          "type": "vocabulary",
+          "prompt": "He ____ malaria while he was working in a rural hospital in Africa.",
+          "options": [
+            "contracted",
+            "distracted",
+            "attracted",
+            "contacted",
+            "extracted"
+          ],
+          "answer": "contracted",
+          "explanationTr": "'contract a disease': hastalığa yakalanmak. contacted 'iletişime geçti' demektir, karıştırma."
+        }
+      ]
+    },
+    {
+      "key": "contraction-noun",
+      "lemma": "contraction",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "contract-verb",
+      "highlight": "tract",
+      "formationTr": "contract + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kasılma",
+        "küçülme"
+      ],
+      "examples": [
+        {
+          "en": "The contraction of the heart pushes blood into the arteries.",
+          "tr": "Kalbin kasılması kanı atardamarlara iter."
+        },
+        {
+          "en": "The economy faces a contraction of two per cent.",
+          "tr": "Ekonomi yüzde ikilik bir küçülmeyle karşı karşıya."
+        }
+      ],
+      "questions": [
+        {
+          "key": "contraction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The midwife measured the time between one ____ and the next to see how close the birth was.",
+          "options": [
+            "contribution",
+            "contraction",
+            "connection",
+            "confession",
+            "competition"
+          ],
+          "answer": "contraction",
+          "explanationTr": "Doğuma ne kadar kaldığı iki 'kasılma' arasındaki süreden anlaşılır."
+        },
+        {
+          "key": "contraction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ of the metal in cold weather can cause gaps to appear between the rails.",
+          "options": [
+            "distraction",
+            "extraction",
+            "construction",
+            "contraction",
+            "attraction"
+          ],
+          "answer": "contraction",
+          "explanationTr": "Metal soğukta 'büzülür' ve raylar arasında boşluk oluşur."
+        },
+        {
+          "key": "contraction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A sudden, painful ____ of the leg muscles often wakes people at night.",
+          "options": [
+            "distraction",
+            "contraction",
+            "attraction",
+            "subtraction",
+            "extraction"
+          ],
+          "answer": "contraction",
+          "explanationTr": "Bacak kasının ani ve ağrılı 'kasılması' kramptır."
+        }
+      ]
+    },
+    {
+      "key": "contractor-noun",
+      "lemma": "contractor",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "contract-noun",
+      "highlight": "tract",
+      "formationTr": "contract + -or (yapan)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yüklenici, müteahhit"
+      ],
+      "examples": [
+        {
+          "en": "The contractor finished the building ahead of schedule.",
+          "tr": "Müteahhit binayı planlanandan önce bitirdi."
+        },
+        {
+          "en": "The city hired a private contractor to repair the roads.",
+          "tr": "Belediye yolları onarması için özel bir yüklenici tuttu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "contractor-noun-q1",
+          "type": "vocabulary",
+          "prompt": "We had to sue the ____ because the walls of our new house cracked within a month.",
+          "options": [
+            "contractor",
+            "narrator",
+            "spectator",
+            "ancestor",
+            "conductor"
+          ],
+          "answer": "contractor",
+          "explanationTr": "Yeni evi yapan, duvarlar çatlayınca dava edilen kişi 'yüklenici, müteahhit'tir."
+        },
+        {
+          "key": "contractor-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ promised that the new kitchen would be ready in three weeks, but the work took two months.",
+          "options": [
+            "conductor",
+            "opponent",
+            "contractor",
+            "spectator",
+            "ancestor"
+          ],
+          "answer": "contractor",
+          "explanationTr": "Mutfağı yapmayı üstlenen kişi 'yüklenici'dir. Sözü veren ve işi yapan odur."
+        },
+        {
+          "key": "contractor-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Instead of using its own staff, the hospital pays an outside ____ to do the cleaning.",
+          "options": [
+            "narrator",
+            "ancestor",
+            "spectator",
+            "opponent",
+            "contractor"
+          ],
+          "answer": "contractor",
+          "explanationTr": "Kendi çalışanı yerine dışarıdan para ödenen taraf 'yüklenici' firmadır."
+        }
+      ]
+    },
+    {
+      "key": "distract-verb",
+      "lemma": "distract",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tract",
+      "formationTr": "dis- (ayrı) + tract (çekmek)",
+      "literalTr": "başka yöne çekmek",
+      "meaningsTr": [
+        "dikkatini dağıtmak"
+      ],
+      "examples": [
+        {
+          "en": "Loud music distracts me when I study.",
+          "tr": "Yüksek sesli müzik çalışırken dikkatimi dağıtıyor."
+        },
+        {
+          "en": "Mobile phones distract drivers.",
+          "tr": "Cep telefonları sürücülerin dikkatini dağıtır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "distract-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Please do not ____ the surgeon with questions during the operation.",
+          "options": [
+            "distribute",
+            "discuss",
+            "distract",
+            "disguise",
+            "discover"
+          ],
+          "answer": "distract",
+          "explanationTr": "Ameliyat sırasında soru sormak cerrahın 'dikkatini dağıtır'."
+        },
+        {
+          "key": "distract-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Please do not talk to the bus driver, as it may ____ him.",
+          "options": [
+            "attract",
+            "extract",
+            "distract",
+            "subtract",
+            "contract"
+          ],
+          "answer": "distract",
+          "explanationTr": "Sürücüyle konuşmak 'dikkatini dağıtır'. attract 'çekmek' demektir."
+        },
+        {
+          "key": "distract-verb-q3",
+          "type": "vocabulary",
+          "prompt": "She was so ____ by the noise outside that she could not finish her homework.",
+          "options": [
+            "attracted",
+            "distracted",
+            "motivated",
+            "contracted",
+            "extracted"
+          ],
+          "answer": "distracted",
+          "explanationTr": "Ödevini bitiremediğine göre gürültü 'dikkatini dağıtmıştır': be distracted by."
+        }
+      ]
+    },
+    {
+      "key": "distraction-noun",
+      "lemma": "distraction",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "distract-verb",
+      "highlight": "tract",
+      "formationTr": "distract + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "dikkat dağıtan şey",
+        "dikkat dağınıklığı"
+      ],
+      "examples": [
+        {
+          "en": "Turn off your phone to avoid distractions.",
+          "tr": "Dikkat dağıtan şeylerden kaçınmak için telefonunu kapat."
+        },
+        {
+          "en": "Driver distraction causes thousands of accidents.",
+          "tr": "Sürücülerin dikkat dağınıklığı binlerce kazaya yol açıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "distraction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "She prefers studying in the library because there is less ____ there than at home.",
+          "options": [
+            "distribution",
+            "destruction",
+            "distraction",
+            "destination",
+            "description"
+          ],
+          "answer": "distraction",
+          "explanationTr": "Kütüphanenin tercih edilmesi 'dikkat dağıtan şeylerin' az olmasındandır."
+        },
+        {
+          "key": "distraction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "With no television or other ____ in the cabin, she finished writing the book in a month.",
+          "options": [
+            "distractions",
+            "attractions",
+            "contractions",
+            "destructions",
+            "extractions"
+          ],
+          "answer": "distractions",
+          "explanationTr": "Kitabın çabuk bitmesi, kulübede 'dikkat dağıtan şey' olmamasına bağlanıyor. attraction 'ilgi çekici yer' demektir."
+        },
+        {
+          "key": "distraction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "For the patients, the weekly concert is a welcome ____ from their worries.",
+          "options": [
+            "subtraction",
+            "extraction",
+            "destruction",
+            "distraction",
+            "contraction"
+          ],
+          "answer": "distraction",
+          "explanationTr": "'a welcome distraction from': dertlerden uzaklaştıran hoş bir şey. Burada olumlu anlamdadır."
+        }
+      ]
+    },
+    {
+      "key": "subtract-verb",
+      "lemma": "subtract",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tract",
+      "formationTr": "sub- (alttan) + tract (çekmek)",
+      "literalTr": "alttan çekmek",
+      "meaningsTr": [
+        "(sayı) çıkarmak"
+      ],
+      "examples": [
+        {
+          "en": "Subtract the costs from the total income.",
+          "tr": "Toplam gelirden maliyetleri çıkarın."
+        },
+        {
+          "en": "If you subtract 4 from 10, you get 6.",
+          "tr": "10'dan 4 çıkarırsan 6 kalır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "subtract-verb-q1",
+          "type": "vocabulary",
+          "prompt": "To work out your age, ____ the year you were born from the current year.",
+          "options": [
+            "support",
+            "subtract",
+            "subscribe",
+            "submit",
+            "suggest"
+          ],
+          "answer": "subtract",
+          "explanationTr": "Yaşı bulmak için bugünkü yıldan doğum yılı 'çıkarılır': subtract A from B."
+        },
+        {
+          "key": "subtract-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Once you ____ the weight of the empty box, the fruit itself weighs only two kilos.",
+          "options": [
+            "distract",
+            "extract",
+            "subtract",
+            "attract",
+            "multiply"
+          ],
+          "answer": "subtract",
+          "explanationTr": "Yalnızca meyvenin ağırlığını bulmak için boş kutunun ağırlığı 'çıkarılır'."
+        },
+        {
+          "key": "subtract-verb-q3",
+          "type": "vocabulary",
+          "prompt": "To calculate a person's age, ____ the year of birth from the current year.",
+          "options": [
+            "divide",
+            "contract",
+            "distract",
+            "subtract",
+            "attract"
+          ],
+          "answer": "subtract",
+          "explanationTr": "Yaş bulmak için doğum yılı bugünkü yıldan 'çıkarılır'."
+        }
+      ]
+    },
+    {
+      "key": "abstract-adjective",
+      "lemma": "abstract",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tract",
+      "formationTr": "abs- (-den uzağa) + tract (çekilmiş)",
+      "literalTr": "somuttan uzağa çekilmiş",
+      "meaningsTr": [
+        "soyut"
+      ],
+      "examples": [
+        {
+          "en": "Justice is an abstract concept.",
+          "tr": "Adalet soyut bir kavramdır."
+        },
+        {
+          "en": "Young children struggle with abstract ideas.",
+          "tr": "Küçük çocuklar soyut düşüncelerde zorlanır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "abstract-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Small children understand concrete objects more easily than ____ ideas such as freedom and justice.",
+          "options": [
+            "accurate",
+            "adjacent",
+            "ancient",
+            "absent",
+            "abstract"
+          ],
+          "answer": "abstract",
+          "explanationTr": "'concrete' (somut) kelimesinin zıddı 'soyut'tur; özgürlük ve adalet örnek verilmiştir."
+        },
+        {
+          "key": "abstract-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The professor used everyday examples to make the ____ theory easier to understand.",
+          "options": [
+            "abstract",
+            "attractive",
+            "concrete",
+            "simple",
+            "distracted"
+          ],
+          "answer": "abstract",
+          "explanationTr": "Günlük örneklerle kolaylaştırılan kuram 'soyut'tur. concrete 'somut' tam tersidir."
+        },
+        {
+          "key": "abstract-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Her early paintings show real people and places, but her later work is entirely ____.",
+          "options": [
+            "realistic",
+            "abstract",
+            "concrete",
+            "distracted",
+            "protracted"
+          ],
+          "answer": "abstract",
+          "explanationTr": "Gerçek kişi ve yerlerin karşısına 'soyut' resim konuyor."
+        }
+      ]
+    },
+    {
+      "key": "abstract-noun",
+      "lemma": "abstract",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "abstract-adjective",
+      "highlight": "tract",
+      "formationTr": "abs- (-den uzağa) + tract (çekilmiş)",
+      "literalTr": "metinden çekilip alınan",
+      "meaningsTr": [
+        "(makalede) özet"
+      ],
+      "examples": [
+        {
+          "en": "The abstract should not exceed 250 words.",
+          "tr": "Özet 250 kelimeyi geçmemelidir."
+        },
+        {
+          "en": "I read only the abstract of the article.",
+          "tr": "Makalenin yalnızca özetini okudum."
+        }
+      ],
+      "questions": [
+        {
+          "key": "abstract-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ at the beginning of the article summarises its aims, methods and results in 200 words.",
+          "options": [
+            "abstract",
+            "absence",
+            "abuse",
+            "appendix",
+            "accent"
+          ],
+          "answer": "abstract",
+          "explanationTr": "Makalenin başında amaç, yöntem ve sonucu kısaca veren bölüm 'özet'tir."
+        },
+        {
+          "key": "abstract-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The journal asks authors to begin each paper with a short ____ of its aims, methods and results.",
+          "options": [
+            "contract",
+            "contrast",
+            "extraction",
+            "appendix",
+            "abstract"
+          ],
+          "answer": "abstract",
+          "explanationTr": "Amaç, yöntem ve sonuçların kısaca verildiği bölüm 'özet'tir."
+        },
+        {
+          "key": "abstract-noun-q3",
+          "type": "vocabulary",
+          "prompt": "To take part in the conference, you must send an ____ of no more than 250 words describing your study.",
+          "options": [
+            "instrument",
+            "attraction",
+            "abstract",
+            "objection",
+            "extraction"
+          ],
+          "answer": "abstract",
+          "explanationTr": "Çalışmayı 250 kelimede anlatan metin 'özet'tir."
+        }
+      ]
+    },
+    {
+      "key": "detract-verb",
+      "lemma": "detract",
+      "pos": "verb",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "tract",
+      "formationTr": "de- (-den aşağı) + tract (çekmek)",
+      "literalTr": "aşağı çekmek",
+      "meaningsTr": [
+        "(değerini) azaltmak, gölgelemek"
+      ],
+      "examples": [
+        {
+          "en": "Small mistakes do not detract from the value of the book.",
+          "tr": "Küçük hatalar kitabın değerini azaltmaz."
+        },
+        {
+          "en": "The noise detracted from our enjoyment of the concert.",
+          "tr": "Gürültü konserden aldığımız keyfi azalttı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "detract-verb-q1",
+          "type": "preposition",
+          "prompt": "A few spelling mistakes do not detract ____ the overall quality of the thesis.",
+          "options": [
+            "at",
+            "from",
+            "for",
+            "with",
+            "on"
+          ],
+          "answer": "from",
+          "explanationTr": "Değerini azaltmak 'detract from' ile söylenir."
+        },
+        {
+          "key": "detract-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The ugly car park ____ from the beauty of the old mosque beside it.",
+          "options": [
+            "distracts",
+            "contracts",
+            "extracts",
+            "subtracts",
+            "detracts"
+          ],
+          "answer": "detracts",
+          "explanationTr": "'detract from': değerini azaltmak, gölgelemek. Çirkin otopark caminin güzelliğini gölgeler."
+        },
+        {
+          "key": "detract-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The minor errors in the book should not ____ from its importance as a historical source.",
+          "options": [
+            "detract",
+            "benefit",
+            "extract",
+            "result",
+            "suffer"
+          ],
+          "answer": "detract",
+          "explanationTr": "Küçük hatalar kitabın önemini 'azaltmamalıdır': detract from."
+        }
+      ]
+    },
+    {
+      "key": "protracted-adjective",
+      "lemma": "protracted",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "tract",
+      "formationTr": "pro- (ileri) + tract (çekmek) + -ed",
+      "literalTr": "ileri doğru çekilmiş",
+      "meaningsTr": [
+        "uzayan, uzun süren"
+      ],
+      "examples": [
+        {
+          "en": "The two countries fought a protracted war.",
+          "tr": "İki ülke uzun süren bir savaş yaptı."
+        },
+        {
+          "en": "After protracted talks, a deal was reached.",
+          "tr": "Uzayıp giden görüşmelerin ardından anlaşma sağlandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "protracted-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "After ____ negotiations lasting almost four years, the two countries finally signed the treaty.",
+          "options": [
+            "predicted",
+            "prohibited",
+            "protracted",
+            "promoted",
+            "protected"
+          ],
+          "answer": "protracted",
+          "explanationTr": "Dört yıl süren görüşmeler 'uzayıp giden' görüşmelerdir."
+        },
+        {
+          "key": "protracted-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ strike, now in its seventh month, has cost the company millions.",
+          "options": [
+            "brief",
+            "protracted",
+            "contracted",
+            "attractive",
+            "projected"
+          ],
+          "answer": "protracted",
+          "explanationTr": "Yedinci ayına giren grev 'uzayan' bir grevdir. brief 'kısa' tersi olurdu."
+        },
+        {
+          "key": "protracted-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "To avoid a ____ court case, the two sides agreed to settle the matter quickly and privately.",
+          "options": [
+            "subtracted",
+            "contracted",
+            "rapid",
+            "protracted",
+            "distracted"
+          ],
+          "answer": "protracted",
+          "explanationTr": "Hızlı çözmek istemeleri 'uzun süren' davadan kaçındıklarını gösterir. rapid 'hızlı' tersi olurdu."
+        }
+      ]
+    }
+  ]
+}

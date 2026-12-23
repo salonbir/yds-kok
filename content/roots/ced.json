@@ -1,0 +1,1330 @@
+{
+  "key": "ced",
+  "form": "ced / ceed / cess",
+  "meaningTr": "gitmek, ilerlemek",
+  "origin": "Latince cedere (cess-): gitmek, çekilmek, yol vermek",
+  "order": 18,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "cedar",
+      "reasonTr": "'Sedir ağacı' anlamındaki bu kelime Yunanca kedros kelimesinden gelir. 'ced' harfleri burada gitmek demek değildir."
+    },
+    {
+      "word": "princess",
+      "reasonTr": "'cess' harfleri rastlantıdır; kelime Latince princeps (ilk, önder) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "proceed-verb",
+      "lemma": "proceed",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ceed",
+      "formationTr": "pro- (ileri) + ceed (gitmek)",
+      "literalTr": "ileri gitmek",
+      "meaningsTr": [
+        "ilerlemek, devam etmek"
+      ],
+      "examples": [
+        {
+          "en": "Passengers should proceed to gate six.",
+          "tr": "Yolcular altı numaralı kapıya ilerlesin."
+        },
+        {
+          "en": "The work is proceeding according to plan.",
+          "tr": "İş plana göre ilerliyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "proceed-verb-q1",
+          "type": "vocabulary",
+          "prompt": "After a short delay caused by a power cut, the meeting ____ as normal.",
+          "options": [
+            "proceeded",
+            "preceded",
+            "succeeded",
+            "exceeded",
+            "receded"
+          ],
+          "answer": "proceeded",
+          "explanationTr": "Kısa gecikmeden sonra toplantı normal biçimde 'devam etmiştir'. exceed 'aşmak' demektir."
+        },
+        {
+          "key": "proceed-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The builders cannot ____ with the project until they get official permission.",
+          "options": [
+            "exceed",
+            "proceed",
+            "recede",
+            "succeed",
+            "precede"
+          ],
+          "answer": "proceed",
+          "explanationTr": "'proceed with something': bir işe devam etmek. İzin gelmeden sürdüremezler."
+        },
+        {
+          "key": "proceed-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Check your answers to part one before you ____ to part two.",
+          "options": [
+            "succeed",
+            "concede",
+            "recede",
+            "proceed",
+            "exceed"
+          ],
+          "answer": "proceed",
+          "explanationTr": "Birinci bölümden ikinciye 'geçmek, ilerlemek' anlatılıyor."
+        }
+      ]
+    },
+    {
+      "key": "procedure-noun",
+      "lemma": "procedure",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "proceed-verb",
+      "highlight": "ced",
+      "formationTr": "pro- (ileri) + ced (gitmek) + -ure (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "işlem, yöntem",
+        "prosedür"
+      ],
+      "examples": [
+        {
+          "en": "The safety procedure is explained on page two.",
+          "tr": "Güvenlik prosedürü ikinci sayfada açıklanıyor."
+        },
+        {
+          "en": "It is a simple medical procedure.",
+          "tr": "Bu, basit bir tıbbi işlemdir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "procedure-noun-q1",
+          "type": "vocabulary",
+          "prompt": "All laboratory staff must follow the correct ____ when handling dangerous chemicals.",
+          "options": [
+            "pleasure",
+            "pressure",
+            "failure",
+            "departure",
+            "procedure"
+          ],
+          "answer": "procedure",
+          "explanationTr": "Tehlikeli kimyasallarla çalışırken doğru 'yönteme, prosedüre' uyulur."
+        },
+        {
+          "key": "procedure-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The surgeon explained that the ____ would take only twenty minutes.",
+          "options": [
+            "treasure",
+            "signature",
+            "procedure",
+            "exposure",
+            "furniture"
+          ],
+          "answer": "procedure",
+          "explanationTr": "Cerrahın yirmi dakika süreceğini söylediği şey tıbbi 'işlem'dir."
+        },
+        {
+          "key": "procedure-noun-q3",
+          "type": "vocabulary",
+          "prompt": "What is the usual ____ for making a complaint about a police officer?",
+          "options": [
+            "procedure",
+            "literature",
+            "creature",
+            "pressure",
+            "closure"
+          ],
+          "answer": "procedure",
+          "explanationTr": "Şikâyette izlenen resmî 'yol, yöntem' soruluyor."
+        }
+      ]
+    },
+    {
+      "key": "process-noun",
+      "lemma": "process",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "proceed-verb",
+      "highlight": "cess",
+      "formationTr": "pro- (ileri) + cess (gidiş)",
+      "literalTr": "ileri gidiş",
+      "meaningsTr": [
+        "süreç"
+      ],
+      "examples": [
+        {
+          "en": "Learning a language is a slow process.",
+          "tr": "Dil öğrenmek yavaş bir süreçtir."
+        },
+        {
+          "en": "The factory uses a new process to clean water.",
+          "tr": "Fabrika suyu temizlemek için yeni bir yöntem kullanıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "process-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Photosynthesis is the ____ by which plants turn sunlight into energy.",
+          "options": [
+            "excess",
+            "process",
+            "recess",
+            "success",
+            "access"
+          ],
+          "answer": "process",
+          "explanationTr": "Fotosentez, ışığı enerjiye çeviren bir 'süreç'tir. access 'erişim' demektir."
+        },
+        {
+          "key": "process-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Ageing is a natural ____ that nobody can stop.",
+          "options": [
+            "congress",
+            "success",
+            "access",
+            "process",
+            "recession"
+          ],
+          "answer": "process",
+          "explanationTr": "Yaşlanmak durdurulamayan doğal bir 'süreç'tir."
+        },
+        {
+          "key": "process-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The country is in the ____ of changing its education system.",
+          "options": [
+            "progress",
+            "excess",
+            "process",
+            "access",
+            "success"
+          ],
+          "answer": "process",
+          "explanationTr": "'in the process of doing something': bir şeyi yapma sürecinde olmak."
+        }
+      ]
+    },
+    {
+      "key": "exceed-verb",
+      "lemma": "exceed",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ceed",
+      "formationTr": "ex- (dışarı) + ceed (gitmek)",
+      "literalTr": "sınırın dışına gitmek",
+      "meaningsTr": [
+        "aşmak, geçmek"
+      ],
+      "examples": [
+        {
+          "en": "Do not exceed the speed limit.",
+          "tr": "Hız sınırını aşmayın."
+        },
+        {
+          "en": "The cost will not exceed one thousand dollars.",
+          "tr": "Maliyet bin doları geçmeyecek."
+        }
+      ],
+      "questions": [
+        {
+          "key": "exceed-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The number of visitors ____ all expectations, reaching two million in the first year.",
+          "options": [
+            "proceeded",
+            "succeeded",
+            "conceded",
+            "preceded",
+            "exceeded"
+          ],
+          "answer": "exceeded",
+          "explanationTr": "Sayı bütün beklentileri 'aşmıştır'. succeed 'başarmak' demektir."
+        },
+        {
+          "key": "exceed-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Your essay will not be accepted if it ____ three hundred words.",
+          "options": [
+            "succeeds",
+            "recedes",
+            "precedes",
+            "proceeds",
+            "exceeds"
+          ],
+          "answer": "exceeds",
+          "explanationTr": "Üç yüz kelimeyi 'aşan' yazı kabul edilmez."
+        },
+        {
+          "key": "exceed-verb-q3",
+          "type": "vocabulary",
+          "prompt": "In some cities, air pollution regularly ____ the level considered safe.",
+          "options": [
+            "exceeds",
+            "concedes",
+            "succeeds",
+            "intercedes",
+            "proceeds"
+          ],
+          "answer": "exceeds",
+          "explanationTr": "Kirlilik güvenli sayılan düzeyi 'aşar'."
+        }
+      ]
+    },
+    {
+      "key": "excess-noun",
+      "lemma": "excess",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "exceed-verb",
+      "highlight": "cess",
+      "formationTr": "ex- (dışarı) + cess (gidiş)",
+      "literalTr": "sınırı aşma",
+      "meaningsTr": [
+        "fazlalık, aşırılık"
+      ],
+      "examples": [
+        {
+          "en": "There is an excess of supply in the oil market.",
+          "tr": "Petrol piyasasında arz fazlası var."
+        },
+        {
+          "en": "He drank to excess and ruined his health.",
+          "tr": "Aşırı içip sağlığını bozdu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "excess-noun-q1",
+          "type": "vocabulary",
+          "prompt": "An ____ of salt in the diet can raise blood pressure.",
+          "options": [
+            "access",
+            "absence",
+            "excess",
+            "exit",
+            "essence"
+          ],
+          "answer": "excess",
+          "explanationTr": "Tansiyonu yükselten, tuzun 'fazlası'dır. absence 'yokluk' tersini söyler."
+        },
+        {
+          "key": "excess-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Drivers whose speed was in ____ of 150 kilometres an hour lost their licences.",
+          "options": [
+            "success",
+            "excess",
+            "process",
+            "recess",
+            "access"
+          ],
+          "answer": "excess",
+          "explanationTr": "'in excess of': -den fazla, -in üzerinde."
+        },
+        {
+          "key": "excess-noun-q3",
+          "type": "vocabulary",
+          "prompt": "After a good harvest, farmers sold the ____ to neighbouring countries.",
+          "options": [
+            "access",
+            "success",
+            "process",
+            "excess",
+            "recess"
+          ],
+          "answer": "excess",
+          "explanationTr": "Komşulara satılan şey, ihtiyaçtan 'fazla olan' üründür."
+        }
+      ]
+    },
+    {
+      "key": "excessive-adjective",
+      "lemma": "excessive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "excess-noun",
+      "highlight": "cess",
+      "formationTr": "excess + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "aşırı, gereğinden fazla"
+      ],
+      "examples": [
+        {
+          "en": "Excessive exercise can harm the joints.",
+          "tr": "Aşırı egzersiz eklemlere zarar verebilir."
+        },
+        {
+          "en": "Many people think the price is excessive.",
+          "tr": "Pek çok kişi fiyatın aşırı olduğunu düşünüyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "excessive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Doctors warn that ____ use of antibiotics makes bacteria more resistant.",
+          "options": [
+            "moderate",
+            "progressive",
+            "impressive",
+            "excessive",
+            "successive"
+          ],
+          "answer": "excessive",
+          "explanationTr": "Bakterileri dirençli yapan, 'aşırı' kullanımdır. moderate 'ölçülü' tersini söyler."
+        },
+        {
+          "key": "excessive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The police were accused of using ____ force against peaceful protesters.",
+          "options": [
+            "successive",
+            "excessive",
+            "exclusive",
+            "accessible",
+            "expressive"
+          ],
+          "answer": "excessive",
+          "explanationTr": "Barışçı göstericilere karşı kullanılan güç 'aşırı'dır."
+        },
+        {
+          "key": "excessive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "A twenty-hour working day is clearly ____ and should not be allowed.",
+          "options": [
+            "successive",
+            "recessive",
+            "excessive",
+            "impressive",
+            "inclusive"
+          ],
+          "answer": "excessive",
+          "explanationTr": "Yirmi saatlik çalışma günü 'aşırı'dır ve izin verilmemelidir."
+        }
+      ]
+    },
+    {
+      "key": "succeed-verb",
+      "lemma": "succeed",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ceed",
+      "formationTr": "suc- (arkadan) + ceed (gitmek)",
+      "literalTr": "arkasından gitmek",
+      "meaningsTr": [
+        "başarmak",
+        "(birinin) yerine geçmek"
+      ],
+      "examples": [
+        {
+          "en": "She succeeded in passing the exam.",
+          "tr": "Sınavı geçmeyi başardı."
+        },
+        {
+          "en": "He succeeded his father as king.",
+          "tr": "Babasının yerine kral oldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "succeed-verb-q1",
+          "type": "vocabulary",
+          "prompt": "After five failed attempts, the climber finally ____ in reaching the top.",
+          "options": [
+            "preceded",
+            "proceeded",
+            "exceeded",
+            "receded",
+            "succeeded"
+          ],
+          "answer": "succeeded",
+          "explanationTr": "'succeed in doing something': bir şeyi başarmak. finally ve failed attempts ipucudur."
+        },
+        {
+          "key": "succeed-verb-q2",
+          "type": "vocabulary",
+          "prompt": "When the president retires, she will be ____ by her deputy.",
+          "options": [
+            "succeeded",
+            "proceeded",
+            "conceded",
+            "exceeded",
+            "accessed"
+          ],
+          "answer": "succeeded",
+          "explanationTr": "Başkan emekli olunca yardımcısı onun 'yerine geçer'."
+        },
+        {
+          "key": "succeed-verb-q3",
+          "type": "vocabulary",
+          "prompt": "New businesses rarely ____ without careful planning and enough money.",
+          "options": [
+            "exceed",
+            "recede",
+            "concede",
+            "precede",
+            "succeed"
+          ],
+          "answer": "succeed",
+          "explanationTr": "Plansız ve parasız işletmeler seyrek olarak 'başarılı olur'."
+        }
+      ]
+    },
+    {
+      "key": "success-noun",
+      "lemma": "success",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "succeed-verb",
+      "highlight": "cess",
+      "formationTr": "suc- (arkadan) + cess (gidiş)",
+      "literalTr": null,
+      "meaningsTr": [
+        "başarı"
+      ],
+      "examples": [
+        {
+          "en": "Hard work is the key to success.",
+          "tr": "Çok çalışmak başarının anahtarıdır."
+        },
+        {
+          "en": "The concert was a great success.",
+          "tr": "Konser büyük bir başarıydı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "success-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The film was an unexpected ____, earning ten times what it had cost.",
+          "options": [
+            "success",
+            "access",
+            "excess",
+            "failure",
+            "process"
+          ],
+          "answer": "success",
+          "explanationTr": "Maliyetinin on katını kazandığına göre film bir 'başarı'dır. failure 'başarısızlık' tersidir."
+        },
+        {
+          "key": "success-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The rescue team tried to restart his heart, but without ____.",
+          "options": [
+            "excess",
+            "access",
+            "success",
+            "recess",
+            "process"
+          ],
+          "answer": "success",
+          "explanationTr": "'without success': başaramadan. but olumsuz sonucu gösterir."
+        },
+        {
+          "key": "success-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The operation has a ____ rate of ninety per cent, so patients need not worry.",
+          "options": [
+            "recession",
+            "progress",
+            "process",
+            "success",
+            "profession"
+          ],
+          "answer": "success",
+          "explanationTr": "'success rate': başarı oranı. Yüzde doksan olması endişeyi azaltır."
+        }
+      ]
+    },
+    {
+      "key": "successful-adjective",
+      "lemma": "successful",
+      "pos": "adjective",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "success-noun",
+      "highlight": "cess",
+      "formationTr": "success + -ful (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "başarılı"
+      ],
+      "examples": [
+        {
+          "en": "He is a successful lawyer.",
+          "tr": "O başarılı bir avukat."
+        },
+        {
+          "en": "The treatment was successful, and she went home.",
+          "tr": "Tedavi başarılı oldu ve evine gitti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "successful-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The campaign against smoking has been highly ____: the number of smokers has halved.",
+          "options": [
+            "excessive",
+            "successful",
+            "harmful",
+            "successive",
+            "stressful"
+          ],
+          "answer": "successful",
+          "explanationTr": "Sigara içenler yarıya indiğine göre kampanya 'başarılı'dır. successive 'art arda' demektir."
+        },
+        {
+          "key": "successful-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Only three of the forty candidates were ____ and were offered a job.",
+          "options": [
+            "unsuccessful",
+            "accessible",
+            "forgetful",
+            "successful",
+            "successive"
+          ],
+          "answer": "successful",
+          "explanationTr": "İş teklif edilen üç aday 'başarılı' olmuştur."
+        },
+        {
+          "key": "successful-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "She turned her hobby into a ____ business with shops in four countries.",
+          "options": [
+            "painful",
+            "recessive",
+            "doubtful",
+            "successive",
+            "successful"
+          ],
+          "answer": "successful",
+          "explanationTr": "Dört ülkede mağazası olan iş 'başarılı' bir iştir."
+        }
+      ]
+    },
+    {
+      "key": "successive-adjective",
+      "lemma": "successive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "succeed-verb",
+      "highlight": "cess",
+      "formationTr": "suc- (arkadan) + cess (gidiş) + -ive (sıfat yapar)",
+      "literalTr": "birbirinin arkasından giden",
+      "meaningsTr": [
+        "art arda gelen"
+      ],
+      "examples": [
+        {
+          "en": "They won the cup in three successive years.",
+          "tr": "Kupayı üç yıl üst üste kazandılar."
+        },
+        {
+          "en": "Successive governments have ignored the problem.",
+          "tr": "Birbiri ardına gelen hükûmetler sorunu görmezden geldi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "successive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "It rained on ten ____ days, and the river finally flooded the town.",
+          "options": [
+            "successive",
+            "recessive",
+            "successful",
+            "excessive",
+            "expensive"
+          ],
+          "answer": "successive",
+          "explanationTr": "On gün 'art arda' yağan yağmur sele yol açmıştır."
+        },
+        {
+          "key": "successive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The team lost its fourth ____ match on Saturday, after defeats in the previous three weeks.",
+          "options": [
+            "exclusive",
+            "successive",
+            "extensive",
+            "successful",
+            "impressive"
+          ],
+          "answer": "successive",
+          "explanationTr": "Önceki üç haftada da yenildiği için bu 'üst üste' dördüncüdür."
+        },
+        {
+          "key": "successive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Each of the ____ generations of this phone has been thinner than the one before.",
+          "options": [
+            "passive",
+            "excessive",
+            "successive",
+            "inclusive",
+            "aggressive"
+          ],
+          "answer": "successive",
+          "explanationTr": "'the one before' ipucudur: 'birbirini izleyen' nesiller giderek incelmiştir."
+        }
+      ]
+    },
+    {
+      "key": "successor-noun",
+      "lemma": "successor",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "succeed-verb",
+      "highlight": "cess",
+      "formationTr": "suc- (arkadan) + cess (gidiş) + -or (yapan)",
+      "literalTr": "arkadan gelen",
+      "meaningsTr": [
+        "halef, yerine geçen kişi"
+      ],
+      "examples": [
+        {
+          "en": "The director is looking for a successor.",
+          "tr": "Müdür, yerine geçecek birini arıyor."
+        },
+        {
+          "en": "His successor will start work in May.",
+          "tr": "Yerine geçecek kişi mayısta işe başlayacak."
+        }
+      ],
+      "questions": [
+        {
+          "key": "successor-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The old king died without naming a ____, and his sons fought for the throne.",
+          "options": [
+            "professor",
+            "predecessor",
+            "sponsor",
+            "successor",
+            "possessor"
+          ],
+          "answer": "successor",
+          "explanationTr": "Tahta geçecek 'halef' belirlenmediği için oğulları savaşmıştır. predecessor 'selef' tersidir."
+        },
+        {
+          "key": "successor-noun-q2",
+          "type": "vocabulary",
+          "prompt": "She will stay in the post until her ____ has been chosen and trained.",
+          "options": [
+            "ancestor",
+            "spectator",
+            "predecessor",
+            "inventor",
+            "successor"
+          ],
+          "answer": "successor",
+          "explanationTr": "Görevi devralacak 'yerine geçecek kişi' seçilene kadar kalacaktır."
+        },
+        {
+          "key": "successor-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The company hopes that the ____ to its best-selling car will be just as popular.",
+          "options": [
+            "processor",
+            "successor",
+            "ancestor",
+            "predecessor",
+            "sponsor"
+          ],
+          "answer": "successor",
+          "explanationTr": "Çok satan arabanın 'yerini alacak' yeni model anlatılıyor."
+        }
+      ]
+    },
+    {
+      "key": "precede-verb",
+      "lemma": "precede",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ced",
+      "formationTr": "pre- (önce) + ced (gitmek)",
+      "literalTr": "önden gitmek",
+      "meaningsTr": [
+        "-den önce gelmek"
+      ],
+      "examples": [
+        {
+          "en": "A short film preceded the main event.",
+          "tr": "Ana etkinlikten önce kısa bir film gösterildi."
+        },
+        {
+          "en": "Dark clouds usually precede a storm.",
+          "tr": "Fırtınadan önce genellikle kara bulutlar gelir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "precede-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Several small shocks, which nobody took seriously, ____ the great earthquake and should have been a warning.",
+          "options": [
+            "preceded",
+            "succeeded",
+            "proceeded",
+            "conceded",
+            "receded"
+          ],
+          "answer": "preceded",
+          "explanationTr": "Uyarı sayılması gereken küçük sarsıntılar depremden 'önce gelmiştir'. succeed 'sonra gelmek' anlamı da taşır."
+        },
+        {
+          "key": "precede-verb-q2",
+          "type": "vocabulary",
+          "prompt": "In English, adjectives normally ____ the noun they describe, as in \"a red car\".",
+          "options": [
+            "exceed",
+            "succeed",
+            "precede",
+            "proceed",
+            "recede"
+          ],
+          "answer": "precede",
+          "explanationTr": "\"a red car\" örneğinde sıfat isimden 'önce gelir'."
+        },
+        {
+          "key": "precede-verb-q3",
+          "type": "vocabulary",
+          "prompt": "In the weeks that ____ the election, the candidates visited every major city.",
+          "options": [
+            "proceeded",
+            "conceded",
+            "preceded",
+            "exceeded",
+            "receded"
+          ],
+          "answer": "preceded",
+          "explanationTr": "Adaylar seçimden 'önceki' haftalarda şehirleri gezmiştir."
+        }
+      ]
+    },
+    {
+      "key": "predecessor-noun",
+      "lemma": "predecessor",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "precede-verb",
+      "highlight": "cess",
+      "formationTr": "pre- (önce) + de- (ayrı) + cess (gidiş) + -or",
+      "literalTr": "daha önce ayrılıp giden",
+      "meaningsTr": [
+        "selef, önceki kişi (şey)"
+      ],
+      "examples": [
+        {
+          "en": "He is more popular than his predecessor.",
+          "tr": "Kendisinden önceki kişiden daha çok seviliyor."
+        },
+        {
+          "en": "The new phone is lighter than its predecessor.",
+          "tr": "Yeni telefon bir önceki modelden daha hafif."
+        }
+      ],
+      "questions": [
+        {
+          "key": "predecessor-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The new minister promised to correct the mistakes made by her ____.",
+          "options": [
+            "spectator",
+            "possessor",
+            "successor",
+            "processor",
+            "predecessor"
+          ],
+          "answer": "predecessor",
+          "explanationTr": "Düzeltilecek yanlışlar 'önceki' bakanındır. successor 'halef' tersidir."
+        },
+        {
+          "key": "predecessor-noun-q2",
+          "type": "vocabulary",
+          "prompt": "This engine uses half as much fuel as its ____, which was designed in the 1990s.",
+          "options": [
+            "possessor",
+            "predecessor",
+            "successor",
+            "ancestry",
+            "inspector"
+          ],
+          "answer": "predecessor",
+          "explanationTr": "1990'larda tasarlanan motor bu motorun 'bir öncekisi'dir."
+        },
+        {
+          "key": "predecessor-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Unlike his ____, who rarely left the office, the new headmaster visits every class.",
+          "options": [
+            "predecessors",
+            "processors",
+            "successors",
+            "possessors",
+            "sponsors"
+          ],
+          "answer": "predecessors",
+          "explanationTr": "Geçmişteki müdürlerle karşılaştırılıyor: 'öncekiler'."
+        }
+      ]
+    },
+    {
+      "key": "access-noun",
+      "lemma": "access",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cess",
+      "formationTr": "ac- (-e doğru) + cess (gidiş)",
+      "literalTr": "-e doğru gidiş",
+      "meaningsTr": [
+        "erişim, ulaşma",
+        "giriş"
+      ],
+      "examples": [
+        {
+          "en": "Students have free access to the library.",
+          "tr": "Öğrenciler kütüphaneye ücretsiz erişebilir."
+        },
+        {
+          "en": "The only access to the farm is a narrow road.",
+          "tr": "Çiftliğe tek giriş dar bir yoldur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "access-noun-q1",
+          "type": "preposition",
+          "prompt": "Millions of people still do not have access ____ clean drinking water.",
+          "options": [
+            "for",
+            "with",
+            "of",
+            "to",
+            "at"
+          ],
+          "answer": "to",
+          "explanationTr": "'have access to something': bir şeye erişimi olmak. access ismi to ile kullanılır."
+        },
+        {
+          "key": "access-noun-q2",
+          "type": "vocabulary",
+          "prompt": "A password is needed to gain ____ to the patients' files.",
+          "options": [
+            "success",
+            "recess",
+            "access",
+            "process",
+            "excess"
+          ],
+          "answer": "access",
+          "explanationTr": "Dosyalara 'erişmek' için parola gerekir. excess 'fazlalık' demektir."
+        },
+        {
+          "key": "access-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A ramp was built to give wheelchair users easy ____ to the building.",
+          "options": [
+            "access",
+            "excess",
+            "success",
+            "process",
+            "absence"
+          ],
+          "answer": "access",
+          "explanationTr": "Rampa, tekerlekli sandalye kullananların binaya 'girişini' kolaylaştırır."
+        }
+      ]
+    },
+    {
+      "key": "accessible-adjective",
+      "lemma": "accessible",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "access-noun",
+      "highlight": "cess",
+      "formationTr": "access + -ible (-ebilir)",
+      "literalTr": null,
+      "meaningsTr": [
+        "erişilebilir, ulaşılabilir",
+        "kolay anlaşılır"
+      ],
+      "examples": [
+        {
+          "en": "The island is accessible only by boat.",
+          "tr": "Adaya yalnızca tekneyle ulaşılabilir."
+        },
+        {
+          "en": "The book makes physics accessible to everyone.",
+          "tr": "Kitap fiziği herkesin anlayabileceği hâle getiriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "accessible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Thanks to the new road, the village is ____ even in the middle of winter.",
+          "options": [
+            "excessive",
+            "accessible",
+            "invisible",
+            "successive",
+            "responsible"
+          ],
+          "answer": "accessible",
+          "explanationTr": "Yeni yol sayesinde köye kışın da 'ulaşılabilir'."
+        },
+        {
+          "key": "accessible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Online courses have made education ____ to people living in remote areas.",
+          "options": [
+            "impossible",
+            "sensible",
+            "successive",
+            "accessible",
+            "excessive"
+          ],
+          "answer": "accessible",
+          "explanationTr": "Uzakta yaşayanlar için eğitim 'erişilebilir' olmuştur."
+        },
+        {
+          "key": "accessible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Keep medicines in a place that is not easily ____ to small children.",
+          "options": [
+            "sensible",
+            "flexible",
+            "responsible",
+            "edible",
+            "accessible"
+          ],
+          "answer": "accessible",
+          "explanationTr": "İlaç, çocukların kolayca 'ulaşamayacağı' yerde saklanır."
+        }
+      ]
+    },
+    {
+      "key": "concede-verb",
+      "lemma": "concede",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ced",
+      "formationTr": "con- (tamamen) + ced (yol vermek)",
+      "literalTr": "tamamen yol vermek",
+      "meaningsTr": [
+        "(istemeyerek) kabul etmek",
+        "vermek, bırakmak"
+      ],
+      "examples": [
+        {
+          "en": "He conceded that he had made a mistake.",
+          "tr": "Hata yaptığını istemeyerek kabul etti."
+        },
+        {
+          "en": "The country conceded some land to its neighbour.",
+          "tr": "Ülke komşusuna bir miktar toprak bıraktı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "concede-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The minister finally ____ that the plan was too expensive, though he had denied it for months.",
+          "options": [
+            "succeeded",
+            "exceeded",
+            "conceded",
+            "preceded",
+            "proceeded"
+          ],
+          "answer": "conceded",
+          "explanationTr": "Aylarca yadsıdığı şeyi sonunda 'istemeyerek kabul etmiştir'."
+        },
+        {
+          "key": "concede-verb-q2",
+          "type": "vocabulary",
+          "prompt": "When it became clear that she could not win, the candidate ____ defeat.",
+          "options": [
+            "preceded",
+            "conceded",
+            "exceeded",
+            "received",
+            "succeeded"
+          ],
+          "answer": "conceded",
+          "explanationTr": "'concede defeat': yenilgiyi kabul etmek."
+        },
+        {
+          "key": "concede-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The employers refused to ____ any of the workers' demands, so the strike went on.",
+          "options": [
+            "exceed",
+            "precede",
+            "recede",
+            "proceed",
+            "concede"
+          ],
+          "answer": "concede",
+          "explanationTr": "Grev sürdüğüne göre işverenler istekleri 'kabul etmemiştir'."
+        }
+      ]
+    },
+    {
+      "key": "concession-noun",
+      "lemma": "concession",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "concede-verb",
+      "highlight": "cess",
+      "formationTr": "con- (tamamen) + cess (yol verme) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ödün, taviz",
+        "ayrıcalık"
+      ],
+      "examples": [
+        {
+          "en": "Both sides must make concessions.",
+          "tr": "İki taraf da ödün vermelidir."
+        },
+        {
+          "en": "The firm won a concession to drill for oil.",
+          "tr": "Şirket petrol arama ayrıcalığı kazandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "concession-noun-q1",
+          "type": "vocabulary",
+          "prompt": "As a ____ to the protesters, the government lowered the price of bread.",
+          "options": [
+            "concession",
+            "recession",
+            "confession",
+            "possession",
+            "profession"
+          ],
+          "answer": "concession",
+          "explanationTr": "Göstericiler için ekmeğin ucuzlatılması bir 'ödün'dür. confession 'itiraf' demektir."
+        },
+        {
+          "key": "concession-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The talks failed because neither country was willing to make any ____.",
+          "options": [
+            "impressions",
+            "professions",
+            "recessions",
+            "concessions",
+            "processions"
+          ],
+          "answer": "concessions",
+          "explanationTr": "Kimse 'ödün' vermediği için görüşmeler sonuçsuz kalmıştır."
+        },
+        {
+          "key": "concession-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The kidnappers were told that there would be no ____ and that they must surrender.",
+          "options": [
+            "concessions",
+            "successions",
+            "recessions",
+            "professions",
+            "confessions"
+          ],
+          "answer": "concessions",
+          "explanationTr": "Teslim olmaları istendiğine göre onlara 'taviz' verilmeyecektir."
+        }
+      ]
+    },
+    {
+      "key": "recede-verb",
+      "lemma": "recede",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "ced",
+      "formationTr": "re- (geri) + ced (gitmek)",
+      "literalTr": "geri gitmek",
+      "meaningsTr": [
+        "geri çekilmek, azalmak"
+      ],
+      "examples": [
+        {
+          "en": "The flood water is slowly receding.",
+          "tr": "Sel suları yavaş yavaş çekiliyor."
+        },
+        {
+          "en": "The danger of war has receded.",
+          "tr": "Savaş tehlikesi azaldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "recede-verb-q1",
+          "type": "vocabulary",
+          "prompt": "As temperatures rise, glaciers around the world are ____ by several metres a year.",
+          "options": [
+            "succeeding",
+            "exceeding",
+            "proceeding",
+            "receding",
+            "preceding"
+          ],
+          "answer": "receding",
+          "explanationTr": "Isınma yüzünden buzullar 'geri çekilir'. proceed 'ilerlemek' tersidir."
+        },
+        {
+          "key": "recede-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Families returned to their homes once the river had ____ to its normal level.",
+          "options": [
+            "preceded",
+            "receded",
+            "conceded",
+            "exceeded",
+            "succeeded"
+          ],
+          "answer": "receded",
+          "explanationTr": "Nehir 'çekilip' normal düzeyine inince aileler dönmüştür."
+        },
+        {
+          "key": "recede-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The pain gradually ____ after he took the tablets, and he fell asleep.",
+          "options": [
+            "succeeded",
+            "increased",
+            "receded",
+            "proceeded",
+            "exceeded"
+          ],
+          "answer": "receded",
+          "explanationTr": "Uyuyabildiğine göre ağrı yavaş yavaş 'azalmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "recession-noun",
+      "lemma": "recession",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "recede-verb",
+      "highlight": "cess",
+      "formationTr": "re- (geri) + cess (gidiş) + -ion (isim yapar)",
+      "literalTr": "geri gidiş",
+      "meaningsTr": [
+        "ekonomik durgunluk"
+      ],
+      "examples": [
+        {
+          "en": "Many shops closed during the recession.",
+          "tr": "Durgunluk sırasında birçok dükkân kapandı."
+        },
+        {
+          "en": "The economy is recovering from a deep recession.",
+          "tr": "Ekonomi derin bir durgunluktan çıkıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "recession-noun-q1",
+          "type": "vocabulary",
+          "prompt": "With falling sales and rising unemployment, economists fear that a ____ is near.",
+          "options": [
+            "procession",
+            "concession",
+            "possession",
+            "confession",
+            "recession"
+          ],
+          "answer": "recession",
+          "explanationTr": "Satışların düşmesi ve işsizliğin artması 'durgunluk' işaretidir."
+        },
+        {
+          "key": "recession-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The government cut taxes in the hope of ending the ____ and creating jobs.",
+          "options": [
+            "profession",
+            "possession",
+            "succession",
+            "recession",
+            "concession"
+          ],
+          "answer": "recession",
+          "explanationTr": "İş yaratmak için sona erdirilmek istenen şey ekonomik 'durgunluk'tur."
+        },
+        {
+          "key": "recession-noun-q3",
+          "type": "vocabulary",
+          "prompt": "During a ____, people spend less on holidays, cars and eating out.",
+          "options": [
+            "procession",
+            "concession",
+            "profession",
+            "session",
+            "recession"
+          ],
+          "answer": "recession",
+          "explanationTr": "İnsanların daha az harcadığı dönem 'durgunluk' dönemidir."
+        }
+      ]
+    }
+  ]
+}

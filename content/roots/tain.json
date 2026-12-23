@@ -1,0 +1,1261 @@
+{
+  "key": "tain",
+  "form": "tain / ten",
+  "meaningTr": "tutmak",
+  "origin": "Latince tenere: tutmak",
+  "order": 7,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "attain",
+      "reasonTr": "'Ulaşmak' anlamındaki bu fiil Latince attingere'den (dokunmak) gelir; 'tutmak' kökünden değildir."
+    },
+    {
+      "word": "extend",
+      "reasonTr": "Latince tendere (germek, uzatmak) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "contain-verb",
+      "lemma": "contain",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tain",
+      "formationTr": "con- (birlikte) + tain (tutmak)",
+      "literalTr": "bir arada tutmak",
+      "meaningsTr": [
+        "içermek",
+        "(yayılmasını) kontrol altında tutmak"
+      ],
+      "examples": [
+        {
+          "en": "Orange juice contains a lot of vitamin C.",
+          "tr": "Portakal suyu çok miktarda C vitamini içerir."
+        },
+        {
+          "en": "Firefighters worked all night to contain the fire.",
+          "tr": "İtfaiyeciler yangını kontrol altında tutmak için bütün gece çalıştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "contain-verb-q1",
+          "type": "vocabulary",
+          "prompt": "People with this allergy must avoid any food that ____ nuts.",
+          "options": [
+            "complains",
+            "combines",
+            "contains",
+            "competes",
+            "considers"
+          ],
+          "answer": "contains",
+          "explanationTr": "Alerjisi olanlar fındık 'içeren' yiyeceklerden kaçınmalıdır."
+        },
+        {
+          "key": "contain-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The box ____ old letters and photographs that had belonged to her grandmother.",
+          "options": [
+            "detained",
+            "contained",
+            "maintained",
+            "obtained",
+            "entertained"
+          ],
+          "answer": "contained",
+          "explanationTr": "Kutunun içinde mektuplar 'vardı': contain. obtain 'elde etmek', maintain 'sürdürmek' demektir."
+        },
+        {
+          "key": "contain-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The government closed the borders in an attempt to ____ the epidemic.",
+          "options": [
+            "pertain",
+            "obtain",
+            "abstain",
+            "entertain",
+            "contain"
+          ],
+          "answer": "contain",
+          "explanationTr": "Salgın için contain 'yayılmasını önlemek, kontrol altına almak' demektir. Sınırlar bunun için kapatılmıştır."
+        }
+      ]
+    },
+    {
+      "key": "container-noun",
+      "lemma": "container",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "contain-verb",
+      "highlight": "tain",
+      "formationTr": "contain + -er (yapan)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kap",
+        "konteyner"
+      ],
+      "examples": [
+        {
+          "en": "Store the sauce in a sealed container.",
+          "tr": "Sosu kapalı bir kapta saklayın."
+        },
+        {
+          "en": "The ship carries thousands of containers.",
+          "tr": "Gemi binlerce konteyner taşıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "container-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The chemicals must be kept in a sealed ____ so that no gas can escape.",
+          "options": [
+            "customer",
+            "consumer",
+            "container",
+            "carpenter",
+            "commander"
+          ],
+          "answer": "container",
+          "explanationTr": "Gaz sızmaması için kimyasallar kapalı bir 'kapta' tutulur."
+        },
+        {
+          "key": "container-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Most goods are shipped across the ocean in large metal ____.",
+          "options": [
+            "containers",
+            "contests",
+            "consumers",
+            "contents",
+            "tenants"
+          ],
+          "answer": "containers",
+          "explanationTr": "Mallar okyanusta metal 'konteynerlerle' taşınır. contents 'içindekiler' demektir."
+        },
+        {
+          "key": "container-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Leftover food should be stored in a covered ____ in the refrigerator.",
+          "options": [
+            "contest",
+            "contrast",
+            "container",
+            "content",
+            "consumer"
+          ],
+          "answer": "container",
+          "explanationTr": "Yemek kapaklı bir 'kapta' saklanır. contain 'içermek', -er 'yapan şey' anlamı katar."
+        }
+      ]
+    },
+    {
+      "key": "content-noun",
+      "lemma": "content",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "contain-verb",
+      "highlight": "ten",
+      "formationTr": "con- (birlikte) + ten (tutulan)",
+      "literalTr": "içinde tutulan",
+      "meaningsTr": [
+        "içerik"
+      ],
+      "examples": [
+        {
+          "en": "The fat content of the cheese is very high.",
+          "tr": "Peynirin yağ oranı çok yüksek."
+        },
+        {
+          "en": "Teachers decide on the content of the course.",
+          "tr": "Dersin içeriğine öğretmenler karar verir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "content-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Parents are worried about the violent ____ of some video games.",
+          "options": [
+            "contrast",
+            "contract",
+            "contact",
+            "content",
+            "contest"
+          ],
+          "answer": "content",
+          "explanationTr": "Ailelerin endişelendiği şey oyunların şiddet 'içeriği'dir."
+        },
+        {
+          "key": "content-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Oily fish has a high fat ____, but the fat is good for the heart.",
+          "options": [
+            "contempt",
+            "container",
+            "context",
+            "content",
+            "contest"
+          ],
+          "answer": "content",
+          "explanationTr": "'fat content': yağ oranı, içindeki yağ. context 'bağlam', contempt 'küçümseme' demektir."
+        },
+        {
+          "key": "content-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The teacher praised the ____ of the essay but criticised its poor spelling and punctuation.",
+          "options": [
+            "container",
+            "contact",
+            "contract",
+            "content",
+            "contest"
+          ],
+          "answer": "content",
+          "explanationTr": "Yazım ve noktalama biçimle ilgilidir; övülen ise yazının 'içeriği'dir."
+        }
+      ]
+    },
+    {
+      "key": "maintain-verb",
+      "lemma": "maintain",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tain",
+      "formationTr": "main (el) + tain (tutmak)",
+      "literalTr": "elde tutmak",
+      "meaningsTr": [
+        "sürdürmek, korumak",
+        "bakımını yapmak",
+        "öne sürmek"
+      ],
+      "examples": [
+        {
+          "en": "It is important to maintain a healthy weight.",
+          "tr": "Sağlıklı bir kiloyu korumak önemlidir."
+        },
+        {
+          "en": "The city maintains more than two hundred parks.",
+          "tr": "Şehir iki yüzden fazla parkın bakımını yapıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "maintain-verb-q1",
+          "type": "vocabulary",
+          "prompt": "After losing weight, many people find it difficult to ____ their new weight for more than a year.",
+          "options": [
+            "mention",
+            "maintain",
+            "measure",
+            "mistake",
+            "migrate"
+          ],
+          "answer": "maintain",
+          "explanationTr": "Verilen kilodan sonra zor olan, yeni kiloyu 'korumak'tır."
+        },
+        {
+          "key": "maintain-verb-q2",
+          "type": "vocabulary",
+          "prompt": "It is expensive to ____ old buildings, as their roofs and walls need constant repair.",
+          "options": [
+            "detain",
+            "maintain",
+            "entertain",
+            "contain",
+            "pertain"
+          ],
+          "answer": "maintain",
+          "explanationTr": "Çatı ve duvarların sürekli onarımı 'bakımını yapmak' anlamını verir."
+        },
+        {
+          "key": "maintain-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The defendant ____ that he was at home on the night of the robbery, but nobody believes him.",
+          "options": [
+            "sustains",
+            "retains",
+            "contains",
+            "obtains",
+            "maintains"
+          ],
+          "answer": "maintains",
+          "explanationTr": "maintain, that ile kullanılınca 'öne sürmek, iddia etmek' demektir. Diğerleri bu kalıpla kullanılmaz."
+        }
+      ]
+    },
+    {
+      "key": "maintenance-noun",
+      "lemma": "maintenance",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "maintain-verb",
+      "highlight": "ten",
+      "formationTr": "main (el) + ten (tutmak) + -ance (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bakım",
+        "sürdürme"
+      ],
+      "examples": [
+        {
+          "en": "The lift is closed for maintenance.",
+          "tr": "Asansör bakım nedeniyle kapalı."
+        },
+        {
+          "en": "Older cars need regular maintenance.",
+          "tr": "Eski arabalar düzenli bakım ister."
+        }
+      ],
+      "questions": [
+        {
+          "key": "maintenance-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The bridge was closed for two days so that engineers could carry out routine ____.",
+          "options": [
+            "insurance",
+            "performance",
+            "maintenance",
+            "inheritance",
+            "appearance"
+          ],
+          "answer": "maintenance",
+          "explanationTr": "Mühendislerin köprüde yaptığı rutin iş 'bakım'dır: routine maintenance."
+        },
+        {
+          "key": "maintenance-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Because of poor ____, the lift breaks down almost every month.",
+          "options": [
+            "entertainment",
+            "obedience",
+            "maintenance",
+            "attendance",
+            "appearance"
+          ],
+          "answer": "maintenance",
+          "explanationTr": "Asansörün sürekli bozulması 'bakımın' kötü yapıldığını gösterir."
+        },
+        {
+          "key": "maintenance-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ of peace in the region depends on cooperation between the two governments.",
+          "options": [
+            "maintenance",
+            "appearance",
+            "disturbance",
+            "ignorance",
+            "entertainment"
+          ],
+          "answer": "maintenance",
+          "explanationTr": "İki hükümetin iş birliği barışın 'sürdürülmesi' için gereklidir."
+        }
+      ]
+    },
+    {
+      "key": "obtain-verb",
+      "lemma": "obtain",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tain",
+      "formationTr": "ob- (karşısında) + tain (tutmak)",
+      "literalTr": "tutup ele geçirmek",
+      "meaningsTr": [
+        "elde etmek, edinmek"
+      ],
+      "examples": [
+        {
+          "en": "The data were obtained from three hospitals.",
+          "tr": "Veriler üç hastaneden elde edildi."
+        },
+        {
+          "en": "You must obtain a visa before you travel.",
+          "tr": "Seyahat etmeden önce vize almalısınız."
+        }
+      ],
+      "questions": [
+        {
+          "key": "obtain-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The samples used in this study were ____ from patients at two different hospitals.",
+          "options": [
+            "occurred",
+            "obeyed",
+            "obtained",
+            "opposed",
+            "objected"
+          ],
+          "answer": "obtained",
+          "explanationTr": "Örnekler hastalardan 'elde edilmiştir': be obtained from. YÖKDİL metinlerinde sık geçer."
+        },
+        {
+          "key": "obtain-verb-q2",
+          "type": "vocabulary",
+          "prompt": "You can ____ a copy of the report from the library or download it free of charge.",
+          "options": [
+            "detain",
+            "obtain",
+            "sustain",
+            "abstain",
+            "contain"
+          ],
+          "answer": "obtain",
+          "explanationTr": "Raporu kütüphaneden 'edinmek' ya da indirmek mümkündür: obtain something from."
+        },
+        {
+          "key": "obtain-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Foreigners who wish to work in the country must first ____ a visa.",
+          "options": [
+            "obtain",
+            "entertain",
+            "pertain",
+            "contain",
+            "retain"
+          ],
+          "answer": "obtain",
+          "explanationTr": "Çalışmak isteyen yabancı önce vize 'alır, edinir'. retain zaten sahip olunan bir şeyi 'elinde tutmak' demektir."
+        }
+      ]
+    },
+    {
+      "key": "sustain-verb",
+      "lemma": "sustain",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tain",
+      "formationTr": "sus- (sub-, alttan) + tain (tutmak)",
+      "literalTr": "alttan tutmak",
+      "meaningsTr": [
+        "sürdürmek, ayakta tutmak",
+        "(yara, kayıp) almak"
+      ],
+      "examples": [
+        {
+          "en": "The planet cannot sustain such rapid population growth.",
+          "tr": "Gezegen bu kadar hızlı nüfus artışını kaldıramaz."
+        },
+        {
+          "en": "Two passengers sustained serious injuries in the crash.",
+          "tr": "Kazada iki yolcu ağır yaralandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sustain-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The country managed to ____ high economic growth for twenty years without a single recession.",
+          "options": [
+            "submit",
+            "suspect",
+            "sustain",
+            "suppose",
+            "surrender"
+          ],
+          "answer": "sustain",
+          "explanationTr": "Yirmi yıl hiç durgunluk yaşamadan büyümeyi 'sürdürmüştür'."
+        },
+        {
+          "key": "sustain-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The company ____ heavy losses last year and had to close half of its shops.",
+          "options": [
+            "maintained",
+            "retained",
+            "abstained",
+            "contained",
+            "sustained"
+          ],
+          "answer": "sustained",
+          "explanationTr": "'sustain losses': kayba, zarara uğramak. Mağazaların yarısının kapanması ipucudur."
+        },
+        {
+          "key": "sustain-verb-q3",
+          "type": "vocabulary",
+          "prompt": "One small meal a day is not enough to ____ a person who does heavy physical work.",
+          "options": [
+            "entertain",
+            "obtain",
+            "sustain",
+            "abstain",
+            "detain"
+          ],
+          "answer": "sustain",
+          "explanationTr": "Tek öğün, ağır işte çalışan birini 'ayakta tutmaya' yetmez."
+        }
+      ]
+    },
+    {
+      "key": "sustainable-adjective",
+      "lemma": "sustainable",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "sustain-verb",
+      "highlight": "tain",
+      "formationTr": "sustain + -able (-ebilir)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sürdürülebilir"
+      ],
+      "examples": [
+        {
+          "en": "Bamboo is a sustainable building material.",
+          "tr": "Bambu sürdürülebilir bir yapı malzemesidir."
+        },
+        {
+          "en": "Such high spending is not sustainable.",
+          "tr": "Bu kadar yüksek harcama sürdürülebilir değil."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sustainable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Wind power is considered a ____ source of energy because it will never run out.",
+          "options": [
+            "vulnerable",
+            "disposable",
+            "questionable",
+            "regrettable",
+            "sustainable"
+          ],
+          "answer": "sustainable",
+          "explanationTr": "Hiç tükenmeyecek enerji kaynağı 'sürdürülebilir'dir."
+        },
+        {
+          "key": "sustainable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "____ fishing means catching only as many fish as nature can replace.",
+          "options": [
+            "Vulnerable",
+            "Unlimited",
+            "Disposable",
+            "Sustainable",
+            "Unbearable"
+          ],
+          "answer": "Sustainable",
+          "explanationTr": "Doğanın yerine koyabileceği kadar avlanmak 'sürdürülebilir' balıkçılıktır. Cümle kelimeyi tanımlıyor."
+        },
+        {
+          "key": "sustainable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The current level of spending is not ____; at this rate, the money will be gone in two years.",
+          "options": [
+            "audible",
+            "vulnerable",
+            "wasteful",
+            "sustainable",
+            "disposable"
+          ],
+          "answer": "sustainable",
+          "explanationTr": "Para iki yılda bitecekse bu harcama 'sürdürülebilir' değildir."
+        }
+      ]
+    },
+    {
+      "key": "sustainability-noun",
+      "lemma": "sustainability",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "sustainable-adjective",
+      "highlight": "tain",
+      "formationTr": "sustainable + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sürdürülebilirlik"
+      ],
+      "examples": [
+        {
+          "en": "The company publishes a sustainability report every year.",
+          "tr": "Şirket her yıl bir sürdürülebilirlik raporu yayımlıyor."
+        },
+        {
+          "en": "Overfishing threatens the sustainability of the industry.",
+          "tr": "Aşırı avlanma sektörün sürdürülebilirliğini tehdit ediyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sustainability-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Cutting down trees faster than they can grow back threatens the ____ of the forest.",
+          "options": [
+            "personality",
+            "sustainability",
+            "punctuality",
+            "hospitality",
+            "nationality"
+          ],
+          "answer": "sustainability",
+          "explanationTr": "Ağaçların yerine yenisi gelmeden kesilmesi ormanın 'sürdürülebilirliğini' tehdit eder."
+        },
+        {
+          "key": "sustainability-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Architects now consider ____ as well as beauty, choosing materials that do little harm to the environment.",
+          "options": [
+            "popularity",
+            "hostility",
+            "punctuality",
+            "nationality",
+            "sustainability"
+          ],
+          "answer": "sustainability",
+          "explanationTr": "Çevreye az zarar veren malzeme seçmek 'sürdürülebilirliği' düşünmektir."
+        },
+        {
+          "key": "sustainability-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Experts doubt the long-term ____ of the pension system, since fewer workers support more retired people.",
+          "options": [
+            "sustainability",
+            "curiosity",
+            "visibility",
+            "personality",
+            "hospitality"
+          ],
+          "answer": "sustainability",
+          "explanationTr": "Az çalışan çok emekliyi destekliyorsa sistemin uzun vadede 'sürdürülebilirliği' kuşkuludur."
+        }
+      ]
+    },
+    {
+      "key": "retain-verb",
+      "lemma": "retain",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tain",
+      "formationTr": "re- (geri) + tain (tutmak)",
+      "literalTr": "geri tutmak",
+      "meaningsTr": [
+        "elinde tutmak, korumak"
+      ],
+      "examples": [
+        {
+          "en": "The soil here retains water for weeks.",
+          "tr": "Buradaki toprak suyu haftalarca tutar."
+        },
+        {
+          "en": "The company struggles to retain skilled workers.",
+          "tr": "Şirket nitelikli çalışanları elinde tutmakta zorlanıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "retain-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Clay soil ____ water much longer than sandy soil, which dries out within hours.",
+          "options": [
+            "retires",
+            "regrets",
+            "replies",
+            "retains",
+            "refuses"
+          ],
+          "answer": "retains",
+          "explanationTr": "Çabuk kuruyan kumlu toprağın aksine killi toprak suyu 'tutar'."
+        },
+        {
+          "key": "retain-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Although he sold most of the company, he ____ a small share of ten per cent for himself.",
+          "options": [
+            "entertained",
+            "retained",
+            "contained",
+            "detained",
+            "abstained"
+          ],
+          "answer": "retained",
+          "explanationTr": "Çoğunu satmış ama yüzde onunu 'elinde tutmuştur'. re- 'geri', tain 'tutmak' demektir."
+        },
+        {
+          "key": "retain-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Steamed vegetables ____ more of their vitamins than boiled ones, which lose them in the water.",
+          "options": [
+            "obtain",
+            "abstain",
+            "retain",
+            "entertain",
+            "detain"
+          ],
+          "answer": "retain",
+          "explanationTr": "Haşlananlar vitamin kaybeder, buharda pişenler vitaminlerini 'korur'. lose ile karşıtlık kuruluyor."
+        }
+      ]
+    },
+    {
+      "key": "retention-noun",
+      "lemma": "retention",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "retain-verb",
+      "highlight": "ten",
+      "formationTr": "re- (geri) + ten (tutmak) + -tion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "elde tutma",
+        "akılda tutma"
+      ],
+      "examples": [
+        {
+          "en": "Sleep plays a key role in the retention of new information.",
+          "tr": "Uyku, yeni bilgilerin akılda tutulmasında önemli rol oynar."
+        },
+        {
+          "en": "Higher pay improved staff retention.",
+          "tr": "Daha yüksek ücret, personelin işte kalmasını artırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "retention-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Regular revision improves the ____ of new vocabulary, so learners forget fewer words.",
+          "options": [
+            "reduction",
+            "rejection",
+            "resignation",
+            "retention",
+            "rotation"
+          ],
+          "answer": "retention",
+          "explanationTr": "Daha az kelime unutmak, kelimeleri 'akılda tutma'nın arttığını gösterir."
+        },
+        {
+          "key": "retention-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The hospital raised nurses' salaries to improve staff ____, as too many were leaving their jobs.",
+          "options": [
+            "rejection",
+            "attention",
+            "detention",
+            "invention",
+            "retention"
+          ],
+          "answer": "retention",
+          "explanationTr": "Çok kişi işten ayrıldığı için amaç çalışanları 'elde tutmak'tır: staff retention."
+        },
+        {
+          "key": "retention-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Eating too much salt can cause water ____, which makes the hands and feet swell.",
+          "options": [
+            "reduction",
+            "prevention",
+            "retention",
+            "intention",
+            "detention"
+          ],
+          "answer": "retention",
+          "explanationTr": "'water retention': vücudun su tutması. El ve ayakların şişmesi ipucudur."
+        }
+      ]
+    },
+    {
+      "key": "abstain-verb",
+      "lemma": "abstain",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "tain",
+      "formationTr": "abs- (-den uzak) + tain (tutmak)",
+      "literalTr": "kendini uzak tutmak",
+      "meaningsTr": [
+        "kaçınmak, uzak durmak",
+        "çekimser kalmak"
+      ],
+      "examples": [
+        {
+          "en": "Patients should abstain from alcohol before the operation.",
+          "tr": "Hastalar ameliyattan önce alkolden uzak durmalıdır."
+        },
+        {
+          "en": "Three members abstained in the vote.",
+          "tr": "Oylamada üç üye çekimser kaldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "abstain-verb-q1",
+          "type": "preposition",
+          "prompt": "The nurse told him to abstain ____ smoking for at least a month after the surgery.",
+          "options": [
+            "with",
+            "to",
+            "on",
+            "for",
+            "from"
+          ],
+          "answer": "from",
+          "explanationTr": "Bir şeyden uzak durmak 'abstain from' ile söylenir."
+        },
+        {
+          "key": "abstain-verb-q2",
+          "type": "vocabulary",
+          "prompt": "He could not decide between the two candidates, so he ____ instead of voting for either.",
+          "options": [
+            "obtained",
+            "abstained",
+            "contained",
+            "retained",
+            "sustained"
+          ],
+          "answer": "abstained",
+          "explanationTr": "Hiçbirine oy vermeyen kişi 'çekimser kalmıştır'."
+        },
+        {
+          "key": "abstain-verb-q3",
+          "type": "vocabulary",
+          "prompt": "During Ramadan, Muslims ____ from food and drink between dawn and sunset.",
+          "options": [
+            "benefit",
+            "obtain",
+            "retain",
+            "abstain",
+            "suffer"
+          ],
+          "answer": "abstain",
+          "explanationTr": "'abstain from': -den uzak durmak. Şafakla gün batımı arasında yiyip içmezler."
+        }
+      ]
+    },
+    {
+      "key": "pertain-verb",
+      "lemma": "pertain",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "tain",
+      "formationTr": "per- (tamamen) + tain (tutmak)",
+      "literalTr": "sıkıca tutunmak",
+      "meaningsTr": [
+        "ilgili olmak, ait olmak"
+      ],
+      "examples": [
+        {
+          "en": "The documents pertain to a case from 1995.",
+          "tr": "Belgeler 1995 yılındaki bir davayla ilgilidir."
+        },
+        {
+          "en": "He asked several questions pertaining to safety.",
+          "tr": "Güvenlikle ilgili birkaç soru sordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "pertain-verb-q1",
+          "type": "preposition",
+          "prompt": "The committee examined all the documents pertaining ____ the accident.",
+          "options": [
+            "for",
+            "of",
+            "in",
+            "to",
+            "from"
+          ],
+          "answer": "to",
+          "explanationTr": "'-e ilişkin, ile ilgili' anlamı 'pertain to' ile verilir."
+        },
+        {
+          "key": "pertain-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The new law ____ only to foreign companies and does not affect local ones.",
+          "options": [
+            "pertains",
+            "retains",
+            "obtains",
+            "abstains",
+            "contains"
+          ],
+          "answer": "pertains",
+          "explanationTr": "'pertain to': ile ilgili olmak. Yasa yalnızca yabancı şirketleri ilgilendirir."
+        },
+        {
+          "key": "pertain-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Please bring all the papers that ____ to your application, including your birth certificate.",
+          "options": [
+            "contain",
+            "object",
+            "abstain",
+            "pertain",
+            "retain"
+          ],
+          "answer": "pertain",
+          "explanationTr": "Başvuruyla 'ilgili olan' belgeler isteniyor: pertain to something."
+        }
+      ]
+    },
+    {
+      "key": "detain-verb",
+      "lemma": "detain",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "tain",
+      "formationTr": "de- (-den ayrı) + tain (tutmak)",
+      "literalTr": "alıkoymak",
+      "meaningsTr": [
+        "gözaltına almak",
+        "alıkoymak"
+      ],
+      "examples": [
+        {
+          "en": "Police detained five people after the protest.",
+          "tr": "Polis protestonun ardından beş kişiyi gözaltına aldı."
+        },
+        {
+          "en": "He was detained at the airport for three hours.",
+          "tr": "Havaalanında üç saat alıkonuldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "detain-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The police ____ two men for questioning after the robbery but released them the next day.",
+          "options": [
+            "decorated",
+            "deserved",
+            "declined",
+            "defeated",
+            "detained"
+          ],
+          "answer": "detained",
+          "explanationTr": "Sorgu için tutulup ertesi gün bırakılmak 'gözaltına alınmak'tır."
+        },
+        {
+          "key": "detain-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Several passengers were ____ at the airport because their passports appeared to be false.",
+          "options": [
+            "entertained",
+            "detained",
+            "contained",
+            "retained",
+            "obtained"
+          ],
+          "answer": "detained",
+          "explanationTr": "Pasaportu sahte görünen yolcular havaalanında 'alıkonmuştur'."
+        },
+        {
+          "key": "detain-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Under the law, the police cannot ____ a person for more than 24 hours without a judge's permission.",
+          "options": [
+            "detain",
+            "entertain",
+            "pertain",
+            "obtain",
+            "abstain"
+          ],
+          "answer": "detain",
+          "explanationTr": "Polisin hakim izni olmadan 24 saatten fazla yapamayacağı şey kişiyi 'gözaltında tutmak'tır."
+        }
+      ]
+    },
+    {
+      "key": "entertain-verb",
+      "lemma": "entertain",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tain",
+      "formationTr": "enter- (inter-, arasında) + tain (tutmak)",
+      "literalTr": "bir arada tutmak",
+      "meaningsTr": [
+        "eğlendirmek",
+        "ağırlamak"
+      ],
+      "examples": [
+        {
+          "en": "The clown entertained the children for an hour.",
+          "tr": "Palyaço çocukları bir saat eğlendirdi."
+        },
+        {
+          "en": "They often entertain guests at the weekend.",
+          "tr": "Hafta sonları sık sık misafir ağırlarlar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "entertain-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Street musicians ____ the crowd with lively songs while they waited for the parade to begin.",
+          "options": [
+            "entertained",
+            "endangered",
+            "entitled",
+            "enforced",
+            "enclosed"
+          ],
+          "answer": "entertained",
+          "explanationTr": "Müzisyenler neşeli şarkılarla kalabalığı 'eğlendirmiştir'."
+        },
+        {
+          "key": "entertain-verb-q2",
+          "type": "vocabulary",
+          "prompt": "A magician was hired to ____ the passengers during the long voyage.",
+          "options": [
+            "obtain",
+            "sustain",
+            "entertain",
+            "detain",
+            "contain"
+          ],
+          "answer": "entertain",
+          "explanationTr": "Sihirbaz yolcuları 'eğlendirmek' için tutulur."
+        },
+        {
+          "key": "entertain-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The purpose of the programme is not only to ____ children but also to teach them basic maths.",
+          "options": [
+            "contain",
+            "restrain",
+            "detain",
+            "obtain",
+            "entertain"
+          ],
+          "answer": "entertain",
+          "explanationTr": "'not only ... but also': hem 'eğlendirmek' hem öğretmek amaçlanıyor."
+        }
+      ]
+    },
+    {
+      "key": "tenant-noun",
+      "lemma": "tenant",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "ten",
+      "formationTr": "ten (tutmak) + -ant (yapan)",
+      "literalTr": "tutan kişi",
+      "meaningsTr": [
+        "kiracı"
+      ],
+      "examples": [
+        {
+          "en": "The tenant pays the rent on the first of each month.",
+          "tr": "Kiracı kirayı her ayın birinde öder."
+        },
+        {
+          "en": "New tenants moved into the flat last week.",
+          "tr": "Daireye geçen hafta yeni kiracılar taşındı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "tenant-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The previous ____ had left the flat so dirty that the owner refused to return the deposit.",
+          "options": [
+            "merchant",
+            "tenant",
+            "servant",
+            "patient",
+            "opponent"
+          ],
+          "answer": "tenant",
+          "explanationTr": "Depozitosu geri verilmeyen, evde önceden oturan kişi 'kiracı'dır."
+        },
+        {
+          "key": "tenant-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The landlord cannot enter the flat without informing the ____ in advance.",
+          "options": [
+            "guardian",
+            "merchant",
+            "assistant",
+            "tenant",
+            "servant"
+          ],
+          "answer": "tenant",
+          "explanationTr": "landlord 'ev sahibi' demektir. Haber verilmesi gereken kişi evde oturan 'kiracı'dır."
+        },
+        {
+          "key": "tenant-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The previous ____ moved out in May, and the house has been empty since then.",
+          "options": [
+            "opponent",
+            "tenant",
+            "merchant",
+            "talent",
+            "content"
+          ],
+          "answer": "tenant",
+          "explanationTr": "Evden taşınan kişi önceki 'kiracı'dır. O günden beri ev boş."
+        }
+      ]
+    },
+    {
+      "key": "continue-verb",
+      "lemma": "continue",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tin",
+      "formationTr": "con- (birlikte) + tin (tutmak)",
+      "literalTr": "bir arada tutmak",
+      "meaningsTr": [
+        "devam etmek, sürdürmek"
+      ],
+      "examples": [
+        {
+          "en": "Prices will continue to rise next year.",
+          "tr": "Fiyatlar gelecek yıl artmaya devam edecek."
+        },
+        {
+          "en": "She continued her research after retirement.",
+          "tr": "Emekli olduktan sonra araştırmasını sürdürdü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "continue-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Despite the heavy rain, the players ____ the match until the final whistle.",
+          "options": [
+            "concluded",
+            "convinced",
+            "continued",
+            "confused",
+            "confessed"
+          ],
+          "answer": "continued",
+          "explanationTr": "'Despite' zıtlık kurar: yağmura rağmen maça son düdüğe kadar 'devam edilmiştir'."
+        },
+        {
+          "key": "continue-verb-q2",
+          "type": "vocabulary",
+          "prompt": "If prices ____ to rise at this rate, many families will not be able to heat their homes.",
+          "options": [
+            "refuse",
+            "conclude",
+            "cease",
+            "contain",
+            "continue"
+          ],
+          "answer": "continue",
+          "explanationTr": "'continue to rise': artmaya devam etmek. cease 'durmak' demektir ve sonuçla çelişir."
+        },
+        {
+          "key": "continue-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The discussion ____ long after the lecture had finished, with students asking one question after another.",
+          "options": [
+            "continued",
+            "ceased",
+            "vanished",
+            "concluded",
+            "contained"
+          ],
+          "answer": "continued",
+          "explanationTr": "Ders bittikten sonra da soru sorulduğuna göre tartışma 'devam etmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "continuous-adjective",
+      "lemma": "continuous",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "continue-verb",
+      "highlight": "tin",
+      "formationTr": "continue + -ous (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kesintisiz, sürekli"
+      ],
+      "examples": [
+        {
+          "en": "The machine makes a continuous noise.",
+          "tr": "Makine kesintisiz bir ses çıkarıyor."
+        },
+        {
+          "en": "Patients in this unit need continuous care.",
+          "tr": "Bu birimdeki hastaların sürekli bakıma ihtiyacı var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "continuous-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The brain needs a ____ supply of oxygen; even a few minutes without it can cause serious damage.",
+          "options": [
+            "humorous",
+            "mysterious",
+            "dangerous",
+            "continuous",
+            "suspicious"
+          ],
+          "answer": "continuous",
+          "explanationTr": "Birkaç dakikalık kesinti bile zarar verdiğine göre oksijen 'kesintisiz' olmalıdır."
+        },
+        {
+          "key": "continuous-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "After three days of ____ rain, the river finally burst its banks.",
+          "options": [
+            "occasional",
+            "cautious",
+            "continuous",
+            "brief",
+            "anonymous"
+          ],
+          "answer": "continuous",
+          "explanationTr": "Üç gün 'kesintisiz' yağan yağmur nehri taşırmıştır. occasional 'ara sıra' demektir."
+        },
+        {
+          "key": "continuous-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The factory runs 24 hours a day because the furnace needs ____ heating and must never cool down.",
+          "options": [
+            "momentary",
+            "temporary",
+            "suspicious",
+            "ambiguous",
+            "continuous"
+          ],
+          "answer": "continuous",
+          "explanationTr": "Fırın hiç soğumamalı, yani 'sürekli, kesintisiz' ısıtılmalıdır. temporary 'geçici' demektir."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  { "name": "first correct answer", "answers": [[0, true]], "stage": "learning", "correct": 1, "wrong": 0, "dueHours": 20 },
+  { "name": "first wrong answer", "answers": [[0, false]], "stage": "learning", "correct": 0, "wrong": 1, "dueHours": 20 },
+  { "name": "exactly when due", "answers": [[0, true], [20, true]], "stage": "reinforcing", "correct": 2, "wrong": 0, "dueHours": 88 },
+  { "name": "just before due does not advance", "answers": [[0, true], [19, true]], "stage": "learning", "correct": 2, "wrong": 0, "dueHours": 20 },
+  { "name": "all the way to learned", "answers": [[0, true], [24, true], [96, true]], "stage": "learned", "correct": 3, "wrong": 0, "dueHours": 428 },
+  { "name": "learned stays learned", "answers": [[0, true], [24, true], [96, true], [500, true]], "stage": "learned", "correct": 4, "wrong": 0, "dueHours": 832 },
+  { "name": "wrong drops one stage", "answers": [[0, true], [24, true], [96, true], [100, false]], "stage": "reinforcing", "correct": 3, "wrong": 1, "dueHours": 120 },
+  { "name": "correct right after wrong waits", "answers": [[0, false], [1, true]], "stage": "learning", "correct": 1, "wrong": 1, "dueHours": 20 }
+]

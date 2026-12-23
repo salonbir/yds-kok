@@ -1,0 +1,431 @@
+{
+  "key": "sifat-cumleleri",
+  "order": 7,
+  "title": "Sıfat cümlecikleri",
+  "summaryTr": "who, which, whose ile bir ismi açıklamak.",
+  "topics": [
+    {
+      "key": "relative-pronouns",
+      "title": "who, which, that, whose",
+      "summaryTr": "İsim kişi mi, nesne mi, sahip mi?",
+      "cards": [
+        {
+          "key": "who-which-that",
+          "title": "who, which, that",
+          "pattern": "kişi + who / that\nnesne, hayvan + which / that",
+          "textTr": "Bu kelimeler kendinden önceki ismi açıklar. Arkalarındaki cümlede özne ya da nesne eksiktir.",
+          "examples": [
+            {
+              "en": "People *who exercise* live longer.",
+              "tr": "Egzersiz yapan insanlar daha uzun yaşar."
+            },
+            {
+              "en": "The method *which they used* was new.",
+              "tr": "Kullandıkları yöntem yeniydi."
+            }
+          ]
+        },
+        {
+          "key": "object-omission",
+          "title": "Ne zaman düşer?",
+          "pattern": "isim + (who / which / that) + özne + fiil",
+          "textTr": "Kelimeden sonra yeni bir özne geliyorsa who / which / that atılabilir.",
+          "examples": [
+            {
+              "en": "The book *I bought* yesterday is excellent.",
+              "tr": "Dün aldığım kitap harika."
+            },
+            {
+              "en": "The house *they live in* is very old.",
+              "tr": "Yaşadıkları ev çok eski."
+            }
+          ]
+        },
+        {
+          "key": "whose",
+          "title": "whose: -nın ... sı",
+          "pattern": "isim + whose + isim + fiil",
+          "textTr": "Sahiplik bildirir. İnsan için de nesne için de kullanılır ve hemen arkasından artıksız bir isim gelir.",
+          "examples": [
+            {
+              "en": "The writer *whose books* you like is Turkish.",
+              "tr": "Kitaplarını sevdiğin yazar Türk."
+            },
+            {
+              "en": "They found a temple *whose walls* were covered with gold.",
+              "tr": "Duvarları altınla kaplı bir tapınak buldular."
+            }
+          ],
+          "warningTr": "Boşluktan sonra artıksız bir isim ve onun fiili geliyorsa önce \"whose\"u dene."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relative-pronouns-q1",
+          "prompt": "Children ____ parents read to them learn new words faster.",
+          "options": [
+            "who",
+            "whom",
+            "whose",
+            "which",
+            "that"
+          ],
+          "answer": "whose",
+          "explanationTr": "\"parents\" çocuklara aittir; sahiplik whose ile kurulur."
+        },
+        {
+          "key": "relative-pronouns-q2",
+          "prompt": "The scientist ____ discovered penicillin was awarded the Nobel Prize.",
+          "options": [
+            "whom",
+            "whose",
+            "which",
+            "where",
+            "who"
+          ],
+          "answer": "who",
+          "explanationTr": "Kişi açıklanıyor ve arkasında fiil var, yani özne eksik: who."
+        },
+        {
+          "key": "relative-pronouns-q3",
+          "prompt": "The disease, ____ affects mostly children, is spreading quickly.",
+          "options": [
+            "who",
+            "which",
+            "whose",
+            "where",
+            "whom"
+          ],
+          "answer": "which",
+          "explanationTr": "Nesne açıklanıyor ve virgülden sonra özne eksik: which."
+        }
+      ]
+    },
+    {
+      "key": "relative-adverbs",
+      "title": "where, when, why",
+      "summaryTr": "Yer, zaman ve neden açıklamak.",
+      "cards": [
+        {
+          "key": "where-when-why",
+          "title": "Arkası tam cümle",
+          "pattern": "yer + where, zaman + when, neden + why + tam cümle",
+          "textTr": "\"which\"ten farkı şudur: bu kelimelerden sonraki cümlede hiçbir şey eksik değildir.",
+          "examples": [
+            {
+              "en": "This is the village *where I was born*.",
+              "tr": "Burası doğduğum köy."
+            },
+            {
+              "en": "1914 was the year *when the war began*.",
+              "tr": "1914 savaşın başladığı yıldı."
+            },
+            {
+              "en": "Nobody knows the reason *why he left*.",
+              "tr": "Neden ayrıldığını kimse bilmiyor."
+            }
+          ]
+        },
+        {
+          "key": "where-or-which",
+          "title": "where mi, which mi?",
+          "textTr": "Yer adı görünce hemen \"where\" seçme. Arkadaki cümlede özne ya da nesne eksikse \"which\" gerekir.",
+          "examples": [
+            {
+              "en": "The city *where we stayed* was quiet.",
+              "tr": "Kaldığımız şehir sakindi."
+            },
+            {
+              "en": "The city *which we visited* was quiet.",
+              "tr": "Ziyaret ettiğimiz şehir sakindi."
+            }
+          ],
+          "warningTr": "\"visit\" nesne ister, bu yüzden which. \"stay\" nesne istemez, bu yüzden where."
+        },
+        {
+          "key": "preposition-which",
+          "title": "edat + which / whom",
+          "pattern": "in which (where), on which (when), for which (why), from whom",
+          "textTr": "\"where, when, why\" yerine edat + which gelebilir. Edattan sonra \"that\" ve \"who\" gelemez.",
+          "examples": [
+            {
+              "en": "The room *in which* he died is now a museum.",
+              "tr": "Öldüğü oda şimdi müze."
+            },
+            {
+              "en": "The woman *to whom* he wrote the letters was his sister.",
+              "tr": "Mektupları yazdığı kadın kız kardeşiydi."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "relative-adverbs-q1",
+          "prompt": "The laboratory ____ the experiment was carried out has been closed.",
+          "options": [
+            "where",
+            "which",
+            "whose",
+            "whom",
+            "what"
+          ],
+          "answer": "where",
+          "explanationTr": "Arkadaki cümle eksiksiz ve yer açıklanıyor: where."
+        },
+        {
+          "key": "relative-adverbs-q2",
+          "prompt": "The island, ____ attracts thousands of tourists, has no airport.",
+          "options": [
+            "where",
+            "when",
+            "which",
+            "whom",
+            "in which"
+          ],
+          "answer": "which",
+          "explanationTr": "Yer adı var ama arkadaki cümlenin öznesi eksik: which."
+        },
+        {
+          "key": "relative-adverbs-q3",
+          "prompt": "The speed ____ light travels is constant in empty space.",
+          "options": [
+            "which",
+            "in whom",
+            "whose",
+            "that at",
+            "at which"
+          ],
+          "answer": "at which",
+          "explanationTr": "\"travel at a speed\" dendiği için edat at olur: at which."
+        }
+      ]
+    },
+    {
+      "key": "defining-nondefining",
+      "title": "Virgüllü ve virgülsüz cümlecik",
+      "summaryTr": "Bir virgül anlamı değiştirir.",
+      "cards": [
+        {
+          "key": "defining",
+          "title": "Virgülsüz: hangisi olduğunu söyler",
+          "pattern": "isim + who / which / that ...",
+          "textTr": "Bu bilgi çıkarılırsa kimden bahsedildiği anlaşılmaz.",
+          "examples": [
+            {
+              "en": "Students *who work hard* succeed.",
+              "tr": "Çok çalışan öğrenciler başarır, yalnızca onlar."
+            },
+            {
+              "en": "The car *that hit him* was red.",
+              "tr": "Ona çarpan araba kırmızıydı."
+            }
+          ]
+        },
+        {
+          "key": "non-defining",
+          "title": "Virgüllü: ek bilgi verir",
+          "pattern": "isim, who / which ..., fiil",
+          "textTr": "İsim zaten belliyse araya ek bilgi olarak girer. Burada \"that\" kullanılmaz, kelime de atılamaz.",
+          "examples": [
+            {
+              "en": "Istanbul, *which has two airports*, is very crowded.",
+              "tr": "İki havaalanı olan İstanbul çok kalabalık."
+            },
+            {
+              "en": "My father, *who is a doctor*, works at night.",
+              "tr": "Doktor olan babam geceleri çalışır."
+            }
+          ],
+          "warningTr": "Virgülden sonra \"that\" şıkkını hemen ele."
+        },
+        {
+          "key": "which-whole-sentence",
+          "title": "Bütün cümleyi açıklayan which",
+          "pattern": "cümle, which + tekil fiil",
+          "textTr": "\"ki bu da\" demektir. Bir ismi değil, önceki cümlenin tamamını anlatır.",
+          "examples": [
+            {
+              "en": "He passed the exam, *which surprised* everyone.",
+              "tr": "Sınavı geçti, ki bu herkesi şaşırttı."
+            },
+            {
+              "en": "The glaciers are melting, *which means* sea levels will rise.",
+              "tr": "Buzullar eriyor, bu da deniz seviyelerinin yükseleceği anlamına geliyor."
+            }
+          ]
+        },
+        {
+          "key": "quantifier-of-which",
+          "title": "some of which, most of whom",
+          "pattern": "isim, + some / many / most / all / both / two + of which / whom",
+          "textTr": "Çoğul bir ismin bir kısmını anlatır. Kişide \"whom\", nesnede \"which\" gelir.",
+          "examples": [
+            {
+              "en": "She has three sons, *all of whom* are engineers.",
+              "tr": "Üç oğlu var, hepsi mühendis."
+            },
+            {
+              "en": "He wrote ten novels, *most of which* were translated into Turkish.",
+              "tr": "On roman yazdı, çoğu Türkçeye çevrildi."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "defining-nondefining-q1",
+          "prompt": "The museum has over 500 paintings, many of ____ date back to the 1500s.",
+          "options": [
+            "which",
+            "whom",
+            "them",
+            "that",
+            "whose"
+          ],
+          "answer": "which",
+          "explanationTr": "Virgülden sonra yeni cümle bağlaçsız başlayamaz; \"them\" olmaz, nesneler için which gerekir."
+        },
+        {
+          "key": "defining-nondefining-q2",
+          "prompt": "The company cut its prices by half, ____ made its rivals very angry.",
+          "options": [
+            "that",
+            "what",
+            "which",
+            "it",
+            "who"
+          ],
+          "answer": "which",
+          "explanationTr": "Önceki cümlenin tamamı açıklanıyor: virgül + which."
+        },
+        {
+          "key": "defining-nondefining-q3",
+          "prompt": "Marie Curie, ____ was born in Warsaw, moved to Paris in 1891.",
+          "options": [
+            "that",
+            "which",
+            "whose",
+            "whom",
+            "who"
+          ],
+          "answer": "who",
+          "explanationTr": "Özel isimden sonra virgüllü ek bilgi verilir; kişi ve özne için who gerekir."
+        }
+      ]
+    },
+    {
+      "key": "relative-reduction",
+      "title": "Kısaltma: which is düşer",
+      "summaryTr": "people living in, books written by",
+      "cards": [
+        {
+          "key": "active-reduction",
+          "title": "Etken kısaltma: V-ing",
+          "pattern": "isim + V-ing",
+          "textTr": "\"who / which + etken fiil\" yerine tek bir V-ing gelir.",
+          "examples": [
+            {
+              "en": "People *living near airports* sleep badly.",
+              "tr": "Havaalanı yakınında yaşayan insanlar kötü uyur."
+            },
+            {
+              "en": "The report contains a table *showing the results*.",
+              "tr": "Raporda sonuçları gösteren bir tablo var."
+            }
+          ]
+        },
+        {
+          "key": "passive-reduction",
+          "title": "Edilgen kısaltma: V3",
+          "pattern": "isim + V3",
+          "textTr": "\"which is / was + V3\" yerine yalnızca V3 kalır.",
+          "examples": [
+            {
+              "en": "The books *written by him* are still popular.",
+              "tr": "Onun yazdığı kitaplar hâlâ popüler."
+            },
+            {
+              "en": "The energy *produced by the wind* is clean.",
+              "tr": "Rüzgârla üretilen enerji temizdir."
+            }
+          ],
+          "warningTr": "Düzenli fiilde V2 ile V3 aynı görünür. Cümlenin asıl fiilini bul: başka fiil varsa ilk gördüğün kısaltmadır."
+        },
+        {
+          "key": "infinitive-reduction",
+          "title": "to V1 ile kısaltma",
+          "pattern": "the first, the last, the only, en üstünlük + isim + to V1",
+          "textTr": "Sıra ve en üstünlük bildiren kelimelerden sonra sıfat cümlesi \"to V1\" olur.",
+          "examples": [
+            {
+              "en": "Neil Armstrong was *the first man to walk* on the Moon.",
+              "tr": "Neil Armstrong Ay'da yürüyen ilk insandı."
+            },
+            {
+              "en": "The *last guest to arrive* was the mayor.",
+              "tr": "Gelen son konuk belediye başkanıydı."
+            }
+          ]
+        },
+        {
+          "key": "adjective-reduction",
+          "title": "Sıfat ve isimle kısaltma",
+          "pattern": "isim + sıfat grubu\nisim, isim grubu,",
+          "textTr": "\"who is, which are\" atılınca geriye sıfat ya da isim kalabilir.",
+          "examples": [
+            {
+              "en": "Foods *rich in vitamin C* protect the body.",
+              "tr": "C vitamini açısından zengin besinler vücudu korur."
+            },
+            {
+              "en": "Ankara, *the capital of Turkey*, has a dry climate.",
+              "tr": "Türkiye'nin başkenti Ankara'nın iklimi kurudur."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "relative-reduction-q1",
+          "prompt": "The paintings ____ from the gallery last month have been found in Italy.",
+          "options": [
+            "stolen",
+            "stealing",
+            "stole",
+            "were stolen",
+            "to steal"
+          ],
+          "answer": "stolen",
+          "explanationTr": "Tablolar çalınır (edilgen) ve cümlenin asıl fiili \"have been found\"dur; kısaltma V3 olur."
+        },
+        {
+          "key": "relative-reduction-q2",
+          "prompt": "Anyone ____ to join the course should fill in this form.",
+          "options": [
+            "wishes",
+            "wished",
+            "wishing",
+            "is wishing",
+            "to be wished"
+          ],
+          "answer": "wishing",
+          "explanationTr": "\"who wishes\" yerine etken kısaltma V-ing gelir."
+        },
+        {
+          "key": "relative-reduction-q3",
+          "prompt": "Valentina Tereshkova was the first woman ____ into space.",
+          "options": [
+            "flown",
+            "flew",
+            "flies",
+            "to be flown by",
+            "to fly"
+          ],
+          "answer": "to fly",
+          "explanationTr": "\"the first + isim\" sonrası kısaltma to V1 ile yapılır."
+        }
+      ]
+    }
+  ]
+}

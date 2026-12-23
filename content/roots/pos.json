@@ -1,0 +1,1265 @@
+{
+  "key": "pos",
+  "form": "pos / pon",
+  "meaningTr": "koymak",
+  "origin": "Latince ponere (posit-): koymak. -pose ile biten fiiller Fransızca poser (koymak) üzerinden gelmiştir",
+  "order": 14,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "possible",
+      "reasonTr": "Latince posse (gücü yetmek) fiilinden gelir; 'pos' harfleri burada koymak demek değildir."
+    },
+    {
+      "word": "poster",
+      "reasonTr": "Latince postis (direk) kelimesinden gelir. Afiş eskiden direklere asılırdı."
+    }
+  ],
+  "words": [
+    {
+      "key": "position-noun",
+      "lemma": "position",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pos",
+      "formationTr": "posit (konmuş) + -ion (isim yapar)",
+      "literalTr": "konulan yer",
+      "meaningsTr": [
+        "konum, yer",
+        "durum",
+        "görev"
+      ],
+      "examples": [
+        {
+          "en": "From this position you can see the whole valley.",
+          "tr": "Bu konumdan bütün vadiyi görebilirsin."
+        },
+        {
+          "en": "She applied for a position at the university.",
+          "tr": "Üniversitede bir göreve başvurdu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "position-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Sailors once used the stars to work out their exact ____ at sea.",
+          "options": [
+            "intention",
+            "petition",
+            "tradition",
+            "position",
+            "portion"
+          ],
+          "answer": "position",
+          "explanationTr": "Denizciler yıldızlarla denizdeki 'konumlarını' bulurdu. petition 'dilekçe' demektir."
+        },
+        {
+          "key": "position-noun-q2",
+          "type": "vocabulary",
+          "prompt": "He was offered a senior ____ in the bank after ten years as a clerk.",
+          "options": [
+            "position",
+            "competition",
+            "ambition",
+            "portion",
+            "condition"
+          ],
+          "answer": "position",
+          "explanationTr": "Memurluktan sonra ona üst düzey bir 'görev, pozisyon' önerilmiştir."
+        },
+        {
+          "key": "position-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The charity is not in a ____ to help, since it has run out of money.",
+          "options": [
+            "repetition",
+            "position",
+            "mission",
+            "competition",
+            "tradition"
+          ],
+          "answer": "position",
+          "explanationTr": "'be in a position to do something': bir şeyi yapabilecek durumda olmak. Parası biten dernek yardım edemez."
+        }
+      ]
+    },
+    {
+      "key": "oppose-verb",
+      "lemma": "oppose",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pos",
+      "formationTr": "op- (karşı) + pos (koymak)",
+      "literalTr": "karşısına koymak",
+      "meaningsTr": [
+        "karşı çıkmak"
+      ],
+      "examples": [
+        {
+          "en": "Most villagers oppose the new dam.",
+          "tr": "Köylülerin çoğu yeni baraja karşı çıkıyor."
+        },
+        {
+          "en": "The bill was opposed by two parties.",
+          "tr": "Yasa tasarısına iki parti karşı çıktı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "oppose-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Environmental groups ____ the road because it would destroy an ancient forest.",
+          "options": [
+            "compose",
+            "impose",
+            "oppose",
+            "support",
+            "propose"
+          ],
+          "answer": "oppose",
+          "explanationTr": "Yol ormanı yok edeceği için çevreciler ona 'karşı çıkar'. support tersini söyler."
+        },
+        {
+          "key": "oppose-verb-q2",
+          "type": "vocabulary",
+          "prompt": "He was the only judge who ____ the decision; the other eight agreed with it.",
+          "options": [
+            "disposed",
+            "exposed",
+            "welcomed",
+            "composed",
+            "opposed"
+          ],
+          "answer": "opposed",
+          "explanationTr": "Öteki sekiz yargıç katıldığına göre bu yargıç karara 'karşı çıkmıştır'."
+        },
+        {
+          "key": "oppose-verb-q3",
+          "type": "preposition",
+          "prompt": "She has always been opposed ____ the use of animals in cosmetics testing.",
+          "options": [
+            "for",
+            "with",
+            "of",
+            "to",
+            "from"
+          ],
+          "answer": "to",
+          "explanationTr": "'be opposed to something': bir şeye karşı olmak. Bu yapı to ile kurulur."
+        }
+      ]
+    },
+    {
+      "key": "opposite-adjective",
+      "lemma": "opposite",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "oppose-verb",
+      "highlight": "pos",
+      "formationTr": "op- (karşı) + posit (konmuş) + -e",
+      "literalTr": "karşıya konmuş",
+      "meaningsTr": [
+        "karşı",
+        "zıt, ters"
+      ],
+      "examples": [
+        {
+          "en": "They live on the opposite side of the street.",
+          "tr": "Sokağın karşı tarafında oturuyorlar."
+        },
+        {
+          "en": "The two sisters have opposite characters.",
+          "tr": "İki kız kardeşin karakterleri birbirine zıttır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "opposite-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The medicine had the ____ effect: instead of calming him, it kept him awake all night.",
+          "options": [
+            "opposite",
+            "opponent",
+            "obvious",
+            "appropriate",
+            "ordinary"
+          ],
+          "answer": "opposite",
+          "explanationTr": "Sakinleştirmek yerine uyanık tutan ilaç 'ters' etki yapmıştır."
+        },
+        {
+          "key": "opposite-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The two trains were travelling in ____ directions, one to the north and the other to the south.",
+          "options": [
+            "identical",
+            "similar",
+            "equal",
+            "internal",
+            "opposite"
+          ],
+          "answer": "opposite",
+          "explanationTr": "Biri kuzeye, öteki güneye gidiyor: 'zıt' yönler."
+        },
+        {
+          "key": "opposite-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Dark clothes absorb heat, whereas light-coloured clothes do exactly the ____ thing.",
+          "options": [
+            "opposite",
+            "usual",
+            "same",
+            "similar",
+            "equal"
+          ],
+          "answer": "opposite",
+          "explanationTr": "whereas karşıtlık kurar. Açık renkli giysi 'tersini' yapar."
+        }
+      ]
+    },
+    {
+      "key": "opposition-noun",
+      "lemma": "opposition",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "oppose-verb",
+      "highlight": "pos",
+      "formationTr": "op- (karşı) + posit (konmuş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "karşı çıkma, muhalefet"
+      ],
+      "examples": [
+        {
+          "en": "There was strong opposition to the tax.",
+          "tr": "Vergiye güçlü bir tepki vardı."
+        },
+        {
+          "en": "The opposition won the local elections.",
+          "tr": "Yerel seçimleri muhalefet kazandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "opposition-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The mayor gave up the plan because of public ____, with thousands signing a petition against it.",
+          "options": [
+            "proposition",
+            "opposition",
+            "composition",
+            "permission",
+            "admiration"
+          ],
+          "answer": "opposition",
+          "explanationTr": "Binlerce kişi imza verdiğine göre halkın 'karşı çıkması' söz konusudur."
+        },
+        {
+          "key": "opposition-noun-q2",
+          "type": "vocabulary",
+          "prompt": "In parliament, the leader of the ____ accused the prime minister of wasting money.",
+          "options": [
+            "operation",
+            "exhibition",
+            "composition",
+            "opposition",
+            "organisation"
+          ],
+          "answer": "opposition",
+          "explanationTr": "Başbakanı suçlayan kişi 'muhalefet' lideridir."
+        },
+        {
+          "key": "opposition-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Galileo's ideas met with fierce ____ from people who believed the Earth did not move.",
+          "options": [
+            "position",
+            "disposition",
+            "opposition",
+            "appreciation",
+            "recognition"
+          ],
+          "answer": "opposition",
+          "explanationTr": "Farklı inananlar Galileo'ya sert biçimde 'karşı çıkmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "opponent-noun",
+      "lemma": "opponent",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "oppose-verb",
+      "highlight": "pon",
+      "formationTr": "op- (karşı) + pon (koymak) + -ent (kişi)",
+      "literalTr": "karşıda duran",
+      "meaningsTr": [
+        "rakip",
+        "karşı çıkan kişi"
+      ],
+      "examples": [
+        {
+          "en": "She beat her opponent in two sets.",
+          "tr": "Rakibini iki sette yendi."
+        },
+        {
+          "en": "Opponents of the project held a meeting.",
+          "tr": "Projeye karşı çıkanlar bir toplantı yaptı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "opponent-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A good chess player studies the previous games of his ____ before a match.",
+          "options": [
+            "component",
+            "resident",
+            "supporter",
+            "opponent",
+            "ancestor"
+          ],
+          "answer": "opponent",
+          "explanationTr": "Satrançta maçtan önce incelenen kişi 'rakip'tir. component 'parça' demektir."
+        },
+        {
+          "key": "opponent-noun-q2",
+          "type": "vocabulary",
+          "prompt": "____ of nuclear energy argue that its waste remains dangerous for thousands of years.",
+          "options": [
+            "Components",
+            "Employers",
+            "Opponents",
+            "Supporters",
+            "Producers"
+          ],
+          "answer": "Opponents",
+          "explanationTr": "Atığın tehlikesini öne sürenler nükleer enerjiye 'karşı çıkanlar'dır."
+        },
+        {
+          "key": "opponent-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The boxer knocked his ____ to the ground in the third round.",
+          "options": [
+            "trainer",
+            "component",
+            "tenant",
+            "assistant",
+            "opponent"
+          ],
+          "answer": "opponent",
+          "explanationTr": "Boksörün yere serdiği kişi 'rakibi'dir."
+        }
+      ]
+    },
+    {
+      "key": "propose-verb",
+      "lemma": "propose",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pos",
+      "formationTr": "pro- (öne) + pos (koymak)",
+      "literalTr": "öne koymak",
+      "meaningsTr": [
+        "önermek",
+        "evlenme teklif etmek"
+      ],
+      "examples": [
+        {
+          "en": "The committee proposed a new timetable.",
+          "tr": "Kurul yeni bir program önerdi."
+        },
+        {
+          "en": "He proposed to her on a boat.",
+          "tr": "Ona bir teknede evlenme teklif etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "propose-verb-q1",
+          "type": "vocabulary",
+          "prompt": "To reduce traffic, the council has ____ building a tram line through the centre.",
+          "options": [
+            "opposed",
+            "proposed",
+            "imposed",
+            "composed",
+            "exposed"
+          ],
+          "answer": "proposed",
+          "explanationTr": "Trafiği azaltmak için tramvay hattı 'önerilmiştir'. oppose 'karşı çıkmak' demektir."
+        },
+        {
+          "key": "propose-verb-q2",
+          "type": "vocabulary",
+          "prompt": "In 1912, Wegener ____ that all the continents had once been joined together.",
+          "options": [
+            "proposed",
+            "disposed",
+            "exposed",
+            "composed",
+            "opposed"
+          ],
+          "answer": "proposed",
+          "explanationTr": "Wegener bir düşünce 'öne sürmüştür'. Arkasından that cümlesi gelir."
+        },
+        {
+          "key": "propose-verb-q3",
+          "type": "vocabulary",
+          "prompt": "I ____ that we take a short break and continue after lunch.",
+          "options": [
+            "propose",
+            "expose",
+            "impose",
+            "compose",
+            "oppose"
+          ],
+          "answer": "propose",
+          "explanationTr": "Ara vermeyi 'öneriyor'. 'propose that we take' yapısına dikkat."
+        }
+      ]
+    },
+    {
+      "key": "proposal-noun",
+      "lemma": "proposal",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "propose-verb",
+      "highlight": "pos",
+      "formationTr": "propose + -al (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "öneri, teklif"
+      ],
+      "examples": [
+        {
+          "en": "The board rejected his proposal.",
+          "tr": "Yönetim kurulu önerisini reddetti."
+        },
+        {
+          "en": "She wrote a research proposal of ten pages.",
+          "tr": "On sayfalık bir araştırma önerisi yazdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "proposal-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The union will vote on the management's ____ to shorten the working week.",
+          "options": [
+            "survival",
+            "proposal",
+            "rehearsal",
+            "disposal",
+            "arrival"
+          ],
+          "answer": "proposal",
+          "explanationTr": "Oylanacak olan şey yönetimin 'önerisi'dir. disposal 'elden çıkarma' demektir."
+        },
+        {
+          "key": "proposal-noun-q2",
+          "type": "vocabulary",
+          "prompt": "His ____ for a new library was accepted, and building work begins in May.",
+          "options": [
+            "survival",
+            "denial",
+            "refusal",
+            "proposal",
+            "removal"
+          ],
+          "answer": "proposal",
+          "explanationTr": "Kabul edilen ve inşaatı başlatan şey 'öneri'dir."
+        },
+        {
+          "key": "proposal-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Several scientists submitted ____ in the hope of getting money for their projects.",
+          "options": [
+            "criminals",
+            "festivals",
+            "proposals",
+            "arrivals",
+            "refusals"
+          ],
+          "answer": "proposals",
+          "explanationTr": "Para almak için sunulan şeyler 'öneriler, proje teklifleri'dir."
+        }
+      ]
+    },
+    {
+      "key": "expose-verb",
+      "lemma": "expose",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pos",
+      "formationTr": "ex- (dışarı) + pos (koymak)",
+      "literalTr": "dışarı koymak",
+      "meaningsTr": [
+        "maruz bırakmak",
+        "açığa çıkarmak"
+      ],
+      "examples": [
+        {
+          "en": "Do not expose your skin to strong sunlight.",
+          "tr": "Cildinizi güçlü güneş ışığına maruz bırakmayın."
+        },
+        {
+          "en": "The newspaper exposed the scandal.",
+          "tr": "Gazete skandalı ortaya çıkardı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "expose-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Workers who are ____ to loud noise every day may gradually lose their hearing.",
+          "options": [
+            "supposed",
+            "proposed",
+            "composed",
+            "opposed",
+            "exposed"
+          ],
+          "answer": "exposed",
+          "explanationTr": "'be exposed to': -e maruz kalmak. Her gün gürültüye maruz kalan işçi işitme kaybı yaşar."
+        },
+        {
+          "key": "expose-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The journalist risked her life to ____ the illegal trade in wild animals.",
+          "options": [
+            "expose",
+            "compose",
+            "propose",
+            "impose",
+            "explode"
+          ],
+          "answer": "expose",
+          "explanationTr": "Gazeteci yasa dışı ticareti 'açığa çıkarmak' için hayatını tehlikeye atmıştır."
+        },
+        {
+          "key": "expose-verb-q3",
+          "type": "vocabulary",
+          "prompt": "When the tide goes out, a wide area of sand is ____.",
+          "options": [
+            "expressed",
+            "composed",
+            "exposed",
+            "opposed",
+            "imposed"
+          ],
+          "answer": "exposed",
+          "explanationTr": "Deniz çekilince kumluk alan 'ortaya çıkar'."
+        }
+      ]
+    },
+    {
+      "key": "exposure-noun",
+      "lemma": "exposure",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "expose-verb",
+      "highlight": "pos",
+      "formationTr": "expose + -ure (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "maruz kalma",
+        "açığa çıkma"
+      ],
+      "examples": [
+        {
+          "en": "Long exposure to dust can cause lung disease.",
+          "tr": "Toza uzun süre maruz kalmak akciğer hastalığına yol açabilir."
+        },
+        {
+          "en": "The exposure of his lies ended his career.",
+          "tr": "Yalanlarının açığa çıkması kariyerini bitirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "exposure-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Early ____ to a second language helps children develop a natural accent.",
+          "options": [
+            "pressure",
+            "leisure",
+            "closure",
+            "exposure",
+            "failure"
+          ],
+          "answer": "exposure",
+          "explanationTr": "Küçük yaşta ikinci dile 'maruz kalmak' yani onu duymak yararlıdır."
+        },
+        {
+          "key": "exposure-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Limit your ____ to screens in the evening if you have trouble falling asleep.",
+          "options": [
+            "pleasure",
+            "procedure",
+            "measure",
+            "structure",
+            "exposure"
+          ],
+          "answer": "exposure",
+          "explanationTr": "Akşam ekrana 'maruz kalma' azaltılmalıdır. exposure to birlikte kullanılır."
+        },
+        {
+          "key": "exposure-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The climbers were treated for ____ after spending two nights on the freezing mountain.",
+          "options": [
+            "temperature",
+            "exposure",
+            "treasure",
+            "departure",
+            "mixture"
+          ],
+          "answer": "exposure",
+          "explanationTr": "Donmaya yakın soğukta kalanlar soğuğa 'maruz kalma' nedeniyle tedavi edilir."
+        }
+      ]
+    },
+    {
+      "key": "impose-verb",
+      "lemma": "impose",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pos",
+      "formationTr": "im- (üzerine) + pos (koymak)",
+      "literalTr": "üzerine koymak",
+      "meaningsTr": [
+        "(vergi, ceza, kural) koymak",
+        "dayatmak"
+      ],
+      "examples": [
+        {
+          "en": "The government imposed a tax on sugary drinks.",
+          "tr": "Hükûmet şekerli içeceklere vergi koydu."
+        },
+        {
+          "en": "Do not impose your ideas on others.",
+          "tr": "Fikirlerini başkalarına dayatma."
+        }
+      ],
+      "questions": [
+        {
+          "key": "impose-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The court ____ a fine of two thousand dollars on the driver.",
+          "options": [
+            "composed",
+            "imposed",
+            "exposed",
+            "deposited",
+            "opposed"
+          ],
+          "answer": "imposed",
+          "explanationTr": "'impose a fine on somebody': birine para cezası vermek. expose 'maruz bırakmak' demektir."
+        },
+        {
+          "key": "impose-verb-q2",
+          "type": "preposition",
+          "prompt": "During the epidemic, strict limits were imposed ____ travel between cities.",
+          "options": [
+            "of",
+            "out",
+            "at",
+            "on",
+            "by"
+          ],
+          "answer": "on",
+          "explanationTr": "'impose something on something': bir şeye sınırlama getirmek. Bu fiil on ile kullanılır."
+        },
+        {
+          "key": "impose-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Colonial powers often ____ their own language on the people they ruled.",
+          "options": [
+            "imposed",
+            "opposed",
+            "invented",
+            "composed",
+            "exposed"
+          ],
+          "answer": "imposed",
+          "explanationTr": "Sömürgeci güçler kendi dillerini 'dayatmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "compose-verb",
+      "lemma": "compose",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pos",
+      "formationTr": "com- (bir araya) + pos (koymak)",
+      "literalTr": "bir araya koymak",
+      "meaningsTr": [
+        "oluşturmak",
+        "bestelemek, yazmak"
+      ],
+      "examples": [
+        {
+          "en": "Water is composed of hydrogen and oxygen.",
+          "tr": "Su, hidrojen ve oksijenden oluşur."
+        },
+        {
+          "en": "Beethoven composed nine symphonies.",
+          "tr": "Beethoven dokuz senfoni besteledi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compose-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The jury is ____ of seven men and five women.",
+          "options": [
+            "disposed",
+            "imposed",
+            "exposed",
+            "opposed",
+            "composed"
+          ],
+          "answer": "composed",
+          "explanationTr": "'be composed of': -den oluşmak. Jüri yedi erkek ve beş kadından oluşuyor."
+        },
+        {
+          "key": "compose-verb-q2",
+          "type": "vocabulary",
+          "prompt": "She ____ the music for the film in only three weeks.",
+          "options": [
+            "deposited",
+            "proposed",
+            "composed",
+            "exposed",
+            "opposed"
+          ],
+          "answer": "composed",
+          "explanationTr": "Film müziğini 'bestelemiştir'. propose 'önermek' demektir."
+        },
+        {
+          "key": "compose-verb-q3",
+          "type": "vocabulary",
+          "prompt": "It took him an hour to ____ a polite reply to the angry customer.",
+          "options": [
+            "expose",
+            "oppose",
+            "compose",
+            "dispose",
+            "impose"
+          ],
+          "answer": "compose",
+          "explanationTr": "Nazik bir yanıt 'yazmak, kaleme almak' bir saat sürmüştür."
+        }
+      ]
+    },
+    {
+      "key": "composition-noun",
+      "lemma": "composition",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "compose-verb",
+      "highlight": "pos",
+      "formationTr": "com- (bir araya) + posit (konmuş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bileşim",
+        "beste",
+        "kompozisyon"
+      ],
+      "examples": [
+        {
+          "en": "The chemical composition of the soil has changed.",
+          "tr": "Toprağın kimyasal bileşimi değişti."
+        },
+        {
+          "en": "This piano piece is his best composition.",
+          "tr": "Bu piyano parçası onun en iyi bestesi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "composition-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Scientists analysed the ____ of the meteorite and found that it contained a rare metal.",
+          "options": [
+            "tradition",
+            "opposition",
+            "exposition",
+            "composition",
+            "competition"
+          ],
+          "answer": "composition",
+          "explanationTr": "Göktaşının 'bileşimi' incelenmiş, içinde nadir bir metal bulunmuştur."
+        },
+        {
+          "key": "composition-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ of the population is changing, with far more people over the age of sixty-five.",
+          "options": [
+            "composition",
+            "competition",
+            "recognition",
+            "definition",
+            "opposition"
+          ],
+          "answer": "composition",
+          "explanationTr": "Yaşlıların oranı artınca nüfusun 'bileşimi, yapısı' değişir."
+        },
+        {
+          "key": "composition-noun-q3",
+          "type": "vocabulary",
+          "prompt": "His latest ____, a concerto for violin, will be performed for the first time tonight.",
+          "options": [
+            "proposition",
+            "competition",
+            "opposition",
+            "imposition",
+            "composition"
+          ],
+          "answer": "composition",
+          "explanationTr": "İlk kez çalınacak keman konçertosu bir 'beste'dir."
+        }
+      ]
+    },
+    {
+      "key": "component-noun",
+      "lemma": "component",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "compose-verb",
+      "highlight": "pon",
+      "formationTr": "com- (bir araya) + pon (koymak) + -ent",
+      "literalTr": "bir araya konan",
+      "meaningsTr": [
+        "parça, bileşen"
+      ],
+      "examples": [
+        {
+          "en": "The factory makes components for cars.",
+          "tr": "Fabrika otomobil parçaları üretiyor."
+        },
+        {
+          "en": "Trust is a key component of any friendship.",
+          "tr": "Güven, her arkadaşlığın temel bir bileşenidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "component-noun-q1",
+          "type": "vocabulary",
+          "prompt": "If one ____ of the engine fails, the whole machine stops working.",
+          "options": [
+            "opponent",
+            "component",
+            "compliment",
+            "comment",
+            "incident"
+          ],
+          "answer": "component",
+          "explanationTr": "Motorun bir 'parçası' bozulunca bütün makine durur. opponent 'rakip' demektir."
+        },
+        {
+          "key": "component-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Vitamins are an essential ____ of a healthy diet.",
+          "options": [
+            "opponent",
+            "argument",
+            "experiment",
+            "component",
+            "accident"
+          ],
+          "answer": "component",
+          "explanationTr": "Vitaminler sağlıklı beslenmenin temel 'bileşeni'dir."
+        },
+        {
+          "key": "component-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The phone is assembled in China from ____ made in twelve different countries.",
+          "options": [
+            "compliments",
+            "components",
+            "opponents",
+            "residents",
+            "appointments"
+          ],
+          "answer": "components",
+          "explanationTr": "Telefon on iki ülkede yapılan 'parçalardan' birleştirilir."
+        }
+      ]
+    },
+    {
+      "key": "postpone-verb",
+      "lemma": "postpone",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pon",
+      "formationTr": "post- (sonra) + pon (koymak)",
+      "literalTr": "sonraya koymak",
+      "meaningsTr": [
+        "ertelemek"
+      ],
+      "examples": [
+        {
+          "en": "The match was postponed because of heavy rain.",
+          "tr": "Maç şiddetli yağmur nedeniyle ertelendi."
+        },
+        {
+          "en": "They postponed their wedding until the summer.",
+          "tr": "Düğünlerini yaza ertelediler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "postpone-verb-q1",
+          "type": "vocabulary",
+          "prompt": "As the chief surgeon was ill, the operation had to be ____ for a week.",
+          "options": [
+            "postponed",
+            "proposed",
+            "imposed",
+            "performed",
+            "predicted"
+          ],
+          "answer": "postponed",
+          "explanationTr": "Cerrah hasta olduğu için ameliyat bir hafta 'ertelenmiştir'."
+        },
+        {
+          "key": "postpone-verb-q2",
+          "type": "vocabulary",
+          "prompt": "You should not ____ going to the dentist, as the problem will only get worse.",
+          "options": [
+            "suppose",
+            "compose",
+            "postpone",
+            "propose",
+            "practise"
+          ],
+          "answer": "postpone",
+          "explanationTr": "Diş hekimine gitmeyi 'ertelememek' gerekir. postpone, -ing alır."
+        },
+        {
+          "key": "postpone-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The launch of the rocket has been ____ twice, and a new date has not been announced.",
+          "options": [
+            "exposed",
+            "celebrated",
+            "opposed",
+            "composed",
+            "postponed"
+          ],
+          "answer": "postponed",
+          "explanationTr": "Yeni tarih açıklanmadığına göre fırlatma 'ertelenmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "purpose-noun",
+      "lemma": "purpose",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pos",
+      "formationTr": "pur- (öne) + pos (koymak)",
+      "literalTr": "öne konulan şey",
+      "meaningsTr": [
+        "amaç"
+      ],
+      "examples": [
+        {
+          "en": "The purpose of the meeting is to choose a new leader.",
+          "tr": "Toplantının amacı yeni bir lider seçmek."
+        },
+        {
+          "en": "He broke the window on purpose.",
+          "tr": "Camı bilerek kırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "purpose-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The main ____ of this study is to find out why some patients recover faster.",
+          "options": [
+            "corpse",
+            "surface",
+            "proposal",
+            "purpose",
+            "surprise"
+          ],
+          "answer": "purpose",
+          "explanationTr": "Çalışmanın 'amacı' açıklanıyor. 'is to find out' ipucudur."
+        },
+        {
+          "key": "purpose-noun-q2",
+          "type": "vocabulary",
+          "prompt": "It was no accident; she left the door open on ____.",
+          "options": [
+            "schedule",
+            "surprise",
+            "purpose",
+            "average",
+            "holiday"
+          ],
+          "answer": "purpose",
+          "explanationTr": "'on purpose': bilerek, kasten. 'no accident' bunu destekler."
+        },
+        {
+          "key": "purpose-noun-q3",
+          "type": "vocabulary",
+          "prompt": "This room is used for a variety of ____, including concerts, meetings and exams.",
+          "options": [
+            "surfaces",
+            "opponents",
+            "proposals",
+            "surprises",
+            "purposes"
+          ],
+          "answer": "purposes",
+          "explanationTr": "Oda konser, toplantı, sınav gibi çeşitli 'amaçlarla' kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "suppose-verb",
+      "lemma": "suppose",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pos",
+      "formationTr": "sup- (alta) + pos (koymak)",
+      "literalTr": "temel olarak alta koymak",
+      "meaningsTr": [
+        "sanmak, varsaymak"
+      ],
+      "examples": [
+        {
+          "en": "I suppose you are tired after the journey.",
+          "tr": "Sanırım yolculuktan sonra yorgunsun."
+        },
+        {
+          "en": "Suppose you won a million dollars.",
+          "tr": "Bir milyon dolar kazandığını varsay."
+        }
+      ],
+      "questions": [
+        {
+          "key": "suppose-verb-q1",
+          "type": "vocabulary",
+          "prompt": "I ____ he missed the bus, because he is usually here by eight o'clock.",
+          "options": [
+            "suppose",
+            "impose",
+            "oppose",
+            "expose",
+            "dispose"
+          ],
+          "answer": "suppose",
+          "explanationTr": "Kesin bilmiyor, 'sanıyor'. because ile tahminin nedenini söylüyor."
+        },
+        {
+          "key": "suppose-verb-q2",
+          "type": "vocabulary",
+          "prompt": "You are ____ to wear a uniform at this school, but many students ignore the rule.",
+          "options": [
+            "imposed",
+            "supposed",
+            "composed",
+            "exposed",
+            "opposed"
+          ],
+          "answer": "supposed",
+          "explanationTr": "'be supposed to': -mesi gerekmek, beklenmek. Okulda üniforma giyilmesi beklenir."
+        },
+        {
+          "key": "suppose-verb-q3",
+          "type": "vocabulary",
+          "prompt": "There is no reason to ____ that the results would be different in a larger group.",
+          "options": [
+            "depose",
+            "compose",
+            "oppose",
+            "suppose",
+            "expose"
+          ],
+          "answer": "suppose",
+          "explanationTr": "'no reason to suppose that': ... diye düşünmek için neden yok."
+        }
+      ]
+    },
+    {
+      "key": "supposedly-adverb",
+      "lemma": "supposedly",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "suppose-verb",
+      "highlight": "pos",
+      "formationTr": "supposed + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sözde, güya"
+      ],
+      "examples": [
+        {
+          "en": "The ship was supposedly unsinkable.",
+          "tr": "Gemi güya batmazdı."
+        },
+        {
+          "en": "He is supposedly rich, but he never pays.",
+          "tr": "Sözde zengin ama hiç para ödemez."
+        }
+      ],
+      "questions": [
+        {
+          "key": "supposedly-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "This ____ harmless plant has in fact poisoned several farm animals.",
+          "options": [
+            "rarely",
+            "barely",
+            "supposedly",
+            "generously",
+            "oppositely"
+          ],
+          "answer": "supposedly",
+          "explanationTr": "'in fact' gerçeğin farklı olduğunu gösterir: bitki 'sözde' zararsızdır."
+        },
+        {
+          "key": "supposedly-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "Tourists pay high prices for these ____ handmade carpets, which are really produced by machines.",
+          "options": [
+            "skilfully",
+            "supposedly",
+            "carefully",
+            "truly",
+            "genuinely"
+          ],
+          "answer": "supposedly",
+          "explanationTr": "Gerçekte makinede üretilen halılar 'güya' el yapımıdır."
+        },
+        {
+          "key": "supposedly-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ haunted house turned out to be an ordinary building with noisy water pipes.",
+          "options": [
+            "supposedly",
+            "hardly",
+            "fluently",
+            "generously",
+            "patiently"
+          ],
+          "answer": "supposedly",
+          "explanationTr": "'turned out to be' gerçeğin farklı çıktığını gösterir: ev 'sözde' perilidir."
+        }
+      ]
+    },
+    {
+      "key": "deposit-noun",
+      "lemma": "deposit",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pos",
+      "formationTr": "de- (aşağı) + posit (konmuş)",
+      "literalTr": "bırakılan şey",
+      "meaningsTr": [
+        "depozito, ön ödeme",
+        "mevduat",
+        "(maden) yatağı"
+      ],
+      "examples": [
+        {
+          "en": "You must pay a deposit to reserve the room.",
+          "tr": "Odayı ayırtmak için depozito ödemelisiniz."
+        },
+        {
+          "en": "Large deposits of gold were found in the hills.",
+          "tr": "Tepelerde büyük altın yatakları bulundu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "deposit-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The landlord returned the ____ when we moved out, since the flat was in perfect condition.",
+          "options": [
+            "receipt",
+            "decade",
+            "profit",
+            "defeat",
+            "deposit"
+          ],
+          "answer": "deposit",
+          "explanationTr": "Taşınırken geri verilen şey 'depozito'dur."
+        },
+        {
+          "key": "deposit-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The country is rich because of its huge ____ of oil and natural gas.",
+          "options": [
+            "habits",
+            "opponents",
+            "receipts",
+            "deposits",
+            "victims"
+          ],
+          "answer": "deposits",
+          "explanationTr": "Ülkeyi zenginleştiren, petrol ve gaz 'yatakları'dır."
+        },
+        {
+          "key": "deposit-noun-q3",
+          "type": "vocabulary",
+          "prompt": "To buy the car, he paid a ____ of twenty per cent and the rest in monthly instalments.",
+          "options": [
+            "defect",
+            "deposit",
+            "decline",
+            "debate",
+            "delay"
+          ],
+          "answer": "deposit",
+          "explanationTr": "Yüzde yirmisi 'peşinat, ön ödeme', kalanı taksittir."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,640 @@
+{
+  "key": "zamanlar",
+  "order": 1,
+  "title": "Zamanlar",
+  "summaryTr": "Cümledeki zaman ipucunu bul, doğru zamanı seç.",
+  "topics": [
+    {
+      "key": "present-tenses",
+      "title": "Present Simple ve Present Continuous",
+      "summaryTr": "Genel gerçek mi, şu sıralar olan bir şey mi?",
+      "cards": [
+        {
+          "key": "present-simple",
+          "title": "Present Simple: genel gerçek ve alışkanlık",
+          "pattern": "özne + V1 (he / she / it + V1-s)",
+          "textTr": "Her zaman doğru olan bilgiler, alışkanlıklar ve tarifeler için kullanılır. Bilimsel metinlerin temel zamanıdır.",
+          "points": [
+            "İpucu kelimeler: always, usually, often, rarely, every year, in general"
+          ],
+          "examples": [
+            {
+              "en": "Water *freezes* at zero degrees Celsius.",
+              "tr": "Su sıfır santigrat derecede donar."
+            },
+            {
+              "en": "Many birds *migrate* south every autumn.",
+              "tr": "Birçok kuş her sonbaharda güneye göç eder."
+            }
+          ]
+        },
+        {
+          "key": "present-continuous",
+          "title": "Present Continuous: şu an ve değişim",
+          "pattern": "am / is / are + V-ing",
+          "textTr": "Şu anda olan, geçici olan ya da giderek değişen durumlar için kullanılır.",
+          "points": [
+            "İpucu kelimeler: now, currently, at present, these days, more and more"
+          ],
+          "examples": [
+            {
+              "en": "Scientists *are testing* a new vaccine this month.",
+              "tr": "Bilim insanları bu ay yeni bir aşıyı test ediyor."
+            },
+            {
+              "en": "Sea levels *are rising* faster than before.",
+              "tr": "Deniz seviyeleri eskisinden daha hızlı yükseliyor."
+            }
+          ],
+          "warningTr": "\"currently\" ya da \"increasingly\" görürsen önce -ing hâlini düşün."
+        },
+        {
+          "key": "state-verbs",
+          "title": "Durum fiilleri -ing almaz",
+          "pattern": "know, believe, own, need, contain, belong, seem",
+          "textTr": "Bu fiiller bir eylemi değil bir durumu anlatır. Şu an doğru olsalar bile Present Simple ile kullanılırlar.",
+          "examples": [
+            {
+              "en": "This plant *contains* a powerful toxin.",
+              "tr": "Bu bitki güçlü bir zehir içerir."
+            },
+            {
+              "en": "Most people *believe* that sleep is important.",
+              "tr": "Çoğu insan uykunun önemli olduğuna inanır."
+            }
+          ],
+          "warningTr": "think, have, see gibi fiillerin anlamı değişirse -ing alabilir: \"I am thinking about it\" düşünme eylemidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "present-tenses-q1",
+          "prompt": "The human heart ____ blood to every part of the body.",
+          "options": [
+            "is pumping",
+            "has been pumping",
+            "was pumping",
+            "pumped",
+            "pumps"
+          ],
+          "answer": "pumps",
+          "explanationTr": "Her zaman doğru olan bir gerçek anlatılıyor, bu yüzden Present Simple gerekir."
+        },
+        {
+          "key": "present-tenses-q2",
+          "prompt": "The city's population ____ rapidly these days because of new factories.",
+          "options": [
+            "grew",
+            "is growing",
+            "had grown",
+            "was growing",
+            "has been grown"
+          ],
+          "answer": "is growing",
+          "explanationTr": "\"these days\" şu sıralar süren bir değişimi gösterir."
+        },
+        {
+          "key": "present-tenses-q3",
+          "prompt": "The museum ____ more than two thousand ancient coins.",
+          "options": [
+            "is possessing",
+            "is possessed",
+            "has been possessing",
+            "possesses",
+            "possessing"
+          ],
+          "answer": "possesses",
+          "explanationTr": "\"possess\" sahip olmak demektir ve durum fiilidir, -ing almaz."
+        }
+      ]
+    },
+    {
+      "key": "present-perfect",
+      "title": "Present Perfect",
+      "summaryTr": "Geçmişte başladı ya da oldu, bugünle bağı var.",
+      "cards": [
+        {
+          "key": "present-perfect-simple",
+          "title": "Present Perfect Simple: bugüne bağlanan geçmiş",
+          "pattern": "have / has + V3",
+          "textTr": "Ne zaman olduğu söylenmeyen ama bugün için önemi olan olaylarda ya da geçmişten bugüne süren durumlarda kullanılır.",
+          "points": [
+            "İpucu kelimeler: since, for, so far, recently, yet, already, ever, over the last ten years"
+          ],
+          "examples": [
+            {
+              "en": "Researchers *have discovered* a new species of frog.",
+              "tr": "Araştırmacılar yeni bir kurbağa türü keşfetti."
+            },
+            {
+              "en": "The company *has been* a market leader since 1990.",
+              "tr": "Şirket 1990'dan beri pazar lideri."
+            }
+          ]
+        },
+        {
+          "key": "since-for",
+          "title": "since ve for farkı",
+          "pattern": "since + başlangıç noktası\nfor + süre",
+          "textTr": "\"since\" olayın başladığı anı, \"for\" ne kadar sürdüğünü söyler. \"since\"ten sonra cümle gelirse o cümle çoğu zaman Past Simple olur.",
+          "examples": [
+            {
+              "en": "She *has worked* here *since* 2015.",
+              "tr": "2015'ten beri burada çalışıyor."
+            },
+            {
+              "en": "Prices *have doubled* *since* the war *began*.",
+              "tr": "Savaş başladığından beri fiyatlar iki katına çıktı."
+            }
+          ],
+          "warningTr": "\"since\" zaman anlamındaysa ana cümle have / has + V3 ister. \"since\" bazen \"çünkü\" demektir; o zaman bu kural geçmez."
+        },
+        {
+          "key": "present-perfect-continuous",
+          "title": "Present Perfect Continuous: sürece vurgu",
+          "pattern": "have / has been + V-ing",
+          "textTr": "Geçmişte başlayıp hâlâ süren ya da yeni biten bir eylemin süresini öne çıkarır.",
+          "examples": [
+            {
+              "en": "They *have been studying* this problem for decades.",
+              "tr": "Bu sorunu onlarca yıldır inceliyorlar."
+            },
+            {
+              "en": "It *has been raining* since early morning.",
+              "tr": "Sabahın erken saatinden beri yağmur yağıyor."
+            }
+          ],
+          "warningTr": "Sayı ya da sonuç verilirse simple gerekir: \"have written three books\", \"have been writing three books\" değil."
+        },
+        {
+          "key": "perfect-vs-past",
+          "title": "Present Perfect mi, Past Simple mı?",
+          "textTr": "Cümlede bitmiş bir zaman (yesterday, in 1998, last year, ago) varsa Present Perfect kullanılamaz.",
+          "examples": [
+            {
+              "en": "Marie Curie *won* her first Nobel Prize in 1903.",
+              "tr": "Marie Curie ilk Nobel Ödülü'nü 1903'te kazandı."
+            },
+            {
+              "en": "Women *have won* many Nobel Prizes since then.",
+              "tr": "O zamandan beri kadınlar birçok Nobel Ödülü kazandı."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "present-perfect-q1",
+          "prompt": "Since the law was introduced, traffic accidents ____ by twenty per cent.",
+          "options": [
+            "fell",
+            "have fallen",
+            "were falling",
+            "had fallen",
+            "fall"
+          ],
+          "answer": "have fallen",
+          "explanationTr": "\"Since + geçmiş cümle\" ana cümlede Present Perfect ister."
+        },
+        {
+          "key": "present-perfect-q2",
+          "prompt": "Archaeologists ____ the lost city in 1974.",
+          "options": [
+            "have discovered",
+            "have been discovering",
+            "discover",
+            "discovered",
+            "had been discovering"
+          ],
+          "answer": "discovered",
+          "explanationTr": "\"in 1974\" bitmiş bir zamandır, bu yüzden Past Simple gerekir."
+        },
+        {
+          "key": "present-perfect-q3",
+          "prompt": "The team ____ on this project for five years, and it is still not finished.",
+          "options": [
+            "has been working",
+            "works",
+            "was working",
+            "is working",
+            "worked"
+          ],
+          "answer": "has been working",
+          "explanationTr": "Beş yıldır süren ve hâlâ bitmeyen bir eylem var."
+        }
+      ]
+    },
+    {
+      "key": "past-tenses",
+      "title": "Past Simple ve Past Continuous",
+      "summaryTr": "Bitmiş olay ve o sırada sürmekte olan eylem.",
+      "cards": [
+        {
+          "key": "past-simple",
+          "title": "Past Simple: bitmiş olay",
+          "pattern": "özne + V2",
+          "textTr": "Geçmişte belli bir zamanda olup bitmiş olaylar için kullanılır. Tarih metinlerinin temel zamanıdır.",
+          "points": [
+            "İpucu kelimeler: ago, last century, in 1920, yesterday, when I was a child"
+          ],
+          "examples": [
+            {
+              "en": "The Ottomans *captured* Constantinople in 1453.",
+              "tr": "Osmanlılar Konstantinopolis'i 1453'te aldı."
+            },
+            {
+              "en": "The earthquake *destroyed* hundreds of houses.",
+              "tr": "Deprem yüzlerce evi yıktı."
+            }
+          ]
+        },
+        {
+          "key": "past-continuous",
+          "title": "Past Continuous: o sırada sürüyordu",
+          "pattern": "was / were + V-ing",
+          "textTr": "Geçmişte bir anda devam eden eylemi anlatır. Çoğu zaman araya giren kısa bir olayla birlikte gelir.",
+          "examples": [
+            {
+              "en": "Fleming *was studying* bacteria when he noticed the mould.",
+              "tr": "Fleming küfü fark ettiğinde bakterileri inceliyordu."
+            },
+            {
+              "en": "While the crew *was sleeping*, the ship hit an iceberg.",
+              "tr": "Mürettebat uyurken gemi bir buzdağına çarptı."
+            }
+          ]
+        },
+        {
+          "key": "when-while",
+          "title": "when ve while ile kurulan düzen",
+          "pattern": "while + was / were V-ing, V2\nwhen + V2, was / were V-ing",
+          "textTr": "Uzun eylem Past Continuous, onu bölen kısa olay Past Simple alır. İki uzun eylem aynı anda sürüyorsa ikisi de continuous olur.",
+          "examples": [
+            {
+              "en": "I *was reading* when the lights *went* out.",
+              "tr": "Işıklar söndüğünde kitap okuyordum."
+            },
+            {
+              "en": "While some *were building* walls, others *were digging* wells.",
+              "tr": "Kimi duvar örerken kimi kuyu kazıyordu."
+            }
+          ],
+          "warningTr": "Üst üste olan kısa olaylarda ikisi de Past Simple olur: \"When he heard the news, he called his family.\""
+        }
+      ],
+      "questions": [
+        {
+          "key": "past-tenses-q1",
+          "prompt": "The students ____ an experiment when the fire alarm rang.",
+          "options": [
+            "were conducting",
+            "conducted",
+            "have conducted",
+            "are conducting",
+            "had been conducted"
+          ],
+          "answer": "were conducting",
+          "explanationTr": "Alarm çaldığı sırada süren uzun eylem Past Continuous ister."
+        },
+        {
+          "key": "past-tenses-q2",
+          "prompt": "The first modern Olympic Games ____ place in Athens in 1896.",
+          "options": [
+            "have taken",
+            "were taking",
+            "took",
+            "take",
+            "had been taking"
+          ],
+          "answer": "took",
+          "explanationTr": "1896 bitmiş bir zamandır; tek bir tamamlanmış olay anlatılıyor."
+        },
+        {
+          "key": "past-tenses-q3",
+          "prompt": "While the doctors ____ the patient, his family waited outside.",
+          "options": [
+            "have examined",
+            "examine",
+            "are examining",
+            "will examine",
+            "were examining"
+          ],
+          "answer": "were examining",
+          "explanationTr": "\"While\" ile geçmişte sürmekte olan eylem Past Continuous alır."
+        }
+      ]
+    },
+    {
+      "key": "past-perfect",
+      "title": "Past Perfect",
+      "summaryTr": "Geçmişteki iki olaydan önce olanı.",
+      "cards": [
+        {
+          "key": "past-perfect-simple",
+          "title": "Past Perfect Simple: geçmişin geçmişi",
+          "pattern": "had + V3",
+          "textTr": "Geçmişteki bir olaydan daha önce olmuş olayı gösterir. Sıra kelimelerden anlaşılmıyorsa bu zaman şarttır.",
+          "examples": [
+            {
+              "en": "The patient *had died* before the ambulance arrived.",
+              "tr": "Ambulans gelmeden önce hasta ölmüştü."
+            },
+            {
+              "en": "When we reached the station, the train *had left*.",
+              "tr": "İstasyona vardığımızda tren gitmişti."
+            }
+          ]
+        },
+        {
+          "key": "past-perfect-continuous",
+          "title": "Past Perfect Continuous: önceki süreç",
+          "pattern": "had been + V-ing",
+          "textTr": "Geçmişteki bir noktaya kadar süren eylemin süresini anlatır.",
+          "examples": [
+            {
+              "en": "They *had been arguing* for months before they signed the deal.",
+              "tr": "Anlaşmayı imzalamadan önce aylarca tartışmışlardı."
+            },
+            {
+              "en": "He was tired because he *had been driving* all night.",
+              "tr": "Yorgundu, çünkü bütün gece araba kullanmıştı."
+            }
+          ]
+        },
+        {
+          "key": "by-the-time-past",
+          "title": "by the time + geçmiş",
+          "pattern": "By the time + V2, had + V3",
+          "textTr": "\"-e kadar, -diğinde çoktan\" anlamı verir. Yan cümle Past Simple ise ana cümle Past Perfect olur.",
+          "examples": [
+            {
+              "en": "*By the time* help *arrived*, the fire *had spread* to the roof.",
+              "tr": "Yardım geldiğinde yangın çoktan çatıya yayılmıştı."
+            },
+            {
+              "en": "*By 1900*, the population *had reached* one million.",
+              "tr": "1900'e gelindiğinde nüfus bir milyona ulaşmıştı."
+            }
+          ],
+          "warningTr": "Cümlede tek geçmiş olay varsa Past Perfect seçme. Bu zaman ikinci bir geçmiş nokta ister."
+        }
+      ],
+      "questions": [
+        {
+          "key": "past-perfect-q1",
+          "prompt": "By the time the police arrived, the thieves ____ through the back door.",
+          "options": [
+            "have escaped",
+            "escape",
+            "had escaped",
+            "were escaping",
+            "will have escaped"
+          ],
+          "answer": "had escaped",
+          "explanationTr": "\"By the time + V2\" ana cümlede had + V3 ister."
+        },
+        {
+          "key": "past-perfect-q2",
+          "prompt": "He failed the exam because he ____ enough attention to the instructions.",
+          "options": [
+            "has not paid",
+            "does not pay",
+            "will not have paid",
+            "is not paying",
+            "had not paid"
+          ],
+          "answer": "had not paid",
+          "explanationTr": "Dikkat etmemesi sınavda kalmasından önce olmuştur."
+        },
+        {
+          "key": "past-perfect-q3",
+          "prompt": "The villagers ____ for rain for weeks when the storm finally came.",
+          "options": [
+            "have been waiting",
+            "had been waiting",
+            "are waiting",
+            "will be waiting",
+            "have waited"
+          ],
+          "answer": "had been waiting",
+          "explanationTr": "Fırtına gelene kadar haftalarca süren bir eylem var."
+        }
+      ]
+    },
+    {
+      "key": "future-forms",
+      "title": "Gelecek anlatan yapılar",
+      "summaryTr": "will, be going to, will be doing, will have done.",
+      "cards": [
+        {
+          "key": "will-going-to",
+          "title": "will ve be going to",
+          "pattern": "will + V1\nam, is, are going to + V1",
+          "textTr": "\"will\" tahmin, söz ve o anda verilen karar için; \"be going to\" önceden yapılmış plan ya da eldeki kanıta dayanan tahmin için kullanılır.",
+          "examples": [
+            {
+              "en": "Experts believe that prices *will fall* next year.",
+              "tr": "Uzmanlar fiyatların gelecek yıl düşeceğine inanıyor."
+            },
+            {
+              "en": "Look at those clouds. It *is going to rain*.",
+              "tr": "Şu bulutlara bak. Yağmur yağacak."
+            }
+          ]
+        },
+        {
+          "key": "future-continuous",
+          "title": "Future Continuous: o anda sürüyor olacak",
+          "pattern": "will be + V-ing",
+          "textTr": "Gelecekte belli bir anda devam ediyor olacak eylemi anlatır.",
+          "examples": [
+            {
+              "en": "This time tomorrow, we *will be flying* over the Atlantic.",
+              "tr": "Yarın bu saatlerde Atlantik'in üzerinde uçuyor olacağız."
+            },
+            {
+              "en": "In 2050, most people *will be living* in cities.",
+              "tr": "2050'de insanların çoğu şehirlerde yaşıyor olacak."
+            }
+          ]
+        },
+        {
+          "key": "future-perfect",
+          "title": "Future Perfect: o zamana kadar bitmiş olacak",
+          "pattern": "will have + V3",
+          "textTr": "Gelecekteki bir noktadan önce tamamlanacak eylemi anlatır. \"by + gelecek zaman\" en güçlü ipucudur.",
+          "examples": [
+            {
+              "en": "*By 2040*, the glacier *will have disappeared*.",
+              "tr": "2040'a kadar buzul yok olmuş olacak."
+            },
+            {
+              "en": "*By the time* you *arrive*, we *will have finished* dinner.",
+              "tr": "Sen gelene kadar yemeği bitirmiş olacağız."
+            }
+          ],
+          "warningTr": "\"By the time + V1\" gelecek demektir, ana cümle will have + V3 olur. \"By the time + V2\" geçmiş demektir, had + V3 olur."
+        },
+        {
+          "key": "no-will-time-clause",
+          "title": "Zaman cümlesinde will olmaz",
+          "pattern": "when / after / before / until / as soon as / once + V1 ya da have V3",
+          "textTr": "Anlam gelecek olsa bile bu bağlaçların hemen arkasında \"will\" kullanılmaz.",
+          "examples": [
+            {
+              "en": "We will start *as soon as* the results *are* ready.",
+              "tr": "Sonuçlar hazır olur olmaz başlayacağız."
+            },
+            {
+              "en": "You can leave *once* you *have signed* the form.",
+              "tr": "Formu imzaladıktan sonra çıkabilirsin."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "future-forms-q1",
+          "prompt": "By the end of this decade, engineers ____ the longest tunnel in the world.",
+          "options": [
+            "will have completed",
+            "complete",
+            "had completed",
+            "were completing",
+            "have been completing"
+          ],
+          "answer": "will have completed",
+          "explanationTr": "\"By the end of this decade\" gelecekte bitiş noktasıdır; will have + V3 gerekir."
+        },
+        {
+          "key": "future-forms-q2",
+          "prompt": "The patient will be allowed to go home as soon as his temperature ____ to normal.",
+          "options": [
+            "will return",
+            "returned",
+            "returns",
+            "had returned",
+            "would return"
+          ],
+          "answer": "returns",
+          "explanationTr": "\"as soon as\" zaman bağlacıdır, arkasından will gelmez."
+        },
+        {
+          "key": "future-forms-q3",
+          "prompt": "Do not call me at nine tonight; I ____ the final at that time.",
+          "options": [
+            "will have watched",
+            "watched",
+            "have watched",
+            "had been watching",
+            "will be watching"
+          ],
+          "answer": "will be watching",
+          "explanationTr": "Gelecekte belli bir anda sürüyor olacak eylem için will be + V-ing gerekir."
+        }
+      ]
+    },
+    {
+      "key": "tense-harmony",
+      "title": "Zaman uyumu",
+      "summaryTr": "Bağlaç ve zaman ifadesi hangi zamanı ister?",
+      "cards": [
+        {
+          "key": "harmony-rule",
+          "title": "Temel kural: aynı taraf",
+          "pattern": "present ailesi ile present\npast ailesi ile past",
+          "textTr": "Yan cümle ve ana cümle çoğu zaman aynı zaman ailesindendir. Şıklarda önce verilen fiilin ailesine bak, karşı aileyi ele.",
+          "examples": [
+            {
+              "en": "When winter *comes*, bears *sleep* in their dens.",
+              "tr": "Kış gelince ayılar inlerinde uyur."
+            },
+            {
+              "en": "When winter *came*, the soldiers *retreated*.",
+              "tr": "Kış gelince askerler geri çekildi."
+            }
+          ]
+        },
+        {
+          "key": "time-signals",
+          "title": "Zaman ifadesi, zaman eşleşmesi",
+          "textTr": "Bu ifadeler sınavda cevabı tek başına verebilir.",
+          "points": [
+            "since 1990, so far, over the past decade: have / has + V3",
+            "ago, in 1990, last century: V2",
+            "by 1990, by the time + V2: had + V3",
+            "by 2050, by the time + V1: will have + V3",
+            "at present, currently: am / is / are + V-ing"
+          ],
+          "examples": [
+            {
+              "en": "*Over the past decade*, online shopping *has changed* our habits.",
+              "tr": "Son on yılda internetten alışveriş alışkanlıklarımızı değiştirdi."
+            },
+            {
+              "en": "Dinosaurs *disappeared* about 66 million years *ago*.",
+              "tr": "Dinozorlar yaklaşık 66 milyon yıl önce yok oldu."
+            }
+          ]
+        },
+        {
+          "key": "harmony-exceptions",
+          "title": "Uyumun bozulduğu yerler",
+          "textTr": "Genel gerçekler geçmiş cümle içinde bile present kalabilir. \"since\" cümlesi de iki farklı aileyi birleştirir.",
+          "examples": [
+            {
+              "en": "Galileo *showed* that the Earth *moves* around the Sun.",
+              "tr": "Galileo, Dünya'nın Güneş'in çevresinde döndüğünü gösterdi."
+            },
+            {
+              "en": "He *has lived* alone since his wife *died*.",
+              "tr": "Eşi öldüğünden beri yalnız yaşıyor."
+            }
+          ],
+          "warningTr": "Sınavda iki boşluklu sorularda önce kolay boşluğu çöz, sonra kalan şıkları karşılaştır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "tense-harmony-q1",
+          "prompt": "So far, the government ____ to solve the housing crisis.",
+          "options": [
+            "failed",
+            "has failed",
+            "had failed",
+            "was failing",
+            "will have failed"
+          ],
+          "answer": "has failed",
+          "explanationTr": "\"So far\" şu ana kadar demektir ve Present Perfect ister."
+        },
+        {
+          "key": "tense-harmony-q2",
+          "prompt": "By 1950, the disease ____ thousands of lives in the region.",
+          "options": [
+            "has claimed",
+            "claims",
+            "will claim",
+            "had claimed",
+            "is claiming"
+          ],
+          "answer": "had claimed",
+          "explanationTr": "\"By + geçmiş yıl\" o ana kadar olmuş olayı gösterir, had + V3 gerekir."
+        },
+        {
+          "key": "tense-harmony-q3",
+          "prompt": "Copernicus argued that the planets ____ around the Sun.",
+          "options": [
+            "revolve",
+            "have been revolved",
+            "are to be revolved",
+            "will have revolved",
+            "revolving"
+          ],
+          "answer": "revolve",
+          "explanationTr": "Hâlâ geçerli olan bilimsel bir gerçek present kalabilir."
+        }
+      ]
+    }
+  ]
+}

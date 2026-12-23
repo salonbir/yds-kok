@@ -1,0 +1,390 @@
+{
+  "key": "edilgen",
+  "order": 3,
+  "title": "Edilgen ve ettirgen yapılar",
+  "summaryTr": "İşi kimin yaptığı değil, ne yapıldığı önemliyse.",
+  "topics": [
+    {
+      "key": "passive-basics",
+      "title": "Edilgen yapı (Passive)",
+      "summaryTr": "be + V3 her zamanda aynı mantıkla kurulur.",
+      "cards": [
+        {
+          "key": "passive-form",
+          "title": "Kuruluşu: be + V3",
+          "pattern": "nesne özne olur + be (zamana göre) + V3",
+          "textTr": "Etken cümlenin nesnesi öne geçer. Zaman bilgisini \"be\" taşır, asıl fiil hep V3 kalır.",
+          "points": [
+            "Present Simple: is / are V3",
+            "Present Continuous: is / are being V3",
+            "Present Perfect: has / have been V3",
+            "Past Simple: was / were V3",
+            "Past Continuous: was / were being V3",
+            "Past Perfect: had been V3"
+          ],
+          "examples": [
+            {
+              "en": "Coffee *is grown* in more than fifty countries.",
+              "tr": "Kahve elliden fazla ülkede yetiştirilir."
+            },
+            {
+              "en": "The road *was being repaired* at that time.",
+              "tr": "O sırada yol onarılıyordu."
+            }
+          ]
+        },
+        {
+          "key": "active-or-passive",
+          "title": "Etken mi, edilgen mi?",
+          "textTr": "Boşluktan sonra nesne varsa etken, nesne yoksa ve özne işi yapan değilse edilgen seç.",
+          "examples": [
+            {
+              "en": "The company *produces* cars.",
+              "tr": "Şirket araba üretiyor."
+            },
+            {
+              "en": "These cars *are produced* in Japan.",
+              "tr": "Bu arabalar Japonya'da üretiliyor."
+            }
+          ],
+          "warningTr": "Nesne almayan fiiller edilgen olmaz: happen, occur, appear, disappear, exist, die, arrive, consist of, belong to."
+        },
+        {
+          "key": "passive-by-with",
+          "title": "by ve with",
+          "pattern": "by + yapan\nwith + araç, malzeme",
+          "textTr": "Yapan önemli değilse hiç söylenmez.",
+          "examples": [
+            {
+              "en": "The theory was developed *by* Einstein.",
+              "tr": "Kuram Einstein tarafından geliştirildi."
+            },
+            {
+              "en": "The walls were covered *with* paintings.",
+              "tr": "Duvarlar resimlerle kaplıydı."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "passive-basics-q1",
+          "prompt": "A new hospital ____ in the city centre at the moment.",
+          "options": [
+            "is building",
+            "has built",
+            "builds",
+            "was built",
+            "is being built"
+          ],
+          "answer": "is being built",
+          "explanationTr": "Hastane kendisi inşa etmez, edilgen gerekir. \"at the moment\" sürmekte olan zamanı gösterir."
+        },
+        {
+          "key": "passive-basics-q2",
+          "prompt": "A strange event ____ in the village last night.",
+          "options": [
+            "was occurred",
+            "occurred",
+            "has been occurred",
+            "was being occurred",
+            "is occurred"
+          ],
+          "answer": "occurred",
+          "explanationTr": "\"occur\" nesne almaz, bu yüzden edilgen yapılamaz."
+        },
+        {
+          "key": "passive-basics-q3",
+          "prompt": "Since 2010, more than a hundred new species ____ in this forest.",
+          "options": [
+            "have identified",
+            "were identified",
+            "identified",
+            "have been identified",
+            "are identifying"
+          ],
+          "answer": "have been identified",
+          "explanationTr": "\"Since 2010\" Present Perfect ister; türler tespit edilir, yani edilgen gerekir."
+        }
+      ]
+    },
+    {
+      "key": "passive-advanced",
+      "title": "Modal, mastar ve -ing ile edilgen",
+      "summaryTr": "must be done, to be done, being done",
+      "cards": [
+        {
+          "key": "passive-modal",
+          "title": "Modal ile edilgen",
+          "pattern": "modal + be + V3\ngeçmiş: modal + have been + V3",
+          "textTr": "Bugün ve gelecek için \"be V3\", geçmişe yorum için \"have been V3\" kullanılır.",
+          "examples": [
+            {
+              "en": "The medicine *must be kept* in a cool place.",
+              "tr": "İlaç serin bir yerde saklanmalıdır."
+            },
+            {
+              "en": "The disaster *could have been prevented*.",
+              "tr": "Felaket önlenebilirdi."
+            }
+          ]
+        },
+        {
+          "key": "passive-infinitive",
+          "title": "to be V3 ve being V3",
+          "pattern": "to be V3 / being V3",
+          "textTr": "\"to\" isteyen fiillerden sonra \"to be V3\", edattan ve -ing isteyen fiillerden sonra \"being V3\" gelir.",
+          "examples": [
+            {
+              "en": "Nobody wants *to be ignored*.",
+              "tr": "Kimse görmezden gelinmek istemez."
+            },
+            {
+              "en": "He is afraid of *being criticised*.",
+              "tr": "Eleştirilmekten korkuyor."
+            }
+          ]
+        },
+        {
+          "key": "need-doing",
+          "title": "need doing: edilgen anlamlı -ing",
+          "pattern": "need / require + V-ing = need to be V3",
+          "textTr": "Etken görünür ama anlamı edilgendir.",
+          "examples": [
+            {
+              "en": "The old bridge *needs repairing*.",
+              "tr": "Eski köprünün onarılması gerekiyor."
+            },
+            {
+              "en": "These plants *require watering* twice a week.",
+              "tr": "Bu bitkilerin haftada iki kez sulanması gerekir."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "passive-advanced-q1",
+          "prompt": "The victims might ____ if the ambulance had arrived in time.",
+          "options": [
+            "have saved",
+            "be saving",
+            "have been saved",
+            "save",
+            "being saved"
+          ],
+          "answer": "have been saved",
+          "explanationTr": "Kurbanlar kurtarılır, yani edilgen; olay geçmişte olduğu için have been V3 gerekir."
+        },
+        {
+          "key": "passive-advanced-q2",
+          "prompt": "Many celebrities complain about ____ by photographers all the time.",
+          "options": [
+            "following",
+            "to be followed",
+            "be followed",
+            "having followed",
+            "being followed"
+          ],
+          "answer": "being followed",
+          "explanationTr": "\"about\" edattır, -ing ister. Ünlüler takip edilir, yani edilgen gerekir."
+        },
+        {
+          "key": "passive-advanced-q3",
+          "prompt": "All applications have to ____ before the end of May.",
+          "options": [
+            "submit",
+            "be submitted",
+            "have submitted",
+            "being submitted",
+            "be submitting"
+          ],
+          "answer": "be submitted",
+          "explanationTr": "Başvurular teslim edilir; \"have to\" yalın fiil istediği için be V3 gerekir."
+        }
+      ]
+    },
+    {
+      "key": "reporting-passive",
+      "title": "It is said that... ve is said to...",
+      "summaryTr": "Akademik metinlerde haber verme kalıbı.",
+      "cards": [
+        {
+          "key": "it-is-said-that",
+          "title": "It is said that + cümle",
+          "pattern": "It + is / was + believed, thought, reported, claimed + that + tam cümle",
+          "textTr": "Bilgiyi kimin söylediği belli değilse ya da önemsizse kullanılır.",
+          "examples": [
+            {
+              "en": "*It is believed that* the temple was built in the third century.",
+              "tr": "Tapınağın üçüncü yüzyılda yapıldığına inanılıyor."
+            },
+            {
+              "en": "*It was reported that* the talks had failed.",
+              "tr": "Görüşmelerin başarısız olduğu bildirildi."
+            }
+          ]
+        },
+        {
+          "key": "is-said-to",
+          "title": "Özne + is said to",
+          "pattern": "özne + is believed / said + to V1 (aynı zaman) ya da to have V3 (daha önce)",
+          "textTr": "Aynı anlamın kısa yoludur. Olay daha önce olduysa mutlaka \"to have V3\" gelir.",
+          "examples": [
+            {
+              "en": "The temple *is believed to have been built* in the third century.",
+              "tr": "Tapınağın üçüncü yüzyılda yapıldığına inanılıyor."
+            },
+            {
+              "en": "He *is said to speak* ten languages.",
+              "tr": "On dil konuştuğu söyleniyor."
+            }
+          ],
+          "warningTr": "Bu iki kalıp eş anlam (restatement) sorularında birbirinin karşılığı olarak sık gelir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reporting-passive-q1",
+          "prompt": "The author is thought ____ this novel while he was in prison.",
+          "options": [
+            "to write",
+            "to have written",
+            "writing",
+            "that he wrote",
+            "having written"
+          ],
+          "answer": "to have written",
+          "explanationTr": "Yazma eylemi \"is thought\"tan önce olmuş; to have V3 gerekir."
+        },
+        {
+          "key": "reporting-passive-q2",
+          "prompt": "It is widely ____ that regular exercise improves memory.",
+          "options": [
+            "accepting",
+            "accept",
+            "to accept",
+            "accepted",
+            "accepts"
+          ],
+          "answer": "accepted",
+          "explanationTr": "\"It is + V3 + that\" kalıbı edilgen V3 ister."
+        },
+        {
+          "key": "reporting-passive-q3",
+          "prompt": "The volcano is expected ____ within the next few years.",
+          "options": [
+            "to erupt",
+            "to have erupted",
+            "erupting",
+            "that it erupts",
+            "having erupted"
+          ],
+          "answer": "to erupt",
+          "explanationTr": "Beklenti geleceğe dönüktür, bu yüzden to V1 yeterlidir."
+        }
+      ]
+    },
+    {
+      "key": "causative",
+      "title": "Ettirgen yapı (Causative)",
+      "summaryTr": "İşi başkasına yaptırmak.",
+      "cards": [
+        {
+          "key": "have-something-done",
+          "title": "have / get something done",
+          "pattern": "have / get + nesne + V3",
+          "textTr": "İşi kimin yaptığı söylenmez, sadece yaptırıldığı anlatılır. Türkçedeki \"-tırmak\" eklerine denk gelir.",
+          "examples": [
+            {
+              "en": "She *had her eyes tested* last week.",
+              "tr": "Geçen hafta gözlerini muayene ettirdi."
+            },
+            {
+              "en": "We must *get the roof repaired* before winter.",
+              "tr": "Kıştan önce çatıyı onartmalıyız."
+            }
+          ]
+        },
+        {
+          "key": "have-someone-do",
+          "title": "have someone do, get someone to do",
+          "pattern": "have + kişi + V1\nget + kişi + to V1\nmake + kişi + V1\nlet + kişi + V1",
+          "textTr": "İşi yapan kişi söylenirse yapı değişir. \"make\" zorlama, \"let\" izin anlamı taşır.",
+          "examples": [
+            {
+              "en": "The teacher *had the students write* an essay.",
+              "tr": "Öğretmen öğrencilere bir deneme yazdırdı."
+            },
+            {
+              "en": "I finally *got him to accept* the offer.",
+              "tr": "Sonunda ona teklifi kabul ettirdim."
+            },
+            {
+              "en": "The film *made me think* about my own life.",
+              "tr": "Film beni kendi hayatım üzerine düşündürdü."
+            }
+          ]
+        },
+        {
+          "key": "make-passive",
+          "title": "make edilgen olunca to alır",
+          "pattern": "be made + to V1",
+          "textTr": "Etken cümlede \"to\" yoktur ama edilgende geri gelir. \"let\" ise edilgende \"be allowed to\" olur.",
+          "examples": [
+            {
+              "en": "The workers *were made to work* on Sundays.",
+              "tr": "İşçiler pazar günleri çalışmaya zorlandı."
+            },
+            {
+              "en": "The prisoners *were allowed to write* letters.",
+              "tr": "Mahkûmların mektup yazmasına izin verildi."
+            }
+          ],
+          "warningTr": "Nesneden sonra ne geleceğine bak: nesne işi yapıyorsa V1 ya da to V1, işten etkileniyorsa V3."
+        }
+      ],
+      "questions": [
+        {
+          "key": "causative-q1",
+          "prompt": "After the accident, he had to have his car ____.",
+          "options": [
+            "repair",
+            "to repair",
+            "repaired",
+            "repairing",
+            "be repaired"
+          ],
+          "answer": "repaired",
+          "explanationTr": "Araba onarılır, yani işten etkilenir; \"have + nesne + V3\" gerekir."
+        },
+        {
+          "key": "causative-q2",
+          "prompt": "The manager got the employees ____ the report in two days.",
+          "options": [
+            "finish",
+            "finishing to",
+            "finished",
+            "have finished",
+            "to finish"
+          ],
+          "answer": "to finish",
+          "explanationTr": "\"get + kişi\" yapısı to V1 ister."
+        },
+        {
+          "key": "causative-q3",
+          "prompt": "The refugees were made ____ outside in the cold for hours.",
+          "options": [
+            "wait",
+            "to wait",
+            "waiting",
+            "waited",
+            "be waiting"
+          ],
+          "answer": "to wait",
+          "explanationTr": "\"make\" edilgen olunca arkasından to V1 gelir."
+        }
+      ]
+    }
+  ]
+}

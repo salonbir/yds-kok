@@ -1,0 +1,10 @@
+[
+  { "name": "right the first time", "answers": [[0, true]], "correct": true, "mistakeHours": null },
+  { "name": "wrong opens a mistake", "answers": [[0, false]], "correct": false, "mistakeHours": 0 },
+  { "name": "right in the same sitting does not close it", "answers": [[0, false], [0.1, true]], "correct": true, "mistakeHours": 0 },
+  { "name": "just before the review time does not close it", "answers": [[0, false], [19.9, true]], "correct": true, "mistakeHours": 0 },
+  { "name": "right on the next day closes it", "answers": [[0, false], [20, true]], "correct": true, "mistakeHours": null },
+  { "name": "wrong again starts the wait again", "answers": [[0, false], [20, false], [30, true]], "correct": true, "mistakeHours": 20 },
+  { "name": "a closed mistake opens again", "answers": [[0, false], [24, true], [48, false]], "correct": false, "mistakeHours": 48 },
+  { "name": "answers that arrive in the wrong order", "answers": [[24, true], [0, false]], "correct": true, "mistakeHours": null }
+]

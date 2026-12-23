@@ -1,0 +1,381 @@
+{
+  "key": "sinav-taktikleri",
+  "order": 13,
+  "title": "Soru tipine göre taktikler",
+  "summaryTr": "Bildiğin grameri YDS ve YÖKDİL sorularında kullan.",
+  "topics": [
+    {
+      "key": "tactic-grammar",
+      "title": "Dil bilgisi ve cloze test",
+      "summaryTr": "Boşluğu anlamdan önce yapıyla çöz.",
+      "cards": [
+        {
+          "key": "grammar-steps",
+          "title": "Dil bilgisi sorusunda sıra",
+          "points": [
+            "1. Kolay boşluktan başla, uymayan şıkları ele",
+            "2. Zaman ifadesini bul (since, by, ago)",
+            "3. Etken mi edilgen mi, boşluktan sonra nesne var mı bak",
+            "4. Kalan şıkları cümlede oku"
+          ],
+          "examples": [
+            {
+              "en": "The bridge, which *was built* in 1890, *is still used* today.",
+              "tr": "1890'da yapılan köprü bugün hâlâ kullanılıyor."
+            }
+          ]
+        },
+        {
+          "key": "cloze-steps",
+          "title": "Cloze testte sıra",
+          "points": [
+            "1. Önce parçanın tamamını hızlıca oku, konuyu anla",
+            "2. Bağlaç boşluğunda önceki ve sonraki cümleyi birlikte oku",
+            "3. Edat boşluğunda yanındaki fiile, sıfata ya da isme bak",
+            "4. Zaman boşluğunda parçanın genel zamanını koru"
+          ],
+          "examples": [
+            {
+              "en": "Bees are vital for farming. *However*, their numbers are falling.",
+              "tr": "Arılar tarım için hayati önemde. Ancak sayıları azalıyor."
+            }
+          ],
+          "warningTr": "Bir boşluğa takılma. Sonraki cümle çoğu zaman öncekinin cevabını verir."
+        },
+        {
+          "key": "preposition-order",
+          "title": "Edat ve kelime sorusu",
+          "textTr": "Önce kalıbı ara: \"depend on\" ya da \"an increase in\" gibi. Kalıp yoksa anlamı düşün.",
+          "examples": [
+            {
+              "en": "There was a sharp *decline in* the *number of* tigers.",
+              "tr": "Kaplanların sayısında keskin bir düşüş oldu."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "tactic-grammar-q1",
+          "prompt": "The company ____ by two brothers in 1920, and today it employs thousands of people.",
+          "options": [
+            "founded",
+            "has been founded",
+            "was founded",
+            "is founded",
+            "had founded"
+          ],
+          "answer": "was founded",
+          "explanationTr": "Zaman (1920) ve yapı (by) birlikte edilgen Past Simple gösterir."
+        },
+        {
+          "key": "tactic-grammar-q2",
+          "prompt": "Honey never spoils. ____, jars of it found in ancient tombs were still edible.",
+          "options": [
+            "However",
+            "Otherwise",
+            "In contrast",
+            "Instead",
+            "In fact"
+          ],
+          "answer": "In fact",
+          "explanationTr": "İkinci cümle birinciyi güçlü bir örnekle destekliyor: in fact."
+        }
+      ]
+    },
+    {
+      "key": "tactic-completion",
+      "title": "Cümle tamamlama",
+      "summaryTr": "İki yarının anlamı, zamanı ve kişisi uymalı.",
+      "cards": [
+        {
+          "key": "completion-steps",
+          "title": "Üç kontrol",
+          "points": [
+            "1. Bağlaç ne istiyor: zıtlık mı, neden mi, koşul mu?",
+            "2. Zamanlar uyumlu mu?",
+            "3. \"it, they, this\" kime gidiyor?"
+          ],
+          "examples": [
+            {
+              "en": "*Although* the medicine is effective, *it has* serious side effects.",
+              "tr": "İlaç etkili olmasına rağmen ciddi yan etkileri var."
+            },
+            {
+              "en": "*Unless* the rules change, small firms *will suffer*.",
+              "tr": "Kurallar değişmezse küçük firmalar zarar görecek."
+            }
+          ]
+        },
+        {
+          "key": "completion-traps",
+          "title": "Sık görülen tuzaklar",
+          "textTr": "Şık kendi başına doğru ve mantıklı görünebilir, ama verilen yarıyla bağlantısı yoksa yanlıştır.",
+          "points": [
+            "Verilen konuyu bırakıp başka konuya geçen şık",
+            "Bağlacın anlamını tersine çeviren şık",
+            "Zamanı ya da kişiyi değiştiren şık"
+          ],
+          "examples": [
+            {
+              "en": "*Because* he had lost his key, he *could not enter* the house.",
+              "tr": "Anahtarını kaybettiği için eve giremedi."
+            }
+          ],
+          "warningTr": "Önce bağlaçla uyumsuz şıkları ele. Çoğu zaman geriye iki şık kalır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "tactic-completion-q1",
+          "prompt": "Although the city has a modern transport system, ____.",
+          "options": [
+            "it was built by foreign engineers in the last century as well",
+            "many people still prefer to use their own cars",
+            "so the streets are usually empty",
+            "because the tickets are cheap",
+            "therefore everybody uses the metro"
+          ],
+          "answer": "many people still prefer to use their own cars",
+          "explanationTr": "\"Although\" beklenenin tersini ister; ulaşım iyi ama insanlar yine araba kullanıyor."
+        },
+        {
+          "key": "tactic-completion-q2",
+          "prompt": "____, many coastal cities will have to build sea walls.",
+          "options": [
+            "If sea levels had risen",
+            "Unless sea levels rise",
+            "Because sea levels would rise",
+            "If sea levels continue to rise",
+            "Although sea levels rose quickly"
+          ],
+          "answer": "If sea levels continue to rise",
+          "explanationTr": "\"will have to\" sonucu gerçek bir koşul (Type 1) ister."
+        }
+      ]
+    },
+    {
+      "key": "tactic-translation",
+      "title": "Çeviri soruları",
+      "summaryTr": "Ana fiili bul, şıkları onunla ele.",
+      "cards": [
+        {
+          "key": "english-to-turkish",
+          "title": "İngilizceden Türkçeye",
+          "points": [
+            "1. Ana cümlenin öznesini ve fiilini bul",
+            "2. Türkçe şıkların son kelimesini, yani fiilini kontrol et",
+            "3. may, must, should gibi kelimelerin karşılığını ara",
+            "4. most, only, almost gibi küçük kelimelere bak"
+          ],
+          "examples": [
+            {
+              "en": "The report *suggests* that the disease *may* be linked to diet.",
+              "tr": "Rapor, hastalığın beslenmeyle bağlantılı olabileceğini öne sürüyor."
+            }
+          ]
+        },
+        {
+          "key": "turkish-to-english",
+          "title": "Türkçeden İngilizceye",
+          "textTr": "Türkçe cümlenin fiili sondadır, İngilizcede öznenin yanına gelir. Türkçe fiili çevir, şıklarda ara.",
+          "points": [
+            "\"-dığı söyleniyor\": It is said that / is said to",
+            "\"-mesine rağmen\": although, despite",
+            "\"-an, -en\": who, which ya da V-ing / V3",
+            "\"-ebilir\": can, may; \"-miş olabilir\": may have V3"
+          ],
+          "examples": [
+            {
+              "en": "Scientists *think* that the bones *found* there are two thousand years old.",
+              "tr": "Bilim insanları orada bulunan kemiklerin iki bin yıllık olduğunu düşünüyor."
+            }
+          ],
+          "warningTr": "Fazladan bilgi ekleyen ya da bilgi atlayan şık, cümle güzel görünse de yanlıştır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "tactic-translation-q1",
+          "prompt": "\"Kalenin 12. yüzyılda yapıldığı sanılıyor.\" cümlesinin en yakın karşılığı: The castle is thought ____ in the 12th century.",
+          "options": [
+            "to build",
+            "to be building",
+            "having built",
+            "to have been built",
+            "that it builds"
+          ],
+          "answer": "to have been built",
+          "explanationTr": "Sanılma bugün, yapılma geçmişte ve edilgen: to have been built."
+        },
+        {
+          "key": "tactic-translation-q2",
+          "prompt": "\"Hasta daha erken tedavi edilmeliydi.\" cümlesinin en yakın karşılığı: The patient ____ earlier.",
+          "options": [
+            "should have been treated",
+            "must have been treated",
+            "had to be treated",
+            "may have been treated",
+            "should be treated"
+          ],
+          "answer": "should have been treated",
+          "explanationTr": "\"-meliydi\" yapılmamış bir gereklilik anlatır: should have been V3."
+        }
+      ]
+    },
+    {
+      "key": "tactic-paragraph",
+      "title": "Paragraf soruları",
+      "summaryTr": "Okuma, tamamlama ve ilgisiz cümle.",
+      "cards": [
+        {
+          "key": "reading-steps",
+          "title": "Okuma parçası",
+          "points": [
+            "1. Önce soruları oku, şıkları değil",
+            "2. Parçada sorunun anahtar kelimesini bul",
+            "3. Cevap çoğu zaman aynı kelimelerle değil, eş anlamlısıyla yazılır",
+            "4. Parçada olmayan bilgiyi, doğru olduğunu bilsen de seçme"
+          ],
+          "examples": [
+            {
+              "en": "Sales *rose sharply*. There was a *dramatic increase* in sales.",
+              "tr": "İki cümle aynı şeyi anlatıyor: Satışlar hızla yükseldi."
+            }
+          ],
+          "warningTr": "\"always, never, all, only\" gibi kesin kelimeli şıklara dikkat et. Parça \"often, may\" diyorsa o şık yanlıştır."
+        },
+        {
+          "key": "paragraph-completion",
+          "title": "Paragraf tamamlama",
+          "textTr": "Boşluktan önceki ve sonraki cümleyi birlikte oku. \"this, these, such, it\" önceki cümlede karşılığını bulmalıdır.",
+          "examples": [
+            {
+              "en": "Coral reefs are dying. *This loss* affects thousands of species.",
+              "tr": "Mercan resifleri ölüyor. Bu kayıp binlerce türü etkiliyor."
+            }
+          ]
+        },
+        {
+          "key": "irrelevant-sentence",
+          "title": "İlgisiz cümle",
+          "textTr": "İlk cümle konuyu verir. Konuyla aynı kelimeleri kullanıp başka bir yönden söz eden cümleyi ara.",
+          "points": [
+            "1. İlk cümlenin konusunu üç kelimeyle söyle",
+            "2. Her cümleye \"bu konu hakkında mı?\" diye sor",
+            "3. Seçtiğin cümleyi çıkar, kalan metin akıyorsa doğrudur"
+          ],
+          "examples": [
+            {
+              "en": "Coffee may protect the heart. *It was first grown in Ethiopia.* It also lowers the risk of diabetes.",
+              "tr": "Konu kahvenin sağlığa etkisi. Ortadaki cümle kahvenin tarihini anlatıyor, yani ilgisiz."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "tactic-paragraph-q1",
+          "prompt": "Many birds fly thousands of kilometres every year. ____ journeys require a great deal of energy.",
+          "options": [
+            "It",
+            "Whose",
+            "Another",
+            "Much",
+            "Such"
+          ],
+          "answer": "Such",
+          "explanationTr": "Önceki cümledeki uçuşlara \"böyle yolculuklar\" diye gönderme yapılıyor: such."
+        },
+        {
+          "key": "tactic-paragraph-q2",
+          "prompt": "Dodos could not fly and had never seen humans. ____, they were easy to hunt.",
+          "options": [
+            "Nevertheless",
+            "Consequently",
+            "For example",
+            "Otherwise",
+            "On the contrary"
+          ],
+          "answer": "Consequently",
+          "explanationTr": "İkinci cümle birincinin sonucudur."
+        }
+      ]
+    },
+    {
+      "key": "tactic-restatement-dialogue",
+      "title": "Eş anlam ve diyalog",
+      "summaryTr": "Aynı anlam, başka yapı.",
+      "cards": [
+        {
+          "key": "restatement",
+          "title": "Eş anlamlı cümle (Restatement)",
+          "textTr": "Doğru şık aynı anlamı başka bir yapıyla kurar. Aşağıdaki dönüşümler en sık çıkanlardır.",
+          "points": [
+            "although: despite, however",
+            "must have V3: I am sure that ... V2",
+            "should have V3: it was wrong not to",
+            "unless: if ... not",
+            "It is said that he ...: he is said to ...",
+            "not as big as: smaller than"
+          ],
+          "examples": [
+            {
+              "en": "*Unless* you hurry, you will miss it. *If* you *do not* hurry, you will miss it.",
+              "tr": "Acele etmezsen kaçırırsın."
+            },
+            {
+              "en": "He *must have forgotten*. *I am sure* he *forgot*.",
+              "tr": "Unutmuş olmalı."
+            }
+          ],
+          "warningTr": "Kesinlik derecesi değişen şık yanlıştır: \"may\" cümlesinin eşi \"certainly\" olamaz."
+        },
+        {
+          "key": "dialogue",
+          "title": "Diyalog tamamlama",
+          "textTr": "Boşluktan sonraki cümle cevabın anahtarıdır. Önce onu oku.",
+          "points": [
+            "Sonraki cümle \"Yes\" ya da \"No\" ise boşlukta soru vardır",
+            "Sonraki cümle neden açıklıyorsa boşlukta \"Why\" olabilir",
+            "Konuşanların görüşü sonuna kadar tutarlı kalmalıdır"
+          ],
+          "examples": [
+            {
+              "en": "\"*Why did you leave so early?*\" \"Because I had a headache.\"",
+              "tr": "\"Neden bu kadar erken ayrıldın?\" \"Çünkü başım ağrıyordu.\""
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "tactic-restatement-dialogue-q1",
+          "prompt": "\"He can't have seen us.\" cümlesine en yakın anlam: I am ____ that he did not see us.",
+          "options": [
+            "afraid",
+            "glad",
+            "sure",
+            "surprised",
+            "sorry"
+          ],
+          "answer": "sure",
+          "explanationTr": "\"can't have V3\" güçlü olumsuz çıkarımdır: eminim ki görmedi."
+        },
+        {
+          "key": "tactic-restatement-dialogue-q2",
+          "prompt": "\"This car is not as expensive as that one.\" cümlesine en yakın anlam: This car is ____ than that one.",
+          "options": [
+            "more expensive",
+            "the cheapest",
+            "as cheap",
+            "cheap",
+            "cheaper"
+          ],
+          "answer": "cheaper",
+          "explanationTr": "\"not as expensive as\" daha ucuz demektir."
+        }
+      ]
+    }
+  ]
+}

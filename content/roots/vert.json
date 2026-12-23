@@ -1,0 +1,1326 @@
+{
+  "key": "vert",
+  "form": "vert / vers",
+  "meaningTr": "döndürmek, çevirmek",
+  "origin": "Latince vertere (vers-): döndürmek, çevirmek",
+  "order": 19,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "very",
+      "reasonTr": "Eski Fransızca verai (gerçek) kelimesinden gelir; 'ver' harfleri burada döndürmek demek değildir."
+    },
+    {
+      "word": "overtake",
+      "reasonTr": "over + take birleşimidir. İçinde 'vert' harfleri geçer ama Latince kökle ilgisi yoktur."
+    }
+  ],
+  "words": [
+    {
+      "key": "convert-verb",
+      "lemma": "convert",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vert",
+      "formationTr": "con- (tamamen) + vert (döndürmek)",
+      "literalTr": "tamamen çevirmek",
+      "meaningsTr": [
+        "dönüştürmek, çevirmek"
+      ],
+      "examples": [
+        {
+          "en": "They converted the old barn into a house.",
+          "tr": "Eski ahırı eve dönüştürdüler."
+        },
+        {
+          "en": "Solar panels convert sunlight into electricity.",
+          "tr": "Güneş panelleri güneş ışığını elektriğe çevirir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "convert-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The body ____ sugar into fat when it has more energy than it needs.",
+          "options": [
+            "avoids",
+            "advertises",
+            "converts",
+            "reverses",
+            "diverts"
+          ],
+          "answer": "converts",
+          "explanationTr": "'convert something into something': bir şeyi başka bir şeye dönüştürmek. divert 'yönünü değiştirmek' demektir."
+        },
+        {
+          "key": "convert-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The church was ____ into a concert hall in 1995.",
+          "options": [
+            "diverted",
+            "converted",
+            "conversed",
+            "prevented",
+            "invented"
+          ],
+          "answer": "converted",
+          "explanationTr": "Kilise konser salonuna 'dönüştürülmüştür'."
+        },
+        {
+          "key": "convert-verb-q3",
+          "type": "vocabulary",
+          "prompt": "To ____ miles to kilometres, multiply the number by 1.6.",
+          "options": [
+            "convert",
+            "advertise",
+            "converge",
+            "reverse",
+            "divert"
+          ],
+          "answer": "convert",
+          "explanationTr": "Mili kilometreye 'çevirmek' için 1,6 ile çarpılır."
+        }
+      ]
+    },
+    {
+      "key": "conversion-noun",
+      "lemma": "conversion",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "convert-verb",
+      "highlight": "vers",
+      "formationTr": "con- (tamamen) + vers (döndürülmüş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "dönüştürme, dönüşüm"
+      ],
+      "examples": [
+        {
+          "en": "The conversion of the factory into flats took two years.",
+          "tr": "Fabrikanın dairelere dönüştürülmesi iki yıl sürdü."
+        },
+        {
+          "en": "His conversion to Islam surprised his friends.",
+          "tr": "Müslüman olması arkadaşlarını şaşırttı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conversion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The rapid ____ of forests into farmland threatens many species.",
+          "options": [
+            "conversation",
+            "invasion",
+            "diversion",
+            "conversion",
+            "occasion"
+          ],
+          "answer": "conversion",
+          "explanationTr": "Ormanın tarım arazisine 'dönüştürülmesi' türleri tehdit eder. conversation 'konuşma' demektir."
+        },
+        {
+          "key": "conversion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The website offers a currency ____ tool that shows how many euros you will get.",
+          "options": [
+            "conversion",
+            "conversation",
+            "diversity",
+            "version",
+            "persuasion"
+          ],
+          "answer": "conversion",
+          "explanationTr": "Para birimini 'çevirme' aracından söz ediliyor."
+        },
+        {
+          "key": "conversion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ of waste into fuel reduces both rubbish and energy costs.",
+          "options": [
+            "version",
+            "aversion",
+            "conversation",
+            "decision",
+            "conversion"
+          ],
+          "answer": "conversion",
+          "explanationTr": "Atığın yakıta 'dönüştürülmesi' iki açıdan yararlıdır."
+        }
+      ]
+    },
+    {
+      "key": "reverse-verb",
+      "lemma": "reverse",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vers",
+      "formationTr": "re- (geri) + vers (döndürmek)",
+      "literalTr": "geri döndürmek",
+      "meaningsTr": [
+        "tersine çevirmek",
+        "geri gitmek"
+      ],
+      "examples": [
+        {
+          "en": "The court reversed its earlier decision.",
+          "tr": "Mahkeme önceki kararını tersine çevirdi."
+        },
+        {
+          "en": "She reversed the car into the garage.",
+          "tr": "Arabayı geri geri garaja soktu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reverse-verb-q1",
+          "type": "vocabulary",
+          "prompt": "It is not too late to ____ the damage we have done to the oceans.",
+          "options": [
+            "converge",
+            "reverse",
+            "converse",
+            "reserve",
+            "revise"
+          ],
+          "answer": "reverse",
+          "explanationTr": "Verilen zararı 'tersine çevirmek, gidermek' için geç değildir. revise 'gözden geçirmek' demektir."
+        },
+        {
+          "key": "reverse-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The new drug slows the disease but cannot ____ it.",
+          "options": [
+            "preserve",
+            "converse",
+            "reverse",
+            "traverse",
+            "reserve"
+          ],
+          "answer": "reverse",
+          "explanationTr": "İlaç hastalığı yavaşlatır ama 'geri döndüremez'."
+        },
+        {
+          "key": "reverse-verb-q3",
+          "type": "vocabulary",
+          "prompt": "After losing two elections, the party managed to ____ its decline and won easily.",
+          "options": [
+            "observe",
+            "converse",
+            "advertise",
+            "deserve",
+            "reverse"
+          ],
+          "answer": "reverse",
+          "explanationTr": "Kolayca kazandığına göre düşüşünü 'tersine çevirmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "reversible-adjective",
+      "lemma": "reversible",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "reverse-verb",
+      "highlight": "vers",
+      "formationTr": "reverse + -ible (-ebilir)",
+      "literalTr": null,
+      "meaningsTr": [
+        "geri döndürülebilir",
+        "iki tarafı da kullanılabilir"
+      ],
+      "examples": [
+        {
+          "en": "The effects of the drug are reversible.",
+          "tr": "İlacın etkileri geri döndürülebilir."
+        },
+        {
+          "en": "He bought a reversible jacket.",
+          "tr": "İki tarafı da giyilebilen bir ceket aldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reversible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Fortunately, the hearing loss was ____, and she could hear normally within a month.",
+          "options": [
+            "irreversible",
+            "responsible",
+            "accessible",
+            "reversible",
+            "permanent"
+          ],
+          "answer": "reversible",
+          "explanationTr": "Bir ay sonra duyabildiğine göre kayıp 'geri döndürülebilir'dir. permanent 'kalıcı' tersidir."
+        },
+        {
+          "key": "reversible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Freezing water is a ____ change, because the ice can be melted again.",
+          "options": [
+            "reversible",
+            "responsible",
+            "permanent",
+            "terrible",
+            "sensible"
+          ],
+          "answer": "reversible",
+          "explanationTr": "Buz yeniden eritilebildiği için bu 'geri döndürülebilir' bir değişimdir."
+        },
+        {
+          "key": "reversible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "If the tumour is found early, much of the damage is ____ with treatment.",
+          "options": [
+            "edible",
+            "incredible",
+            "reversible",
+            "permanent",
+            "irreversible"
+          ],
+          "answer": "reversible",
+          "explanationTr": "Erken tedaviyle zararın çoğu 'geri döndürülebilir'."
+        }
+      ]
+    },
+    {
+      "key": "irreversible-adjective",
+      "lemma": "irreversible",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "reversible-adjective",
+      "highlight": "vers",
+      "formationTr": "ir- (olumsuz) + reversible",
+      "literalTr": null,
+      "meaningsTr": [
+        "geri döndürülemez"
+      ],
+      "examples": [
+        {
+          "en": "Smoking can cause irreversible lung damage.",
+          "tr": "Sigara, akciğerlerde geri döndürülemez hasara yol açabilir."
+        },
+        {
+          "en": "The decision is final and irreversible.",
+          "tr": "Karar kesindir ve geri alınamaz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "irreversible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Once a species dies out, the loss is ____.",
+          "options": [
+            "reversible",
+            "irreversible",
+            "irregular",
+            "irresponsible",
+            "temporary"
+          ],
+          "answer": "irreversible",
+          "explanationTr": "Soyu tükenen tür geri gelmez: kayıp 'geri döndürülemez'dir."
+        },
+        {
+          "key": "irreversible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Without blood for five minutes, the brain suffers ____ harm from which it cannot recover.",
+          "options": [
+            "minor",
+            "irreversible",
+            "temporary",
+            "reversible",
+            "irrelevant"
+          ],
+          "answer": "irreversible",
+          "explanationTr": "'cannot recover' iyileşemez demektir. Zarar 'geri döndürülemez'dir."
+        },
+        {
+          "key": "irreversible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Scientists fear that warming will soon reach an ____ stage, whatever action we take.",
+          "options": [
+            "irresponsible",
+            "irrelevant",
+            "irreversible",
+            "irrational",
+            "irregular"
+          ],
+          "answer": "irreversible",
+          "explanationTr": "Ne yapılsa değişmeyecek aşama 'geri dönüşü olmayan' aşamadır."
+        }
+      ]
+    },
+    {
+      "key": "diverse-adjective",
+      "lemma": "diverse",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vers",
+      "formationTr": "di- (ayrı) + vers (döndürülmüş)",
+      "literalTr": "ayrı yönlere dönmüş",
+      "meaningsTr": [
+        "çeşitli, birbirinden farklı"
+      ],
+      "examples": [
+        {
+          "en": "London has a very diverse population.",
+          "tr": "Londra'nın nüfusu çok çeşitlidir."
+        },
+        {
+          "en": "He has diverse interests, from chess to boxing.",
+          "tr": "Satrançtan boksa çeşitli ilgi alanları var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "diverse-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The rainforest is home to a highly ____ range of plants and animals.",
+          "options": [
+            "adverse",
+            "averse",
+            "reverse",
+            "diverse",
+            "narrow"
+          ],
+          "answer": "diverse",
+          "explanationTr": "Yağmur ormanındaki canlı yelpazesi 'çok çeşitli'dir. adverse 'olumsuz' demektir."
+        },
+        {
+          "key": "diverse-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The students come from ____ backgrounds: some are farmers' children, others are the sons of diplomats.",
+          "options": [
+            "perverse",
+            "similar",
+            "identical",
+            "adverse",
+            "diverse"
+          ],
+          "answer": "diverse",
+          "explanationTr": "Çiftçi çocuğu da diplomat çocuğu da var: geçmişleri 'birbirinden farklı'."
+        },
+        {
+          "key": "diverse-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Subjects as ____ as music, law and engineering are taught at the college.",
+          "options": [
+            "diverse",
+            "averse",
+            "adverse",
+            "similar",
+            "reverse"
+          ],
+          "answer": "diverse",
+          "explanationTr": "Müzik, hukuk ve mühendislik 'birbirinden farklı' alanlardır."
+        }
+      ]
+    },
+    {
+      "key": "diversity-noun",
+      "lemma": "diversity",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "diverse-adjective",
+      "highlight": "vers",
+      "formationTr": "diverse + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "çeşitlilik"
+      ],
+      "examples": [
+        {
+          "en": "The diversity of life in the sea is amazing.",
+          "tr": "Denizdeki yaşam çeşitliliği şaşırtıcı."
+        },
+        {
+          "en": "The company values cultural diversity.",
+          "tr": "Şirket kültürel çeşitliliğe değer veriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "diversity-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Planting only one type of crop reduces the biological ____ of the land.",
+          "options": [
+            "diversity",
+            "quantity",
+            "density",
+            "adversity",
+            "university"
+          ],
+          "answer": "diversity",
+          "explanationTr": "Tek tür ekim biyolojik 'çeşitliliği' azaltır. adversity 'zorluk' demektir."
+        },
+        {
+          "key": "diversity-noun-q2",
+          "type": "vocabulary",
+          "prompt": "With more than eight hundred languages, the country is famous for its linguistic ____.",
+          "options": [
+            "necessity",
+            "similarity",
+            "diversity",
+            "adversity",
+            "simplicity"
+          ],
+          "answer": "diversity",
+          "explanationTr": "Sekiz yüzden çok dil, dil 'çeşitliliği' demektir. similarity 'benzerlik' tersidir."
+        },
+        {
+          "key": "diversity-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Genetic ____ helps a species survive when its environment suddenly changes.",
+          "options": [
+            "uniformity",
+            "adversity",
+            "university",
+            "publicity",
+            "diversity"
+          ],
+          "answer": "diversity",
+          "explanationTr": "Değişen ortamda türün yaşamasını sağlayan genetik 'çeşitlilik'tir."
+        }
+      ]
+    },
+    {
+      "key": "divert-verb",
+      "lemma": "divert",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vert",
+      "formationTr": "di- (ayrı) + vert (döndürmek)",
+      "literalTr": "ayrı yöne çevirmek",
+      "meaningsTr": [
+        "yönünü değiştirmek",
+        "(dikkati) başka yöne çekmek"
+      ],
+      "examples": [
+        {
+          "en": "Traffic was diverted because of the accident.",
+          "tr": "Kaza yüzünden trafik başka yola yönlendirildi."
+        },
+        {
+          "en": "They diverted the river to build a dam.",
+          "tr": "Baraj yapmak için nehrin yönünü değiştirdiler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "divert-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Owing to thick fog, our plane was ____ to an airport in a neighbouring city.",
+          "options": [
+            "converted",
+            "diverted",
+            "divided",
+            "reversed",
+            "invented"
+          ],
+          "answer": "diverted",
+          "explanationTr": "Uçağın yönü başka bir havaalanına 'çevrilmiştir'. convert 'dönüştürmek' demektir."
+        },
+        {
+          "key": "divert-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The government was accused of starting the argument to ____ attention from its own failures.",
+          "options": [
+            "convert",
+            "invert",
+            "advertise",
+            "divert",
+            "attract"
+          ],
+          "answer": "divert",
+          "explanationTr": "'divert attention from': dikkati -den başka yöne çekmek."
+        },
+        {
+          "key": "divert-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Money meant for schools had been ____ to the building of a new stadium.",
+          "options": [
+            "invented",
+            "diverted",
+            "reversed",
+            "avoided",
+            "conversed"
+          ],
+          "answer": "diverted",
+          "explanationTr": "Okul parası başka bir amaca, stada 'aktarılmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "diversion-noun",
+      "lemma": "diversion",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "divert-verb",
+      "highlight": "vers",
+      "formationTr": "di- (ayrı) + vers (döndürülmüş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yön değiştirme, servis yolu",
+        "dikkat dağıtan şey"
+      ],
+      "examples": [
+        {
+          "en": "Follow the diversion signs around the town.",
+          "tr": "Kasabanın çevresinden dolanan yol işaretlerini izleyin."
+        },
+        {
+          "en": "One thief created a diversion while the other took the bag.",
+          "tr": "Biri dikkat dağıtırken öteki çantayı aldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "diversion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Because of roadworks, drivers must take a ____ through the next village.",
+          "options": [
+            "version",
+            "conversion",
+            "diversion",
+            "division",
+            "conversation"
+          ],
+          "answer": "diversion",
+          "explanationTr": "Yol çalışması yüzünden sürücüler 'başka yola' yönlendiriliyor."
+        },
+        {
+          "key": "diversion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The fire alarm was only a ____, set off by the prisoners to hide their escape.",
+          "options": [
+            "diversion",
+            "version",
+            "decision",
+            "conversion",
+            "division"
+          ],
+          "answer": "diversion",
+          "explanationTr": "Kaçışı gizlemek için çalınan alarm 'dikkat dağıtma' amacı taşır."
+        },
+        {
+          "key": "diversion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ of water from the river to the cotton fields caused the lake to dry up.",
+          "options": [
+            "conversation",
+            "inversion",
+            "provision",
+            "diversion",
+            "version"
+          ],
+          "answer": "diversion",
+          "explanationTr": "Suyun başka yere 'yönlendirilmesi' gölü kurutmuştur."
+        }
+      ]
+    },
+    {
+      "key": "adverse-adjective",
+      "lemma": "adverse",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vers",
+      "formationTr": "ad- (-e karşı) + vers (döndürülmüş)",
+      "literalTr": "karşı dönmüş",
+      "meaningsTr": [
+        "olumsuz, ters, zararlı"
+      ],
+      "examples": [
+        {
+          "en": "The drug has several adverse effects.",
+          "tr": "İlacın birkaç olumsuz etkisi var."
+        },
+        {
+          "en": "The flight was cancelled due to adverse weather.",
+          "tr": "Uçuş, kötü hava nedeniyle iptal edildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "adverse-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "High taxes may have an ____ effect on small firms, forcing many of them to close.",
+          "options": [
+            "attractive",
+            "excellent",
+            "advantageous",
+            "affordable",
+            "adverse"
+          ],
+          "answer": "adverse",
+          "explanationTr": "Kapanmaya zorlayan etki 'olumsuz'dur. advantageous 'yararlı' tersidir."
+        },
+        {
+          "key": "adverse-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Despite ____ conditions, including ice and strong winds, the team reached the pole.",
+          "options": [
+            "averse",
+            "favourable",
+            "adverse",
+            "ideal",
+            "diverse"
+          ],
+          "answer": "adverse",
+          "explanationTr": "Buz ve güçlü rüzgâr 'olumsuz' koşullardır. favourable 'elverişli' tersidir."
+        },
+        {
+          "key": "adverse-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Patients who notice any ____ reaction to the vaccine should call a doctor at once.",
+          "options": [
+            "converse",
+            "diverse",
+            "averse",
+            "beneficial",
+            "adverse"
+          ],
+          "answer": "adverse",
+          "explanationTr": "Hekimi aramayı gerektiren tepki 'olumsuz, istenmeyen' tepkidir."
+        }
+      ]
+    },
+    {
+      "key": "adversely-adverb",
+      "lemma": "adversely",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "adverse-adjective",
+      "highlight": "vers",
+      "formationTr": "adverse + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "olumsuz biçimde"
+      ],
+      "examples": [
+        {
+          "en": "The strike adversely affected production.",
+          "tr": "Grev üretimi olumsuz etkiledi."
+        },
+        {
+          "en": "Stress can adversely influence your sleep.",
+          "tr": "Stres uykunuzu olumsuz etkileyebilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "adversely-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "Tourism has been ____ affected by the war, with visitor numbers falling by half.",
+          "options": [
+            "positively",
+            "adversely",
+            "diversely",
+            "rarely",
+            "conversely"
+          ],
+          "answer": "adversely",
+          "explanationTr": "Ziyaretçi sayısı yarıya düştüğüne göre etki 'olumsuz'dur."
+        },
+        {
+          "key": "adversely-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "Noise from the airport ____ affects the concentration of pupils in nearby schools.",
+          "options": [
+            "reluctantly",
+            "favourably",
+            "gladly",
+            "adversely",
+            "conversely"
+          ],
+          "answer": "adversely",
+          "explanationTr": "Gürültü dikkati 'olumsuz' etkiler. favourably 'olumlu biçimde' tersidir."
+        },
+        {
+          "key": "adversely-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "Wages were cut, and this ____ influenced the mood of the staff.",
+          "options": [
+            "adversely",
+            "positively",
+            "conversely",
+            "universally",
+            "pleasantly"
+          ],
+          "answer": "adversely",
+          "explanationTr": "Ücret kesintisi çalışanların moralini 'olumsuz' etkiler."
+        }
+      ]
+    },
+    {
+      "key": "adversity-noun",
+      "lemma": "adversity",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "adverse-adjective",
+      "highlight": "vers",
+      "formationTr": "adverse + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "zorluk, sıkıntı"
+      ],
+      "examples": [
+        {
+          "en": "She showed great courage in the face of adversity.",
+          "tr": "Zorluklar karşısında büyük cesaret gösterdi."
+        },
+        {
+          "en": "Adversity often brings people together.",
+          "tr": "Zor zamanlar çoğu zaman insanları birbirine yaklaştırır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "adversity-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Having lost his parents and his home, he learned to deal with ____ at an early age.",
+          "options": [
+            "university",
+            "diversity",
+            "prosperity",
+            "publicity",
+            "adversity"
+          ],
+          "answer": "adversity",
+          "explanationTr": "Ailesini ve evini kaybetmek 'sıkıntı'dır. prosperity 'refah' tersidir."
+        },
+        {
+          "key": "adversity-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The novel tells how a poor family overcomes ____ through hard work.",
+          "options": [
+            "wealth",
+            "popularity",
+            "university",
+            "adversity",
+            "diversity"
+          ],
+          "answer": "adversity",
+          "explanationTr": "Yoksul ailenin çalışarak yendiği şey 'zorluk'tur."
+        },
+        {
+          "key": "adversity-noun-q3",
+          "type": "vocabulary",
+          "prompt": "True friends stay with you in times of ____, not only when life is easy.",
+          "options": [
+            "adversity",
+            "curiosity",
+            "prosperity",
+            "diversity",
+            "festivity"
+          ],
+          "answer": "adversity",
+          "explanationTr": "'not only when life is easy' karşıtlığı 'zor zamanları' gösterir."
+        }
+      ]
+    },
+    {
+      "key": "converse-verb",
+      "lemma": "converse",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "vers",
+      "formationTr": "con- (birlikte) + vers (dönüp durmak)",
+      "literalTr": "birlikte dönüp durmak",
+      "meaningsTr": [
+        "sohbet etmek, konuşmak"
+      ],
+      "examples": [
+        {
+          "en": "The two leaders conversed in French.",
+          "tr": "İki lider Fransızca sohbet etti."
+        },
+        {
+          "en": "She can converse on almost any topic.",
+          "tr": "Hemen hemen her konuda sohbet edebilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "converse-verb-q1",
+          "type": "vocabulary",
+          "prompt": "After a year in Japan, he was able to ____ with his neighbours in simple Japanese.",
+          "options": [
+            "conserve",
+            "converse",
+            "convert",
+            "reverse",
+            "divert"
+          ],
+          "answer": "converse",
+          "explanationTr": "Komşularıyla basit Japoncayla 'sohbet edebiliyordu'. conserve 'korumak' demektir."
+        },
+        {
+          "key": "converse-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The guests ____ politely about the weather until dinner was served.",
+          "options": [
+            "reversed",
+            "advertised",
+            "conversed",
+            "conserved",
+            "converted"
+          ],
+          "answer": "conversed",
+          "explanationTr": "Konuklar yemeğe kadar hava hakkında 'konuşmuştur'."
+        },
+        {
+          "key": "converse-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Shy people often find it hard to ____ with strangers at parties.",
+          "options": [
+            "converse",
+            "converge",
+            "convert",
+            "consist",
+            "reverse"
+          ],
+          "answer": "converse",
+          "explanationTr": "Çekingen insan yabancılarla 'sohbet etmekte' zorlanır."
+        }
+      ]
+    },
+    {
+      "key": "conversation-noun",
+      "lemma": "conversation",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "converse-verb",
+      "highlight": "vers",
+      "formationTr": "converse + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sohbet, konuşma"
+      ],
+      "examples": [
+        {
+          "en": "We had a long conversation about music.",
+          "tr": "Müzik üzerine uzun bir sohbet ettik."
+        },
+        {
+          "en": "I heard their conversation through the wall.",
+          "tr": "Konuşmalarını duvardan duydum."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conversation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "It was impossible to hold a ____ in the restaurant because the music was so loud.",
+          "options": [
+            "concentration",
+            "conservation",
+            "conversation",
+            "combination",
+            "conversion"
+          ],
+          "answer": "conversation",
+          "explanationTr": "Gürültüde 'sohbet etmek' olanaksızdır. conservation 'koruma' demektir."
+        },
+        {
+          "key": "conversation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "He is so quiet that starting a ____ with him requires real effort.",
+          "options": [
+            "confession",
+            "conversation",
+            "convention",
+            "conservation",
+            "conversion"
+          ],
+          "answer": "conversation",
+          "explanationTr": "Sessiz biriyle 'sohbet' başlatmak çaba ister."
+        },
+        {
+          "key": "conversation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The secretly recorded telephone ____ was used as evidence in court.",
+          "options": [
+            "conversion",
+            "conservation",
+            "construction",
+            "conversation",
+            "convention"
+          ],
+          "answer": "conversation",
+          "explanationTr": "Gizlice kaydedilen şey telefon 'konuşması'dır."
+        }
+      ]
+    },
+    {
+      "key": "conversely-adverb",
+      "lemma": "conversely",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vers",
+      "formationTr": "con- (birlikte) + vers (döndürülmüş) + -ly (zarf yapar)",
+      "literalTr": "tersine dönmüş biçimde",
+      "meaningsTr": [
+        "tersine, buna karşılık"
+      ],
+      "examples": [
+        {
+          "en": "Heat makes metal expand; conversely, cold makes it shrink.",
+          "tr": "Isı metali genleştirir, tersine soğuk büzer."
+        },
+        {
+          "en": "Rich diets cause problems; conversely, so do poor ones.",
+          "tr": "Aşırı beslenme sorun yaratır, buna karşılık yetersiz beslenme de."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conversely-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "Regular exercise strengthens the muscles; ____, long periods of inactivity weaken them.",
+          "options": [
+            "namely",
+            "adversely",
+            "likewise",
+            "similarly",
+            "conversely"
+          ],
+          "answer": "conversely",
+          "explanationTr": "Güçlendirmek ile zayıflatmak birbirinin tersidir: 'tersine'. similarly ve likewise 'benzer biçimde' demektir."
+        },
+        {
+          "key": "conversely-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "Low interest rates encourage people to spend. ____, high rates encourage them to save.",
+          "options": [
+            "Similarly",
+            "Namely",
+            "Conversely",
+            "Likewise",
+            "Adversely"
+          ],
+          "answer": "Conversely",
+          "explanationTr": "Harcamak ile biriktirmek karşılaştırılıyor: 'buna karşılık'."
+        },
+        {
+          "key": "conversely-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "A good boss can make a dull job enjoyable; ____, a bad one can ruin even the best job.",
+          "options": [
+            "namely",
+            "similarly",
+            "adversely",
+            "likewise",
+            "conversely"
+          ],
+          "answer": "conversely",
+          "explanationTr": "İyi ve kötü patronun etkileri birbirinin 'tersi'dir."
+        }
+      ]
+    },
+    {
+      "key": "version-noun",
+      "lemma": "version",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vers",
+      "formationTr": "vers (döndürülmüş) + -ion (isim yapar)",
+      "literalTr": "çevrilmiş biçim",
+      "meaningsTr": [
+        "sürüm, uyarlama",
+        "(olayın) anlatımı"
+      ],
+      "examples": [
+        {
+          "en": "The film version is shorter than the book.",
+          "tr": "Film uyarlaması kitaptan daha kısa."
+        },
+        {
+          "en": "Download the latest version of the program.",
+          "tr": "Programın en son sürümünü indirin."
+        }
+      ],
+      "questions": [
+        {
+          "key": "version-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The two drivers gave completely different ____ of how the accident had happened.",
+          "options": [
+            "divisions",
+            "verses",
+            "conversions",
+            "versions",
+            "visions"
+          ],
+          "answer": "versions",
+          "explanationTr": "Sürücüler kazayı farklı 'anlatmıştır': 'different versions'."
+        },
+        {
+          "key": "version-noun-q2",
+          "type": "vocabulary",
+          "prompt": "A simplified ____ of the novel has been published for language learners.",
+          "options": [
+            "version",
+            "verse",
+            "conversion",
+            "diversion",
+            "vision"
+          ],
+          "answer": "version",
+          "explanationTr": "Romanın dil öğrenenler için sadeleştirilmiş 'biçimi, sürümü' yayımlanmıştır."
+        },
+        {
+          "key": "version-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The original ____ of the song was recorded in 1964, long before this one.",
+          "options": [
+            "division",
+            "version",
+            "conversion",
+            "vision",
+            "tension"
+          ],
+          "answer": "version",
+          "explanationTr": "Şarkının özgün 'sürümü' daha önce kaydedilmiştir."
+        }
+      ]
+    },
+    {
+      "key": "versatile-adjective",
+      "lemma": "versatile",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "vers",
+      "formationTr": "vers (dönüp durmak) + -atile (sıfat yapar)",
+      "literalTr": "kolayca dönebilen",
+      "meaningsTr": [
+        "çok yönlü, çok amaçlı"
+      ],
+      "examples": [
+        {
+          "en": "She is a versatile actress.",
+          "tr": "O çok yönlü bir oyuncu."
+        },
+        {
+          "en": "Bamboo is a versatile material.",
+          "tr": "Bambu çok amaçlı bir malzemedir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "versatile-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "He is a ____ musician who plays the piano, the violin and the drums equally well.",
+          "options": [
+            "fragile",
+            "hostile",
+            "fertile",
+            "versatile",
+            "sterile"
+          ],
+          "answer": "versatile",
+          "explanationTr": "Üç çalgıyı da iyi çalan müzisyen 'çok yönlü'dür. hostile 'düşmanca' demektir."
+        },
+        {
+          "key": "versatile-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Eggs are a very ____ food: they can be boiled, fried or used in cakes.",
+          "options": [
+            "adverse",
+            "hostile",
+            "versatile",
+            "infertile",
+            "reverse"
+          ],
+          "answer": "versatile",
+          "explanationTr": "Birçok biçimde kullanılan yumurta 'çok amaçlı' bir besindir."
+        },
+        {
+          "key": "versatile-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The army wanted a ____ vehicle that could be used in deserts, snow and cities.",
+          "options": [
+            "hostile",
+            "fragile",
+            "vertical",
+            "converse",
+            "versatile"
+          ],
+          "answer": "versatile",
+          "explanationTr": "Çölde, karda ve kentte kullanılan araç 'çok amaçlı'dır."
+        }
+      ]
+    },
+    {
+      "key": "controversy-noun",
+      "lemma": "controversy",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vers",
+      "formationTr": "contro- (karşı) + vers (döndürülmüş) + -y (isim yapar)",
+      "literalTr": "karşı karşıya dönme",
+      "meaningsTr": [
+        "tartışma, anlaşmazlık"
+      ],
+      "examples": [
+        {
+          "en": "The new law has caused a lot of controversy.",
+          "tr": "Yeni yasa çok tartışmaya yol açtı."
+        },
+        {
+          "en": "There is some controversy over the origin of the word.",
+          "tr": "Kelimenin kökeni konusunda tartışma var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "controversy-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The use of animals in experiments remains a source of ____, dividing scientists and the public.",
+          "options": [
+            "agreement",
+            "controversy",
+            "conversion",
+            "discovery",
+            "democracy"
+          ],
+          "answer": "controversy",
+          "explanationTr": "İnsanları ikiye bölen konu 'tartışma' kaynağıdır. agreement 'uzlaşma' tersidir."
+        },
+        {
+          "key": "controversy-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The referee's decision led to a heated ____ that lasted for weeks.",
+          "options": [
+            "controversy",
+            "recovery",
+            "discovery",
+            "conversion",
+            "ceremony"
+          ],
+          "answer": "controversy",
+          "explanationTr": "Haftalarca süren ve ateşli olan şey bir 'tartışma'dır."
+        },
+        {
+          "key": "controversy-noun-q3",
+          "type": "vocabulary",
+          "prompt": "To avoid ____, the magazine refused to print articles about religion.",
+          "options": [
+            "conversion",
+            "delivery",
+            "controversy",
+            "diversity",
+            "university"
+          ],
+          "answer": "controversy",
+          "explanationTr": "Dergi 'tartışma' çıkmasın diye dinle ilgili yazı basmamıştır."
+        }
+      ]
+    },
+    {
+      "key": "controversial-adjective",
+      "lemma": "controversial",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "controversy-noun",
+      "highlight": "vers",
+      "formationTr": "controversy + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tartışmalı"
+      ],
+      "examples": [
+        {
+          "en": "Nuclear power is a controversial issue.",
+          "tr": "Nükleer enerji tartışmalı bir konudur."
+        },
+        {
+          "en": "He wrote a controversial book about the war.",
+          "tr": "Savaş hakkında tartışma yaratan bir kitap yazdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "controversial-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The plan to build a hotel on the beach is highly ____, and many residents have protested.",
+          "options": [
+            "beneficial",
+            "universal",
+            "conventional",
+            "superficial",
+            "controversial"
+          ],
+          "answer": "controversial",
+          "explanationTr": "Halkın protesto ettiği plan 'tartışmalı'dır."
+        },
+        {
+          "key": "controversial-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The painting was so ____ in its day that the gallery was asked to remove it.",
+          "options": [
+            "controversial",
+            "factual",
+            "traditional",
+            "official",
+            "partial"
+          ],
+          "answer": "controversial",
+          "explanationTr": "Kaldırılması istenen tablo 'tartışma yaratan' bir tablodur."
+        },
+        {
+          "key": "controversial-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Everyone agreed on the first two points, but the third proved more ____.",
+          "options": [
+            "official",
+            "controversial",
+            "conventional",
+            "universal",
+            "acceptable"
+          ],
+          "answer": "controversial",
+          "explanationTr": "but karşıtlık kurar: üçüncü madde 'tartışmalı' çıkmıştır."
+        }
+      ]
+    }
+  ]
+}

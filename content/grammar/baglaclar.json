@@ -1,0 +1,855 @@
+{
+  "key": "baglaclar",
+  "order": 8,
+  "title": "Bağlaçlar",
+  "summaryTr": "İki fikri anlamına göre birbirine bağlamak.",
+  "topics": [
+    {
+      "key": "connector-types",
+      "title": "Önce türünü tanı",
+      "summaryTr": "Cümle mi ister, isim mi, noktadan sonra mı gelir?",
+      "cards": [
+        {
+          "key": "three-types",
+          "title": "Üç tür bağlayıcı",
+          "pattern": "bağlaç + cümle\nedat + isim, V-ing\ngeçiş ifadesi + , + cümle",
+          "textTr": "Aynı anlam üç farklı yapıyla verilebilir. Sınavda şıkların yarısı bu ayrımla elenir.",
+          "points": [
+            "Bağlaç: although, because, while, so that",
+            "Edat: despite, because of, during, thanks to",
+            "Geçiş ifadesi: however, therefore, moreover, for example"
+          ],
+          "examples": [
+            {
+              "en": "*Although* it was cold, we went out.",
+              "tr": "Hava soğuk olmasına rağmen dışarı çıktık."
+            },
+            {
+              "en": "*Despite* the cold, we went out.",
+              "tr": "Soğuğa rağmen dışarı çıktık."
+            },
+            {
+              "en": "It was cold; *however*, we went out.",
+              "tr": "Hava soğuktu, ancak dışarı çıktık."
+            }
+          ]
+        },
+        {
+          "key": "look-after-blank",
+          "title": "Boşluğun arkasına bak",
+          "pattern": "çekimli fiil var: bağlaç\nyalnız isim ya da V-ing var: edat\nvirgül var: geçiş ifadesi",
+          "textTr": "Anlama bakmadan önce yapıya bak, sonra kalan şıklarda anlamı düşün.",
+          "examples": [
+            {
+              "en": "*Because* the roads *were* icy, the trip was cancelled.",
+              "tr": "Yollar buzlu olduğu için gezi iptal edildi."
+            },
+            {
+              "en": "*Because of* the icy roads, the trip was cancelled.",
+              "tr": "Buzlu yollar yüzünden gezi iptal edildi."
+            }
+          ],
+          "warningTr": "\"the fact that\" eklenince edat da cümle alabilir: \"due to the fact that it rained\"."
+        },
+        {
+          "key": "punctuation",
+          "title": "Noktalama da ipucudur",
+          "pattern": "cümle; geçiş ifadesi, cümle",
+          "textTr": "\"however, therefore\" gibi ifadeler iki cümleyi virgülle bağlayamaz. Önlerinde nokta ya da noktalı virgül olur.",
+          "examples": [
+            {
+              "en": "The plan is cheap; *therefore*, it will be accepted.",
+              "tr": "Plan ucuz, bu nedenle kabul edilecek."
+            },
+            {
+              "en": "The plan is cheap, *so* it will be accepted.",
+              "tr": "Plan ucuz, bu yüzden kabul edilecek."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "connector-types-q1",
+          "prompt": "____ the heavy rain, the concert took place as planned.",
+          "options": [
+            "Although",
+            "However",
+            "Because",
+            "Despite",
+            "Even though"
+          ],
+          "answer": "Despite",
+          "explanationTr": "Boşluktan sonra yalnızca isim var, bu yüzden edat olan despite gerekir."
+        },
+        {
+          "key": "connector-types-q2",
+          "prompt": "The island has no fresh water; ____, nobody lives there.",
+          "options": [
+            "therefore",
+            "because",
+            "despite",
+            "although",
+            "due to"
+          ],
+          "answer": "therefore",
+          "explanationTr": "Noktalı virgül ve virgül arasında geçiş ifadesi gelir; anlam sonuçtur."
+        },
+        {
+          "key": "connector-types-q3",
+          "prompt": "The match was cancelled ____ the pitch was covered with snow.",
+          "options": [
+            "because of",
+            "due to",
+            "because",
+            "therefore",
+            "despite"
+          ],
+          "answer": "because",
+          "explanationTr": "Arkasında çekimli fiili olan tam bir cümle var ve neden anlatılıyor: because."
+        }
+      ]
+    },
+    {
+      "key": "time-connectors",
+      "title": "Zaman bağlaçları",
+      "summaryTr": "when, while, until, once, by the time",
+      "cards": [
+        {
+          "key": "when-while-as",
+          "title": "when, while, as",
+          "pattern": "when: -dığında\nwhile: -ken\nas: -dıkça, -ken",
+          "textTr": "\"while\" uzun süren eylemi sever. \"as\" iki şeyin birlikte değiştiğini de anlatabilir.",
+          "examples": [
+            {
+              "en": "*While* the baby was sleeping, she finished her work.",
+              "tr": "Bebek uyurken işini bitirdi."
+            },
+            {
+              "en": "*As* we climb higher, the air gets thinner.",
+              "tr": "Yükseğe çıktıkça hava seyrelir."
+            }
+          ]
+        },
+        {
+          "key": "as-soon-as",
+          "title": "-er -mez: as soon as, once, no sooner",
+          "pattern": "as soon as, once, the moment + cümle\nno sooner ... than\nhardly, scarcely ... when",
+          "textTr": "Bir olayın hemen ardından diğeri olur. \"No sooner\" ve \"hardly\" başa gelirse cümle devrik olur.",
+          "examples": [
+            {
+              "en": "*As soon as* the rain stopped, the birds began to sing.",
+              "tr": "Yağmur durur durmaz kuşlar ötmeye başladı."
+            },
+            {
+              "en": "*No sooner had we sat down than* the phone rang.",
+              "tr": "Oturur oturmaz telefon çaldı."
+            }
+          ],
+          "warningTr": "\"no sooner\"ın eşi \"than\", \"hardly / scarcely\"nin eşi \"when\"dir."
+        },
+        {
+          "key": "until-by-the-time",
+          "title": "until ve by the time",
+          "pattern": "until, till: -e kadar (sürer)\nby the time: -diğinde çoktan (biter)",
+          "textTr": "\"until\"de eylem o ana kadar devam eder, \"by the time\"da o andan önce tamamlanır.",
+          "examples": [
+            {
+              "en": "Wait here *until* I come back.",
+              "tr": "Ben dönene kadar burada bekle."
+            },
+            {
+              "en": "*By the time* I came back, he had gone.",
+              "tr": "Ben döndüğümde gitmişti."
+            }
+          ]
+        },
+        {
+          "key": "before-after-since",
+          "title": "before, after, since, whenever",
+          "pattern": "before / after + cümle ya da V-ing\nsince + V2\nwhenever: her ne zaman",
+          "textTr": "\"before\" ve \"after\" hem bağlaç hem edat olabilir.",
+          "examples": [
+            {
+              "en": "*After finishing* school, she moved to London.",
+              "tr": "Okulu bitirdikten sonra Londra'ya taşındı."
+            },
+            {
+              "en": "*Whenever* I hear that song, I think of you.",
+              "tr": "O şarkıyı ne zaman duysam seni düşünürüm."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "time-connectors-q1",
+          "prompt": "The committee will not make a decision ____ all the reports have been examined.",
+          "options": [
+            "by the time",
+            "while",
+            "whereas",
+            "as long as",
+            "until"
+          ],
+          "answer": "until",
+          "explanationTr": "Bütün raporlar incelenene kadar karar verilmeyecek: not ... until."
+        },
+        {
+          "key": "time-connectors-q2",
+          "prompt": "Hardly had the plane taken off ____ one of its engines failed.",
+          "options": [
+            "than",
+            "when",
+            "then",
+            "until",
+            "after"
+          ],
+          "answer": "when",
+          "explanationTr": "\"Hardly\" yapısının eşi when'dir."
+        },
+        {
+          "key": "time-connectors-q3",
+          "prompt": "____ the ambulance reached the scene, the man had already lost a lot of blood.",
+          "options": [
+            "Until",
+            "As soon as",
+            "Since",
+            "By the time",
+            "While"
+          ],
+          "answer": "By the time",
+          "explanationTr": "\"had already lost\" o andan önce olmuş olayı gösterir: by the time."
+        }
+      ]
+    },
+    {
+      "key": "reason-result",
+      "title": "Neden ve sonuç",
+      "summaryTr": "because, due to, therefore, so that",
+      "cards": [
+        {
+          "key": "reason",
+          "title": "Neden bildirenler",
+          "pattern": "because, since, as, now that + cümle\nbecause of, due to, owing to, on account of, thanks to + isim",
+          "textTr": "\"since\" ve \"as\" burada \"madem, çünkü\" demektir. \"thanks to\" iyi bir sonuçtan söz eder.",
+          "examples": [
+            {
+              "en": "*Since* you know the answer, tell us.",
+              "tr": "Madem cevabı biliyorsun, bize söyle."
+            },
+            {
+              "en": "*Due to* the strike, all flights were delayed.",
+              "tr": "Grev nedeniyle bütün uçuşlar gecikti."
+            },
+            {
+              "en": "*Thanks to* vaccines, millions of lives have been saved.",
+              "tr": "Aşılar sayesinde milyonlarca hayat kurtarıldı."
+            }
+          ]
+        },
+        {
+          "key": "result",
+          "title": "Sonuç bildirenler",
+          "pattern": "so + cümle\ntherefore, thus, hence, consequently, as a result, accordingly",
+          "textTr": "\"so\" virgülle bağlanır, diğerleri nokta ya da noktalı virgülden sonra gelir.",
+          "examples": [
+            {
+              "en": "The factory closed; *as a result*, hundreds lost their jobs.",
+              "tr": "Fabrika kapandı, sonuç olarak yüzlerce kişi işini kaybetti."
+            },
+            {
+              "en": "The river is polluted. *Therefore*, the water is unsafe.",
+              "tr": "Nehir kirli. Bu nedenle su güvenli değil."
+            }
+          ]
+        },
+        {
+          "key": "result-ing",
+          "title": "Sonuç bildiren -ing ve fiiller",
+          "pattern": "cümle, (thus) V-ing\nlead to, result in, cause: yol açmak\nresult from, stem from: -den kaynaklanmak",
+          "textTr": "Virgülden sonraki V-ing çoğu zaman \"ve böylece\" anlamı verir.",
+          "examples": [
+            {
+              "en": "The storm hit the coast, *leaving* thousands homeless.",
+              "tr": "Fırtına kıyıyı vurdu ve binlerce kişiyi evsiz bıraktı."
+            },
+            {
+              "en": "Stress may *result in* illness.",
+              "tr": "Stres hastalığa yol açabilir."
+            },
+            {
+              "en": "His illness *resulted from* stress.",
+              "tr": "Hastalığı stresten kaynaklandı."
+            }
+          ],
+          "warningTr": "\"result in\" sonuca, \"result from\" nedene bakar. İkisini karıştırmak anlamı ters çevirir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reason-result-q1",
+          "prompt": "____ the discovery of antibiotics, many once deadly diseases can now be cured.",
+          "options": [
+            "Because",
+            "Thanks to",
+            "In spite of",
+            "Therefore",
+            "Now that"
+          ],
+          "answer": "Thanks to",
+          "explanationTr": "İsim var ve iyi bir sonucun nedeni anlatılıyor: thanks to."
+        },
+        {
+          "key": "reason-result-q2",
+          "prompt": "The soil in this area is very poor; ____, farmers have to use fertilisers.",
+          "options": [
+            "nevertheless",
+            "because",
+            "for instance",
+            "consequently",
+            "whereas"
+          ],
+          "answer": "consequently",
+          "explanationTr": "İkinci cümle birincinin sonucudur."
+        },
+        {
+          "key": "reason-result-q3",
+          "prompt": "Many of today's environmental problems ____ from human activity.",
+          "options": [
+            "stem",
+            "lead",
+            "cause",
+            "bring",
+            "give"
+          ],
+          "answer": "stem",
+          "explanationTr": "\"stem from\" -den kaynaklanmak demektir; diğerleri bu anlamda from almaz."
+        }
+      ]
+    },
+    {
+      "key": "contrast",
+      "title": "Zıtlık",
+      "summaryTr": "although, despite, however, whereas",
+      "cards": [
+        {
+          "key": "although-despite",
+          "title": "Beklenenin tersi",
+          "pattern": "although, though, even though + cümle\ndespite, in spite of + isim, V-ing",
+          "textTr": "İlk bilgi bir sonuç bekletir ama tersi olur.",
+          "examples": [
+            {
+              "en": "*Even though* he was ill, he went to work.",
+              "tr": "Hasta olmasına rağmen işe gitti."
+            },
+            {
+              "en": "*In spite of being* ill, he went to work.",
+              "tr": "Hasta olmasına rağmen işe gitti."
+            }
+          ],
+          "warningTr": "\"despite\" yanında \"of\" olmaz. \"of\" yalnızca \"in spite of\" içinde vardır."
+        },
+        {
+          "key": "however-nevertheless",
+          "title": "Geçiş ifadeleri",
+          "pattern": "however, nevertheless, nonetheless, still, yet, even so",
+          "textTr": "\"yet\" virgülle de bağlayabilir ve \"but\" gibi davranır.",
+          "examples": [
+            {
+              "en": "The test was hard. *Nevertheless*, most students passed.",
+              "tr": "Sınav zordu. Yine de öğrencilerin çoğu geçti."
+            },
+            {
+              "en": "The drug is effective, *yet* it is expensive.",
+              "tr": "İlaç etkili ama pahalı."
+            }
+          ]
+        },
+        {
+          "key": "whereas-while",
+          "title": "Karşılaştırmalı zıtlık",
+          "pattern": "whereas, while + cümle\nin contrast, on the other hand, conversely\nunlike, contrary to + isim",
+          "textTr": "Burada beklenti yoktur, iki farklı şey yan yana konur.",
+          "examples": [
+            {
+              "en": "Cats are independent, *whereas* dogs need attention.",
+              "tr": "Kediler bağımsızdır, köpekler ise ilgi ister."
+            },
+            {
+              "en": "*Unlike* his brother, he is very shy.",
+              "tr": "Kardeşinin aksine çok utangaçtır."
+            }
+          ]
+        },
+        {
+          "key": "no-matter",
+          "title": "Ne olursa olsun",
+          "pattern": "no matter how, however + sıfat + özne + fiil\nno matter what, whatever\nwhoever, wherever",
+          "textTr": "\"however\" virgülsüz ve sıfatla gelirse \"ne kadar ... olursa olsun\" demektir.",
+          "examples": [
+            {
+              "en": "*However hard* he tries, he cannot win.",
+              "tr": "Ne kadar uğraşırsa uğraşsın kazanamaz."
+            },
+            {
+              "en": "*No matter what* happens, stay calm.",
+              "tr": "Ne olursa olsun sakin kal."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "contrast-q1",
+          "prompt": "____ it is the smallest planet, Mercury is not the coldest one.",
+          "options": [
+            "Although",
+            "Despite",
+            "However",
+            "Because",
+            "In spite of"
+          ],
+          "answer": "Although",
+          "explanationTr": "Arkasında tam cümle var ve beklenmeyen bir durum anlatılıyor: although."
+        },
+        {
+          "key": "contrast-q2",
+          "prompt": "Northern regions receive a lot of rain, ____ the south is mostly desert.",
+          "options": [
+            "despite",
+            "therefore",
+            "whereas",
+            "because of",
+            "unlike"
+          ],
+          "answer": "whereas",
+          "explanationTr": "İki farklı durum yan yana konmuş ve arkada cümle var: whereas."
+        },
+        {
+          "key": "contrast-q3",
+          "prompt": "____ expensive the treatment may be, the family is ready to pay for it.",
+          "options": [
+            "Although",
+            "Whatever",
+            "Despite",
+            "Even though",
+            "However"
+          ],
+          "answer": "However",
+          "explanationTr": "\"However + sıfat\" ne kadar ... olursa olsun demektir."
+        }
+      ]
+    },
+    {
+      "key": "purpose-manner",
+      "title": "Amaç, tarz ve benzetme",
+      "summaryTr": "so that, in order to, as if, just as",
+      "cards": [
+        {
+          "key": "purpose",
+          "title": "Amaç bildirenler",
+          "pattern": "so that, in order that + özne + can, could, will, would, may V1\nto, in order to, so as to + V1",
+          "textTr": "Kişi değişiyorsa \"so that\", aynı kişiyse \"to\" daha doğaldır.",
+          "examples": [
+            {
+              "en": "She spoke slowly *so that* everyone *could* understand.",
+              "tr": "Herkes anlayabilsin diye yavaş konuştu."
+            },
+            {
+              "en": "He saved money *in order to buy* a car.",
+              "tr": "Araba almak için para biriktirdi."
+            }
+          ]
+        },
+        {
+          "key": "for-fear",
+          "title": "Olumsuz amaç",
+          "pattern": "for fear that, lest + özne + (should) V1\nso as not to, in order not to V1",
+          "textTr": "\"-mesin diye\" anlamı verir. \"lest\" resmî ve olumsuz anlamlıdır, yanına \"not\" gelmez.",
+          "examples": [
+            {
+              "en": "He hid the letter *lest* his wife *should find* it.",
+              "tr": "Karısı bulmasın diye mektubu sakladı."
+            },
+            {
+              "en": "They whispered *so as not to* disturb the others.",
+              "tr": "Diğerlerini rahatsız etmemek için fısıldadılar."
+            }
+          ]
+        },
+        {
+          "key": "manner",
+          "title": "Tarz: as, just as, as if, the way",
+          "pattern": "as + cümle: -dığı gibi\nlike + isim: gibi\nas + isim: olarak",
+          "textTr": "\"like\" benzetir, \"as\" görev ya da gerçek kimlik bildirir.",
+          "examples": [
+            {
+              "en": "Do it *as* I showed you.",
+              "tr": "Sana gösterdiğim gibi yap."
+            },
+            {
+              "en": "She works *as* a nurse.",
+              "tr": "Hemşire olarak çalışıyor."
+            },
+            {
+              "en": "He swims *like* a fish.",
+              "tr": "Balık gibi yüzer."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "purpose-manner-q1",
+          "prompt": "The instructions were translated into Turkish ____ local workers could follow them.",
+          "options": [
+            "so that",
+            "in order to",
+            "so as to",
+            "because of",
+            "as if"
+          ],
+          "answer": "so that",
+          "explanationTr": "Arkasında özne + could var, amaç bildiren so that gerekir."
+        },
+        {
+          "key": "purpose-manner-q2",
+          "prompt": "The guards spoke quietly ____ the prisoners should hear their plans.",
+          "options": [
+            "so that",
+            "in order to",
+            "lest",
+            "because",
+            "as if"
+          ],
+          "answer": "lest",
+          "explanationTr": "\"lest + should\" duymasınlar diye anlamı verir."
+        },
+        {
+          "key": "purpose-manner-q3",
+          "prompt": "Penicillin was first used ____ a medicine for soldiers during the war.",
+          "options": [
+            "like",
+            "such",
+            "as if",
+            "so",
+            "as"
+          ],
+          "answer": "as",
+          "explanationTr": "Gerçek işlev bildiriliyor (ilaç olarak): as."
+        }
+      ]
+    },
+    {
+      "key": "addition-example",
+      "title": "Ekleme, örnek ve açıklama",
+      "summaryTr": "moreover, for instance, in other words",
+      "cards": [
+        {
+          "key": "addition",
+          "title": "Bilgi ekleyenler",
+          "pattern": "moreover, furthermore, in addition, besides, also\nin addition to, besides, along with, as well as + isim, V-ing",
+          "textTr": "\"in addition\" cümleyle, \"in addition to\" isimle kullanılır.",
+          "examples": [
+            {
+              "en": "The hotel is cheap. *Moreover*, it is close to the beach.",
+              "tr": "Otel ucuz. Üstelik plaja yakın."
+            },
+            {
+              "en": "*In addition to* English, she speaks Arabic.",
+              "tr": "İngilizcenin yanı sıra Arapça konuşur."
+            }
+          ]
+        },
+        {
+          "key": "example-explanation",
+          "title": "Örnek ve açıklama",
+          "pattern": "for example, for instance + cümle\nsuch as, like + isim\nin other words, that is, namely",
+          "textTr": "\"such as\"tan sonra tam cümle değil isimler gelir.",
+          "examples": [
+            {
+              "en": "Citrus fruits, *such as* lemons, contain vitamin C.",
+              "tr": "Limon gibi turunçgiller C vitamini içerir."
+            },
+            {
+              "en": "He is an insomniac; *in other words*, he cannot sleep.",
+              "tr": "Uykusuzluk hastası, başka bir deyişle uyuyamıyor."
+            }
+          ]
+        },
+        {
+          "key": "emphasis-order",
+          "title": "Vurgu, sıra ve özet",
+          "pattern": "in fact, indeed\nfirst, then, finally\nin short, to sum up\ninstead, rather\nmeanwhile\nsimilarly, likewise",
+          "textTr": "Cloze test ve paragraf sorularında cümleler arası ilişkiyi bunlar gösterir.",
+          "examples": [
+            {
+              "en": "He is not lazy. *In fact*, he works ten hours a day.",
+              "tr": "Tembel değil. Aslında günde on saat çalışıyor."
+            },
+            {
+              "en": "They did not sell the house. *Instead*, they rented it.",
+              "tr": "Evi satmadılar. Onun yerine kiraya verdiler."
+            }
+          ],
+          "warningTr": "\"in fact\" önceki cümleyi güçlendirir ya da düzeltir, \"however\" ise karşı çıkar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "addition-example-q1",
+          "prompt": "Renewable sources ____ wind and solar power are becoming cheaper.",
+          "options": [
+            "for example",
+            "in other words",
+            "as if",
+            "namely that",
+            "such as"
+          ],
+          "answer": "such as",
+          "explanationTr": "Arkasında örnek isimler var ve virgülsüz bağlanıyor: such as."
+        },
+        {
+          "key": "addition-example-q2",
+          "prompt": "The drug has no serious side effects; ____, it is much cheaper than the others.",
+          "options": [
+            "however",
+            "furthermore",
+            "otherwise",
+            "instead",
+            "for instance"
+          ],
+          "answer": "furthermore",
+          "explanationTr": "İkinci olumlu özellik ekleniyor: furthermore."
+        },
+        {
+          "key": "addition-example-q3",
+          "prompt": "The team did not give up after the defeat. ____, they trained even harder.",
+          "options": [
+            "Similarly",
+            "For instance",
+            "Otherwise",
+            "Instead",
+            "However"
+          ],
+          "answer": "Instead",
+          "explanationTr": "Yapılmayan şeyin yerine yapılan anlatılıyor: instead."
+        }
+      ]
+    },
+    {
+      "key": "paired-conjunctions",
+      "title": "İkili bağlaçlar",
+      "summaryTr": "both ... and, neither ... nor",
+      "cards": [
+        {
+          "key": "pairs",
+          "title": "Eşler ayrılmaz",
+          "pattern": "both A and B\neither A or B\nneither A nor B\nnot only A but also B\nwhether A or B",
+          "textTr": "Bir parçayı görünce eşini ara. A ve B aynı türden olmalıdır.",
+          "examples": [
+            {
+              "en": "*Both* the teacher *and* the students were surprised.",
+              "tr": "Hem öğretmen hem öğrenciler şaşırdı."
+            },
+            {
+              "en": "The film was *neither* funny *nor* interesting.",
+              "tr": "Film ne komikti ne ilginçti."
+            },
+            {
+              "en": "He plays *not only* the piano *but also* the violin.",
+              "tr": "Yalnızca piyano değil, keman da çalar."
+            }
+          ]
+        },
+        {
+          "key": "pair-agreement",
+          "title": "Fiil kime uyar?",
+          "pattern": "both ... and: çoğul\neither ... or, neither ... nor, not only ... but also: yakındaki özne",
+          "textTr": "Fiile en yakın özne tekilse fiil tekil, çoğulsa çoğul olur.",
+          "examples": [
+            {
+              "en": "*Neither* the manager *nor* the workers *want* this change.",
+              "tr": "Ne müdür ne işçiler bu değişikliği istiyor."
+            },
+            {
+              "en": "*Either* the students *or* the teacher *is* wrong.",
+              "tr": "Ya öğrenciler ya öğretmen yanılıyor."
+            }
+          ]
+        },
+        {
+          "key": "not-only-inversion",
+          "title": "Not only başa gelirse",
+          "pattern": "Not only + yardımcı fiil + özne + V, but + özne + also + V",
+          "textTr": "\"Not only\" cümle başındaysa ilk cümle devrik olur, ikincisi düz kalır.",
+          "examples": [
+            {
+              "en": "*Not only did he forget* my birthday, *but* he *also* lied about it.",
+              "tr": "Doğum günümü unutmakla kalmadı, bu konuda yalan da söyledi."
+            },
+            {
+              "en": "*Not only is the car* cheap, *but* it is *also* safe.",
+              "tr": "Araba yalnızca ucuz değil, aynı zamanda güvenli."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "paired-conjunctions-q1",
+          "prompt": "Neither the doctor ____ the nurses could explain what had happened.",
+          "options": [
+            "nor",
+            "or",
+            "and",
+            "but",
+            "with"
+          ],
+          "answer": "nor",
+          "explanationTr": "\"Neither\"ın eşi nor'dur."
+        },
+        {
+          "key": "paired-conjunctions-q2",
+          "prompt": "The new material is not only light ____ extremely strong.",
+          "options": [
+            "and also",
+            "nor",
+            "but also",
+            "as well as",
+            "or"
+          ],
+          "answer": "but also",
+          "explanationTr": "\"not only\"nin eşi but also'dur."
+        },
+        {
+          "key": "paired-conjunctions-q3",
+          "prompt": "Either the players or the coach ____ responsible for the defeat.",
+          "options": [
+            "are",
+            "have been",
+            "were",
+            "being",
+            "is"
+          ],
+          "answer": "is",
+          "explanationTr": "Fiil yakınındaki özneye uyar; \"the coach\" tekildir."
+        }
+      ]
+    },
+    {
+      "key": "clause-reduction",
+      "title": "Zarf cümlelerini kısaltma",
+      "summaryTr": "Having finished, When asked, Seen from above",
+      "cards": [
+        {
+          "key": "same-subject-rule",
+          "title": "Kural: özneler aynıysa",
+          "pattern": "V-ing ..., özne + fiil\nV3 ..., özne + fiil",
+          "textTr": "İki tarafın öznesi aynıysa yan cümlenin öznesi atılır. Özne işi yapıyorsa V-ing, işten etkileniyorsa V3 gelir.",
+          "examples": [
+            {
+              "en": "*Walking* in the forest, he saw a bear.",
+              "tr": "Ormanda yürürken bir ayı gördü."
+            },
+            {
+              "en": "*Built* in 1200, the castle is still standing.",
+              "tr": "1200'de yapılan kale hâlâ ayakta."
+            }
+          ],
+          "warningTr": "Virgülden sonraki özneye bak ve sor: bu işi o mu yapıyor, yoksa ona mı yapılıyor?"
+        },
+        {
+          "key": "having-v3",
+          "title": "Having V3: daha önce olduysa",
+          "pattern": "Having V3 (etken)\nHaving been V3 (edilgen)",
+          "textTr": "İlk eylem bittikten sonra ikincisi başlıyorsa kullanılır.",
+          "examples": [
+            {
+              "en": "*Having lost* his passport, he could not travel.",
+              "tr": "Pasaportunu kaybettiği için seyahat edemedi."
+            },
+            {
+              "en": "*Having been warned*, the villagers left the area.",
+              "tr": "Uyarıldıkları için köylüler bölgeden ayrıldı."
+            }
+          ]
+        },
+        {
+          "key": "conjunction-kept",
+          "title": "Bağlaç kalabilir",
+          "pattern": "when, while, before, after, once, if, unless, although + V-ing / V3 / sıfat",
+          "textTr": "Anlam açık olsun diye bağlaç yerinde bırakılabilir.",
+          "examples": [
+            {
+              "en": "*When asked* about the money, he said nothing.",
+              "tr": "Para sorulduğunda hiçbir şey söylemedi."
+            },
+            {
+              "en": "*Once opened*, the bottle must be kept cold.",
+              "tr": "Açıldıktan sonra şişe soğukta saklanmalıdır."
+            }
+          ]
+        },
+        {
+          "key": "with-structure",
+          "title": "with + isim + V-ing / V3",
+          "pattern": "with + isim + V-ing / V3 / sıfat",
+          "textTr": "İki öznenin farklı olduğu durumda \"with\" araya girer.",
+          "examples": [
+            {
+              "en": "*With prices rising*, people spend less.",
+              "tr": "Fiyatlar yükselirken insanlar daha az harcıyor."
+            },
+            {
+              "en": "He sat there *with his eyes closed*.",
+              "tr": "Gözleri kapalı orada oturuyordu."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "clause-reduction-q1",
+          "prompt": "____ from space, the Earth looks like a blue ball.",
+          "options": [
+            "Seeing",
+            "Having seen",
+            "Seen",
+            "To see",
+            "Saw"
+          ],
+          "answer": "Seen",
+          "explanationTr": "Dünya görülür, yani işten etkilenir: V3."
+        },
+        {
+          "key": "clause-reduction-q2",
+          "prompt": "____ all her money, she had to walk home.",
+          "options": [
+            "Spent",
+            "Having been spent",
+            "To be spent",
+            "Being spent",
+            "Having spent"
+          ],
+          "answer": "Having spent",
+          "explanationTr": "Parayı harcayan odur ve bu daha önce olmuştur: Having V3."
+        },
+        {
+          "key": "clause-reduction-q3",
+          "prompt": "While ____ the ruins, archaeologists found a gold ring.",
+          "options": [
+            "explored",
+            "exploring",
+            "to explore",
+            "being explored",
+            "explore"
+          ],
+          "answer": "exploring",
+          "explanationTr": "Arkeologlar işi yapandır, bağlaçtan sonra V-ing gelir."
+        }
+      ]
+    }
+  ]
+}

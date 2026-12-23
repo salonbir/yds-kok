@@ -1,0 +1,1196 @@
+{
+  "key": "duc",
+  "form": "duc / duct",
+  "meaningTr": "yönlendirmek",
+  "origin": "Latince ducere: yönlendirmek, önden götürmek",
+  "order": 3,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "duck",
+      "reasonTr": "Eski İngilizcedeki 'dalmak' fiilinden gelir; 'duc' harfleri yalnızca tesadüftür."
+    }
+  ],
+  "words": [
+    {
+      "key": "produce-verb",
+      "lemma": "produce",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "duc",
+      "formationTr": "pro- (ileri) + duc (yönlendirmek)",
+      "literalTr": "ileri çıkarmak",
+      "meaningsTr": [
+        "üretmek",
+        "yol açmak"
+      ],
+      "examples": [
+        {
+          "en": "The factory produces two thousand cars a week.",
+          "tr": "Fabrika haftada iki bin araba üretiyor."
+        },
+        {
+          "en": "The drug may produce unpleasant side effects.",
+          "tr": "İlaç hoş olmayan yan etkilere yol açabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "produce-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Trees absorb carbon dioxide and ____ oxygen, which humans need in order to breathe.",
+          "options": [
+            "persuade",
+            "produce",
+            "punish",
+            "forbid",
+            "borrow"
+          ],
+          "answer": "produce",
+          "explanationTr": "Ağaçlar karbondioksiti alır, oksijeni 'üretir'."
+        },
+        {
+          "key": "produce-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The region ____ most of the country's olive oil, which is then exported all over the world.",
+          "options": [
+            "produces",
+            "deduces",
+            "induces",
+            "introduces",
+            "reduces"
+          ],
+          "answer": "produces",
+          "explanationTr": "Bölge zeytinyağının çoğunu 'üretir', sonra ihraç edilir. reduce 'azaltmak', deduce 'sonuç çıkarmak' demektir."
+        },
+        {
+          "key": "produce-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Heating plastic in a closed room can ____ harmful gases, so open a window first.",
+          "options": [
+            "conduct",
+            "deduce",
+            "inherit",
+            "educate",
+            "produce"
+          ],
+          "answer": "produce",
+          "explanationTr": "Isıtılan plastik zararlı gaz 'çıkarır, üretir'. Pencere bu yüzden açılmalıdır."
+        }
+      ]
+    },
+    {
+      "key": "product-noun",
+      "lemma": "product",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "produce-verb",
+      "highlight": "duct",
+      "formationTr": "pro- (ileri) + duct (yönlendirilmiş)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ürün"
+      ],
+      "examples": [
+        {
+          "en": "Dairy products are an important source of calcium.",
+          "tr": "Süt ürünleri önemli bir kalsiyum kaynağıdır."
+        },
+        {
+          "en": "The company tests every product before selling it.",
+          "tr": "Şirket her ürünü satmadan önce test ediyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "product-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Milk, cheese and yoghurt are the most widely consumed dairy ____ in the region.",
+          "options": [
+            "professions",
+            "projects",
+            "prisoners",
+            "products",
+            "predictions"
+          ],
+          "answer": "products",
+          "explanationTr": "Süt, peynir ve yoğurt süt 'ürünleri'dir: dairy products."
+        },
+        {
+          "key": "product-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Honey is a natural ____ that can be stored for years without going bad.",
+          "options": [
+            "habit",
+            "crisis",
+            "product",
+            "conduct",
+            "producer"
+          ],
+          "answer": "product",
+          "explanationTr": "Yıllarca bozulmadan saklanabilen bal doğal bir 'ürün'dür. producer 'üretici' demektir."
+        },
+        {
+          "key": "product-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The success of the team was the ____ of years of planning and hard work.",
+          "options": [
+            "conductor",
+            "cause",
+            "enemy",
+            "product",
+            "absence"
+          ],
+          "answer": "product",
+          "explanationTr": "product burada 'ürün, sonuç' demektir. Başarı emeğin nedeni değil, sonucudur."
+        }
+      ]
+    },
+    {
+      "key": "production-noun",
+      "lemma": "production",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "produce-verb",
+      "highlight": "duct",
+      "formationTr": "product + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "üretim"
+      ],
+      "examples": [
+        {
+          "en": "Rice production fell because of the drought.",
+          "tr": "Pirinç üretimi kuraklık yüzünden düştü."
+        },
+        {
+          "en": "The production of steel requires a great deal of energy.",
+          "tr": "Çelik üretimi çok fazla enerji gerektirir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "production-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The car plant had to stop ____ for a week because the engine parts did not arrive.",
+          "options": [
+            "permission",
+            "prediction",
+            "punishment",
+            "production",
+            "profession"
+          ],
+          "answer": "production",
+          "explanationTr": "Parça gelmediği için fabrikada duran şey 'üretim'dir."
+        },
+        {
+          "key": "production-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The new machines doubled ____, so the factory can now make a thousand shoes a day.",
+          "options": [
+            "destruction",
+            "production",
+            "consumption",
+            "reduction",
+            "introduction"
+          ],
+          "answer": "production",
+          "explanationTr": "Günde bin ayakkabı yapılabilmesi 'üretimin' ikiye katlandığını gösterir. consumption 'tüketim' demektir."
+        },
+        {
+          "key": "production-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The car went into ____ in 1959 and was sold for over forty years.",
+          "options": [
+            "deduction",
+            "production",
+            "instruction",
+            "conclusion",
+            "reduction"
+          ],
+          "answer": "production",
+          "explanationTr": "'go into production': üretime girmek. Sonra kırk yıl satılmıştır."
+        }
+      ]
+    },
+    {
+      "key": "productive-adjective",
+      "lemma": "productive",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "produce-verb",
+      "highlight": "duct",
+      "formationTr": "product + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "verimli",
+        "üretken"
+      ],
+      "examples": [
+        {
+          "en": "Employees are more productive when they sleep well.",
+          "tr": "Çalışanlar iyi uyuduklarında daha verimlidir."
+        },
+        {
+          "en": "The valley has some of the most productive land in Europe.",
+          "tr": "Vadi, Avrupa'nın en verimli topraklarından bazılarına sahiptir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "productive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Workers who take short breaks are often more ____, completing more tasks in fewer hours.",
+          "options": [
+            "passive",
+            "expensive",
+            "productive",
+            "aggressive",
+            "destructive"
+          ],
+          "answer": "productive",
+          "explanationTr": "Daha az saatte daha çok iş bitirmek 'verimli' olmak demektir."
+        },
+        {
+          "key": "productive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The fertile valley is the most ____ farming area in the country, supplying half of its grain.",
+          "options": [
+            "productive",
+            "protective",
+            "selective",
+            "secretive",
+            "destructive"
+          ],
+          "answer": "productive",
+          "explanationTr": "Tahılın yarısını sağlayan bereketli vadi en 'verimli' tarım alanıdır."
+        },
+        {
+          "key": "productive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The meeting was not very ____; after three hours, nothing had been decided.",
+          "options": [
+            "repetitive",
+            "excessive",
+            "productive",
+            "lengthy",
+            "expensive"
+          ],
+          "answer": "productive",
+          "explanationTr": "Üç saatte karar çıkmadıysa toplantı 'verimli' geçmemiştir."
+        }
+      ]
+    },
+    {
+      "key": "productivity-noun",
+      "lemma": "productivity",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "productive-adjective",
+      "highlight": "duct",
+      "formationTr": "productive + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "verimlilik",
+        "üretkenlik"
+      ],
+      "examples": [
+        {
+          "en": "New machines increased productivity by a third.",
+          "tr": "Yeni makineler verimliliği üçte bir artırdı."
+        },
+        {
+          "en": "Noise in the office reduces the productivity of staff.",
+          "tr": "Ofisteki gürültü personelin verimliliğini düşürür."
+        }
+      ],
+      "questions": [
+        {
+          "key": "productivity-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Flexible working hours raised ____, as staff completed the same amount of work in less time.",
+          "options": [
+            "popularity",
+            "poverty",
+            "electricity",
+            "productivity",
+            "curiosity"
+          ],
+          "answer": "productivity",
+          "explanationTr": "Aynı işin daha kısa sürede bitmesi 'verimliliğin' arttığını gösterir."
+        },
+        {
+          "key": "productivity-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The manager believes that a noisy office lowers ____, because people cannot concentrate.",
+          "options": [
+            "nationality",
+            "responsibility",
+            "publicity",
+            "temperature",
+            "productivity"
+          ],
+          "answer": "productivity",
+          "explanationTr": "İnsanlar dikkatini toplayamazsa 'verimlilik' düşer."
+        },
+        {
+          "key": "productivity-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Workers' wages should rise in line with their ____, that is, how much they produce per hour.",
+          "options": [
+            "personality",
+            "popularity",
+            "identity",
+            "productivity",
+            "generosity"
+          ],
+          "answer": "productivity",
+          "explanationTr": "'that is' yani demektir ve kelimeyi tanımlar: saatte ne kadar ürettikleri, yani 'verimlilik'."
+        }
+      ]
+    },
+    {
+      "key": "counterproductive-adjective",
+      "lemma": "counterproductive",
+      "pos": "adjective",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "productive-adjective",
+      "highlight": "duct",
+      "formationTr": "counter- (karşı) + productive",
+      "literalTr": null,
+      "meaningsTr": [
+        "ters etki yapan",
+        "amaca zarar veren"
+      ],
+      "examples": [
+        {
+          "en": "Punishing children too often can be counterproductive.",
+          "tr": "Çocukları çok sık cezalandırmak ters etki yapabilir."
+        },
+        {
+          "en": "The ban proved counterproductive, as smoking rates rose.",
+          "tr": "Sigara içme oranları arttığı için yasağın ters etki yaptığı görüldü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "counterproductive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Strict diets are often ____, since many people end up gaining more weight than they lost.",
+          "options": [
+            "contagious",
+            "counterproductive",
+            "compulsory",
+            "affordable",
+            "delicious"
+          ],
+          "answer": "counterproductive",
+          "explanationTr": "Zayıflamak isterken daha çok kilo almak, diyetin 'ters etki yaptığını' gösterir."
+        },
+        {
+          "key": "counterproductive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Shouting at a frightened animal is ____, as it only makes the animal more nervous.",
+          "options": [
+            "effective",
+            "productive",
+            "counterproductive",
+            "cooperative",
+            "beneficial"
+          ],
+          "answer": "counterproductive",
+          "explanationTr": "Amaç hayvanı sakinleştirmektir ama bağırmak onu daha da ürkütür: 'ters etki yapar'. counter- 'karşı, ters' anlamı verir."
+        },
+        {
+          "key": "counterproductive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Staying up all night before an exam is ____: tired students usually remember less.",
+          "options": [
+            "counterproductive",
+            "indispensable",
+            "productive",
+            "harmless",
+            "constructive"
+          ],
+          "answer": "counterproductive",
+          "explanationTr": "Amaç daha çok hatırlamaktır ama sonuç tersi oluyor: 'ters etki yapar'."
+        }
+      ]
+    },
+    {
+      "key": "reproduce-verb",
+      "lemma": "reproduce",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "produce-verb",
+      "highlight": "duc",
+      "formationTr": "re- (yeniden) + produce",
+      "literalTr": "yeniden üretmek",
+      "meaningsTr": [
+        "üremek, çoğalmak",
+        "aynısını elde etmek"
+      ],
+      "examples": [
+        {
+          "en": "Most bacteria reproduce by dividing in two.",
+          "tr": "Çoğu bakteri ikiye bölünerek çoğalır."
+        },
+        {
+          "en": "Other laboratories could not reproduce the results.",
+          "tr": "Diğer laboratuvarlar aynı sonuçları elde edemedi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reproduce-verb-q1",
+          "type": "vocabulary",
+          "prompt": "In warm water, these bacteria ____ very quickly, doubling in number every twenty minutes.",
+          "options": [
+            "resign",
+            "reproduce",
+            "regret",
+            "recommend",
+            "recite"
+          ],
+          "answer": "reproduce",
+          "explanationTr": "Yirmi dakikada sayılarının ikiye katlanması bakterilerin hızla 'çoğaldığını' gösterir."
+        },
+        {
+          "key": "reproduce-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Salmon return to the river where they were born in order to ____.",
+          "options": [
+            "produce",
+            "introduce",
+            "reduce",
+            "retire",
+            "reproduce"
+          ],
+          "answer": "reproduce",
+          "explanationTr": "Somonlar 'üremek' için doğdukları nehre döner. produce ve reduce nesne ister, cümle nesnesiz bitiyor."
+        },
+        {
+          "key": "reproduce-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Rabbits ____ so quickly that a single pair can have dozens of young in a year.",
+          "options": [
+            "reduce",
+            "inhabit",
+            "introduce",
+            "reproduce",
+            "conduct"
+          ],
+          "answer": "reproduce",
+          "explanationTr": "Bir yılda onlarca yavru, hızla 'üremek' demektir. reproduce hem 'üremek' hem 'yeniden oluşturmak' anlamına gelir."
+        }
+      ]
+    },
+    {
+      "key": "reduce-verb",
+      "lemma": "reduce",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "duc",
+      "formationTr": "re- (geri) + duc (yönlendirmek)",
+      "literalTr": "geri çekmek",
+      "meaningsTr": [
+        "azaltmak",
+        "düşürmek"
+      ],
+      "examples": [
+        {
+          "en": "The new filter reduces air pollution in the city.",
+          "tr": "Yeni filtre şehirdeki hava kirliliğini azaltıyor."
+        },
+        {
+          "en": "Doctors advise patients to reduce their salt intake.",
+          "tr": "Doktorlar hastalara tuz tüketimini azaltmalarını öneriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reduce-verb-q1",
+          "type": "vocabulary",
+          "prompt": "To ____ the risk of heart disease, doctors advise people to give up smoking.",
+          "options": [
+            "imitate",
+            "deserve",
+            "admire",
+            "reduce",
+            "celebrate"
+          ],
+          "answer": "reduce",
+          "explanationTr": "Sigarayı bırakmak kalp hastalığı riskini 'azaltmak' içindir: reduce the risk."
+        },
+        {
+          "key": "reduce-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Switching off unused lights is a simple way to ____ your electricity bill.",
+          "options": [
+            "deduce",
+            "reduce",
+            "produce",
+            "introduce",
+            "increase"
+          ],
+          "answer": "reduce",
+          "explanationTr": "Işıkları kapatmak faturayı 'azaltır'. increase tam tersidir."
+        },
+        {
+          "key": "reduce-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The number of patients per doctor was ____ from thirty to twenty after more staff were hired.",
+          "options": [
+            "reduced",
+            "introduced",
+            "raised",
+            "produced",
+            "doubled"
+          ],
+          "answer": "reduced",
+          "explanationTr": "Otuzdan yirmiye inmek 'azaltılmak'tır."
+        }
+      ]
+    },
+    {
+      "key": "reduction-noun",
+      "lemma": "reduction",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "reduce-verb",
+      "highlight": "duct",
+      "formationTr": "re- (geri) + duct (yönlendirilmiş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "azalma",
+        "indirim"
+      ],
+      "examples": [
+        {
+          "en": "There has been a sharp reduction in road accidents.",
+          "tr": "Trafik kazalarında keskin bir azalma oldu."
+        },
+        {
+          "en": "The shop offers a reduction for students.",
+          "tr": "Dükkân öğrencilere indirim yapıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reduction-noun-q1",
+          "type": "preposition",
+          "prompt": "Since the speed limit was lowered, there has been a reduction ____ the number of accidents.",
+          "options": [
+            "in",
+            "with",
+            "to",
+            "at",
+            "for"
+          ],
+          "answer": "in",
+          "explanationTr": "Neyin azaldığı 'in' ile söylenir: a reduction in the number of accidents."
+        },
+        {
+          "key": "reduction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Students get a ten per cent ____ on train tickets if they show their card.",
+          "options": [
+            "introduction",
+            "production",
+            "reduction",
+            "instruction",
+            "addition"
+          ],
+          "answer": "reduction",
+          "explanationTr": "Biletteki yüzde onluk şey 'indirim'dir."
+        },
+        {
+          "key": "reduction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The treatment led to a significant ____ in pain, and most patients slept better.",
+          "options": [
+            "introduction",
+            "production",
+            "instruction",
+            "reduction",
+            "growth"
+          ],
+          "answer": "reduction",
+          "explanationTr": "Hastalar daha iyi uyuduğuna göre ağrıda 'azalma' olmuştur: a reduction in pain."
+        }
+      ]
+    },
+    {
+      "key": "introduce-verb",
+      "lemma": "introduce",
+      "pos": "verb",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "duc",
+      "formationTr": "intro- (içeri) + duc (yönlendirmek)",
+      "literalTr": "içeri yönlendirmek",
+      "meaningsTr": [
+        "tanıtmak, tanıştırmak",
+        "(ilk kez) uygulamaya koymak"
+      ],
+      "examples": [
+        {
+          "en": "The school introduced a new exam system last year.",
+          "tr": "Okul geçen yıl yeni bir sınav sistemi uygulamaya koydu."
+        },
+        {
+          "en": "She introduced her supervisor to her parents.",
+          "tr": "Danışmanını anne babasıyla tanıştırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "introduce-verb-q1",
+          "type": "vocabulary",
+          "prompt": "In 2008, the government ____ a law that banned smoking in restaurants for the first time.",
+          "options": [
+            "introduced",
+            "inhaled",
+            "interviewed",
+            "inhabited",
+            "imitated"
+          ],
+          "answer": "introduced",
+          "explanationTr": "İlk kez getirilen bir yasa 'uygulamaya konmuştur': introduce a law."
+        },
+        {
+          "key": "introduce-verb-q2",
+          "type": "vocabulary",
+          "prompt": "At the beginning of the conference, the chairman ____ the speaker to the audience.",
+          "options": [
+            "reproduced",
+            "introduced",
+            "produced",
+            "deduced",
+            "reduced"
+          ],
+          "answer": "introduced",
+          "explanationTr": "'introduce somebody to somebody': birini birine tanıtmak."
+        },
+        {
+          "key": "introduce-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Potatoes were ____ to Europe from South America in the sixteenth century.",
+          "options": [
+            "induced",
+            "reduced",
+            "reproduced",
+            "deduced",
+            "introduced"
+          ],
+          "answer": "introduced",
+          "explanationTr": "Patates Avrupa'ya 'ilk kez getirilmiştir': be introduced to a place."
+        }
+      ]
+    },
+    {
+      "key": "introduction-noun",
+      "lemma": "introduction",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "introduce-verb",
+      "highlight": "duct",
+      "formationTr": "intro- (içeri) + duct (yönlendirilmiş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "giriş",
+        "ilk kez kullanıma sokma"
+      ],
+      "examples": [
+        {
+          "en": "The aim of the study is explained in the introduction.",
+          "tr": "Çalışmanın amacı giriş bölümünde açıklanıyor."
+        },
+        {
+          "en": "The introduction of machines changed village life.",
+          "tr": "Makinelerin kullanılmaya başlanması köy yaşamını değiştirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "introduction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Since the ____ of the vaccine in 1963, the number of measles cases has fallen dramatically.",
+          "options": [
+            "intention",
+            "invitation",
+            "imagination",
+            "instruction",
+            "introduction"
+          ],
+          "answer": "introduction",
+          "explanationTr": "Vaka sayısı, aşının 'kullanıma sokulmasından' sonra düşmüştür."
+        },
+        {
+          "key": "introduction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "In the ____ to the book, the author explains why she decided to write about this topic.",
+          "options": [
+            "introduction",
+            "instruction",
+            "reduction",
+            "production",
+            "deduction"
+          ],
+          "answer": "introduction",
+          "explanationTr": "Kitabın 'giriş' bölümünde yazar konuyu neden seçtiğini anlatır."
+        },
+        {
+          "key": "introduction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ of a tax on plastic bags has changed people's shopping habits.",
+          "options": [
+            "imitation",
+            "destruction",
+            "introduction",
+            "reproduction",
+            "deduction"
+          ],
+          "answer": "introduction",
+          "explanationTr": "Alışkanlıkları değiştiren, verginin 'uygulamaya konması'dır."
+        }
+      ]
+    },
+    {
+      "key": "conduct-verb",
+      "lemma": "conduct",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "duct",
+      "formationTr": "con- (birlikte) + duct (yönlendirmek)",
+      "literalTr": "birlikte yönlendirmek",
+      "meaningsTr": [
+        "yürütmek, yapmak",
+        "(ısı, elektrik) iletmek"
+      ],
+      "examples": [
+        {
+          "en": "The team conducted a survey of five hundred families.",
+          "tr": "Ekip, beş yüz aileyle bir anket yaptı."
+        },
+        {
+          "en": "Metals conduct electricity better than wood.",
+          "tr": "Metaller elektriği tahtadan daha iyi iletir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conduct-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The researchers ____ a series of experiments to test whether the drug was safe.",
+          "options": [
+            "confessed",
+            "consumed",
+            "convinced",
+            "congratulated",
+            "conducted"
+          ],
+          "answer": "conducted",
+          "explanationTr": "Deney 'yapmak, yürütmek' için 'conduct an experiment' denir. YÖKDİL metinlerinde sık geçer."
+        },
+        {
+          "key": "conduct-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The survey was ____ by telephone among a thousand adults.",
+          "options": [
+            "deducted",
+            "conducted",
+            "conquered",
+            "convinced",
+            "consumed"
+          ],
+          "answer": "conducted",
+          "explanationTr": "'conduct a survey': anket yapmak. Sınavda en sık çıkan birlikteliklerdendir."
+        },
+        {
+          "key": "conduct-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Metals ____ heat well, which is why a steel spoon becomes hot in a cup of tea.",
+          "options": [
+            "produce",
+            "reduce",
+            "prevent",
+            "conduct",
+            "resist"
+          ],
+          "answer": "conduct",
+          "explanationTr": "Kaşığın ısınması metalin ısıyı iyi 'ilettiğini' gösterir."
+        }
+      ]
+    },
+    {
+      "key": "conductor-noun",
+      "lemma": "conductor",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "conduct-verb",
+      "highlight": "duct",
+      "formationTr": "conduct + -or (yapan)",
+      "literalTr": null,
+      "meaningsTr": [
+        "iletken",
+        "orkestra şefi"
+      ],
+      "examples": [
+        {
+          "en": "Copper is an excellent conductor of electricity.",
+          "tr": "Bakır mükemmel bir elektrik iletkenidir."
+        },
+        {
+          "en": "The conductor raised his hand and the orchestra began to play.",
+          "tr": "Orkestra şefi elini kaldırdı ve orkestra çalmaya başladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conductor-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Silver is an even better ____ than gold, but it is rarely used in cables because of its price.",
+          "options": [
+            "creator",
+            "conductor",
+            "competitor",
+            "consumer",
+            "customer"
+          ],
+          "answer": "conductor",
+          "explanationTr": "Kabloda kullanım elektriği iletmekle ilgilidir: gümüş daha iyi bir 'iletken'dir."
+        },
+        {
+          "key": "conductor-noun-q2",
+          "type": "vocabulary",
+          "prompt": "After twenty years as a violinist, she became the ____ of the city orchestra.",
+          "options": [
+            "spectator",
+            "collector",
+            "inspector",
+            "contractor",
+            "conductor"
+          ],
+          "answer": "conductor",
+          "explanationTr": "Orkestrayı yöneten kişi 'şef'tir: conductor."
+        },
+        {
+          "key": "conductor-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Wood is a poor ____ of heat, so it is often used for the handles of pans.",
+          "options": [
+            "collector",
+            "inspector",
+            "conductor",
+            "consumer",
+            "customer"
+          ],
+          "answer": "conductor",
+          "explanationTr": "Tava sapında kullanılması, ahşabın ısıyı iyi 'iletmediğini' gösterir: a poor conductor."
+        }
+      ]
+    },
+    {
+      "key": "induce-verb",
+      "lemma": "induce",
+      "pos": "verb",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "duc",
+      "formationTr": "in- (içine) + duc (yönlendirmek)",
+      "literalTr": "içine yönlendirmek",
+      "meaningsTr": [
+        "yol açmak, neden olmak",
+        "ikna edip yaptırmak"
+      ],
+      "examples": [
+        {
+          "en": "The medicine can induce sleep within minutes.",
+          "tr": "İlaç dakikalar içinde uykuya yol açabilir."
+        },
+        {
+          "en": "Nothing would induce him to change his mind.",
+          "tr": "Hiçbir şey onu fikrini değiştirmeye ikna edemezdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "induce-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Listening to soft music before bedtime may ____ sleep in people who suffer from insomnia.",
+          "options": [
+            "inspect",
+            "inherit",
+            "insult",
+            "invade",
+            "induce"
+          ],
+          "answer": "induce",
+          "explanationTr": "Yumuşak müzik, uykusuzluk çekenlerde uykuya 'yol açabilir': induce sleep."
+        },
+        {
+          "key": "induce-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The fall in prices did not ____ customers to buy more, as they were afraid of losing their jobs.",
+          "options": [
+            "induce",
+            "conduct",
+            "deduce",
+            "produce",
+            "reduce"
+          ],
+          "answer": "induce",
+          "explanationTr": "'induce somebody to do something': birini bir şey yapmaya ikna etmek, yöneltmek."
+        },
+        {
+          "key": "induce-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Eating the wrong mushrooms can ____ vomiting within a few hours.",
+          "options": [
+            "introduce",
+            "induce",
+            "conduct",
+            "deduce",
+            "reproduce"
+          ],
+          "answer": "induce",
+          "explanationTr": "Yanlış mantar kusmaya 'yol açar'. induce tıpta bir belirtiye neden olmak için sık kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "deduce-verb",
+      "lemma": "deduce",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "duc",
+      "formationTr": "de- (-den aşağı) + duc (yönlendirmek)",
+      "literalTr": "-den yola çıkarak varmak",
+      "meaningsTr": [
+        "(bilgiden) sonuç çıkarmak"
+      ],
+      "examples": [
+        {
+          "en": "From the bones, scientists deduced the age of the animal.",
+          "tr": "Bilim insanları kemiklerden hayvanın yaşını çıkardı."
+        },
+        {
+          "en": "We can deduce from the data that prices will rise.",
+          "tr": "Verilerden fiyatların artacağı sonucunu çıkarabiliriz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "deduce-verb-q1",
+          "type": "vocabulary",
+          "prompt": "From the marks on the bones, the archaeologists ____ that the animals had been killed with stone tools.",
+          "options": [
+            "delayed",
+            "decorated",
+            "deduced",
+            "delivered",
+            "deserved"
+          ],
+          "answer": "deduced",
+          "explanationTr": "Kemikteki izlerden yola çıkarak bir bilgiye varmak 'sonuç çıkarmak'tır."
+        },
+        {
+          "key": "deduce-verb-q2",
+          "type": "vocabulary",
+          "prompt": "From her accent, I ____ that she had grown up in Scotland.",
+          "options": [
+            "produced",
+            "introduced",
+            "reduced",
+            "induced",
+            "deduced"
+          ],
+          "answer": "deduced",
+          "explanationTr": "Aksanından yola çıkarak 'sonuç çıkarmıştır': deduce from something that."
+        },
+        {
+          "key": "deduce-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Astronomers can ____ the temperature of a star from the colour of its light.",
+          "options": [
+            "reduce",
+            "lower",
+            "induce",
+            "deduce",
+            "produce"
+          ],
+          "answer": "deduce",
+          "explanationTr": "Işığın renginden sıcaklık 'çıkarılır'. reduce ve lower 'düşürmek' demektir ve anlamsız olur."
+        }
+      ]
+    },
+    {
+      "key": "deduction-noun",
+      "lemma": "deduction",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "deduce-verb",
+      "highlight": "duct",
+      "formationTr": "de- (-den aşağı) + duct (yönlendirilmiş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "çıkarım",
+        "kesinti"
+      ],
+      "examples": [
+        {
+          "en": "His deduction was based on a single piece of evidence.",
+          "tr": "Çıkarımı tek bir kanıta dayanıyordu."
+        },
+        {
+          "en": "After tax deductions, her salary was quite low.",
+          "tr": "Vergi kesintilerinden sonra maaşı oldukça düşüktü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "deduction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The detective reached the correct conclusion by logical ____, using only two small clues.",
+          "options": [
+            "deduction",
+            "decoration",
+            "destruction",
+            "donation",
+            "delivery"
+          ],
+          "answer": "deduction",
+          "explanationTr": "İki ipucundan mantıkla doğru sonuca ulaşmak 'çıkarım' yapmaktır: logical deduction."
+        },
+        {
+          "key": "deduction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "After tax ____, her monthly pay is about two thousand euros.",
+          "options": [
+            "instructions",
+            "introductions",
+            "conductors",
+            "deductions",
+            "productions"
+          ],
+          "answer": "deductions",
+          "explanationTr": "deduction burada 'kesinti' demektir: vergi kesintilerinden sonra ele geçen maaş."
+        },
+        {
+          "key": "deduction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "His conclusion was not a guess but a ____ based on several known facts.",
+          "options": [
+            "coincidence",
+            "reduction",
+            "deduction",
+            "superstition",
+            "production"
+          ],
+          "answer": "deduction",
+          "explanationTr": "Tahmin değil, bilinen olgulara dayanan 'çıkarım'dır."
+        }
+      ]
+    },
+    {
+      "key": "conducive-adjective",
+      "lemma": "conducive",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "duc",
+      "formationTr": "con- (birlikte) + duc (yönlendirmek) + -ive (sıfat yapar)",
+      "literalTr": "bir sonuca götüren",
+      "meaningsTr": [
+        "elverişli",
+        "ortam hazırlayan"
+      ],
+      "examples": [
+        {
+          "en": "A quiet room is conducive to concentration.",
+          "tr": "Sessiz bir oda konsantrasyona elverişlidir."
+        },
+        {
+          "en": "The political climate was not conducive to foreign investment.",
+          "tr": "Siyasi ortam yabancı yatırıma elverişli değildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conducive-adjective-q1",
+          "type": "preposition",
+          "prompt": "A calm and well-lit classroom is conducive ____ effective learning.",
+          "options": [
+            "from",
+            "to",
+            "with",
+            "at",
+            "of"
+          ],
+          "answer": "to",
+          "explanationTr": "'conducive' sıfatı 'to' ile kullanılır: conducive to learning (öğrenmeye elverişli)."
+        },
+        {
+          "key": "conducive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The noise from the street was not ____ to sleep, so we asked for another room.",
+          "options": [
+            "conducive",
+            "exclusive",
+            "equal",
+            "allergic",
+            "harmful"
+          ],
+          "answer": "conducive",
+          "explanationTr": "'conducive to': -e elverişli. Gürültü uykuya elverişli olmadığı için oda değiştirmek istemişlerdir."
+        },
+        {
+          "key": "conducive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The mild, humid climate of the coast is ____ to growing tea.",
+          "options": [
+            "inferior",
+            "conducive",
+            "indifferent",
+            "opposed",
+            "accustomed"
+          ],
+          "answer": "conducive",
+          "explanationTr": "Ilık ve nemli iklim çay yetiştirmeye 'elverişlidir'."
+        }
+      ]
+    }
+  ]
+}

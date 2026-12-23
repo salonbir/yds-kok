@@ -1,0 +1,1194 @@
+{
+  "key": "struct",
+  "form": "struct",
+  "meaningTr": "kurmak, inşa etmek",
+  "origin": "Latince struere: üst üste koymak, inşa etmek",
+  "order": 8,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "strict",
+      "reasonTr": "Latince stringere (sıkmak) fiilinden gelir. Yazılışı benzer ama kurmakla ilgisi yoktur."
+    }
+  ],
+  "words": [
+    {
+      "key": "structure-noun",
+      "lemma": "structure",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "struct",
+      "formationTr": "struct (kurmak) + -ure (isim yapar)",
+      "literalTr": "kurulan şey",
+      "meaningsTr": [
+        "yapı"
+      ],
+      "examples": [
+        {
+          "en": "The structure of the brain is extremely complex.",
+          "tr": "Beynin yapısı son derece karmaşıktır."
+        },
+        {
+          "en": "This wooden structure was built in the ninth century.",
+          "tr": "Bu ahşap yapı dokuzuncu yüzyılda inşa edildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "structure-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The discovery of the ____ of DNA in 1953 showed how its parts are arranged.",
+          "options": [
+            "temperature",
+            "failure",
+            "signature",
+            "furniture",
+            "structure"
+          ],
+          "answer": "structure",
+          "explanationTr": "Parçaların nasıl dizildiğini gösteren şey DNA'nın 'yapısı'dır."
+        },
+        {
+          "key": "structure-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The company has a simple ____, with only two levels between the workers and the director.",
+          "options": [
+            "failure",
+            "furniture",
+            "moisture",
+            "structure",
+            "signature"
+          ],
+          "answer": "structure",
+          "explanationTr": "İşçiyle müdür arasındaki basamaklar şirketin 'yapısını' anlatır."
+        },
+        {
+          "key": "structure-noun-q3",
+          "type": "vocabulary",
+          "prompt": "At 330 metres, the Eiffel Tower was once the tallest ____ in the world.",
+          "options": [
+            "sculptor",
+            "departure",
+            "creature",
+            "furniture",
+            "structure"
+          ],
+          "answer": "structure",
+          "explanationTr": "Eyfel Kulesi insan eliyle kurulmuş bir 'yapı'dır. creature 'canlı' demektir."
+        }
+      ]
+    },
+    {
+      "key": "structural-adjective",
+      "lemma": "structural",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "structure-noun",
+      "highlight": "struct",
+      "formationTr": "structure + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yapısal"
+      ],
+      "examples": [
+        {
+          "en": "The earthquake caused structural damage to the school.",
+          "tr": "Deprem okulda yapısal hasara yol açtı."
+        },
+        {
+          "en": "The economy needs structural reform.",
+          "tr": "Ekonominin yapısal reforma ihtiyacı var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "structural-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Engineers found serious ____ problems in the walls and declared the building unsafe.",
+          "options": [
+            "medical",
+            "structural",
+            "seasonal",
+            "classical",
+            "musical"
+          ],
+          "answer": "structural",
+          "explanationTr": "Duvarlardaki ve binayı güvensiz kılan sorunlar 'yapısal'dır."
+        },
+        {
+          "key": "structural-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The building looks fine on the outside, but ____ faults in its foundations make it dangerous.",
+          "options": [
+            "musical",
+            "cultural",
+            "structural",
+            "natural",
+            "agricultural"
+          ],
+          "answer": "structural",
+          "explanationTr": "Temeldeki kusurlar binanın 'yapısal' kusurlarıdır. Dış görünüşle karşıtlık kuruluyor."
+        },
+        {
+          "key": "structural-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Engineers found serious ____ faults in the bridge and closed it to heavy vehicles.",
+          "options": [
+            "structural",
+            "seasonal",
+            "musical",
+            "accidental",
+            "occasional"
+          ],
+          "answer": "structural",
+          "explanationTr": "Köprünün taşıyıcı yapısındaki kusurlar 'yapısal' kusurlardır."
+        }
+      ]
+    },
+    {
+      "key": "infrastructure-noun",
+      "lemma": "infrastructure",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "structure-noun",
+      "highlight": "struct",
+      "formationTr": "infra- (altında) + structure",
+      "literalTr": "alttaki yapı",
+      "meaningsTr": [
+        "altyapı"
+      ],
+      "examples": [
+        {
+          "en": "Poor infrastructure slows down economic growth.",
+          "tr": "Yetersiz altyapı ekonomik büyümeyi yavaşlatır."
+        },
+        {
+          "en": "The flood destroyed much of the city's infrastructure.",
+          "tr": "Sel, şehrin altyapısının büyük bölümünü yok etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "infrastructure-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The country invested in its ____, building new roads, bridges and power lines.",
+          "options": [
+            "infrastructure",
+            "agriculture",
+            "temperature",
+            "literature",
+            "signature"
+          ],
+          "answer": "infrastructure",
+          "explanationTr": "Yol, köprü ve elektrik hatları bir ülkenin 'altyapısı'nı oluşturur."
+        },
+        {
+          "key": "infrastructure-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Without reliable ____ such as electricity, water and transport, no investor will build a factory there.",
+          "options": [
+            "infrastructure",
+            "literature",
+            "furniture",
+            "architecture",
+            "agriculture"
+          ],
+          "answer": "infrastructure",
+          "explanationTr": "Elektrik, su ve ulaşım bir bölgenin 'altyapısı'dır. infra- 'altında' demektir."
+        },
+        {
+          "key": "infrastructure-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The storm destroyed much of the island's ____, leaving people without roads, power or telephone lines.",
+          "options": [
+            "signature",
+            "literature",
+            "agriculture",
+            "temperature",
+            "infrastructure"
+          ],
+          "answer": "infrastructure",
+          "explanationTr": "Yol, elektrik ve telefon hatları 'altyapı'yı oluşturur."
+        }
+      ]
+    },
+    {
+      "key": "restructure-verb",
+      "lemma": "restructure",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "structure-noun",
+      "highlight": "struct",
+      "formationTr": "re- (yeniden) + structure",
+      "literalTr": "yeniden yapılandırmak",
+      "meaningsTr": [
+        "yeniden yapılandırmak"
+      ],
+      "examples": [
+        {
+          "en": "The bank was restructured after the crisis.",
+          "tr": "Banka krizden sonra yeniden yapılandırıldı."
+        },
+        {
+          "en": "The government agreed to restructure the farmers' debts.",
+          "tr": "Hükümet çiftçilerin borçlarını yeniden yapılandırmayı kabul etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "restructure-verb-q1",
+          "type": "vocabulary",
+          "prompt": "To avoid bankruptcy, the company had to ____ its departments, closing three and merging two others.",
+          "options": [
+            "recite",
+            "retire",
+            "restructure",
+            "recycle",
+            "reproduce"
+          ],
+          "answer": "restructure",
+          "explanationTr": "Bölümleri kapatıp birleştirmek şirketi 'yeniden yapılandırmak'tır."
+        },
+        {
+          "key": "restructure-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The bank agreed to ____ the firm's debt, giving it ten more years to pay.",
+          "options": [
+            "reproduce",
+            "restructure",
+            "recruit",
+            "reconstruct",
+            "recite"
+          ],
+          "answer": "restructure",
+          "explanationTr": "'restructure a debt': borcu yeniden yapılandırmak. Süre on yıl uzatılmıştır."
+        },
+        {
+          "key": "restructure-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The ministry was completely ____ last year: several units were closed and new ones were created.",
+          "options": [
+            "rehearsed",
+            "restrained",
+            "reproduced",
+            "restructured",
+            "recycled"
+          ],
+          "answer": "restructured",
+          "explanationTr": "Birimlerin kapanıp yenilerinin kurulması bakanlığın 'yeniden yapılandırıldığını' gösterir."
+        }
+      ]
+    },
+    {
+      "key": "construct-verb",
+      "lemma": "construct",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "struct",
+      "formationTr": "con- (birlikte) + struct (kurmak)",
+      "literalTr": "bir araya getirip kurmak",
+      "meaningsTr": [
+        "inşa etmek",
+        "oluşturmak"
+      ],
+      "examples": [
+        {
+          "en": "The bridge was constructed in only eleven months.",
+          "tr": "Köprü yalnızca on bir ayda inşa edildi."
+        },
+        {
+          "en": "The author constructs a convincing argument.",
+          "tr": "Yazar ikna edici bir sav oluşturuyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "construct-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The Romans ____ thousands of kilometres of roads, some of which are still in use today.",
+          "options": [
+            "congratulated",
+            "consumed",
+            "convinced",
+            "constructed",
+            "consulted"
+          ],
+          "answer": "constructed",
+          "explanationTr": "Romalılar bugün hâlâ kullanılan yolları 'inşa etmiştir'."
+        },
+        {
+          "key": "construct-verb-q2",
+          "type": "vocabulary",
+          "prompt": "It took the workers eighteen months to ____ the bridge over the river.",
+          "options": [
+            "conduct",
+            "obstruct",
+            "construct",
+            "destruct",
+            "instruct"
+          ],
+          "answer": "construct",
+          "explanationTr": "Köprü 'inşa etmek': construct. instruct 'talimat vermek', obstruct 'engellemek' demektir."
+        },
+        {
+          "key": "construct-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The researchers ____ a model that explains how the disease spreads.",
+          "options": [
+            "instructed",
+            "constructed",
+            "contacted",
+            "contracted",
+            "obstructed"
+          ],
+          "answer": "constructed",
+          "explanationTr": "'construct a model': model oluşturmak. construct yalnızca binalar için değil, kuram ve modeller için de kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "construction-noun",
+      "lemma": "construction",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "construct-verb",
+      "highlight": "struct",
+      "formationTr": "construct + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "inşaat",
+        "yapım"
+      ],
+      "examples": [
+        {
+          "en": "The construction of the dam took nine years.",
+          "tr": "Barajın yapımı dokuz yıl sürdü."
+        },
+        {
+          "en": "A new hospital is under construction.",
+          "tr": "Yeni bir hastane inşaat hâlinde."
+        }
+      ],
+      "questions": [
+        {
+          "key": "construction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of the new airport will take five years and employ four thousand builders.",
+          "options": [
+            "competition",
+            "construction",
+            "conclusion",
+            "collection",
+            "conversation"
+          ],
+          "answer": "construction",
+          "explanationTr": "İnşaat işçilerinin beş yıl çalışacağı iş havaalanının 'yapımı'dır."
+        },
+        {
+          "key": "construction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The hotel is still under ____ and will not open until next summer.",
+          "options": [
+            "attraction",
+            "destruction",
+            "construction",
+            "obstruction",
+            "instruction"
+          ],
+          "answer": "construction",
+          "explanationTr": "'under construction': yapım aşamasında. Gelecek yaza kadar açılmaması ipucudur."
+        },
+        {
+          "key": "construction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Many ____ workers lost their jobs when the demand for new houses fell.",
+          "options": [
+            "instruction",
+            "conclusion",
+            "obstruction",
+            "destruction",
+            "construction"
+          ],
+          "answer": "construction",
+          "explanationTr": "Yeni ev talebi düşünce 'inşaat' işçileri işsiz kalır."
+        }
+      ]
+    },
+    {
+      "key": "constructive-adjective",
+      "lemma": "constructive",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "construct-verb",
+      "highlight": "struct",
+      "formationTr": "construct + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yapıcı"
+      ],
+      "examples": [
+        {
+          "en": "Good teachers give constructive feedback.",
+          "tr": "İyi öğretmenler yapıcı geri bildirim verir."
+        },
+        {
+          "en": "The two sides had a constructive meeting.",
+          "tr": "İki taraf yapıcı bir toplantı yaptı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "constructive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Instead of simply saying the essay was bad, she offered ____ criticism that helped him improve it.",
+          "options": [
+            "constructive",
+            "excessive",
+            "offensive",
+            "secretive",
+            "passive"
+          ],
+          "answer": "constructive",
+          "explanationTr": "Gelişmeye yardım eden eleştiri 'yapıcı' eleştiridir: constructive criticism."
+        },
+        {
+          "key": "constructive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The talks were ____, and both sides made useful suggestions for solving the problem.",
+          "options": [
+            "offensive",
+            "pointless",
+            "aggressive",
+            "constructive",
+            "destructive"
+          ],
+          "answer": "constructive",
+          "explanationTr": "Yararlı öneriler yapıldıysa görüşmeler 'yapıcı' geçmiştir. destructive 'yıkıcı' tam tersidir."
+        },
+        {
+          "key": "constructive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Teenagers need ____ activities, such as sport or music, rather than sitting in front of a screen all day.",
+          "options": [
+            "constructive",
+            "repetitive",
+            "passive",
+            "destructive",
+            "excessive"
+          ],
+          "answer": "constructive",
+          "explanationTr": "Ekran başında oturmanın karşısına spor ve müzik gibi 'yapıcı, yararlı' etkinlikler konuyor."
+        }
+      ]
+    },
+    {
+      "key": "reconstruct-verb",
+      "lemma": "reconstruct",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "construct-verb",
+      "highlight": "struct",
+      "formationTr": "re- (yeniden) + construct",
+      "literalTr": "yeniden inşa etmek",
+      "meaningsTr": [
+        "yeniden inşa etmek",
+        "(olayı) yeniden canlandırmak"
+      ],
+      "examples": [
+        {
+          "en": "The old town was reconstructed after the war.",
+          "tr": "Eski şehir savaştan sonra yeniden inşa edildi."
+        },
+        {
+          "en": "Scientists reconstructed the face of the ancient king.",
+          "tr": "Bilim insanları antik kralın yüzünü yeniden oluşturdu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reconstruct-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The old theatre was completely destroyed by fire but was later ____ using the original plans.",
+          "options": [
+            "recognised",
+            "recruited",
+            "reconsidered",
+            "recommended",
+            "reconstructed"
+          ],
+          "answer": "reconstructed",
+          "explanationTr": "Yangında yok olan tiyatro özgün planlarla 'yeniden inşa edilmiştir'."
+        },
+        {
+          "key": "reconstruct-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Using witness statements and camera images, detectives were able to ____ the events of that night.",
+          "options": [
+            "instruct",
+            "recruit",
+            "obstruct",
+            "restrict",
+            "reconstruct"
+          ],
+          "answer": "reconstruct",
+          "explanationTr": "Tanık ve görüntülerle o gecenin olayları 'yeniden canlandırılmıştır'."
+        },
+        {
+          "key": "reconstruct-verb-q3",
+          "type": "vocabulary",
+          "prompt": "From a few bones, experts were able to ____ what the dinosaur had looked like.",
+          "options": [
+            "restrict",
+            "obstruct",
+            "reconstruct",
+            "neglect",
+            "instruct"
+          ],
+          "answer": "reconstruct",
+          "explanationTr": "Birkaç kemikten dinozorun görünüşü 'yeniden canlandırılmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "instruct-verb",
+      "lemma": "instruct",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "struct",
+      "formationTr": "in- (içine) + struct (kurmak)",
+      "literalTr": "içine yerleştirmek",
+      "meaningsTr": [
+        "talimat vermek",
+        "öğretmek"
+      ],
+      "examples": [
+        {
+          "en": "The doctor instructed him to stay in bed.",
+          "tr": "Doktor ona yatakta kalması talimatını verdi."
+        },
+        {
+          "en": "Volunteers instruct farmers in modern methods.",
+          "tr": "Gönüllüler çiftçilere modern yöntemleri öğretiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "instruct-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The pilot ____ the passengers to fasten their seat belts immediately.",
+          "options": [
+            "interrupted",
+            "invented",
+            "inspected",
+            "inherited",
+            "instructed"
+          ],
+          "answer": "instructed",
+          "explanationTr": "Pilot yolculara kemerlerini bağlamaları için 'talimat vermiştir': instruct somebody to do."
+        },
+        {
+          "key": "instruct-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Patients are ____ to take the tablets twice a day after meals.",
+          "options": [
+            "constructed",
+            "instructed",
+            "obstructed",
+            "inspected",
+            "destroyed"
+          ],
+          "answer": "instructed",
+          "explanationTr": "'be instructed to do': bir şey yapması söylenmek, talimat almak."
+        },
+        {
+          "key": "instruct-verb-q3",
+          "type": "vocabulary",
+          "prompt": "An experienced climber will ____ beginners in the safe use of ropes.",
+          "options": [
+            "restrict",
+            "obstruct",
+            "construct",
+            "instruct",
+            "destroy"
+          ],
+          "answer": "instruct",
+          "explanationTr": "'instruct somebody in something': birine bir konuyu öğretmek. Yeni başlayanlara ip kullanımı öğretilir."
+        }
+      ]
+    },
+    {
+      "key": "instruction-noun",
+      "lemma": "instruction",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "instruct-verb",
+      "highlight": "struct",
+      "formationTr": "instruct + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "talimat",
+        "öğretim"
+      ],
+      "examples": [
+        {
+          "en": "Read the instructions before you use the machine.",
+          "tr": "Makineyi kullanmadan önce talimatları okuyun."
+        },
+        {
+          "en": "Children receive instruction in two languages.",
+          "tr": "Çocuklar iki dilde öğretim görüyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "instruction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "If you do not follow the ____ on the label, the medicine may be harmful.",
+          "options": [
+            "inventions",
+            "instructions",
+            "invitations",
+            "institutions",
+            "intentions"
+          ],
+          "answer": "instructions",
+          "explanationTr": "İlacın etiketinde uyulması gereken 'talimatlar' yazar: follow the instructions."
+        },
+        {
+          "key": "instruction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The machine comes with a book of ____ explaining how to put it together.",
+          "options": [
+            "instructions",
+            "obstructions",
+            "destinations",
+            "institutions",
+            "constructions"
+          ],
+          "answer": "instructions",
+          "explanationTr": "Nasıl kurulacağını anlatan kitapta 'talimatlar' bulunur."
+        },
+        {
+          "key": "instruction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "At the international school, the language of ____ is English in all subjects except history.",
+          "options": [
+            "introduction",
+            "destruction",
+            "obstruction",
+            "instruction",
+            "construction"
+          ],
+          "answer": "instruction",
+          "explanationTr": "'language of instruction': öğretim dili. Dersler İngilizce işleniyor."
+        }
+      ]
+    },
+    {
+      "key": "instructive-adjective",
+      "lemma": "instructive",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "instruct-verb",
+      "highlight": "struct",
+      "formationTr": "instruct + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "öğretici"
+      ],
+      "examples": [
+        {
+          "en": "The museum tour was both enjoyable and instructive.",
+          "tr": "Müze turu hem keyifli hem öğreticiydi."
+        },
+        {
+          "en": "It is instructive to compare the two maps.",
+          "tr": "İki haritayı karşılaştırmak öğreticidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "instructive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The visitors found the lecture very ____, as they learned many facts they had never heard before.",
+          "options": [
+            "instructive",
+            "expensive",
+            "destructive",
+            "repetitive",
+            "defensive"
+          ],
+          "answer": "instructive",
+          "explanationTr": "Hiç duymadıkları bilgileri öğrendikleri için konuşma 'öğretici'dir."
+        },
+        {
+          "key": "instructive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The teacher's comments were short but ____, showing us exactly how to improve our essays.",
+          "options": [
+            "addictive",
+            "destructive",
+            "instructive",
+            "offensive",
+            "passive"
+          ],
+          "answer": "instructive",
+          "explanationTr": "Nasıl düzelteceğimizi gösteren yorumlar 'öğretici'dir."
+        },
+        {
+          "key": "instructive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The museum guide's comments were highly ____ and helped us to understand the paintings.",
+          "options": [
+            "offensive",
+            "instructive",
+            "confusing",
+            "attractive",
+            "destructive"
+          ],
+          "answer": "instructive",
+          "explanationTr": "Resimleri anlamaya yardım eden yorumlar 'öğretici'dir. confusing 'kafa karıştırıcı' tersi olurdu."
+        }
+      ]
+    },
+    {
+      "key": "destruction-noun",
+      "lemma": "destruction",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "struct",
+      "formationTr": "de- (tersine) + struct (kurmak) + -ion (isim yapar)",
+      "literalTr": "kurulanı bozma",
+      "meaningsTr": [
+        "yıkım",
+        "tahrip"
+      ],
+      "examples": [
+        {
+          "en": "The storm caused widespread destruction along the coast.",
+          "tr": "Fırtına kıyı boyunca geniş çaplı yıkıma yol açtı."
+        },
+        {
+          "en": "The destruction of forests threatens many species.",
+          "tr": "Ormanların yok edilmesi birçok türü tehdit ediyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "destruction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of rainforests leaves thousands of animal species without a home.",
+          "options": [
+            "description",
+            "instruction",
+            "destruction",
+            "attraction",
+            "production"
+          ],
+          "answer": "destruction",
+          "explanationTr": "Hayvanları yuvasız bırakan şey ormanların 'yok edilmesi'dir."
+        },
+        {
+          "key": "destruction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The bomb brought ____ to the whole district, leaving not a single building standing.",
+          "options": [
+            "inspection",
+            "instruction",
+            "distraction",
+            "construction",
+            "destruction"
+          ],
+          "answer": "destruction",
+          "explanationTr": "Ayakta bina kalmaması 'yıkım'ı anlatır. distraction 'dikkat dağınıklığı' demektir."
+        },
+        {
+          "key": "destruction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The treaty requires the ____ of all chemical weapons within ten years.",
+          "options": [
+            "destruction",
+            "instruction",
+            "distraction",
+            "construction",
+            "production"
+          ],
+          "answer": "destruction",
+          "explanationTr": "Antlaşma kimyasal silahların 'yok edilmesini' ister. construction ve production tersini söyler."
+        }
+      ]
+    },
+    {
+      "key": "destructive-adjective",
+      "lemma": "destructive",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "destruction-noun",
+      "highlight": "struct",
+      "formationTr": "de- (tersine) + struct (kurmak) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yıkıcı",
+        "zararlı"
+      ],
+      "examples": [
+        {
+          "en": "It was the most destructive earthquake in the country's history.",
+          "tr": "Ülke tarihinin en yıkıcı depremiydi."
+        },
+        {
+          "en": "Social media can have a destructive effect on friendships.",
+          "tr": "Sosyal medya arkadaşlıklar üzerinde yıkıcı bir etki yapabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "destructive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The hurricane was so ____ that hardly a single house was left standing on the island.",
+          "options": [
+            "talkative",
+            "attractive",
+            "selective",
+            "effective",
+            "destructive"
+          ],
+          "answer": "destructive",
+          "explanationTr": "Neredeyse ayakta ev kalmaması kasırganın 'yıkıcı' olduğunu gösterir."
+        },
+        {
+          "key": "destructive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Anger can be a ____ force in a relationship if it is not controlled.",
+          "options": [
+            "supportive",
+            "constructive",
+            "protective",
+            "productive",
+            "destructive"
+          ],
+          "answer": "destructive",
+          "explanationTr": "Denetlenmeyen öfke ilişkide 'yıkıcı' bir güçtür. Diğer seçenekler olumlu anlam taşır."
+        },
+        {
+          "key": "destructive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "This insect is highly ____ to cotton and can ruin an entire crop in days.",
+          "options": [
+            "attractive",
+            "destructive",
+            "instructive",
+            "protective",
+            "constructive"
+          ],
+          "answer": "destructive",
+          "explanationTr": "Bütün ürünü günler içinde mahveden böcek 'yıkıcı, zararlı'dır."
+        }
+      ]
+    },
+    {
+      "key": "destroy-verb",
+      "lemma": "destroy",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "stroy",
+      "formationTr": "de- (tersine) + stroy (struere, kurmak)",
+      "literalTr": "kurulanı bozmak",
+      "meaningsTr": [
+        "yok etmek",
+        "yıkmak"
+      ],
+      "examples": [
+        {
+          "en": "The fire destroyed hundreds of houses.",
+          "tr": "Yangın yüzlerce evi yok etti."
+        },
+        {
+          "en": "Some chemicals destroy the ozone layer.",
+          "tr": "Bazı kimyasallar ozon tabakasını yok eder."
+        }
+      ],
+      "questions": [
+        {
+          "key": "destroy-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The library was completely ____ by fire, and none of its books could be saved.",
+          "options": [
+            "decorated",
+            "described",
+            "delivered",
+            "destroyed",
+            "developed"
+          ],
+          "answer": "destroyed",
+          "explanationTr": "Hiçbir kitabın kurtarılamaması kütüphanenin 'yok olduğunu' gösterir."
+        },
+        {
+          "key": "destroy-verb-q2",
+          "type": "vocabulary",
+          "prompt": "High temperatures ____ some of the vitamins in fresh vegetables.",
+          "options": [
+            "obstruct",
+            "annoy",
+            "produce",
+            "destroy",
+            "construct"
+          ],
+          "answer": "destroy",
+          "explanationTr": "Yüksek ısı vitaminleri 'yok eder'. produce 'üretmek' ters anlam verir."
+        },
+        {
+          "key": "destroy-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The false news ____ his reputation, and no company would employ him afterwards.",
+          "options": [
+            "destroyed",
+            "constructed",
+            "improved",
+            "employed",
+            "established"
+          ],
+          "answer": "destroyed",
+          "explanationTr": "Kimse iş vermediğine göre haber itibarını 'yok etmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "obstruct-verb",
+      "lemma": "obstruct",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "struct",
+      "formationTr": "ob- (karşısına) + struct (kurmak)",
+      "literalTr": "önüne duvar kurmak",
+      "meaningsTr": [
+        "engellemek",
+        "tıkamak"
+      ],
+      "examples": [
+        {
+          "en": "A fallen tree obstructed the road.",
+          "tr": "Devrilen bir ağaç yolu tıkadı."
+        },
+        {
+          "en": "He was accused of obstructing the investigation.",
+          "tr": "Soruşturmayı engellemekle suçlandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "obstruct-verb-q1",
+          "type": "vocabulary",
+          "prompt": "A large rock fell onto the railway line and ____ the tracks, so all trains were cancelled.",
+          "options": [
+            "organised",
+            "obeyed",
+            "obstructed",
+            "observed",
+            "obtained"
+          ],
+          "answer": "obstructed",
+          "explanationTr": "Trenlerin iptali, kayanın rayları 'tıkadığını' gösterir."
+        },
+        {
+          "key": "obstruct-verb-q2",
+          "type": "vocabulary",
+          "prompt": "He was charged with ____ the police by giving them false information.",
+          "options": [
+            "assisting",
+            "attracting",
+            "obstructing",
+            "instructing",
+            "constructing"
+          ],
+          "answer": "obstructing",
+          "explanationTr": "Yanlış bilgi vermek polisi 'engellemek'tir. assist 'yardım etmek' suç olmazdı."
+        },
+        {
+          "key": "obstruct-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Please do not leave your bags here, as they ____ the emergency exit.",
+          "options": [
+            "inspect",
+            "extract",
+            "construct",
+            "obstruct",
+            "instruct"
+          ],
+          "answer": "obstruct",
+          "explanationTr": "Çantalar acil çıkışı 'tıkar, engeller'. ob- 'karşısına, önüne' anlamı verir."
+        }
+      ]
+    },
+    {
+      "key": "obstruction-noun",
+      "lemma": "obstruction",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "obstruct-verb",
+      "highlight": "struct",
+      "formationTr": "obstruct + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "engel",
+        "tıkanıklık"
+      ],
+      "examples": [
+        {
+          "en": "The pain was caused by an obstruction in the intestine.",
+          "tr": "Ağrıya bağırsaktaki bir tıkanıklık neden olmuştu."
+        },
+        {
+          "en": "Remove any obstruction from the emergency exit.",
+          "tr": "Acil çıkıştaki her türlü engeli kaldırın."
+        }
+      ],
+      "questions": [
+        {
+          "key": "obstruction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The patient could not breathe properly because of an ____ in his throat.",
+          "options": [
+            "obsession",
+            "occupation",
+            "obstruction",
+            "objection",
+            "observation"
+          ],
+          "answer": "obstruction",
+          "explanationTr": "Boğazdaki bir 'tıkanıklık' nefes almayı zorlaştırır."
+        },
+        {
+          "key": "obstruction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The fallen tree was the only ____ on the road, and once it was removed, traffic moved again.",
+          "options": [
+            "construction",
+            "attraction",
+            "destruction",
+            "instruction",
+            "obstruction"
+          ],
+          "answer": "obstruction",
+          "explanationTr": "Ağaç kalkınca trafik açıldıysa yoldaki 'engel' oydu."
+        },
+        {
+          "key": "obstruction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The operation was carried out to clear an ____ in the patient's bowel.",
+          "options": [
+            "obstruction",
+            "infection",
+            "instruction",
+            "attraction",
+            "abstraction"
+          ],
+          "answer": "obstruction",
+          "explanationTr": "'clear an obstruction': tıkanıklığı açmak. Tıp metinlerinde bağırsak ve damar tıkanıklığı için kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "instrument-noun",
+      "lemma": "instrument",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "stru",
+      "formationTr": "in- (içine) + stru (kurmak) + -ment (isim yapar)",
+      "literalTr": "kurmaya yarayan şey",
+      "meaningsTr": [
+        "alet",
+        "çalgı",
+        "araç"
+      ],
+      "examples": [
+        {
+          "en": "The surgeon's instruments must be sterile.",
+          "tr": "Cerrahın aletleri steril olmalıdır."
+        },
+        {
+          "en": "She plays three musical instruments.",
+          "tr": "Üç müzik aleti çalıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "instrument-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A thermometer is an ____ that is used for measuring temperature.",
+          "options": [
+            "ornament",
+            "instrument",
+            "experiment",
+            "investment",
+            "argument"
+          ],
+          "answer": "instrument",
+          "explanationTr": "Sıcaklık ölçmeye yarayan şey bir 'alet'tir."
+        },
+        {
+          "key": "instrument-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The violin is one of the most difficult ____ to learn.",
+          "options": [
+            "instructions",
+            "arguments",
+            "instruments",
+            "ornaments",
+            "experiments"
+          ],
+          "answer": "instruments",
+          "explanationTr": "Keman bir 'çalgı'dır: musical instrument."
+        },
+        {
+          "key": "instrument-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Surgical ____ must be sterilised before every operation.",
+          "options": [
+            "instructions",
+            "instruments",
+            "institutions",
+            "arguments",
+            "investments"
+          ],
+          "answer": "instruments",
+          "explanationTr": "Ameliyattan önce sterilize edilen şeyler cerrahi 'aletler'dir."
+        }
+      ]
+    }
+  ]
+}

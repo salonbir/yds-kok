@@ -1,0 +1,1899 @@
+{
+  "key": "sist",
+  "form": "sist",
+  "meaningTr": "durmak",
+  "origin": "Latince sistere: durmak, durdurmak, ayakta tutmak",
+  "order": 1,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "sister",
+      "reasonTr": "İçinde 'sist' geçer ama Latince sistere'den değil, eski Cermen dillerindeki 'kız kardeş' kelimesinden gelir."
+    },
+    {
+      "word": "narcissist",
+      "reasonTr": "Narcissus adına -ist eki gelmiştir. 'sist' burada kök değil, yan yana gelen harflerdir."
+    }
+  ],
+  "words": [
+    {
+      "key": "assist-verb",
+      "lemma": "assist",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sist",
+      "formationTr": "ad- (yanına) + sist (durmak)",
+      "literalTr": "yanında durmak",
+      "meaningsTr": [
+        "yardım etmek",
+        "destek olmak"
+      ],
+      "examples": [
+        {
+          "en": "Two nurses assisted the surgeon during the operation.",
+          "tr": "Ameliyat sırasında cerraha iki hemşire yardım etti."
+        },
+        {
+          "en": "The software assists researchers in analysing large sets of data.",
+          "tr": "Yazılım, araştırmacılara büyük veri kümelerini analiz etmede yardımcı olur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "assist-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The charity sends volunteers to ____ local families in rebuilding their homes after the flood.",
+          "options": [
+            "accuse",
+            "assist",
+            "imitate",
+            "exclude",
+            "deceive"
+          ],
+          "answer": "assist",
+          "explanationTr": "Gönüllüler ailelere evlerini yeniden kurmada 'yardım etmek' için gönderilir. 'assist somebody in doing something' kalıbı da ipucudur."
+        },
+        {
+          "key": "assist-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The robot arm is designed to ____ surgeons with operations that require extremely precise movements.",
+          "options": [
+            "assist",
+            "consist",
+            "resist",
+            "insist",
+            "persist"
+          ],
+          "answer": "assist",
+          "explanationTr": "'assist somebody with something': birine bir işte yardım etmek. Aynı aileden resist 'direnmek', insist 'ısrar etmek' demektir."
+        },
+        {
+          "key": "assist-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Experienced nurses ____ the doctors during the emergency by preparing the patients for surgery.",
+          "options": [
+            "deceived",
+            "accused",
+            "ignored",
+            "assisted",
+            "prevented"
+          ],
+          "answer": "assisted",
+          "explanationTr": "Hemşireler hastaları hazırlayarak doktorlara 'yardım etmiştir'. 'by preparing' yardımın nasıl yapıldığını anlatır."
+        }
+      ]
+    },
+    {
+      "key": "assistance-noun",
+      "lemma": "assistance",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "assist-verb",
+      "highlight": "sist",
+      "formationTr": "assist + -ance (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yardım",
+        "destek"
+      ],
+      "examples": [
+        {
+          "en": "The government provided financial assistance to small farmers.",
+          "tr": "Hükümet küçük çiftçilere mali yardım sağladı."
+        },
+        {
+          "en": "Many patients can walk again without assistance after therapy.",
+          "tr": "Birçok hasta terapiden sonra yardım almadan yeniden yürüyebiliyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "assistance-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Students from low-income families may apply for financial ____ to cover their tuition fees.",
+          "options": [
+            "resemblance",
+            "ignorance",
+            "assistance",
+            "disturbance",
+            "appearance"
+          ],
+          "answer": "assistance",
+          "explanationTr": "Okul ücretini karşılamak için başvurulan şey 'mali yardım'dır: financial assistance."
+        },
+        {
+          "key": "assistance-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Thanks to the ____ of international aid groups, food reached the earthquake zone within two days.",
+          "options": [
+            "ignorance",
+            "resistance",
+            "assistance",
+            "disappearance",
+            "absence"
+          ],
+          "answer": "assistance",
+          "explanationTr": "'Thanks to' olumlu bir neden ister. Yiyecek, yardım gruplarının 'desteği' sayesinde ulaşmıştır."
+        },
+        {
+          "key": "assistance-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Elderly passengers who need ____ while boarding the plane should inform the staff in advance.",
+          "options": [
+            "resistance",
+            "persistence",
+            "insistence",
+            "subsistence",
+            "assistance"
+          ],
+          "answer": "assistance",
+          "explanationTr": "Uçağa binerken gereken şey 'yardım'dır. resistance 'direnç', insistence 'ısrar', persistence 'sebat' demektir."
+        }
+      ]
+    },
+    {
+      "key": "assistant-noun",
+      "lemma": "assistant",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "assist-verb",
+      "highlight": "sist",
+      "formationTr": "assist + -ant (işi yapan kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yardımcı",
+        "asistan"
+      ],
+      "examples": [
+        {
+          "en": "She worked as a research assistant while completing her PhD.",
+          "tr": "Doktorasını tamamlarken araştırma asistanı olarak çalıştı."
+        },
+        {
+          "en": "The manager asked her assistant to rearrange the meeting.",
+          "tr": "Müdür, asistanından toplantıyı yeniden ayarlamasını istedi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "assistant-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The professor hired a research ____ to help her collect and organise the survey data.",
+          "options": [
+            "opponent",
+            "ancestor",
+            "tenant",
+            "assistant",
+            "witness"
+          ],
+          "answer": "assistant",
+          "explanationTr": "Veri toplamaya yardım etmesi için işe alınan kişi 'araştırma asistanı'dır: research assistant."
+        },
+        {
+          "key": "assistant-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The manager was too busy to answer every call, so her ____ dealt with most of them.",
+          "options": [
+            "victim",
+            "assistant",
+            "tenant",
+            "ancestor",
+            "opponent"
+          ],
+          "answer": "assistant",
+          "explanationTr": "Müdürün yerine telefonlara bakan kişi 'asistanı'dır. opponent 'rakip', tenant 'kiracı' demektir."
+        },
+        {
+          "key": "assistant-noun-q3",
+          "type": "vocabulary",
+          "prompt": "As a teaching ____, he marks homework and helps students who have fallen behind.",
+          "options": [
+            "opponent",
+            "merchant",
+            "tenant",
+            "resident",
+            "assistant"
+          ],
+          "answer": "assistant",
+          "explanationTr": "'teaching assistant': öğretmene yardım eden kişi. Ödev okuması ve öğrencilere yardım etmesi ipucudur."
+        }
+      ]
+    },
+    {
+      "key": "unassisted-adjective",
+      "lemma": "unassisted",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "assist-verb",
+      "highlight": "sist",
+      "formationTr": "un- (olumsuz) + assisted",
+      "literalTr": null,
+      "meaningsTr": [
+        "yardımsız",
+        "desteksiz"
+      ],
+      "examples": [
+        {
+          "en": "Within six weeks, the patient was capable of unassisted breathing.",
+          "tr": "Altı hafta içinde hasta desteksiz nefes alabilir hâle geldi."
+        },
+        {
+          "en": "Some bacteria are too small to be seen by the unassisted eye.",
+          "tr": "Bazı bakteriler çıplak gözle görülemeyecek kadar küçüktür."
+        }
+      ],
+      "questions": [
+        {
+          "key": "unassisted-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "After months of physiotherapy, he took his first ____ steps, with nobody holding his arm.",
+          "options": [
+            "unassisted",
+            "unfamiliar",
+            "unnoticed",
+            "undesirable",
+            "unlimited"
+          ],
+          "answer": "unassisted",
+          "explanationTr": "'Kimse kolunu tutmadan' ifadesi adımların 'yardımsız' atıldığını gösterir."
+        },
+        {
+          "key": "unassisted-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The patient is still too weak to walk ____, so a nurse always accompanies her.",
+          "options": [
+            "unanswered",
+            "unassisted",
+            "unexplained",
+            "uninvited",
+            "unemployed"
+          ],
+          "answer": "unassisted",
+          "explanationTr": "Hemşire eşlik ettiğine göre hasta henüz 'yardımsız' yürüyemiyor. un- olumsuzluk, assist 'yardım' anlamı verir."
+        },
+        {
+          "key": "unassisted-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The new system can park a car entirely ____, without the driver touching the steering wheel.",
+          "options": [
+            "uneducated",
+            "uncertain",
+            "unpaid",
+            "unassisted",
+            "undecided"
+          ],
+          "answer": "unassisted",
+          "explanationTr": "Sürücü direksiyona dokunmadığına göre sistem arabayı 'yardım almadan' park ediyor."
+        }
+      ]
+    },
+    {
+      "key": "insist-verb",
+      "lemma": "insist",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sist",
+      "formationTr": "in- (üzerinde) + sist (durmak)",
+      "literalTr": "üzerinde durmak",
+      "meaningsTr": [
+        "ısrar etmek",
+        "ısrarla belirtmek"
+      ],
+      "examples": [
+        {
+          "en": "The committee insisted on seeing the original documents.",
+          "tr": "Komite, belgelerin aslını görmekte ısrar etti."
+        },
+        {
+          "en": "He insists that the results were not manipulated.",
+          "tr": "Sonuçlarla oynanmadığını ısrarla söylüyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "insist-verb-q1",
+          "type": "preposition",
+          "prompt": "Although a video call was suggested, the director insisted ____ meeting the applicants in person.",
+          "options": [
+            "from",
+            "at",
+            "with",
+            "to",
+            "on"
+          ],
+          "answer": "on",
+          "explanationTr": "'insist' fiili 'on' edatıyla kullanılır: insist on doing something (bir şeyi yapmakta ısrar etmek)."
+        },
+        {
+          "key": "insist-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The witness ____ that he had seen the car clearly, even though it was dark and foggy.",
+          "options": [
+            "persisted",
+            "consisted",
+            "insisted",
+            "assisted",
+            "resisted"
+          ],
+          "answer": "insisted",
+          "explanationTr": "Arkasından that cümlesi alabilen tek fiil insist'tir: 'gördüğünü ısrarla söyledi'."
+        },
+        {
+          "key": "insist-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The doctor wanted to send him home, but his family ____ on a second examination.",
+          "options": [
+            "insisted",
+            "concentrated",
+            "lived",
+            "depended",
+            "operated"
+          ],
+          "answer": "insisted",
+          "explanationTr": "'insist on something': bir şeyde ısrar etmek. 'but' doktorun isteğine karşı çıkıldığını gösterir."
+        }
+      ]
+    },
+    {
+      "key": "insistence-noun",
+      "lemma": "insistence",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "insist-verb",
+      "highlight": "sist",
+      "formationTr": "insist + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ısrar"
+      ],
+      "examples": [
+        {
+          "en": "Her insistence on accuracy improved the quality of the report.",
+          "tr": "Doğruluk konusundaki ısrarı raporun kalitesini artırdı."
+        },
+        {
+          "en": "At the insistence of the residents, the factory was inspected.",
+          "tr": "Bölge sakinlerinin ısrarı üzerine fabrika denetlendi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "insistence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The editor's ____ on checking every source twice delayed publication but prevented serious errors.",
+          "options": [
+            "absence",
+            "insistence",
+            "coincidence",
+            "innocence",
+            "residence"
+          ],
+          "answer": "insistence",
+          "explanationTr": "Her kaynağın iki kez kontrol edilmesindeki 'ısrar' yayını geciktirmiştir. 'insistence on' kalıbına dikkat edin."
+        },
+        {
+          "key": "insistence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "At the ____ of the opposition, the vote was postponed until all the documents had been made public.",
+          "options": [
+            "existence",
+            "patience",
+            "audience",
+            "insistence",
+            "residence"
+          ],
+          "answer": "insistence",
+          "explanationTr": "'at the insistence of somebody': birinin ısrarı üzerine. Oylama muhalefetin ısrarıyla ertelenmiştir."
+        },
+        {
+          "key": "insistence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "His ____ that he was innocent did not convince the jury, as the evidence against him was strong.",
+          "options": [
+            "obedience",
+            "resistance",
+            "ignorance",
+            "assistance",
+            "insistence"
+          ],
+          "answer": "insistence",
+          "explanationTr": "Suçsuz olduğunu 'ısrarla söylemesi' jüriyi ikna etmemiştir. insistence, that ile devam edebilir."
+        }
+      ]
+    },
+    {
+      "key": "insistent-adjective",
+      "lemma": "insistent",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "insist-verb",
+      "highlight": "sist",
+      "formationTr": "insist + -ent (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ısrarcı",
+        "ısrarlı"
+      ],
+      "examples": [
+        {
+          "en": "Doctors are insistent that the vaccine is safe.",
+          "tr": "Doktorlar aşının güvenli olduğu konusunda ısrarcı."
+        },
+        {
+          "en": "The minister finally responded to insistent demands for reform.",
+          "tr": "Bakan, ısrarlı reform taleplerine sonunda yanıt verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "insistent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "She was so ____ that we should stay for dinner that refusing would have seemed rude.",
+          "options": [
+            "reluctant",
+            "indifferent",
+            "insistent",
+            "transparent",
+            "absent"
+          ],
+          "answer": "insistent",
+          "explanationTr": "Reddetmenin kaba görüneceği kadar yemeğe kalmamızı istemesi 'ısrarcı' olduğunu gösterir."
+        },
+        {
+          "key": "insistent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The children were so ____ about going to the beach that their parents finally gave in.",
+          "options": [
+            "insistent",
+            "indifferent",
+            "ignorant",
+            "reluctant",
+            "hesitant"
+          ],
+          "answer": "insistent",
+          "explanationTr": "'gave in' pes ettiler demektir. Anne babayı pes ettiren, çocukların 'ısrarcı' olmasıdır."
+        },
+        {
+          "key": "insistent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Faced with ____ demands for higher wages, the company finally agreed to talk to the workers.",
+          "options": [
+            "resistant",
+            "insistent",
+            "reluctant",
+            "existent",
+            "distant"
+          ],
+          "answer": "insistent",
+          "explanationTr": "Şirketi sonunda görüşmeye razı eden 'ısrarlı' taleplerdir. resistant 'dirençli', distant 'uzak' demektir."
+        }
+      ]
+    },
+    {
+      "key": "consist-verb",
+      "lemma": "consist",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sist",
+      "formationTr": "con- (birlikte) + sist (durmak)",
+      "literalTr": "bir arada durmak",
+      "meaningsTr": [
+        "oluşmak",
+        "ibaret olmak"
+      ],
+      "examples": [
+        {
+          "en": "The human body consists largely of water.",
+          "tr": "İnsan vücudu büyük ölçüde sudan oluşur."
+        },
+        {
+          "en": "The exam consists of eighty multiple-choice questions.",
+          "tr": "Sınav seksen çoktan seçmeli sorudan oluşur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consist-verb-q1",
+          "type": "preposition",
+          "prompt": "The research team consists ____ three biologists, two chemists and a statistician.",
+          "options": [
+            "by",
+            "for",
+            "from",
+            "of",
+            "on"
+          ],
+          "answer": "of",
+          "explanationTr": "'-den oluşmak' anlamında 'consist of' kullanılır. Türkçedeki '-den' eki yüzünden 'from' seçmeyin. Bu fiil edilgen yapılmaz."
+        },
+        {
+          "key": "consist-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The Earth's atmosphere ____ mainly of nitrogen and oxygen.",
+          "options": [
+            "resists",
+            "assists",
+            "consists",
+            "insists",
+            "persists"
+          ],
+          "answer": "consists",
+          "explanationTr": "'consist of': -den oluşmak. Aynı ailede of ile bu anlamı veren tek fiil budur."
+        },
+        {
+          "key": "consist-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The entrance exam ____ of two parts: a written test and an oral interview.",
+          "options": [
+            "consists",
+            "disposes",
+            "dreams",
+            "complains",
+            "approves"
+          ],
+          "answer": "consists",
+          "explanationTr": "Sınavın iki bölümü sayılıyor: 'iki bölümden oluşur'. Diğer fiiller de of alır ama anlamları uymaz."
+        }
+      ]
+    },
+    {
+      "key": "consistent-adjective",
+      "lemma": "consistent",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "consist-verb",
+      "highlight": "sist",
+      "formationTr": "consist + -ent (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tutarlı",
+        "istikrarlı"
+      ],
+      "examples": [
+        {
+          "en": "These findings are consistent with earlier studies.",
+          "tr": "Bu bulgular önceki çalışmalarla tutarlıdır."
+        },
+        {
+          "en": "The company has shown consistent growth for a decade.",
+          "tr": "Şirket on yıldır istikrarlı bir büyüme göstermektedir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consistent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The new measurements are ____ with the previous ones, so the scientists are confident in their conclusion.",
+          "options": [
+            "consistent",
+            "impatient",
+            "dependent",
+            "reluctant",
+            "ancient"
+          ],
+          "answer": "consistent",
+          "explanationTr": "Bilim insanlarının sonuca güvenmesi, yeni ölçümlerin eskilerle 'tutarlı' olmasındandır: consistent with."
+        },
+        {
+          "key": "consistent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "To learn a language, ____ daily practice is more effective than studying for ten hours once a month.",
+          "options": [
+            "occasional",
+            "consistent",
+            "accidental",
+            "absent",
+            "reluctant"
+          ],
+          "answer": "consistent",
+          "explanationTr": "Ayda bir yapılan uzun çalışmanın karşısına 'düzenli, istikrarlı' günlük çalışma konuyor. occasional 'ara sıra' demektir."
+        },
+        {
+          "key": "consistent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The witness's story is not ____ with the camera recordings, so the police doubt what he says.",
+          "options": [
+            "insistent",
+            "persistent",
+            "consistent",
+            "resistant",
+            "existent"
+          ],
+          "answer": "consistent",
+          "explanationTr": "'consistent with': ile tutarlı. Anlattıkları kayıtlarla uyuşmadığı için polis kuşkulanıyor."
+        }
+      ]
+    },
+    {
+      "key": "consistency-noun",
+      "lemma": "consistency",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "consistent-adjective",
+      "highlight": "sist",
+      "formationTr": "consistent + -cy (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tutarlılık",
+        "istikrar",
+        "kıvam"
+      ],
+      "examples": [
+        {
+          "en": "Consistency is essential when raising children.",
+          "tr": "Çocuk yetiştirirken tutarlılık çok önemlidir."
+        },
+        {
+          "en": "Stir the mixture until it reaches a smooth consistency.",
+          "tr": "Karışımı pürüzsüz bir kıvama gelene kadar karıştırın."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consistency-noun-q1",
+          "type": "vocabulary",
+          "prompt": "To ensure ____, all essays were marked by the same examiner using the same criteria.",
+          "options": [
+            "urgency",
+            "scarcity",
+            "hostility",
+            "vacancy",
+            "consistency"
+          ],
+          "answer": "consistency",
+          "explanationTr": "Aynı kişinin aynı ölçütlerle değerlendirmesi 'tutarlılık' sağlamak içindir."
+        },
+        {
+          "key": "consistency-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The coach values ____: she prefers a player who does well in every match to one who shines only occasionally.",
+          "options": [
+            "emergency",
+            "hostility",
+            "transparency",
+            "consistency",
+            "frequency"
+          ],
+          "answer": "consistency",
+          "explanationTr": "Her maçta iyi oynamak 'istikrar'dır. İki noktadan sonraki açıklama kelimenin tanımı gibidir."
+        },
+        {
+          "key": "consistency-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Add a little milk if the dough is too dry; it should have the ____ of soft clay.",
+          "options": [
+            "frequency",
+            "urgency",
+            "efficiency",
+            "tendency",
+            "consistency"
+          ],
+          "answer": "consistency",
+          "explanationTr": "Burada consistency 'kıvam' demektir: hamur yumuşak kil kıvamında olmalıdır."
+        }
+      ]
+    },
+    {
+      "key": "consistently-adverb",
+      "lemma": "consistently",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "consistent-adjective",
+      "highlight": "sist",
+      "formationTr": "consistent + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sürekli olarak",
+        "tutarlı biçimde"
+      ],
+      "examples": [
+        {
+          "en": "Studies have consistently shown the benefits of regular exercise.",
+          "tr": "Araştırmalar düzenli egzersizin faydalarını istikrarlı biçimde ortaya koymuştur."
+        },
+        {
+          "en": "The hospital is consistently ranked among the best in the country.",
+          "tr": "Hastane sürekli olarak ülkenin en iyileri arasında gösteriliyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consistently-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "Finland has ____ achieved high scores, appearing near the top in every survey since the first one.",
+          "options": [
+            "accidentally",
+            "consistently",
+            "reluctantly",
+            "scarcely",
+            "secretly"
+          ],
+          "answer": "consistently",
+          "explanationTr": "'İlkinden beri her araştırmada' ifadesi başarının 'sürekli, istikrarlı' olduğunu gösterir."
+        },
+        {
+          "key": "consistently-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The company has ____ paid its bills on time, which is why banks trust it.",
+          "options": [
+            "consistently",
+            "barely",
+            "mistakenly",
+            "hardly",
+            "rarely"
+          ],
+          "answer": "consistently",
+          "explanationTr": "Bankaların güvenmesi için faturaların 'sürekli olarak' zamanında ödenmesi gerekir."
+        },
+        {
+          "key": "consistently-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "If the rules are not applied ____, students will think that some of them are treated unfairly.",
+          "options": [
+            "reluctantly",
+            "secretly",
+            "accidentally",
+            "consistently",
+            "temporarily"
+          ],
+          "answer": "consistently",
+          "explanationTr": "Kurallar herkese 'tutarlı biçimde' uygulanmazsa haksızlık duygusu doğar."
+        }
+      ]
+    },
+    {
+      "key": "inconsistent-adjective",
+      "lemma": "inconsistent",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "consistent-adjective",
+      "highlight": "sist",
+      "formationTr": "in- (olumsuz) + consistent",
+      "literalTr": null,
+      "meaningsTr": [
+        "tutarsız",
+        "çelişkili"
+      ],
+      "examples": [
+        {
+          "en": "The witness gave inconsistent accounts of the accident.",
+          "tr": "Tanık, kazayla ilgili çelişkili ifadeler verdi."
+        },
+        {
+          "en": "His behaviour is inconsistent with his stated principles.",
+          "tr": "Davranışları, dile getirdiği ilkelerle tutarsız."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inconsistent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The two reports were ____: one claimed that sales had doubled, while the other said they had fallen.",
+          "options": [
+            "identical",
+            "voluntary",
+            "inconsistent",
+            "affordable",
+            "fertile"
+          ],
+          "answer": "inconsistent",
+          "explanationTr": "Biri satışların iki katına çıktığını, diğeri düştüğünü söylüyor; yani raporlar birbiriyle 'çelişkili'."
+        },
+        {
+          "key": "inconsistent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "His performance is ____; he plays brilliantly one day and terribly the next.",
+          "options": [
+            "inevitable",
+            "inconsistent",
+            "inexpensive",
+            "independent",
+            "incurable"
+          ],
+          "answer": "inconsistent",
+          "explanationTr": "Bir gün çok iyi, ertesi gün çok kötü oynaması performansının 'istikrarsız' olduğunu gösterir."
+        },
+        {
+          "key": "inconsistent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The minister's remarks were ____ with the official policy of the government, which caused confusion.",
+          "options": [
+            "inexperienced",
+            "insufficient",
+            "inconsistent",
+            "indifferent",
+            "incapable"
+          ],
+          "answer": "inconsistent",
+          "explanationTr": "'inconsistent with': ile çelişen. Sözler resmi politikayla çeliştiği için kafa karışıklığı olmuştur."
+        }
+      ]
+    },
+    {
+      "key": "persist-verb",
+      "lemma": "persist",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sist",
+      "formationTr": "per- (sonuna kadar) + sist (durmak)",
+      "literalTr": "sonuna kadar durmak",
+      "meaningsTr": [
+        "devam etmek, sürmek",
+        "sebat etmek"
+      ],
+      "examples": [
+        {
+          "en": "Consult a doctor if the symptoms persist for more than a week.",
+          "tr": "Belirtiler bir haftadan uzun sürerse doktora başvurun."
+        },
+        {
+          "en": "She persisted with her studies despite financial difficulties.",
+          "tr": "Maddi zorluklara rağmen eğitimini sebatla sürdürdü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "persist-verb-q1",
+          "type": "vocabulary",
+          "prompt": "If the pain ____ for more than three days despite the medication, you should see a specialist.",
+          "options": [
+            "vanishes",
+            "hesitates",
+            "recovers",
+            "persists",
+            "collapses"
+          ],
+          "answer": "persists",
+          "explanationTr": "İlaca rağmen üç günden uzun 'süren' ağrı için uzmana gidilir. 'vanishes' (kaybolur) tam tersi anlam verir."
+        },
+        {
+          "key": "persist-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Although the first attempts failed, the engineers ____ in looking for a solution.",
+          "options": [
+            "resisted",
+            "resulted",
+            "existed",
+            "consisted",
+            "persisted"
+          ],
+          "answer": "persisted",
+          "explanationTr": "'persist in doing something': bir şeyi yapmaya devam etmek. 'Although' başarısızlığa rağmen sürdürdüklerini gösterir."
+        },
+        {
+          "key": "persist-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Scientists warn that the drought may ____ until the autumn, with no rain expected before October.",
+          "options": [
+            "vanish",
+            "assist",
+            "recover",
+            "persist",
+            "cease"
+          ],
+          "answer": "persist",
+          "explanationTr": "Ekime kadar yağmur beklenmediğine göre kuraklık 'sürecektir'. vanish ve cease tersini söyler."
+        }
+      ]
+    },
+    {
+      "key": "persistence-noun",
+      "lemma": "persistence",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "persist-verb",
+      "highlight": "sist",
+      "formationTr": "persist + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sebat, azim",
+        "süreklilik"
+      ],
+      "examples": [
+        {
+          "en": "Learning a language requires patience and persistence.",
+          "tr": "Dil öğrenmek sabır ve azim gerektirir."
+        },
+        {
+          "en": "The persistence of poverty in the region worries economists.",
+          "tr": "Bölgede yoksulluğun sürüp gitmesi ekonomistleri endişelendiriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "persistence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Her ____ finally paid off when, after eleven rejections, a publisher accepted her novel.",
+          "options": [
+            "persistence",
+            "negligence",
+            "reluctance",
+            "arrogance",
+            "hesitation"
+          ],
+          "answer": "persistence",
+          "explanationTr": "On bir ret sonrasında vazgeçmemek 'azim, sebat' demektir."
+        },
+        {
+          "key": "persistence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Solving the problem took years of ____, as the researchers refused to give up after each failure.",
+          "options": [
+            "persistence",
+            "laziness",
+            "impatience",
+            "negligence",
+            "indifference"
+          ],
+          "answer": "persistence",
+          "explanationTr": "'refused to give up' vazgeçmediler demektir. Bu da 'sebat, azim' anlamına gelir."
+        },
+        {
+          "key": "persistence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Doctors are worried by the ____ of the fever, which has not gone down for eight days.",
+          "options": [
+            "absence",
+            "assistance",
+            "insistence",
+            "disappearance",
+            "persistence"
+          ],
+          "answer": "persistence",
+          "explanationTr": "Sekiz gündür düşmeyen ateşin 'sürmesi, geçmemesi' kaygı vericidir. absence ve disappearance tersini söyler."
+        }
+      ]
+    },
+    {
+      "key": "persistent-adjective",
+      "lemma": "persistent",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "persist-verb",
+      "highlight": "sist",
+      "formationTr": "persist + -ent (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "inatçı, geçmeyen",
+        "ısrarcı, azimli"
+      ],
+      "examples": [
+        {
+          "en": "A persistent cough may be a sign of a more serious illness.",
+          "tr": "Geçmeyen bir öksürük daha ciddi bir hastalığın belirtisi olabilir."
+        },
+        {
+          "en": "Persistent drought has damaged agriculture in the south.",
+          "tr": "Uzun süren kuraklık güneyde tarıma zarar verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "persistent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "He went to the clinic because of a ____ headache that had lasted for nearly two weeks.",
+          "options": [
+            "generous",
+            "momentary",
+            "fictional",
+            "voluntary",
+            "persistent"
+          ],
+          "answer": "persistent",
+          "explanationTr": "Yaklaşık iki hafta süren baş ağrısı 'geçmeyen, inatçı' bir ağrıdır. 'momentary' (anlık) bununla çelişir."
+        },
+        {
+          "key": "persistent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "____ rain, which continued without a break for six days, destroyed most of the crops.",
+          "options": [
+            "Occasional",
+            "Reluctant",
+            "Persistent",
+            "Brief",
+            "Harmless"
+          ],
+          "answer": "Persistent",
+          "explanationTr": "Altı gün ara vermeden yağan yağmur 'dinmek bilmeyen, sürekli' yağmurdur."
+        },
+        {
+          "key": "persistent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Thanks to a ____ journalist who kept asking questions for years, the truth about the accident finally came out.",
+          "options": [
+            "forgetful",
+            "persistent",
+            "careless",
+            "hesitant",
+            "lazy"
+          ],
+          "answer": "persistent",
+          "explanationTr": "Yıllarca soru sormaya devam eden gazeteci 'azimli, ısrarcı' biridir."
+        }
+      ]
+    },
+    {
+      "key": "persistently-adverb",
+      "lemma": "persistently",
+      "pos": "adverb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "persistent-adjective",
+      "highlight": "sist",
+      "formationTr": "persistent + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ısrarla",
+        "sürekli olarak"
+      ],
+      "examples": [
+        {
+          "en": "Inflation has remained persistently high this year.",
+          "tr": "Enflasyon bu yıl sürekli olarak yüksek seyretti."
+        },
+        {
+          "en": "The journalist persistently asked the same question.",
+          "tr": "Gazeteci ısrarla aynı soruyu sordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "persistently-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "Unemployment has remained ____ high for over a decade, despite repeated government programmes.",
+          "options": [
+            "politely",
+            "persistently",
+            "briefly",
+            "accidentally",
+            "generously"
+          ],
+          "answer": "persistently",
+          "explanationTr": "On yılı aşkın süredir yüksek kalan işsizlik 'sürekli olarak' yüksektir: persistently high."
+        },
+        {
+          "key": "persistently-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The government has ____ ignored warnings about the old dam, despite receiving a new report every year.",
+          "options": [
+            "barely",
+            "narrowly",
+            "newly",
+            "persistently",
+            "briefly"
+          ],
+          "answer": "persistently",
+          "explanationTr": "Her yıl yeni rapor gelmesine rağmen uyarılar 'ısrarla, sürekli' görmezden gelinmiştir."
+        },
+        {
+          "key": "persistently-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "Students who are ____ late for class, week after week, will be asked to meet the head teacher.",
+          "options": [
+            "persistently",
+            "rarely",
+            "scarcely",
+            "barely",
+            "seldom"
+          ],
+          "answer": "persistently",
+          "explanationTr": "'week after week' haftalarca demektir, yani 'sürekli' geç kalıyorlar. Diğer zarflar 'nadiren, güçlükle' anlamı verir."
+        }
+      ]
+    },
+    {
+      "key": "resist-verb",
+      "lemma": "resist",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sist",
+      "formationTr": "re- (karşı, geri) + sist (durmak)",
+      "literalTr": "karşı durmak",
+      "meaningsTr": [
+        "direnmek, karşı koymak",
+        "dayanmak"
+      ],
+      "examples": [
+        {
+          "en": "Employees often resist sudden changes in the workplace.",
+          "tr": "Çalışanlar iş yerindeki ani değişikliklere çoğu zaman direnir."
+        },
+        {
+          "en": "The bridge was designed to resist strong earthquakes.",
+          "tr": "Köprü, şiddetli depremlere dayanacak şekilde tasarlandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "resist-verb-q1",
+          "type": "vocabulary",
+          "prompt": "A healthy immune system enables the body to ____ infections that might otherwise prove fatal.",
+          "options": [
+            "welcome",
+            "imitate",
+            "resist",
+            "admire",
+            "borrow"
+          ],
+          "answer": "resist",
+          "explanationTr": "Sağlıklı bağışıklık sistemi vücudun enfeksiyonlara 'direnmesini' sağlar."
+        },
+        {
+          "key": "resist-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The old bridge was not strong enough to ____ the force of the flood water and collapsed.",
+          "options": [
+            "persist",
+            "consist",
+            "insist",
+            "assist",
+            "resist"
+          ],
+          "answer": "resist",
+          "explanationTr": "Köprü suyun gücüne 'dayanamamış' ve çökmüştür. resist doğrudan nesne alır."
+        },
+        {
+          "key": "resist-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Many employees ____ the change at first because they were used to the old system.",
+          "options": [
+            "requested",
+            "celebrated",
+            "resisted",
+            "supported",
+            "welcomed"
+          ],
+          "answer": "resisted",
+          "explanationTr": "Eski sisteme alışkın olanlar değişikliğe önce 'direnir'. Diğerleri değişikliği istemek anlamı taşır."
+        }
+      ]
+    },
+    {
+      "key": "resistance-noun",
+      "lemma": "resistance",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "resist-verb",
+      "highlight": "sist",
+      "formationTr": "resist + -ance (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "direnç",
+        "direniş, karşı koyma"
+      ],
+      "examples": [
+        {
+          "en": "Antibiotic resistance is a growing threat to public health.",
+          "tr": "Antibiyotik direnci halk sağlığı için büyüyen bir tehdittir."
+        },
+        {
+          "en": "The proposal met with strong resistance from teachers.",
+          "tr": "Öneri, öğretmenlerin güçlü direnişiyle karşılaştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "resistance-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The overuse of antibiotics has led some bacteria to develop ____ to drugs that once killed them easily.",
+          "options": [
+            "assistance",
+            "preference",
+            "gratitude",
+            "resistance",
+            "admiration"
+          ],
+          "answer": "resistance",
+          "explanationTr": "Eskiden bakterileri öldüren ilaçların artık işe yaramaması 'direnç' geliştiğini gösterir: resistance to."
+        },
+        {
+          "key": "resistance-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The plan to close the school met with strong ____ from parents, who organised several protests.",
+          "options": [
+            "persistence",
+            "resistance",
+            "subsistence",
+            "assistance",
+            "existence"
+          ],
+          "answer": "resistance",
+          "explanationTr": "'meet with resistance': dirençle karşılaşmak. Velilerin protestoları ipucudur."
+        },
+        {
+          "key": "resistance-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The smooth shape of the train reduces air ____, allowing it to travel faster with less energy.",
+          "options": [
+            "entrance",
+            "resistance",
+            "substance",
+            "instance",
+            "distance"
+          ],
+          "answer": "resistance",
+          "explanationTr": "'air resistance': hava direnci. Pürüzsüz biçim bu direnci azaltır ve tren hızlanır."
+        }
+      ]
+    },
+    {
+      "key": "resistant-adjective",
+      "lemma": "resistant",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "resist-verb",
+      "highlight": "sist",
+      "formationTr": "resist + -ant (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "dirençli",
+        "dayanıklı"
+      ],
+      "examples": [
+        {
+          "en": "Farmers are planting crops that are resistant to drought.",
+          "tr": "Çiftçiler kuraklığa dayanıklı ürünler ekiyor."
+        },
+        {
+          "en": "Older managers were more resistant to the new system.",
+          "tr": "Daha yaşlı yöneticiler yeni sisteme karşı daha dirençliydi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "resistant-adjective-q1",
+          "type": "preposition",
+          "prompt": "Scientists have developed a type of wheat that is highly resistant ____ disease.",
+          "options": [
+            "to",
+            "of",
+            "for",
+            "on",
+            "at"
+          ],
+          "answer": "to",
+          "explanationTr": "'resistant' sıfatı 'to' edatıyla kullanılır: resistant to disease (hastalığa dirençli)."
+        },
+        {
+          "key": "resistant-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Some bacteria have become ____ to common antibiotics, so doctors have to use stronger drugs.",
+          "options": [
+            "attractive",
+            "insistent",
+            "consistent",
+            "persistent",
+            "resistant"
+          ],
+          "answer": "resistant",
+          "explanationTr": "'resistant to': -e dirençli. Daha güçlü ilaç gerekmesi bakterinin direnç kazandığını gösterir."
+        },
+        {
+          "key": "resistant-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Older employees were ____ to the new software, preferring the paper forms they had used for decades.",
+          "options": [
+            "grateful",
+            "devoted",
+            "accustomed",
+            "resistant",
+            "similar"
+          ],
+          "answer": "resistant",
+          "explanationTr": "Eski formları tercih ettiklerine göre yeni yazılıma 'direniyorlar'. accustomed 'alışkın' olurdu ve cümleyle çelişirdi."
+        }
+      ]
+    },
+    {
+      "key": "irresistible-adjective",
+      "lemma": "irresistible",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "resist-verb",
+      "highlight": "sist",
+      "formationTr": "ir- (olumsuz) + resist + -ible (-ebilir)",
+      "literalTr": "karşı durulamayan",
+      "meaningsTr": [
+        "karşı konulmaz",
+        "dayanılmaz çekicilikte"
+      ],
+      "examples": [
+        {
+          "en": "The offer was so generous that it was irresistible.",
+          "tr": "Teklif o kadar cömertti ki karşı konulmazdı."
+        },
+        {
+          "en": "He felt an irresistible urge to laugh during the ceremony.",
+          "tr": "Tören sırasında karşı konulmaz bir gülme isteği duydu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "irresistible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The smell of fresh bread was so ____ that even people who had just eaten went into the bakery.",
+          "options": [
+            "unbearable",
+            "invisible",
+            "inaccurate",
+            "irresponsible",
+            "irresistible"
+          ],
+          "answer": "irresistible",
+          "explanationTr": "Tok insanların bile fırına girmesi kokunun 'karşı konulmaz' olduğunu gösterir. 'unbearable' (katlanılmaz) olumsuzdur."
+        },
+        {
+          "key": "irresistible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The offer was ____: a higher salary, a free flat and only four working days a week.",
+          "options": [
+            "irrelevant",
+            "unattractive",
+            "irresistible",
+            "insufficient",
+            "unfortunate"
+          ],
+          "answer": "irresistible",
+          "explanationTr": "Sayılan koşullar teklifi 'karşı konulmaz' yapar. ir- olumsuzluk, resist 'karşı koymak' anlamı verir."
+        },
+        {
+          "key": "irresistible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The museum shop had such ____ gifts that hardly anyone left without buying something.",
+          "options": [
+            "irresistible",
+            "unpleasant",
+            "irregular",
+            "irrelevant",
+            "irresponsible"
+          ],
+          "answer": "irresistible",
+          "explanationTr": "Hemen herkes bir şey aldıysa hediyeler 'karşı konulmaz' çekiciliktedir."
+        }
+      ]
+    },
+    {
+      "key": "exist-verb",
+      "lemma": "exist",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ist",
+      "formationTr": "ex- (dışarı) + sist (durmak); x sesi s'yi yuttuğu için 's' yazılmaz",
+      "literalTr": "ortaya çıkıp durmak",
+      "meaningsTr": [
+        "var olmak",
+        "bulunmak"
+      ],
+      "examples": [
+        {
+          "en": "Dinosaurs existed millions of years before humans.",
+          "tr": "Dinozorlar insanlardan milyonlarca yıl önce var oldu."
+        },
+        {
+          "en": "Significant differences exist between the two regions.",
+          "tr": "İki bölge arasında önemli farklar bulunmaktadır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "exist-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Astronomers are trying to find out whether life could ____ on planets outside our solar system.",
+          "options": [
+            "insist",
+            "exist",
+            "assist",
+            "object",
+            "apologise"
+          ],
+          "answer": "exist",
+          "explanationTr": "Gökbilimciler başka gezegenlerde yaşamın 'var olup' olamayacağını araştırıyor. insist ve assist aynı kökten gelir ama anlamları uymaz."
+        },
+        {
+          "key": "exist-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The writer describes a kind of society that has never ____ anywhere except in his imagination.",
+          "options": [
+            "resisted",
+            "insisted",
+            "existed",
+            "consisted",
+            "assisted"
+          ],
+          "answer": "existed",
+          "explanationTr": "Yalnızca hayalde olan bir toplum gerçekte hiç 'var olmamıştır'."
+        },
+        {
+          "key": "exist-verb-q3",
+          "type": "vocabulary",
+          "prompt": "A close relationship ____ between the level of education in a country and its economic growth.",
+          "options": [
+            "assists",
+            "consists",
+            "objects",
+            "exists",
+            "resists"
+          ],
+          "answer": "exists",
+          "explanationTr": "İki şey arasında bir ilişki 'vardır': a relationship exists between A and B."
+        }
+      ]
+    },
+    {
+      "key": "existence-noun",
+      "lemma": "existence",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "exist-verb",
+      "highlight": "ist",
+      "formationTr": "exist + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "varlık",
+        "var oluş"
+      ],
+      "examples": [
+        {
+          "en": "The telescope confirmed the existence of a distant planet.",
+          "tr": "Teleskop, uzak bir gezegenin varlığını doğruladı."
+        },
+        {
+          "en": "Climate change threatens the existence of many species.",
+          "tr": "İklim değişikliği birçok türün varlığını tehdit ediyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "existence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Until the discovery of the tablets, historians had no proof of the ____ of this ancient city.",
+          "options": [
+            "obedience",
+            "patience",
+            "existence",
+            "audience",
+            "confidence"
+          ],
+          "answer": "existence",
+          "explanationTr": "Tabletler bulunana kadar kanıtlanamayan şey, antik kentin 'varlığı'dır."
+        },
+        {
+          "key": "existence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ of water on Mars suggests that simple forms of life may once have lived there.",
+          "options": [
+            "existence",
+            "insistence",
+            "obedience",
+            "assistance",
+            "residence"
+          ],
+          "answer": "existence",
+          "explanationTr": "Yaşam ihtimalini düşündüren şey Mars'ta suyun 'varlığı'dır."
+        },
+        {
+          "key": "existence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The small language is fighting for its ____, as fewer than fifty people still speak it.",
+          "options": [
+            "absence",
+            "disappearance",
+            "audience",
+            "ignorance",
+            "existence"
+          ],
+          "answer": "existence",
+          "explanationTr": "Elliden az kişinin konuştuğu dil 'varlığı', yani hayatta kalması için mücadele eder."
+        }
+      ]
+    },
+    {
+      "key": "existing-adjective",
+      "lemma": "existing",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "exist-verb",
+      "highlight": "ist",
+      "formationTr": "exist + -ing (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "mevcut",
+        "var olan"
+      ],
+      "examples": [
+        {
+          "en": "The existing laws do not cover artificial intelligence.",
+          "tr": "Mevcut yasalar yapay zekâyı kapsamıyor."
+        },
+        {
+          "en": "It is cheaper to repair the existing building than to replace it.",
+          "tr": "Mevcut binayı onarmak, yenisini yapmaktan daha ucuz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "existing-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Rather than constructing a new hospital, the city decided to expand the ____ one.",
+          "options": [
+            "existing",
+            "missing",
+            "imaginary",
+            "extinct",
+            "upcoming"
+          ],
+          "answer": "existing",
+          "explanationTr": "Yenisini yapmak yerine genişletilen hastane 'mevcut' olandır."
+        },
+        {
+          "key": "existing-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The new rules will apply only to future contracts; ____ agreements will not be affected.",
+          "options": [
+            "imaginary",
+            "existing",
+            "upcoming",
+            "missing",
+            "forthcoming"
+          ],
+          "answer": "existing",
+          "explanationTr": "'future contracts' ile karşılaştırılıyor: 'mevcut' anlaşmalar etkilenmeyecek. upcoming ve forthcoming da gelecek anlamı taşır."
+        },
+        {
+          "key": "existing-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The update works on all ____ models, so customers do not have to buy a new phone.",
+          "options": [
+            "existing",
+            "extinct",
+            "forgotten",
+            "absent",
+            "imaginary"
+          ],
+          "answer": "existing",
+          "explanationTr": "Yeni telefon almaya gerek yoksa güncelleme 'mevcut' modellerde çalışıyordur."
+        }
+      ]
+    },
+    {
+      "key": "coexist-verb",
+      "lemma": "coexist",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "exist-verb",
+      "highlight": "ist",
+      "formationTr": "co- (birlikte) + exist",
+      "literalTr": "birlikte var olmak",
+      "meaningsTr": [
+        "bir arada var olmak",
+        "bir arada yaşamak"
+      ],
+      "examples": [
+        {
+          "en": "Different cultures have coexisted in the city for centuries.",
+          "tr": "Şehirde farklı kültürler yüzyıllardır bir arada yaşıyor."
+        },
+        {
+          "en": "Printed books and e-books can coexist.",
+          "tr": "Basılı kitaplar ile e-kitaplar bir arada var olabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "coexist-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The two species ____ peacefully because they feed on different plants and do not compete.",
+          "options": [
+            "quarrel",
+            "evaporate",
+            "retire",
+            "coexist",
+            "disagree"
+          ],
+          "answer": "coexist",
+          "explanationTr": "Rekabet etmeyen iki tür barış içinde 'bir arada yaşar'. quarrel ve disagree 'peacefully' ile çelişir."
+        },
+        {
+          "key": "coexist-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Lions and cattle cannot easily ____ in the same area, so farmers build strong fences.",
+          "options": [
+            "vanish",
+            "coexist",
+            "collide",
+            "compete",
+            "quarrel"
+          ],
+          "answer": "coexist",
+          "explanationTr": "Çit gerektiğine göre aslanlar ile sığırlar aynı yerde 'bir arada yaşayamaz'. co- 'birlikte' demektir."
+        },
+        {
+          "key": "coexist-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Conservationists are looking for ways to help farmers and wolves ____ in the same region.",
+          "options": [
+            "resist",
+            "insist",
+            "coexist",
+            "disagree",
+            "desist"
+          ],
+          "answer": "coexist",
+          "explanationTr": "'in the same region' ipucudur: çiftçilerin ve kurtların aynı bölgede 'bir arada yaşaması' isteniyor."
+        }
+      ]
+    },
+    {
+      "key": "subsist-verb",
+      "lemma": "subsist",
+      "pos": "verb",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "sist",
+      "formationTr": "sub- (alttan) + sist (durmak)",
+      "literalTr": "alttan destekle ayakta durmak",
+      "meaningsTr": [
+        "geçinmek, kıt kanaat yaşamak"
+      ],
+      "examples": [
+        {
+          "en": "Many refugees subsist on food provided by aid agencies.",
+          "tr": "Birçok mülteci yardım kuruluşlarının sağladığı gıdayla geçiniyor."
+        },
+        {
+          "en": "The islanders once subsisted mainly on fish.",
+          "tr": "Ada halkı bir zamanlar çoğunlukla balıkla geçiniyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "subsist-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Cut off by the snow, the villagers had to ____ on dried beans and rice for several weeks.",
+          "options": [
+            "insist",
+            "comment",
+            "concentrate",
+            "collaborate",
+            "subsist"
+          ],
+          "answer": "subsist",
+          "explanationTr": "Karla mahsur kalan köylüler kuru fasulye ve pirinçle 'idare etmek' zorundadır: subsist on. 'insist on' da aynı edatı alır ama anlam uymaz."
+        },
+        {
+          "key": "subsist-verb-q2",
+          "type": "vocabulary",
+          "prompt": "During the war, many families had to ____ on little more than bread and potatoes.",
+          "options": [
+            "resist",
+            "assist",
+            "persist",
+            "desist",
+            "subsist"
+          ],
+          "answer": "subsist",
+          "explanationTr": "'subsist on': çok az şeyle geçinmek, ayakta kalmak. Yalnızca ekmek ve patates bunu gösterir."
+        },
+        {
+          "key": "subsist-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The tribe ____ mainly on fish and wild fruit, since nothing can be grown in the frozen soil.",
+          "options": [
+            "spends",
+            "reflects",
+            "comments",
+            "subsists",
+            "operates"
+          ],
+          "answer": "subsists",
+          "explanationTr": "Toprakta bir şey yetişmediği için kabile balık ve meyveyle 'geçinir'. Diğer fiiller de on alabilir ama anlam uymaz."
+        }
+      ]
+    },
+    {
+      "key": "subsistence-noun",
+      "lemma": "subsistence",
+      "pos": "noun",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "subsist-verb",
+      "highlight": "sist",
+      "formationTr": "subsist + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "geçim, asgari geçim"
+      ],
+      "examples": [
+        {
+          "en": "Most families in the valley depend on subsistence farming.",
+          "tr": "Vadideki ailelerin çoğu geçimlik tarıma bağlıdır."
+        },
+        {
+          "en": "The wages were barely enough for subsistence.",
+          "tr": "Ücretler geçinmeye ancak yetiyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "subsistence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "In ____ farming, families grow just enough food for themselves and have little or nothing left to sell.",
+          "options": [
+            "luxury",
+            "subsistence",
+            "export",
+            "leisure",
+            "profit"
+          ],
+          "answer": "subsistence",
+          "explanationTr": "Ailenin yalnızca kendine yetecek kadar üretmesine 'geçimlik tarım' denir: subsistence farming."
+        },
+        {
+          "key": "subsistence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The refugees received a small daily payment that covered only basic ____, not clothes or travel.",
+          "options": [
+            "resistance",
+            "luxury",
+            "subsistence",
+            "insistence",
+            "entertainment"
+          ],
+          "answer": "subsistence",
+          "explanationTr": "Giysi ve yolculuğu karşılamayan para yalnızca 'asgari geçime' yeter."
+        },
+        {
+          "key": "subsistence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Hunting was once the main means of ____ for the tribe, but today most people have paid jobs.",
+          "options": [
+            "coincidence",
+            "subsistence",
+            "transport",
+            "assistance",
+            "resistance"
+          ],
+          "answer": "subsistence",
+          "explanationTr": "'means of subsistence': geçim yolu. Eskiden avcılık, bugün ücretli iş geçim sağlar."
+        }
+      ]
+    },
+    {
+      "key": "desist-verb",
+      "lemma": "desist",
+      "pos": "verb",
+      "level": "C2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "sist",
+      "formationTr": "de- (uzağa) + sist (durmak)",
+      "literalTr": "uzak durmak",
+      "meaningsTr": [
+        "vazgeçmek, (bir şeyi yapmayı) bırakmak"
+      ],
+      "examples": [
+        {
+          "en": "The court ordered the company to desist from using the logo.",
+          "tr": "Mahkeme, şirkete logoyu kullanmayı bırakmasını emretti."
+        },
+        {
+          "en": "He was asked to desist from making such claims.",
+          "tr": "Bu tür iddialarda bulunmaktan vazgeçmesi istendi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "desist-verb-q1",
+          "type": "preposition",
+          "prompt": "The factory was ordered to desist ____ dumping waste into the river.",
+          "options": [
+            "on",
+            "to",
+            "from",
+            "at",
+            "with"
+          ],
+          "answer": "from",
+          "explanationTr": "'desist' fiili 'from' edatıyla kullanılır: desist from doing something (bir şeyi yapmayı bırakmak)."
+        },
+        {
+          "key": "desist-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The union was told to ____ from any further strikes until the talks were over.",
+          "options": [
+            "benefit",
+            "persist",
+            "consist",
+            "desist",
+            "suffer"
+          ],
+          "answer": "desist",
+          "explanationTr": "'desist from something': bir şeyi yapmayı bırakmak. Sendikadan yeni grev yapmaması isteniyor."
+        },
+        {
+          "key": "desist-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Despite two written warnings, the neighbour did not ____ from burning rubbish in his garden.",
+          "options": [
+            "suffer",
+            "profit",
+            "recover",
+            "differ",
+            "desist"
+          ],
+          "answer": "desist",
+          "explanationTr": "Uyarılara rağmen çöp yakmaktan 'vazgeçmemiştir'. 'Despite' davranışın sürdüğünü gösterir."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+node_modules/
+.env
+
+# Keys and certificates
+*.p8
+*.p12
+*.pem
+*.key
+.env.*

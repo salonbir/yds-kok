@@ -1,0 +1,430 @@
+{
+  "key": "sifat-zarf",
+  "order": 11,
+  "title": "Sıfatlar ve zarflar",
+  "summaryTr": "İsmi mi anlatıyor, fiili mi? Hangisi daha fazla?",
+  "topics": [
+    {
+      "key": "adjective-adverb",
+      "title": "Sıfat mı, zarf mı?",
+      "summaryTr": "quick ve quickly",
+      "cards": [
+        {
+          "key": "adjective-place",
+          "title": "Sıfatın yeri",
+          "pattern": "sıfat + isim\nbe, seem, become, look, feel + sıfat",
+          "textTr": "Sıfat ismi anlatır. \"seem, look, taste\" gibi fiillerden sonra zarf değil sıfat gelir.",
+          "examples": [
+            {
+              "en": "It was a *careful* plan.",
+              "tr": "Dikkatli bir plandı."
+            },
+            {
+              "en": "The soup *tastes delicious*.",
+              "tr": "Çorbanın tadı nefis."
+            }
+          ]
+        },
+        {
+          "key": "adverb-place",
+          "title": "Zarfın yeri",
+          "pattern": "fiil + zarf\nzarf + sıfat\nzarf + V3",
+          "textTr": "Zarf fiili, sıfatı ya da bütün cümleyi anlatır.",
+          "examples": [
+            {
+              "en": "He drives *carefully*.",
+              "tr": "Dikkatli araba kullanır."
+            },
+            {
+              "en": "The test was *surprisingly* easy.",
+              "tr": "Sınav şaşırtıcı derecede kolaydı."
+            },
+            {
+              "en": "This is a *widely used* method.",
+              "tr": "Bu yaygın olarak kullanılan bir yöntemdir."
+            }
+          ]
+        },
+        {
+          "key": "tricky-adverbs",
+          "title": "-ly'ye aldanma",
+          "points": [
+            "friendly, lovely, lonely, likely, costly: sıfattır",
+            "fast, hard, late, early: hem sıfat hem zarftır",
+            "hardly: neredeyse hiç / hard: sıkı",
+            "lately: son zamanlarda / late: geç",
+            "highly: oldukça / high: yüksek"
+          ],
+          "examples": [
+            {
+              "en": "She works *hard*.",
+              "tr": "Çok çalışır."
+            },
+            {
+              "en": "She *hardly* works.",
+              "tr": "Neredeyse hiç çalışmaz."
+            }
+          ],
+          "warningTr": "\"hardly, scarcely, barely\" zaten olumsuzdur, yanlarına \"not\" gelmez."
+        }
+      ],
+      "questions": [
+        {
+          "key": "adjective-adverb-q1",
+          "prompt": "The new system is ____ more efficient than the old one.",
+          "options": [
+            "considerable",
+            "consider",
+            "consideration",
+            "considerably",
+            "considering"
+          ],
+          "answer": "considerably",
+          "explanationTr": "\"more efficient\" sıfatını anlatan kelime zarf olmalıdır."
+        },
+        {
+          "key": "adjective-adverb-q2",
+          "prompt": "The river has become ____ because of factory waste.",
+          "options": [
+            "dangerous",
+            "dangerously",
+            "danger",
+            "endanger",
+            "dangers"
+          ],
+          "answer": "dangerous",
+          "explanationTr": "\"become\" fiilinden sonra sıfat gelir."
+        },
+        {
+          "key": "adjective-adverb-q3",
+          "prompt": "The room was so dark that we could ____ see anything.",
+          "options": [
+            "hard",
+            "not hardly",
+            "hardly",
+            "hardness",
+            "harder"
+          ],
+          "answer": "hardly",
+          "explanationTr": "\"neredeyse hiç\" anlamını hardly verir."
+        }
+      ]
+    },
+    {
+      "key": "participle-adjectives",
+      "title": "-ing ve -ed sıfatları",
+      "summaryTr": "boring mi, bored mu?",
+      "cards": [
+        {
+          "key": "ing-ed",
+          "title": "Etki eden ve etkilenen",
+          "pattern": "V-ing: bu duyguyu veren\nV3: bu duyguyu yaşayan",
+          "textTr": "\"-ing\" kaynağı, \"-ed\" sonucu anlatır.",
+          "examples": [
+            {
+              "en": "The lecture was *boring*.",
+              "tr": "Ders sıkıcıydı."
+            },
+            {
+              "en": "The students were *bored*.",
+              "tr": "Öğrenciler sıkılmıştı."
+            }
+          ]
+        },
+        {
+          "key": "participle-noun",
+          "title": "İsimden önce sıfat olarak",
+          "pattern": "V-ing + isim: yapan\nV3 + isim: yapılmış",
+          "textTr": "Duygu dışında da aynı mantık geçerlidir.",
+          "examples": [
+            {
+              "en": "*Rising* prices worry everyone.",
+              "tr": "Yükselen fiyatlar herkesi endişelendiriyor."
+            },
+            {
+              "en": "They found a *hidden* room.",
+              "tr": "Gizli bir oda buldular."
+            }
+          ]
+        },
+        {
+          "key": "compound-adjectives",
+          "title": "Birleşik sıfatlar",
+          "pattern": "isim, sıfat, zarf + V-ing / V3\nsayı + tekil isim",
+          "textTr": "Araya tire konur. Sayıyla kurulanlarda isim çoğul olmaz.",
+          "examples": [
+            {
+              "en": "It is a *time-consuming* process.",
+              "tr": "Zaman alan bir süreçtir."
+            },
+            {
+              "en": "She has a *five-year-old* son.",
+              "tr": "Beş yaşında bir oğlu var."
+            }
+          ],
+          "warningTr": "\"a five-years-old son\" yanlıştır: isimden önce tekil kullanılır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "participle-adjectives-q1",
+          "prompt": "The results of the experiment were so ____ that the team repeated it twice.",
+          "options": [
+            "surprised",
+            "surprise",
+            "surprisingly",
+            "surprises",
+            "surprising"
+          ],
+          "answer": "surprising",
+          "explanationTr": "Sonuçlar şaşırtma etkisini yaratandır: -ing."
+        },
+        {
+          "key": "participle-adjectives-q2",
+          "prompt": "The ____ car was taken to a garage for repair.",
+          "options": [
+            "damaging",
+            "damaged",
+            "damage",
+            "damages",
+            "to damage"
+          ],
+          "answer": "damaged",
+          "explanationTr": "Araba zarar görmüş, yani etkilenen: V3."
+        },
+        {
+          "key": "participle-adjectives-q3",
+          "prompt": "They went on a ____ journey across the desert.",
+          "options": [
+            "ten-days",
+            "ten days",
+            "tenth-days",
+            "ten-day",
+            "ten-day's"
+          ],
+          "answer": "ten-day",
+          "explanationTr": "Sayıyla kurulan birleşik sıfatta isim tekil kalır."
+        }
+      ]
+    },
+    {
+      "key": "comparison",
+      "title": "Karşılaştırma",
+      "summaryTr": "more than, as ... as, the most, the more ... the more",
+      "cards": [
+        {
+          "key": "comparative",
+          "title": "Üstünlük: -er, more",
+          "pattern": "kısa sıfat + -er + than\nmore, less + uzun sıfat + than",
+          "textTr": "\"much, far, a lot, even, slightly\" farkın büyüklüğünü söyler. \"very\" burada kullanılmaz.",
+          "examples": [
+            {
+              "en": "Gold is *heavier than* iron.",
+              "tr": "Altın demirden daha ağırdır."
+            },
+            {
+              "en": "This task is *far more difficult than* the first.",
+              "tr": "Bu görev ilkinden çok daha zor."
+            }
+          ]
+        },
+        {
+          "key": "superlative",
+          "title": "En üstünlük: -est, most",
+          "pattern": "the + sıfat-est + in, of\nthe most, least + sıfat + in, of",
+          "textTr": "Çoğu zaman \"ever, in the world, of all\" ile gelir.",
+          "examples": [
+            {
+              "en": "Everest is *the highest* mountain *in the world*.",
+              "tr": "Everest dünyanın en yüksek dağıdır."
+            },
+            {
+              "en": "It was *the most interesting* book I had *ever* read.",
+              "tr": "Okuduğum en ilginç kitaptı."
+            }
+          ]
+        },
+        {
+          "key": "as-as",
+          "title": "Eşitlik ve katlar",
+          "pattern": "as + sıfat / zarf + as\ntwice, three times + as ... as\nthe same ... as",
+          "textTr": "Olumsuzda \"not so ... as\" da kullanılır.",
+          "examples": [
+            {
+              "en": "Silver is not *as valuable as* gold.",
+              "tr": "Gümüş altın kadar değerli değildir."
+            },
+            {
+              "en": "This room is *twice as large as* the other.",
+              "tr": "Bu oda diğerinin iki katı büyüklüğünde."
+            }
+          ]
+        },
+        {
+          "key": "the-more",
+          "title": "the ... the: ne kadar, o kadar",
+          "pattern": "The + karşılaştırma + özne + fiil, the + karşılaştırma + özne + fiil",
+          "textTr": "Birlikte değişen iki şeyi anlatır.",
+          "examples": [
+            {
+              "en": "*The more* you read, *the faster* you learn.",
+              "tr": "Ne kadar çok okursan o kadar hızlı öğrenirsin."
+            },
+            {
+              "en": "*The higher* we climb, *the colder* it gets.",
+              "tr": "Ne kadar yükseğe çıkarsak hava o kadar soğur."
+            }
+          ],
+          "warningTr": "Cümlede \"than\" varsa karşılaştırma, \"as\" varsa eşitlik, \"the\" ve \"in / of\" varsa en üstünlük ara."
+        }
+      ],
+      "questions": [
+        {
+          "key": "comparison-q1",
+          "prompt": "The more plastic we use, ____ the damage to the oceans becomes.",
+          "options": [
+            "the greater",
+            "the greatest",
+            "greater",
+            "as great",
+            "more great"
+          ],
+          "answer": "the greater",
+          "explanationTr": "\"The more ..., the ...\" kalıbının ikinci yarısı da karşılaştırma ister."
+        },
+        {
+          "key": "comparison-q2",
+          "prompt": "This bridge is three times as ____ as the old one.",
+          "options": [
+            "longer",
+            "longest",
+            "long",
+            "the longest",
+            "length"
+          ],
+          "answer": "long",
+          "explanationTr": "\"as ... as\" arasında sıfatın yalın hâli gelir."
+        },
+        {
+          "key": "comparison-q3",
+          "prompt": "The new engine is much ____ than the previous model.",
+          "options": [
+            "quietest",
+            "quiet",
+            "the quietest",
+            "as quiet",
+            "quieter"
+          ],
+          "answer": "quieter",
+          "explanationTr": "\"much ... than\" karşılaştırma ister."
+        }
+      ]
+    },
+    {
+      "key": "degree-frequency",
+      "title": "Derece ve sıklık zarfları",
+      "summaryTr": "quite, rather, almost, only, even",
+      "cards": [
+        {
+          "key": "degree",
+          "title": "Ne kadar?",
+          "points": [
+            "extremely, highly: son derece",
+            "quite, rather, fairly: oldukça",
+            "slightly: biraz",
+            "almost, nearly: neredeyse",
+            "completely, entirely: tamamen"
+          ],
+          "examples": [
+            {
+              "en": "The disease is *highly* contagious.",
+              "tr": "Hastalık son derece bulaşıcıdır."
+            },
+            {
+              "en": "The tank is *almost* empty.",
+              "tr": "Depo neredeyse boş."
+            }
+          ]
+        },
+        {
+          "key": "frequency",
+          "title": "Ne sıklıkta?",
+          "pattern": "always, usually, often, sometimes, seldom, rarely, never",
+          "textTr": "\"be\" fiilinden sonra, diğer fiillerden önce gelir. \"seldom, rarely\" olumsuz anlamlıdır.",
+          "examples": [
+            {
+              "en": "Earthquakes are *often* followed by smaller ones.",
+              "tr": "Depremleri çoğu zaman daha küçükleri izler."
+            },
+            {
+              "en": "It *rarely* snows in this city.",
+              "tr": "Bu şehirde nadiren kar yağar."
+            }
+          ]
+        },
+        {
+          "key": "focus-words",
+          "title": "only, even, also, still, already, yet",
+          "pattern": "still: hâlâ\nalready: çoktan\nyet: henüz (olumsuz ve soru)",
+          "textTr": "\"only\" ve \"even\" hangi kelimeyi vurguluyorsa onun yanında durur.",
+          "examples": [
+            {
+              "en": "He is *still* waiting.",
+              "tr": "Hâlâ bekliyor."
+            },
+            {
+              "en": "They have *already* finished.",
+              "tr": "Çoktan bitirdiler."
+            },
+            {
+              "en": "The parcel has not arrived *yet*.",
+              "tr": "Paket henüz gelmedi."
+            }
+          ],
+          "warningTr": "\"still\" olumsuz yardımcı fiilden önce, \"yet\" cümlenin sonunda durur: \"still hasn't come\", \"hasn't come yet\"."
+        }
+      ],
+      "questions": [
+        {
+          "key": "degree-frequency-q1",
+          "prompt": "Desert animals ____ drink water; they get it from their food.",
+          "options": [
+            "seldom",
+            "always",
+            "already",
+            "highly",
+            "yet"
+          ],
+          "answer": "seldom",
+          "explanationTr": "Suyu besinden aldıkları için nadiren içerler."
+        },
+        {
+          "key": "degree-frequency-q2",
+          "prompt": "The scientists have not published their results ____.",
+          "options": [
+            "already",
+            "still",
+            "yet",
+            "ever since",
+            "no longer"
+          ],
+          "answer": "yet",
+          "explanationTr": "Olumsuz cümlenin sonunda \"henüz\" anlamı yet ile verilir."
+        },
+        {
+          "key": "degree-frequency-q3",
+          "prompt": "The two languages are ____ related, so speakers can understand each other.",
+          "options": [
+            "close",
+            "closed",
+            "closest",
+            "closing",
+            "closely"
+          ],
+          "answer": "closely",
+          "explanationTr": "\"related\" V3 sıfatını zarf anlatır: closely related."
+        }
+      ]
+    }
+  ]
+}

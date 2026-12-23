@@ -1,0 +1,1180 @@
+{
+  "key": "fect",
+  "form": "fect / fic",
+  "meaningTr": "yapmak",
+  "origin": "Latince facere (fect-): yapmak, meydana getirmek",
+  "order": 15,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "fickle",
+      "reasonTr": "'Kararsız, dönek' anlamındaki bu kelime Eski İngilizceden gelir. 'fic' harfleri burada yapmak demek değildir."
+    }
+  ],
+  "words": [
+    {
+      "key": "affect-verb",
+      "lemma": "affect",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fect",
+      "formationTr": "af- (-e doğru) + fect (yapmak)",
+      "literalTr": "birine bir şey yapmak",
+      "meaningsTr": [
+        "etkilemek"
+      ],
+      "examples": [
+        {
+          "en": "Lack of sleep affects your memory.",
+          "tr": "Uykusuzluk hafızanı etkiler."
+        },
+        {
+          "en": "The strike affected thousands of passengers.",
+          "tr": "Grev binlerce yolcuyu etkiledi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "affect-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Air pollution ____ not only the lungs but also the heart and the brain.",
+          "options": [
+            "affects",
+            "infects",
+            "perfects",
+            "rejects",
+            "expects"
+          ],
+          "answer": "affects",
+          "explanationTr": "Hava kirliliği organları 'etkiler'. infect 'hastalık bulaştırmak' demektir ve mikroplar için kullanılır."
+        },
+        {
+          "key": "affect-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The closure of the factory will ____ the lives of everyone in this small town.",
+          "options": [
+            "effect",
+            "afford",
+            "inspect",
+            "infect",
+            "affect"
+          ],
+          "answer": "affect",
+          "explanationTr": "Fabrikanın kapanması hayatları 'etkileyecektir'. effect isim olarak 'etki' demektir."
+        },
+        {
+          "key": "affect-verb-q3",
+          "type": "vocabulary",
+          "prompt": "His mood is easily ____ by the weather; he feels low on grey days.",
+          "options": [
+            "perfected",
+            "infected",
+            "affected",
+            "afforded",
+            "offered"
+          ],
+          "answer": "affected",
+          "explanationTr": "Havadan kolayca 'etkilenen' bir ruh hâli anlatılıyor."
+        }
+      ]
+    },
+    {
+      "key": "effect-noun",
+      "lemma": "effect",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fect",
+      "formationTr": "ef- (dışarı) + fect (yapılmış)",
+      "literalTr": "ortaya çıkan şey",
+      "meaningsTr": [
+        "etki, sonuç"
+      ],
+      "examples": [
+        {
+          "en": "The medicine had no effect on the pain.",
+          "tr": "İlacın ağrı üzerinde hiçbir etkisi olmadı."
+        },
+        {
+          "en": "We can already see the effects of global warming.",
+          "tr": "Küresel ısınmanın etkilerini şimdiden görebiliyoruz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "effect-noun-q1",
+          "type": "preposition",
+          "prompt": "The new law has had little effect ____ the number of accidents.",
+          "options": [
+            "at",
+            "by",
+            "to",
+            "on",
+            "of"
+          ],
+          "answer": "on",
+          "explanationTr": "'have an effect on something': bir şeyin üzerinde etkisi olmak. effect ismi on ile kullanılır."
+        },
+        {
+          "key": "effect-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Loud music has a harmful ____ on young people's hearing.",
+          "options": [
+            "effort",
+            "infection",
+            "effect",
+            "defect",
+            "affect"
+          ],
+          "answer": "effect",
+          "explanationTr": "Yüksek sesli müziğin zararlı 'etkisi' vardır. affect fiildir, burada isim gerekir."
+        },
+        {
+          "key": "effect-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The new tax will come into ____ on the first of January.",
+          "options": [
+            "effect",
+            "defect",
+            "event",
+            "effort",
+            "affair"
+          ],
+          "answer": "effect",
+          "explanationTr": "'come into effect': yürürlüğe girmek. Yasa ve vergiler için kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "effective-adjective",
+      "lemma": "effective",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "effect-noun",
+      "highlight": "fect",
+      "formationTr": "effect + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "etkili"
+      ],
+      "examples": [
+        {
+          "en": "Washing your hands is an effective way to avoid illness.",
+          "tr": "Ellerini yıkamak hastalıktan korunmanın etkili bir yoludur."
+        },
+        {
+          "en": "The advertisement was simple but effective.",
+          "tr": "Reklam yalın ama etkiliydi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "effective-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The vaccine is highly ____, protecting ninety-five per cent of those who receive it.",
+          "options": [
+            "aggressive",
+            "expensive",
+            "excessive",
+            "defective",
+            "effective"
+          ],
+          "answer": "effective",
+          "explanationTr": "Yüzde doksan beşi koruyan aşı çok 'etkili'dir. defective 'kusurlu' demektir."
+        },
+        {
+          "key": "effective-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Antibiotics are not ____ against viruses, so they cannot cure a cold.",
+          "options": [
+            "attractive",
+            "effective",
+            "extensive",
+            "sensitive",
+            "defective"
+          ],
+          "answer": "effective",
+          "explanationTr": "Soğuk algınlığını iyileştiremediğine göre virüslere karşı 'etkili' değildir."
+        },
+        {
+          "key": "effective-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Praise is often a more ____ method of teaching children than punishment.",
+          "options": [
+            "offensive",
+            "infectious",
+            "effective",
+            "passive",
+            "defective"
+          ],
+          "answer": "effective",
+          "explanationTr": "Övgü, cezadan daha 'etkili' bir yöntem olarak sunuluyor."
+        }
+      ]
+    },
+    {
+      "key": "ineffective-adjective",
+      "lemma": "ineffective",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "effective-adjective",
+      "highlight": "fect",
+      "formationTr": "in- (olumsuz) + effective",
+      "literalTr": null,
+      "meaningsTr": [
+        "etkisiz"
+      ],
+      "examples": [
+        {
+          "en": "The old system was slow and ineffective.",
+          "tr": "Eski sistem yavaş ve etkisizdi."
+        },
+        {
+          "en": "The spray is ineffective against mosquitoes.",
+          "tr": "Sprey sivrisineklere karşı etkisiz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "ineffective-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Overuse has made some antibiotics ____, and doctors now struggle to treat simple infections.",
+          "options": [
+            "ineffective",
+            "inclusive",
+            "infectious",
+            "impressive",
+            "inexpensive"
+          ],
+          "answer": "ineffective",
+          "explanationTr": "Hekimler zorlandığına göre bazı antibiyotikler 'etkisiz' hâle gelmiştir."
+        },
+        {
+          "key": "ineffective-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The peace talks proved ____, and fighting started again the following week.",
+          "options": [
+            "decisive",
+            "constructive",
+            "inexpensive",
+            "ineffective",
+            "productive"
+          ],
+          "answer": "ineffective",
+          "explanationTr": "Çatışmalar yeniden başladığına göre görüşmeler 'etkisiz' kalmıştır."
+        },
+        {
+          "key": "ineffective-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Warnings alone are usually ____; people change their habits only when they face a fine.",
+          "options": [
+            "effective",
+            "sufficient",
+            "excessive",
+            "impressive",
+            "ineffective"
+          ],
+          "answer": "ineffective",
+          "explanationTr": "İnsanlar ancak ceza karşısında değişiyorsa yalnızca uyarmak 'etkisiz'dir."
+        }
+      ]
+    },
+    {
+      "key": "effectiveness-noun",
+      "lemma": "effectiveness",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "effective-adjective",
+      "highlight": "fect",
+      "formationTr": "effective + -ness (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "etkililik"
+      ],
+      "examples": [
+        {
+          "en": "The effectiveness of the treatment is still unknown.",
+          "tr": "Tedavinin ne kadar etkili olduğu hâlâ bilinmiyor."
+        },
+        {
+          "en": "We measured the effectiveness of the training.",
+          "tr": "Eğitimin etkililiğini ölçtük."
+        }
+      ],
+      "questions": [
+        {
+          "key": "effectiveness-noun-q1",
+          "type": "vocabulary",
+          "prompt": "To test the ____ of the drug, half of the patients were given a sugar pill instead.",
+          "options": [
+            "happiness",
+            "effectiveness",
+            "carelessness",
+            "awareness",
+            "loneliness"
+          ],
+          "answer": "effectiveness",
+          "explanationTr": "Hastaların yarısına şeker verilmesi ilacın 'etkililiğini' ölçmek içindir."
+        },
+        {
+          "key": "effectiveness-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Critics question the ____ of prisons, since many offenders commit new crimes after release.",
+          "options": [
+            "weakness",
+            "kindness",
+            "loneliness",
+            "effectiveness",
+            "illness"
+          ],
+          "answer": "effectiveness",
+          "explanationTr": "Suç yeniden işlendiği için hapishanelerin 'işe yararlığı' sorgulanıyor."
+        },
+        {
+          "key": "effectiveness-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ of sunscreen decreases after swimming, so it should be applied again.",
+          "options": [
+            "politeness",
+            "sickness",
+            "darkness",
+            "business",
+            "effectiveness"
+          ],
+          "answer": "effectiveness",
+          "explanationTr": "Yüzdükten sonra azalan, güneş kreminin 'etkililiği'dir."
+        }
+      ]
+    },
+    {
+      "key": "infect-verb",
+      "lemma": "infect",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fect",
+      "formationTr": "in- (içine) + fect (yapmak)",
+      "literalTr": "içine işlemek",
+      "meaningsTr": [
+        "(hastalık) bulaştırmak"
+      ],
+      "examples": [
+        {
+          "en": "One sick child infected the whole class.",
+          "tr": "Hasta bir çocuk bütün sınıfa hastalık bulaştırdı."
+        },
+        {
+          "en": "The virus has infected thousands of computers.",
+          "tr": "Virüs binlerce bilgisayara bulaştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "infect-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Mosquitoes can ____ humans with malaria through a single bite.",
+          "options": [
+            "protect",
+            "inject",
+            "infect",
+            "inspect",
+            "affect"
+          ],
+          "answer": "infect",
+          "explanationTr": "'infect somebody with something': birine hastalık bulaştırmak. Sivrisinek sıtmayı ısırarak bulaştırır."
+        },
+        {
+          "key": "infect-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Clean the wound carefully, or it may become ____.",
+          "options": [
+            "infected",
+            "perfected",
+            "affected",
+            "inspected",
+            "respected"
+          ],
+          "answer": "infected",
+          "explanationTr": "Temizlenmeyen yara 'mikrop kapar, iltihaplanır'."
+        },
+        {
+          "key": "infect-verb-q3",
+          "type": "vocabulary",
+          "prompt": "People who have been ____ should stay at home until they are no longer contagious.",
+          "options": [
+            "protected",
+            "infected",
+            "perfected",
+            "selected",
+            "respected"
+          ],
+          "answer": "infected",
+          "explanationTr": "Bulaştırıcı olanlar, hastalığı 'kapmış' kişilerdir."
+        }
+      ]
+    },
+    {
+      "key": "infection-noun",
+      "lemma": "infection",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "infect-verb",
+      "highlight": "fect",
+      "formationTr": "infect + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "enfeksiyon, iltihap"
+      ],
+      "examples": [
+        {
+          "en": "She has an ear infection.",
+          "tr": "Kulağında iltihap var."
+        },
+        {
+          "en": "Good hygiene reduces the risk of infection.",
+          "tr": "İyi hijyen enfeksiyon riskini azaltır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "infection-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The nurse covered the cut with a clean bandage to prevent ____.",
+          "options": [
+            "inspection",
+            "infection",
+            "instruction",
+            "perfection",
+            "affection"
+          ],
+          "answer": "infection",
+          "explanationTr": "Kesiğin temiz sargıyla kapatılması 'enfeksiyonu' önler. affection 'sevgi' demektir."
+        },
+        {
+          "key": "infection-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The disease is caused by a bacterial ____ of the lungs.",
+          "options": [
+            "injection",
+            "affection",
+            "reflection",
+            "invention",
+            "infection"
+          ],
+          "answer": "infection",
+          "explanationTr": "Hastalığın nedeni akciğerlerdeki bakteriyel 'enfeksiyon'dur."
+        },
+        {
+          "key": "infection-noun-q3",
+          "type": "vocabulary",
+          "prompt": "White blood cells help the body fight ____.",
+          "options": [
+            "election",
+            "protection",
+            "infection",
+            "affection",
+            "direction"
+          ],
+          "answer": "infection",
+          "explanationTr": "Akyuvarlar vücudun 'enfeksiyonla' savaşmasını sağlar."
+        }
+      ]
+    },
+    {
+      "key": "infectious-adjective",
+      "lemma": "infectious",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "infection-noun",
+      "highlight": "fect",
+      "formationTr": "infect + -ious (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bulaşıcı"
+      ],
+      "examples": [
+        {
+          "en": "Measles is a highly infectious disease.",
+          "tr": "Kızamık çok bulaşıcı bir hastalıktır."
+        },
+        {
+          "en": "Her laughter was infectious.",
+          "tr": "Gülüşü herkese bulaşıyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "infectious-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Patients with ____ diseases are kept in separate rooms to protect the others.",
+          "options": [
+            "infectious",
+            "ambitious",
+            "delicious",
+            "cautious",
+            "effective"
+          ],
+          "answer": "infectious",
+          "explanationTr": "Diğerlerini korumak için ayrılan hastaların hastalığı 'bulaşıcı'dır."
+        },
+        {
+          "key": "infectious-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Although the illness looks frightening, it is not ____, so you can safely visit him.",
+          "options": [
+            "cautious",
+            "efficient",
+            "effective",
+            "infectious",
+            "suspicious"
+          ],
+          "answer": "infectious",
+          "explanationTr": "Güvenle ziyaret edilebildiğine göre hastalık 'bulaşıcı' değildir."
+        },
+        {
+          "key": "infectious-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "His enthusiasm was ____; soon everybody in the room was singing along.",
+          "options": [
+            "suspicious",
+            "defective",
+            "infectious",
+            "insufficient",
+            "cautious"
+          ],
+          "answer": "infectious",
+          "explanationTr": "Herkes ona katıldığına göre coşkusu 'bulaşıcı'dır."
+        }
+      ]
+    },
+    {
+      "key": "defect-noun",
+      "lemma": "defect",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "fect",
+      "formationTr": "de- (eksiklik) + fect (yapılmış)",
+      "literalTr": "eksik yapılmış olan",
+      "meaningsTr": [
+        "kusur, bozukluk"
+      ],
+      "examples": [
+        {
+          "en": "The car was recalled because of a defect in the brakes.",
+          "tr": "Araba, frenlerindeki bir kusur yüzünden geri çağrıldı."
+        },
+        {
+          "en": "He was born with a heart defect.",
+          "tr": "Kalbinde bir bozuklukla doğdu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "defect-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The airline grounded all its planes after a serious ____ was found in the engines.",
+          "options": [
+            "defeat",
+            "defect",
+            "affair",
+            "effect",
+            "decade"
+          ],
+          "answer": "defect",
+          "explanationTr": "Motorda ciddi bir 'kusur' bulunduğu için uçaklar uçurulmamıştır. defeat 'yenilgi' demektir."
+        },
+        {
+          "key": "defect-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Any product with a manufacturing ____ will be replaced free of charge.",
+          "options": [
+            "defect",
+            "defence",
+            "effort",
+            "degree",
+            "effect"
+          ],
+          "answer": "defect",
+          "explanationTr": "Ücretsiz değiştirilen ürünlerde üretim 'kusuru' vardır."
+        },
+        {
+          "key": "defect-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Colour blindness is a genetic ____ that is more common in men.",
+          "options": [
+            "detail",
+            "event",
+            "effort",
+            "defeat",
+            "defect"
+          ],
+          "answer": "defect",
+          "explanationTr": "Renk körlüğü kalıtsal bir 'bozukluk'tur."
+        }
+      ]
+    },
+    {
+      "key": "defective-adjective",
+      "lemma": "defective",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "defect-noun",
+      "highlight": "fect",
+      "formationTr": "defect + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kusurlu, bozuk"
+      ],
+      "examples": [
+        {
+          "en": "The shop replaced the defective phone.",
+          "tr": "Mağaza kusurlu telefonu değiştirdi."
+        },
+        {
+          "en": "The fire was caused by defective wiring.",
+          "tr": "Yangına kusurlu elektrik tesisatı yol açtı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "defective-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The toy was withdrawn from sale because its battery was ____ and could overheat.",
+          "options": [
+            "productive",
+            "effective",
+            "protective",
+            "defective",
+            "attractive"
+          ],
+          "answer": "defective",
+          "explanationTr": "Aşırı ısınabilen pil 'kusurlu'dur. effective 'etkili' demektir."
+        },
+        {
+          "key": "defective-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "If the goods turn out to be ____, you have the right to ask for your money back.",
+          "options": [
+            "impressive",
+            "effective",
+            "decisive",
+            "defective",
+            "competitive"
+          ],
+          "answer": "defective",
+          "explanationTr": "Para iadesi istenebilen mal 'kusurlu, bozuk' maldır."
+        },
+        {
+          "key": "defective-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "A single ____ gene can sometimes lead to a severe illness.",
+          "options": [
+            "talkative",
+            "defective",
+            "effective",
+            "relative",
+            "creative"
+          ],
+          "answer": "defective",
+          "explanationTr": "Ağır hastalığa yol açabilen gen 'kusurlu' bir gendir."
+        }
+      ]
+    },
+    {
+      "key": "perfect-adjective",
+      "lemma": "perfect",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fect",
+      "formationTr": "per- (tamamen) + fect (yapılmış)",
+      "literalTr": "tamamen yapılmış",
+      "meaningsTr": [
+        "kusursuz, mükemmel"
+      ],
+      "examples": [
+        {
+          "en": "Nobody is perfect.",
+          "tr": "Kimse kusursuz değildir."
+        },
+        {
+          "en": "It was a perfect day for a picnic.",
+          "tr": "Piknik için mükemmel bir gündü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "perfect-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Her English is so ____ that people think she grew up in London.",
+          "options": [
+            "defective",
+            "ordinary",
+            "poor",
+            "imperfect",
+            "perfect"
+          ],
+          "answer": "perfect",
+          "explanationTr": "Londra'da büyüdüğü sanılacak kadar 'kusursuz' bir İngilizcesi var."
+        },
+        {
+          "key": "perfect-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The museum's ancient vase is in ____ condition, without a single crack.",
+          "options": [
+            "defective",
+            "terrible",
+            "perfect",
+            "doubtful",
+            "critical"
+          ],
+          "answer": "perfect",
+          "explanationTr": "Tek çatlağı bile olmayan vazo 'kusursuz' durumdadır."
+        },
+        {
+          "key": "perfect-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The dry, cool cave provides ____ conditions for storing cheese.",
+          "options": [
+            "perfect",
+            "hostile",
+            "infectious",
+            "unsuitable",
+            "harmful"
+          ],
+          "answer": "perfect",
+          "explanationTr": "Mağara peynir saklamak için 'mükemmel, tam uygun' koşullar sunar."
+        }
+      ]
+    },
+    {
+      "key": "efficient-adjective",
+      "lemma": "efficient",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fic",
+      "formationTr": "ef- (dışarı) + fic (yapmak) + -ent (sıfat yapar)",
+      "literalTr": "iş çıkaran",
+      "meaningsTr": [
+        "verimli, az çabayla çok iş yapan"
+      ],
+      "examples": [
+        {
+          "en": "LED lamps are more efficient than old light bulbs.",
+          "tr": "LED lambalar eski ampullerden daha verimlidir."
+        },
+        {
+          "en": "Our secretary is quick and efficient.",
+          "tr": "Sekreterimiz hızlı ve verimli çalışır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "efficient-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The new engine is more ____, using thirty per cent less fuel than the old one.",
+          "options": [
+            "deficient",
+            "ancient",
+            "violent",
+            "efficient",
+            "sufficient"
+          ],
+          "answer": "efficient",
+          "explanationTr": "Daha az yakıtla çalışan motor daha 'verimli'dir. sufficient 'yeterli' demektir."
+        },
+        {
+          "key": "efficient-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Cycling is the most ____ way to travel in this crowded city, as it saves both time and money.",
+          "options": [
+            "sufficient",
+            "ancient",
+            "efficient",
+            "insufficient",
+            "deficient"
+          ],
+          "answer": "efficient",
+          "explanationTr": "Zaman ve para kazandıran yol en 'verimli' yoldur."
+        },
+        {
+          "key": "efficient-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Thanks to an ____ public transport system, few residents need a car.",
+          "options": [
+            "efficient",
+            "ancient",
+            "inefficient",
+            "insufficient",
+            "unreliable"
+          ],
+          "answer": "efficient",
+          "explanationTr": "Arabaya ihtiyaç bırakmayan ulaşım sistemi 'verimli, iyi işleyen' bir sistemdir."
+        }
+      ]
+    },
+    {
+      "key": "efficiency-noun",
+      "lemma": "efficiency",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "efficient-adjective",
+      "highlight": "fic",
+      "formationTr": "ef- (dışarı) + fic (yapmak) + -ency (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "verimlilik"
+      ],
+      "examples": [
+        {
+          "en": "Good insulation improves energy efficiency.",
+          "tr": "İyi yalıtım enerji verimliliğini artırır."
+        },
+        {
+          "en": "The manager wants greater efficiency in the office.",
+          "tr": "Müdür ofiste daha fazla verimlilik istiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "efficiency-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Robots increased the ____ of the factory, which now produces twice as much in the same time.",
+          "options": [
+            "frequency",
+            "deficiency",
+            "currency",
+            "emergency",
+            "efficiency"
+          ],
+          "answer": "efficiency",
+          "explanationTr": "Aynı sürede iki kat üretim 'verimlilik' artışıdır. deficiency 'eksiklik' demektir."
+        },
+        {
+          "key": "efficiency-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Dust on solar panels reduces their ____, so they must be cleaned regularly.",
+          "options": [
+            "agency",
+            "efficiency",
+            "deficiency",
+            "emergency",
+            "urgency"
+          ],
+          "answer": "efficiency",
+          "explanationTr": "Tozun azalttığı şey panellerin 'verimliliği'dir."
+        },
+        {
+          "key": "efficiency-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Working without breaks lowers ____ and leads to more mistakes.",
+          "options": [
+            "deficiency",
+            "tendency",
+            "emergency",
+            "currency",
+            "efficiency"
+          ],
+          "answer": "efficiency",
+          "explanationTr": "Mola vermeden çalışmak 'verimliliği' düşürür."
+        }
+      ]
+    },
+    {
+      "key": "sufficient-adjective",
+      "lemma": "sufficient",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fic",
+      "formationTr": "suf- (alttan) + fic (yapmak) + -ent (sıfat yapar)",
+      "literalTr": "altını dolduran",
+      "meaningsTr": [
+        "yeterli"
+      ],
+      "examples": [
+        {
+          "en": "We have sufficient food for three days.",
+          "tr": "Üç gün yetecek kadar yiyeceğimiz var."
+        },
+        {
+          "en": "There is not sufficient evidence to arrest him.",
+          "tr": "Onu tutuklamak için yeterli kanıt yok."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sufficient-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Plants will not grow without ____ light and water.",
+          "options": [
+            "sufficient",
+            "proficient",
+            "ancient",
+            "deficient",
+            "efficient"
+          ],
+          "answer": "sufficient",
+          "explanationTr": "Bitkiler 'yeterli' ışık ve su olmadan büyümez. efficient 'verimli' demektir."
+        },
+        {
+          "key": "sufficient-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "His savings were ____ to cover the cost of a year abroad, so he did not need a loan.",
+          "options": [
+            "insufficient",
+            "different",
+            "deficient",
+            "sufficient",
+            "efficient"
+          ],
+          "answer": "sufficient",
+          "explanationTr": "Borca ihtiyaç duymadığına göre birikimi 'yeterli'dir."
+        },
+        {
+          "key": "sufficient-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Two hours should be ____ for the exam; most students finish even earlier.",
+          "options": [
+            "insufficient",
+            "efficient",
+            "sufficient",
+            "frequent",
+            "proficient"
+          ],
+          "answer": "sufficient",
+          "explanationTr": "Çoğu öğrenci daha erken bitirdiğine göre iki saat 'yeterli'dir."
+        }
+      ]
+    },
+    {
+      "key": "insufficient-adjective",
+      "lemma": "insufficient",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "sufficient-adjective",
+      "highlight": "fic",
+      "formationTr": "in- (olumsuz) + sufficient",
+      "literalTr": null,
+      "meaningsTr": [
+        "yetersiz"
+      ],
+      "examples": [
+        {
+          "en": "The hospital was closed because of insufficient funds.",
+          "tr": "Hastane yetersiz bütçe nedeniyle kapatıldı."
+        },
+        {
+          "en": "Insufficient sleep weakens concentration.",
+          "tr": "Yetersiz uyku dikkati zayıflatır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "insufficient-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The court released the suspect because the evidence against him was ____.",
+          "options": [
+            "sufficient",
+            "insufficient",
+            "efficient",
+            "convincing",
+            "infectious"
+          ],
+          "answer": "insufficient",
+          "explanationTr": "Şüpheli serbest kaldığına göre kanıt 'yetersiz'dir."
+        },
+        {
+          "key": "insufficient-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Rainfall this spring was ____, and farmers now fear a poor harvest.",
+          "options": [
+            "insufficient",
+            "plentiful",
+            "sufficient",
+            "proficient",
+            "efficient"
+          ],
+          "answer": "insufficient",
+          "explanationTr": "Kötü hasattan korkulduğuna göre yağış 'yetersiz' kalmıştır."
+        },
+        {
+          "key": "insufficient-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "One doctor for five thousand people is clearly ____ to meet the needs of the region.",
+          "options": [
+            "sufficient",
+            "insufficient",
+            "independent",
+            "indifferent",
+            "efficient"
+          ],
+          "answer": "insufficient",
+          "explanationTr": "Beş bin kişiye bir hekim ihtiyacı karşılamaya 'yetmez'."
+        }
+      ]
+    },
+    {
+      "key": "deficiency-noun",
+      "lemma": "deficiency",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fic",
+      "formationTr": "de- (eksiklik) + fic (yapmak) + -ency (isim yapar)",
+      "literalTr": "eksik kalma",
+      "meaningsTr": [
+        "eksiklik, yetersizlik"
+      ],
+      "examples": [
+        {
+          "en": "Iron deficiency makes people feel tired.",
+          "tr": "Demir eksikliği insanı yorgun hissettirir."
+        },
+        {
+          "en": "The report points out several deficiencies in the system.",
+          "tr": "Rapor, sistemdeki birkaç eksikliğe dikkat çekiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "deficiency-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A ____ of vitamin C can cause bleeding gums and slow healing.",
+          "options": [
+            "currency",
+            "tendency",
+            "frequency",
+            "deficiency",
+            "sufficiency"
+          ],
+          "answer": "deficiency",
+          "explanationTr": "Diş eti kanamasına yol açan şey C vitamini 'eksikliği'dir."
+        },
+        {
+          "key": "deficiency-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Sailors on long voyages suffered from vitamin ____ because they ate no fresh fruit.",
+          "options": [
+            "emergency",
+            "proficiency",
+            "efficiency",
+            "agency",
+            "deficiency"
+          ],
+          "answer": "deficiency",
+          "explanationTr": "Taze meyve yemeyen denizcilerde vitamin 'eksikliği' görülürdü."
+        },
+        {
+          "key": "deficiency-noun-q3",
+          "type": "vocabulary",
+          "prompt": "People with an immune ____ catch diseases that healthy bodies easily resist.",
+          "options": [
+            "efficiency",
+            "transparency",
+            "deficiency",
+            "frequency",
+            "urgency"
+          ],
+          "answer": "deficiency",
+          "explanationTr": "Sağlıklı vücudun direndiği hastalığı kapmak bağışıklık 'yetersizliği' göstergesidir."
+        }
+      ]
+    },
+    {
+      "key": "proficiency-noun",
+      "lemma": "proficiency",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "fic",
+      "formationTr": "pro- (ileri) + fic (yapmak) + -ency (isim yapar)",
+      "literalTr": "ileri götürme",
+      "meaningsTr": [
+        "yeterlik, ustalık"
+      ],
+      "examples": [
+        {
+          "en": "The job requires proficiency in two languages.",
+          "tr": "İş, iki dilde yeterlik gerektiriyor."
+        },
+        {
+          "en": "She has reached a high level of proficiency on the violin.",
+          "tr": "Kemanda yüksek bir ustalık düzeyine ulaştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "proficiency-noun-q1",
+          "type": "vocabulary",
+          "prompt": "International students must prove their ____ in English before they start the course.",
+          "options": [
+            "efficiency",
+            "emergency",
+            "currency",
+            "proficiency",
+            "deficiency"
+          ],
+          "answer": "proficiency",
+          "explanationTr": "Derse başlamadan önce kanıtlanan şey İngilizce 'yeterliği'dir."
+        },
+        {
+          "key": "proficiency-noun-q2",
+          "type": "vocabulary",
+          "prompt": "With enough practice, most pilots gain ____ in landing at night.",
+          "options": [
+            "proficiency",
+            "urgency",
+            "sufficiency",
+            "deficiency",
+            "frequency"
+          ],
+          "answer": "proficiency",
+          "explanationTr": "Alıştırmayla gece inişinde 'ustalık' kazanılır."
+        },
+        {
+          "key": "proficiency-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The test measures ____ in reading, writing and speaking on a scale from one to six.",
+          "options": [
+            "agency",
+            "proficiency",
+            "deficiency",
+            "tendency",
+            "emergency"
+          ],
+          "answer": "proficiency",
+          "explanationTr": "Okuma, yazma ve konuşmada ölçülen şey 'yeterlik düzeyi'dir."
+        }
+      ]
+    }
+  ]
+}

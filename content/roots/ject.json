@@ -1,0 +1,1189 @@
+{
+  "key": "ject",
+  "form": "ject",
+  "meaningTr": "atmak",
+  "origin": "Latince iacere: atmak",
+  "order": 9,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "jest",
+      "reasonTr": "'Şaka' anlamındaki bu kelime Latince gerere (yapmak) fiilinden gelir; 'atmak' ile ilgisi yoktur."
+    }
+  ],
+  "words": [
+    {
+      "key": "reject-verb",
+      "lemma": "reject",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ject",
+      "formationTr": "re- (geri) + ject (atmak)",
+      "literalTr": "geri atmak",
+      "meaningsTr": [
+        "reddetmek"
+      ],
+      "examples": [
+        {
+          "en": "The committee rejected the proposal.",
+          "tr": "Komite öneriyi reddetti."
+        },
+        {
+          "en": "The body may reject the new organ.",
+          "tr": "Vücut yeni organı reddedebilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reject-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The journal ____ the article because its conclusions were not supported by the data.",
+          "options": [
+            "recovered",
+            "rescued",
+            "repeated",
+            "resembled",
+            "rejected"
+          ],
+          "answer": "rejected",
+          "explanationTr": "Sonuçları veriyle desteklenmeyen makale 'reddedilir'."
+        },
+        {
+          "key": "reject-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Three publishers ____ her first novel before it finally became a best-seller.",
+          "options": [
+            "rejected",
+            "accepted",
+            "ejected",
+            "injected",
+            "projected"
+          ],
+          "answer": "rejected",
+          "explanationTr": "before finally, önce olumsuz yanıt aldığını gösterir: yayınevleri romanı 'reddetmiştir'."
+        },
+        {
+          "key": "reject-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Parliament ____ the proposal by 310 votes to 95.",
+          "options": [
+            "injected",
+            "rejected",
+            "ejected",
+            "objected",
+            "subjected"
+          ],
+          "answer": "rejected",
+          "explanationTr": "Meclis öneriyi 'reddetmiştir'. object de karşı çıkmak demektir ama to ister: objected to the proposal."
+        }
+      ]
+    },
+    {
+      "key": "rejection-noun",
+      "lemma": "rejection",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "reject-verb",
+      "highlight": "ject",
+      "formationTr": "reject + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ret",
+        "reddedilme"
+      ],
+      "examples": [
+        {
+          "en": "He received five rejections before finding a job.",
+          "tr": "İş bulmadan önce beş ret aldı."
+        },
+        {
+          "en": "Drugs can prevent the rejection of a transplanted heart.",
+          "tr": "İlaçlar, nakledilen kalbin reddedilmesini önleyebilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "rejection-noun-q1",
+          "type": "vocabulary",
+          "prompt": "After the ____ of her first novel by twelve publishers, she almost gave up writing.",
+          "options": [
+            "collection",
+            "election",
+            "protection",
+            "rejection",
+            "reduction"
+          ],
+          "answer": "rejection",
+          "explanationTr": "Yazmayı bırakacak hâle gelmesi, romanın 'reddedilmesi' yüzündendir."
+        },
+        {
+          "key": "rejection-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Fear of ____ prevents many shy people from inviting others to dinner.",
+          "options": [
+            "projection",
+            "correction",
+            "rejection",
+            "injection",
+            "protection"
+          ],
+          "answer": "rejection",
+          "explanationTr": "Çekingen insanlar 'reddedilmekten' korktukları için davet edemez."
+        },
+        {
+          "key": "rejection-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The voters' ____ of the plan forced the government to prepare a new one.",
+          "options": [
+            "ejection",
+            "projection",
+            "selection",
+            "rejection",
+            "injection"
+          ],
+          "answer": "rejection",
+          "explanationTr": "Yeni plan hazırlamak gerektiyse seçmenler eskisini 'reddetmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "inject-verb",
+      "lemma": "inject",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ject",
+      "formationTr": "in- (içine) + ject (atmak)",
+      "literalTr": "içine atmak",
+      "meaningsTr": [
+        "enjekte etmek",
+        "(para) aktarmak"
+      ],
+      "examples": [
+        {
+          "en": "The nurse injected the vaccine into his arm.",
+          "tr": "Hemşire aşıyı koluna enjekte etti."
+        },
+        {
+          "en": "The state injected money into the banks.",
+          "tr": "Devlet bankalara para aktardı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inject-verb-q1",
+          "type": "preposition",
+          "prompt": "The vaccine is injected ____ the muscle of the upper arm.",
+          "options": [
+            "for",
+            "of",
+            "about",
+            "from",
+            "into"
+          ],
+          "answer": "into",
+          "explanationTr": "Bir şeyin içine verme hareketi 'inject into' ile söylenir."
+        },
+        {
+          "key": "inject-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Nurses are trained to ____ patients without causing unnecessary pain.",
+          "options": [
+            "project",
+            "reject",
+            "object",
+            "eject",
+            "inject"
+          ],
+          "answer": "inject",
+          "explanationTr": "Hemşirelerin gereksiz acı vermeden yaptığı şey hastaya 'iğne yapmak'tır."
+        },
+        {
+          "key": "inject-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The government has ____ two billion euros into the health system to reduce waiting times.",
+          "options": [
+            "subjected",
+            "injected",
+            "objected",
+            "rejected",
+            "ejected"
+          ],
+          "answer": "injected",
+          "explanationTr": "'inject money into': bir alana para aktarmak. into edatı ipucudur."
+        }
+      ]
+    },
+    {
+      "key": "injection-noun",
+      "lemma": "injection",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "inject-verb",
+      "highlight": "ject",
+      "formationTr": "inject + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "iğne, enjeksiyon"
+      ],
+      "examples": [
+        {
+          "en": "The patient needs an injection every morning.",
+          "tr": "Hastanın her sabah iğne olması gerekiyor."
+        },
+        {
+          "en": "The project was saved by an injection of cash.",
+          "tr": "Proje, para aktarılmasıyla kurtuldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "injection-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The doctor gave the child an ____ to protect him against tetanus.",
+          "options": [
+            "intention",
+            "objection",
+            "invention",
+            "injection",
+            "infection"
+          ],
+          "answer": "injection",
+          "explanationTr": "Tetanosa karşı koruyan şey 'iğne'dir. 'infection' (enfeksiyon) ile karıştırmayın."
+        },
+        {
+          "key": "injection-noun-q2",
+          "type": "vocabulary",
+          "prompt": "People with this type of diabetes need daily ____ of insulin.",
+          "options": [
+            "rejections",
+            "infections",
+            "injections",
+            "projections",
+            "objections"
+          ],
+          "answer": "injections",
+          "explanationTr": "Şeker hastaları her gün insülin 'iğnesi' olur."
+        },
+        {
+          "key": "injection-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Small businesses in the region badly need an ____ of fresh capital if they are to survive the winter.",
+          "options": [
+            "ejection",
+            "inspection",
+            "objection",
+            "injection",
+            "infection"
+          ],
+          "answer": "injection",
+          "explanationTr": "'an injection of capital': sermaye aktarımı, taze para. İşletmelerin ayakta kalması buna bağlıdır."
+        }
+      ]
+    },
+    {
+      "key": "object-verb",
+      "lemma": "object",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ject",
+      "formationTr": "ob- (karşısına) + ject (atmak)",
+      "literalTr": "karşısına atmak",
+      "meaningsTr": [
+        "itiraz etmek, karşı çıkmak"
+      ],
+      "examples": [
+        {
+          "en": "Local people objected to the new road.",
+          "tr": "Yöre halkı yeni yola karşı çıktı."
+        },
+        {
+          "en": "She objected that the plan was too expensive.",
+          "tr": "Planın çok pahalı olduğunu söyleyerek itiraz etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "object-verb-q1",
+          "type": "preposition",
+          "prompt": "Many residents strongly objected ____ the construction of a waste plant near their homes.",
+          "options": [
+            "of",
+            "to",
+            "from",
+            "at",
+            "with"
+          ],
+          "answer": "to",
+          "explanationTr": "'object to something' bir şeye itiraz etmek demektir. 'to' edattır, ardından isim ya da -ing gelir."
+        },
+        {
+          "key": "object-verb-q2",
+          "type": "vocabulary",
+          "prompt": "I will open the window, unless anyone ____.",
+          "options": [
+            "objects",
+            "rejects",
+            "projects",
+            "injects",
+            "ejects"
+          ],
+          "answer": "objects",
+          "explanationTr": "'unless anyone objects': kimse itiraz etmezse. reject nesne ister, cümle nesnesiz bitiyor."
+        },
+        {
+          "key": "object-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Her parents ____ to her travelling alone because they thought it was dangerous.",
+          "options": [
+            "projected",
+            "rejected",
+            "injected",
+            "agreed",
+            "objected"
+          ],
+          "answer": "objected",
+          "explanationTr": "'object to somebody doing something': birinin bir şey yapmasına karşı çıkmak. Tehlikeli bulmaları nedenidir."
+        }
+      ]
+    },
+    {
+      "key": "objection-noun",
+      "lemma": "objection",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "object-verb",
+      "highlight": "ject",
+      "formationTr": "object + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "itiraz"
+      ],
+      "examples": [
+        {
+          "en": "Nobody raised any objection to the plan.",
+          "tr": "Plana kimse itiraz etmedi."
+        },
+        {
+          "en": "His main objection was the high cost.",
+          "tr": "Asıl itirazı yüksek maliyetti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "objection-noun-q1",
+          "type": "vocabulary",
+          "prompt": "If there are no ____, we will move on to the next item on the agenda.",
+          "options": [
+            "reactions",
+            "attractions",
+            "directions",
+            "injections",
+            "objections"
+          ],
+          "answer": "objections",
+          "explanationTr": "Kimsenin 'itirazı' yoksa sonraki maddeye geçilir."
+        },
+        {
+          "key": "objection-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The judge accepted the lawyer's ____ and told the witness not to answer the question.",
+          "options": [
+            "projection",
+            "reaction",
+            "injection",
+            "rejection",
+            "objection"
+          ],
+          "answer": "objection",
+          "explanationTr": "Yargıç avukatın 'itirazını' kabul ettiği için tanık soruyu yanıtlamaz."
+        },
+        {
+          "key": "objection-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Despite strong ____ from environmental groups, the forest road was built.",
+          "options": [
+            "objections",
+            "directions",
+            "injections",
+            "subjects",
+            "projections"
+          ],
+          "answer": "objections",
+          "explanationTr": "Çevrecilerin 'itirazlarına' rağmen yol yapılmıştır."
+        }
+      ]
+    },
+    {
+      "key": "objective-adjective",
+      "lemma": "objective",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "object-verb",
+      "highlight": "ject",
+      "formationTr": "object + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "nesnel, tarafsız"
+      ],
+      "examples": [
+        {
+          "en": "Scientists need objective evidence.",
+          "tr": "Bilim insanlarının nesnel kanıta ihtiyacı vardır."
+        },
+        {
+          "en": "It is hard to be objective about your own work.",
+          "tr": "Kendi işin hakkında tarafsız olmak zordur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "objective-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "A judge must remain ____ and must not be influenced by personal feelings.",
+          "options": [
+            "ambitious",
+            "talkative",
+            "objective",
+            "anxious",
+            "emotional"
+          ],
+          "answer": "objective",
+          "explanationTr": "Kişisel duygulardan etkilenmemek 'tarafsız, nesnel' olmaktır."
+        },
+        {
+          "key": "objective-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Good journalism should be ____, presenting facts rather than the writer's own opinions.",
+          "options": [
+            "attractive",
+            "defective",
+            "emotional",
+            "objective",
+            "subjective"
+          ],
+          "answer": "objective",
+          "explanationTr": "Kişisel görüş değil olgu sunmak 'nesnel' olmaktır. subjective 'öznel' tam tersidir."
+        },
+        {
+          "key": "objective-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Tests marked by a computer are more ____ than those marked by a teacher who knows the students well.",
+          "options": [
+            "infectious",
+            "defensive",
+            "objective",
+            "destructive",
+            "subjective"
+          ],
+          "answer": "objective",
+          "explanationTr": "Bilgisayar kimseyi tanımaz, bu yüzden 'nesnel, tarafsız' puan verir. subjective 'öznel' tersidir."
+        }
+      ]
+    },
+    {
+      "key": "objective-noun",
+      "lemma": "objective",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "object-verb",
+      "highlight": "ject",
+      "formationTr": "object + -ive",
+      "literalTr": "karşıya konan şey",
+      "meaningsTr": [
+        "amaç, hedef"
+      ],
+      "examples": [
+        {
+          "en": "The main objective of the study is to compare two methods.",
+          "tr": "Çalışmanın temel amacı iki yöntemi karşılaştırmaktır."
+        },
+        {
+          "en": "The company achieved all its objectives this year.",
+          "tr": "Şirket bu yıl bütün hedeflerine ulaştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "objective-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The main ____ of this study is to find out how sleep affects memory.",
+          "options": [
+            "objective",
+            "perspective",
+            "executive",
+            "detective",
+            "adjective"
+          ],
+          "answer": "objective",
+          "explanationTr": "'is to find out' çalışmanın 'amacını' anlatır. Aynı kelime sıfat olarak 'nesnel' demektir."
+        },
+        {
+          "key": "objective-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The training programme has two ____: to improve safety and to reduce costs.",
+          "options": [
+            "adjectives",
+            "objectives",
+            "rejections",
+            "objections",
+            "subjects"
+          ],
+          "answer": "objectives",
+          "explanationTr": "to ile sayılanlar programın 'amaçları'dır. objection 'itiraz' demektir."
+        },
+        {
+          "key": "objective-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Before you start studying, set yourself a clear ____, such as learning ten new words a day.",
+          "options": [
+            "projector",
+            "subject",
+            "perspective",
+            "objection",
+            "objective"
+          ],
+          "answer": "objective",
+          "explanationTr": "'set an objective': hedef belirlemek. Günde on kelime öğrenmek bir hedeftir."
+        }
+      ]
+    },
+    {
+      "key": "subject-noun",
+      "lemma": "subject",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ject",
+      "formationTr": "sub- (altına) + ject (atmak)",
+      "literalTr": "altına konan",
+      "meaningsTr": [
+        "konu",
+        "ders",
+        "(deneyde) denek"
+      ],
+      "examples": [
+        {
+          "en": "The subject of the lecture was climate change.",
+          "tr": "Dersin konusu iklim değişikliğiydi."
+        },
+        {
+          "en": "The subjects were divided into two groups.",
+          "tr": "Denekler iki gruba ayrıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "subject-noun-q1",
+          "type": "vocabulary",
+          "prompt": "In the experiment, the ____ were asked to press a button whenever they heard a sound.",
+          "options": [
+            "successes",
+            "suburbs",
+            "subtitles",
+            "substances",
+            "subjects"
+          ],
+          "answer": "subjects",
+          "explanationTr": "Deneyde düğmeye basması istenen kişiler 'denekler'dir. YÖKDİL metinlerinde bu anlamı sık çıkar."
+        },
+        {
+          "key": "subject-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Chemistry was her favourite ____ at school, so she decided to become a pharmacist.",
+          "options": [
+            "subject",
+            "project",
+            "object",
+            "insect",
+            "objective"
+          ],
+          "answer": "subject",
+          "explanationTr": "Kimya bir okul 'dersi'dir: school subject."
+        },
+        {
+          "key": "subject-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ of the documentary is the life of whales in the Arctic Ocean.",
+          "options": [
+            "objection",
+            "inspector",
+            "rejection",
+            "subject",
+            "trajectory"
+          ],
+          "answer": "subject",
+          "explanationTr": "Balinaların yaşamı belgeselin 'konusu'dur."
+        }
+      ]
+    },
+    {
+      "key": "subjective-adjective",
+      "lemma": "subjective",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "subject-noun",
+      "highlight": "ject",
+      "formationTr": "subject + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "öznel"
+      ],
+      "examples": [
+        {
+          "en": "Beauty is a subjective matter.",
+          "tr": "Güzellik öznel bir konudur."
+        },
+        {
+          "en": "Pain is subjective, so it is difficult to measure.",
+          "tr": "Ağrı özneldir, bu yüzden ölçmesi zordur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "subjective-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Judging a painting is highly ____, since each viewer reacts to it according to personal taste.",
+          "options": [
+            "competitive",
+            "destructive",
+            "subjective",
+            "objective",
+            "productive"
+          ],
+          "answer": "subjective",
+          "explanationTr": "Kişisel zevke göre değişen değerlendirme 'öznel'dir; 'objective' bunun zıddıdır."
+        },
+        {
+          "key": "subjective-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Beauty is ____: what one person finds lovely, another may find ugly.",
+          "options": [
+            "objective",
+            "subjective",
+            "permanent",
+            "identical",
+            "effective"
+          ],
+          "answer": "subjective",
+          "explanationTr": "Kişiden kişiye değişen şey 'öznel'dir. objective 'nesnel' tam tersidir."
+        },
+        {
+          "key": "subjective-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Wine tasting is highly ____; two experts may give the same bottle very different marks.",
+          "options": [
+            "collective",
+            "objective",
+            "subjective",
+            "protective",
+            "visible"
+          ],
+          "answer": "subjective",
+          "explanationTr": "Aynı şişeye farklı puan verilmesi değerlendirmenin 'öznel' olduğunu gösterir. objective tersidir."
+        }
+      ]
+    },
+    {
+      "key": "subject-adjective",
+      "lemma": "subject",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "subject-noun",
+      "highlight": "ject",
+      "formationTr": "sub- (altına) + ject (atmak)",
+      "literalTr": "altına konmuş",
+      "meaningsTr": [
+        "(to ile) tabi",
+        "maruz kalabilen"
+      ],
+      "examples": [
+        {
+          "en": "All prices are subject to change.",
+          "tr": "Tüm fiyatlar değişikliğe tabidir."
+        },
+        {
+          "en": "The island is subject to strong winds.",
+          "tr": "Ada güçlü rüzgârlara maruz kalır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "subject-adjective-q1",
+          "type": "preposition",
+          "prompt": "Flight times are subject ____ change without notice.",
+          "options": [
+            "of",
+            "with",
+            "to",
+            "by",
+            "for"
+          ],
+          "answer": "to",
+          "explanationTr": "'subject to' bir şeye tabi olmak demektir: subject to change (değişebilir)."
+        },
+        {
+          "key": "subject-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The agreement is ____ to approval by the shareholders, who will vote on it next week.",
+          "options": [
+            "opposite",
+            "similar",
+            "object",
+            "subject",
+            "equal"
+          ],
+          "answer": "subject",
+          "explanationTr": "'subject to approval': onaya tabi. Hissedarlar daha oy vermemiştir."
+        },
+        {
+          "key": "subject-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Goods brought into the country are ____ to a tax of twenty per cent.",
+          "options": [
+            "grateful",
+            "indifferent",
+            "subject",
+            "superior",
+            "accustomed"
+          ],
+          "answer": "subject",
+          "explanationTr": "'be subject to a tax': vergiye tabi olmak. Diğer sıfatlar da to alır ama anlamları uymaz."
+        }
+      ]
+    },
+    {
+      "key": "project-noun",
+      "lemma": "project",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ject",
+      "formationTr": "pro- (ileri) + ject (atmak)",
+      "literalTr": "ileri atılan şey",
+      "meaningsTr": [
+        "proje"
+      ],
+      "examples": [
+        {
+          "en": "The research project will last three years.",
+          "tr": "Araştırma projesi üç yıl sürecek."
+        },
+        {
+          "en": "The students are working on a group project.",
+          "tr": "Öğrenciler bir grup projesi üzerinde çalışıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "project-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The irrigation ____, which will bring water to forty villages, is expected to be completed in two years.",
+          "options": [
+            "profit",
+            "protest",
+            "project",
+            "prophet",
+            "proverb"
+          ],
+          "answer": "project",
+          "explanationTr": "Köylere su getirecek ve iki yılda bitecek olan şey bir 'proje'dir."
+        },
+        {
+          "key": "project-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The bridge ____ cost twice as much as planned and was completed three years late.",
+          "options": [
+            "project",
+            "product",
+            "protest",
+            "prospect",
+            "process"
+          ],
+          "answer": "project",
+          "explanationTr": "Planlanandan pahalıya çıkan ve geç biten şey köprü 'projesi'dir."
+        },
+        {
+          "key": "project-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The housing ____ was cancelled halfway through because the city had run out of money.",
+          "options": [
+            "protest",
+            "prospect",
+            "object",
+            "subject",
+            "project"
+          ],
+          "answer": "project",
+          "explanationTr": "Yarıda iptal edilen, konut 'projesi'dir."
+        }
+      ]
+    },
+    {
+      "key": "project-verb",
+      "lemma": "project",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ject",
+      "formationTr": "pro- (ileri) + ject (atmak)",
+      "literalTr": "ileri atmak",
+      "meaningsTr": [
+        "(geleceğe dair) tahmin etmek",
+        "yansıtmak"
+      ],
+      "examples": [
+        {
+          "en": "The population is projected to reach ten million by 2040.",
+          "tr": "Nüfusun 2040'a kadar on milyona ulaşacağı tahmin ediliyor."
+        },
+        {
+          "en": "The film was projected onto a white wall.",
+          "tr": "Film beyaz bir duvara yansıtıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "project-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Sales are ____ to double next year, according to the company's latest forecast.",
+          "options": [
+            "projected",
+            "promoted",
+            "prescribed",
+            "prohibited",
+            "protected"
+          ],
+          "answer": "projected",
+          "explanationTr": "forecast 'tahmin' demektir. Satışların ikiye katlanacağı 'öngörülmektedir': be projected to do."
+        },
+        {
+          "key": "project-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The lighthouse ____ a strong beam of light far out to sea.",
+          "options": [
+            "objects",
+            "projects",
+            "rejects",
+            "subjects",
+            "injects"
+          ],
+          "answer": "projects",
+          "explanationTr": "Deniz feneri ışığı uzağa 'yansıtır, gönderir'. pro- 'ileri', ject 'atmak' demektir."
+        },
+        {
+          "key": "project-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Economists ____ that inflation will fall to four per cent next year.",
+          "options": [
+            "eject",
+            "project",
+            "inject",
+            "subject",
+            "reject"
+          ],
+          "answer": "project",
+          "explanationTr": "Gelecek yıl için rakam verildiğine göre ekonomistler 'tahmin ediyor, öngörüyor'."
+        }
+      ]
+    },
+    {
+      "key": "projection-noun",
+      "lemma": "projection",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "project-verb",
+      "highlight": "ject",
+      "formationTr": "project + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tahmin, öngörü",
+        "yansıtma"
+      ],
+      "examples": [
+        {
+          "en": "According to the latest projections, sales will double.",
+          "tr": "Son tahminlere göre satışlar ikiye katlanacak."
+        },
+        {
+          "en": "The projection of the image requires a dark room.",
+          "tr": "Görüntünün yansıtılması karanlık bir oda gerektirir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "projection-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Current ____ suggest that sea levels will rise by half a metre before the end of the century.",
+          "options": [
+            "proportions",
+            "projections",
+            "promotions",
+            "provisions",
+            "professions"
+          ],
+          "answer": "projections",
+          "explanationTr": "Yüzyıl sonu için verilen bilgi bir 'tahmin, öngörü'dür."
+        },
+        {
+          "key": "projection-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The company's sales ____ for next year is based on the figures of the past five years.",
+          "options": [
+            "rejection",
+            "injection",
+            "objection",
+            "protection",
+            "projection"
+          ],
+          "answer": "projection",
+          "explanationTr": "Geçmiş rakamlara dayanarak gelecek yıl için yapılan şey satış 'tahmini'dir."
+        },
+        {
+          "key": "projection-noun-q3",
+          "type": "vocabulary",
+          "prompt": "According to population ____, one in three people in the country will be over 65 by 2050.",
+          "options": [
+            "projections",
+            "objections",
+            "injections",
+            "subjects",
+            "rejections"
+          ],
+          "answer": "projections",
+          "explanationTr": "2050 için verilen oran bir 'öngörü'dür: population projections."
+        }
+      ]
+    },
+    {
+      "key": "eject-verb",
+      "lemma": "eject",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "ject",
+      "formationTr": "e- (dışarı) + ject (atmak)",
+      "literalTr": "dışarı atmak",
+      "meaningsTr": [
+        "dışarı atmak",
+        "fırlatmak"
+      ],
+      "examples": [
+        {
+          "en": "The volcano ejected ash and hot gas.",
+          "tr": "Yanardağ kül ve sıcak gaz fırlattı."
+        },
+        {
+          "en": "Two fans were ejected from the stadium.",
+          "tr": "İki taraftar stadyumdan atıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "eject-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Press this button and the old computer will ____ the disc.",
+          "options": [
+            "elect",
+            "examine",
+            "enjoy",
+            "enrich",
+            "eject"
+          ],
+          "answer": "eject",
+          "explanationTr": "Düğmeye basınca bilgisayar diski 'dışarı çıkarır': e- 'dışarı', ject 'atmak'."
+        },
+        {
+          "key": "eject-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The pilot ____ safely from the plane seconds before it hit the ground.",
+          "options": [
+            "projected",
+            "injected",
+            "objected",
+            "ejected",
+            "rejected"
+          ],
+          "answer": "ejected",
+          "explanationTr": "Pilot uçak çakılmadan 'kendini dışarı fırlatmıştır'. e- 'dışarı', ject 'atmak' demektir."
+        },
+        {
+          "key": "eject-verb-q3",
+          "type": "vocabulary",
+          "prompt": "When the volcano erupted, it ____ huge amounts of ash and rock into the air.",
+          "options": [
+            "subjected",
+            "injected",
+            "ejected",
+            "rejected",
+            "objected"
+          ],
+          "answer": "ejected",
+          "explanationTr": "Yanardağ kül ve kayayı havaya 'fırlatmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "trajectory-noun",
+      "lemma": "trajectory",
+      "pos": "noun",
+      "level": "C2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "ject",
+      "formationTr": "tra- (trans-, öteye) + ject (atmak) + -ory",
+      "literalTr": "öteye atılanın yolu",
+      "meaningsTr": [
+        "yörünge",
+        "gidişat"
+      ],
+      "examples": [
+        {
+          "en": "The trajectory of the rocket was calculated by computer.",
+          "tr": "Roketin yörüngesi bilgisayarla hesaplandı."
+        },
+        {
+          "en": "The study followed the trajectory of the disease over ten years.",
+          "tr": "Çalışma, hastalığın on yıllık gidişatını izledi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "trajectory-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Scientists calculated the ____ of the asteroid and concluded that it would not hit the Earth.",
+          "options": [
+            "trajectory",
+            "laboratory",
+            "dormitory",
+            "territory",
+            "inventory"
+          ],
+          "answer": "trajectory",
+          "explanationTr": "Asteroidin çarpıp çarpmayacağı 'yörüngesi' hesaplanarak bulunur."
+        },
+        {
+          "key": "trajectory-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ of the ball depends on the speed and the angle at which it is kicked.",
+          "options": [
+            "laboratory",
+            "territory",
+            "directory",
+            "trajectory",
+            "inventory"
+          ],
+          "answer": "trajectory",
+          "explanationTr": "Hız ve açıya bağlı olan şey topun havada çizdiği 'yörünge'dir."
+        },
+        {
+          "key": "trajectory-noun-q3",
+          "type": "vocabulary",
+          "prompt": "If the economy stays on its current ____, unemployment will be halved within four years.",
+          "options": [
+            "territory",
+            "inventory",
+            "trajectory",
+            "victory",
+            "directory"
+          ],
+          "answer": "trajectory",
+          "explanationTr": "'on its current trajectory': bugünkü gidişatıyla. Buna bakarak dört yıl sonrası öngörülüyor."
+        }
+      ]
+    },
+    {
+      "key": "conjecture-noun",
+      "lemma": "conjecture",
+      "pos": "noun",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "ject",
+      "formationTr": "con- (birlikte) + ject (atmak) + -ure (isim yapar)",
+      "literalTr": "bir araya atılan düşünce",
+      "meaningsTr": [
+        "varsayım, tahmin"
+      ],
+      "examples": [
+        {
+          "en": "His theory is pure conjecture.",
+          "tr": "Kuramı tamamen varsayımdan ibaret."
+        },
+        {
+          "en": "The origin of the word is a matter of conjecture.",
+          "tr": "Kelimenin kökeni tahmin konusudur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conjecture-noun-q1",
+          "type": "vocabulary",
+          "prompt": "As no written records survive, any claim about the king's death is pure ____.",
+          "options": [
+            "agriculture",
+            "conjecture",
+            "departure",
+            "architecture",
+            "furniture"
+          ],
+          "answer": "conjecture",
+          "explanationTr": "Yazılı kayıt yoksa iddialar yalnızca 'varsayım'dır."
+        },
+        {
+          "key": "conjecture-noun-q2",
+          "type": "vocabulary",
+          "prompt": "What caused the ship to sink is still a matter of ____, since the wreck has never been found.",
+          "options": [
+            "certainty",
+            "structure",
+            "agriculture",
+            "lecture",
+            "conjecture"
+          ],
+          "answer": "conjecture",
+          "explanationTr": "Batık bulunmadığı için neden yalnızca 'tahmin' konusudur. certainty 'kesinlik' tersi olurdu."
+        },
+        {
+          "key": "conjecture-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The scientist's ____ was finally proved correct when new data became available twenty years later.",
+          "options": [
+            "furniture",
+            "conjecture",
+            "creature",
+            "signature",
+            "departure"
+          ],
+          "answer": "conjecture",
+          "explanationTr": "Yirmi yıl sonra doğrulanan şey bilim insanının 'varsayımı'dır."
+        }
+      ]
+    }
+  ]
+}

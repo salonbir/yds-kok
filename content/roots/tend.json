@@ -1,0 +1,1399 @@
+{
+  "key": "tend",
+  "form": "tend / tens / tent",
+  "meaningTr": "germek, uzatmak",
+  "origin": "Latince tendere (tens-, tent-): germek, uzatmak",
+  "order": 20,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "ten",
+      "reasonTr": "'On' sayısı Cermen dillerinden gelir. Germek anlamıyla ilgisi yoktur."
+    },
+    {
+      "word": "content",
+      "reasonTr": "Latince continere (içinde tutmak) fiilinden gelir. 'tent' harfleri vardır ama ailesi tain / ten köküdür."
+    }
+  ],
+  "words": [
+    {
+      "key": "tend-verb",
+      "lemma": "tend",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tend",
+      "formationTr": "tend (uzanmak)",
+      "literalTr": "bir yöne uzanmak",
+      "meaningsTr": [
+        "eğiliminde olmak"
+      ],
+      "examples": [
+        {
+          "en": "People tend to eat more in winter.",
+          "tr": "İnsanlar kışın daha çok yeme eğilimindedir."
+        },
+        {
+          "en": "He tends to forget names.",
+          "tr": "İsimleri genellikle unutur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "tend-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Women ____ to live longer than men in almost every country.",
+          "options": [
+            "attend",
+            "extend",
+            "intend",
+            "tend",
+            "pretend"
+          ],
+          "answer": "tend",
+          "explanationTr": "'tend to do something': genellikle bir şey yapmak. pretend 'numara yapmak' demektir."
+        },
+        {
+          "key": "tend-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Prices ____ to rise when there is a shortage of goods.",
+          "options": [
+            "pretend",
+            "extend",
+            "attend",
+            "tend",
+            "contend"
+          ],
+          "answer": "tend",
+          "explanationTr": "Mal azalınca fiyatlar yükselme 'eğilimindedir'."
+        },
+        {
+          "key": "tend-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Children who are read to every day ____ to do better at school.",
+          "options": [
+            "intend",
+            "pretend",
+            "depend",
+            "attend",
+            "tend"
+          ],
+          "answer": "tend",
+          "explanationTr": "Her gün kitap okunan çocuklar 'genellikle' daha başarılı olur."
+        }
+      ]
+    },
+    {
+      "key": "tendency-noun",
+      "lemma": "tendency",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "tend-verb",
+      "highlight": "tend",
+      "formationTr": "tend + -ency (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "eğilim"
+      ],
+      "examples": [
+        {
+          "en": "He has a tendency to talk too much.",
+          "tr": "Çok konuşma eğilimi var."
+        },
+        {
+          "en": "There is a growing tendency to work from home.",
+          "tr": "Evden çalışma eğilimi artıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "tendency-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Metal bridges have a ____ to expand slightly in hot weather.",
+          "options": [
+            "deficiency",
+            "currency",
+            "tendency",
+            "presidency",
+            "frequency"
+          ],
+          "answer": "tendency",
+          "explanationTr": "Metalin sıcakta genleşme 'eğilimi' vardır. frequency 'sıklık' demektir."
+        },
+        {
+          "key": "tendency-noun-q2",
+          "type": "vocabulary",
+          "prompt": "She must control her ____ to interrupt people while they are speaking.",
+          "options": [
+            "agency",
+            "tendency",
+            "urgency",
+            "currency",
+            "efficiency"
+          ],
+          "answer": "tendency",
+          "explanationTr": "Söz kesme 'eğilimini' denetlemesi gerekiyor."
+        },
+        {
+          "key": "tendency-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The study found a ____ among young adults to marry later than their parents did.",
+          "options": [
+            "tendency",
+            "frequency",
+            "sufficiency",
+            "presidency",
+            "currency"
+          ],
+          "answer": "tendency",
+          "explanationTr": "Gençlerde daha geç evlenme 'eğilimi' bulunmuştur."
+        }
+      ]
+    },
+    {
+      "key": "extend-verb",
+      "lemma": "extend",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tend",
+      "formationTr": "ex- (dışarı) + tend (uzatmak)",
+      "literalTr": "dışarı uzatmak",
+      "meaningsTr": [
+        "uzatmak, genişletmek",
+        "uzanmak"
+      ],
+      "examples": [
+        {
+          "en": "They extended the deadline by a week.",
+          "tr": "Son tarihi bir hafta uzattılar."
+        },
+        {
+          "en": "The desert extends for hundreds of kilometres.",
+          "tr": "Çöl yüzlerce kilometre uzanır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "extend-verb-q1",
+          "type": "vocabulary",
+          "prompt": "I asked the embassy to ____ my visa for another three months.",
+          "options": [
+            "attend",
+            "pretend",
+            "extend",
+            "tend",
+            "intend"
+          ],
+          "answer": "extend",
+          "explanationTr": "Vizenin süresi üç ay daha 'uzatılır'. attend 'katılmak' demektir."
+        },
+        {
+          "key": "extend-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The underground line will be ____ to the airport by next summer.",
+          "options": [
+            "intended",
+            "attended",
+            "exceeded",
+            "pretended",
+            "extended"
+          ],
+          "answer": "extended",
+          "explanationTr": "Metro hattı havaalanına kadar 'uzatılacaktır'."
+        },
+        {
+          "key": "extend-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The influence of the Romans ____ far beyond the borders of Italy.",
+          "options": [
+            "tended",
+            "extended",
+            "attended",
+            "pretended",
+            "intended"
+          ],
+          "answer": "extended",
+          "explanationTr": "Roma'nın etkisi İtalya sınırlarının ötesine 'uzanmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "extension-noun",
+      "lemma": "extension",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "extend-verb",
+      "highlight": "tens",
+      "formationTr": "ex- (dışarı) + tens (uzatılmış) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "uzatma",
+        "ek bölüm"
+      ],
+      "examples": [
+        {
+          "en": "The student asked for an extension.",
+          "tr": "Öğrenci ek süre istedi."
+        },
+        {
+          "en": "They built an extension to the kitchen.",
+          "tr": "Mutfağa bir ek bölüm yaptılar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "extension-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The hospital is building an ____ with room for fifty more beds.",
+          "options": [
+            "extension",
+            "attention",
+            "exception",
+            "intention",
+            "expression"
+          ],
+          "answer": "extension",
+          "explanationTr": "Elli yatak daha alacak 'ek bölüm' yapılıyor. intention 'niyet' demektir."
+        },
+        {
+          "key": "extension-noun-q2",
+          "type": "vocabulary",
+          "prompt": "She was ill last week, so the professor gave her a two-day ____ for her essay.",
+          "options": [
+            "tension",
+            "intention",
+            "exclusion",
+            "extension",
+            "expansion"
+          ],
+          "answer": "extension",
+          "explanationTr": "Hasta olduğu için ödevine iki günlük 'ek süre' verilmiştir."
+        },
+        {
+          "key": "extension-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ of the railway to the coast brought thousands of tourists to the area.",
+          "options": [
+            "extension",
+            "exception",
+            "intention",
+            "tension",
+            "attention"
+          ],
+          "answer": "extension",
+          "explanationTr": "Demiryolunun kıyıya kadar 'uzatılması' turist getirmiştir."
+        }
+      ]
+    },
+    {
+      "key": "extensive-adjective",
+      "lemma": "extensive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "extend-verb",
+      "highlight": "tens",
+      "formationTr": "ex- (dışarı) + tens (uzatılmış) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "geniş, kapsamlı"
+      ],
+      "examples": [
+        {
+          "en": "The storm caused extensive damage.",
+          "tr": "Fırtına geniş çaplı hasara yol açtı."
+        },
+        {
+          "en": "She has extensive knowledge of plants.",
+          "tr": "Bitkiler hakkında geniş bilgisi var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "extensive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "After ____ research lasting ten years, the team finally developed a vaccine.",
+          "options": [
+            "brief",
+            "extensive",
+            "defensive",
+            "reluctant",
+            "offensive"
+          ],
+          "answer": "extensive",
+          "explanationTr": "On yıl süren araştırma 'kapsamlı'dır. brief 'kısa' demektir."
+        },
+        {
+          "key": "extensive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The palace is surrounded by ____ gardens covering more than sixty hectares.",
+          "options": [
+            "defensive",
+            "intense",
+            "narrow",
+            "expressive",
+            "extensive"
+          ],
+          "answer": "extensive",
+          "explanationTr": "Altmış hektarı aşan bahçeler 'geniş'tir."
+        },
+        {
+          "key": "extensive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The scandal received ____ coverage in the press, appearing on every front page.",
+          "options": [
+            "limited",
+            "tense",
+            "offensive",
+            "extensive",
+            "exclusive"
+          ],
+          "answer": "extensive",
+          "explanationTr": "Her ön sayfada yer aldığına göre haber 'geniş' yer bulmuştur. limited 'sınırlı' tersidir."
+        }
+      ]
+    },
+    {
+      "key": "extensively-adverb",
+      "lemma": "extensively",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "extensive-adjective",
+      "highlight": "tens",
+      "formationTr": "extensive + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "geniş çapta, kapsamlı biçimde"
+      ],
+      "examples": [
+        {
+          "en": "He has travelled extensively in Africa.",
+          "tr": "Afrika'da çok gezdi."
+        },
+        {
+          "en": "The topic has been studied extensively.",
+          "tr": "Konu kapsamlı biçimde incelendi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "extensively-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The old theatre was ____ repaired after the fire and now looks completely new.",
+          "options": [
+            "slightly",
+            "barely",
+            "extensively",
+            "rarely",
+            "offensively"
+          ],
+          "answer": "extensively",
+          "explanationTr": "Tümüyle yeni göründüğüne göre tiyatro 'kapsamlı biçimde' onarılmıştır."
+        },
+        {
+          "key": "extensively-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "Olive oil is used ____ in Mediterranean cooking, from salads to desserts.",
+          "options": [
+            "extensively",
+            "tensely",
+            "rarely",
+            "hardly",
+            "expensively"
+          ],
+          "answer": "extensively",
+          "explanationTr": "Salatadan tatlıya her yerde kullanıldığına göre 'yaygın olarak' kullanılır."
+        },
+        {
+          "key": "extensively-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "She has written ____ on the subject, publishing twelve books and dozens of articles.",
+          "options": [
+            "defensively",
+            "intensely",
+            "scarcely",
+            "briefly",
+            "extensively"
+          ],
+          "answer": "extensively",
+          "explanationTr": "On iki kitap yazan kişi konuda 'çok, geniş biçimde' yazmıştır."
+        }
+      ]
+    },
+    {
+      "key": "extent-noun",
+      "lemma": "extent",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "extend-verb",
+      "highlight": "tent",
+      "formationTr": "ex- (dışarı) + tent (uzatılmış)",
+      "literalTr": "uzanılan yer",
+      "meaningsTr": [
+        "derece, ölçü",
+        "kapsam"
+      ],
+      "examples": [
+        {
+          "en": "We do not yet know the extent of the damage.",
+          "tr": "Hasarın boyutunu henüz bilmiyoruz."
+        },
+        {
+          "en": "To some extent, I agree with you.",
+          "tr": "Bir dereceye kadar sana katılıyorum."
+        }
+      ],
+      "questions": [
+        {
+          "key": "extent-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The report shows the ____ to which children are influenced by advertising.",
+          "options": [
+            "intent",
+            "content",
+            "extent",
+            "event",
+            "accent"
+          ],
+          "answer": "extent",
+          "explanationTr": "'the extent to which': ne ölçüde. Reklamın etkisinin derecesi anlatılıyor."
+        },
+        {
+          "key": "extent-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Only when the smoke cleared did people see the full ____ of the destruction.",
+          "options": [
+            "comment",
+            "extent",
+            "intent",
+            "extension",
+            "accent"
+          ],
+          "answer": "extent",
+          "explanationTr": "Duman dağılınca yıkımın tam 'boyutu' görülmüştür."
+        },
+        {
+          "key": "extent-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He exaggerated to such an ____ that nobody believed him any more.",
+          "options": [
+            "attempt",
+            "event",
+            "intent",
+            "extent",
+            "accident"
+          ],
+          "answer": "extent",
+          "explanationTr": "'to such an extent that': öyle bir dereceye kadar ki."
+        }
+      ]
+    },
+    {
+      "key": "intend-verb",
+      "lemma": "intend",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tend",
+      "formationTr": "in- (-e doğru) + tend (uzanmak)",
+      "literalTr": "-e doğru uzanmak",
+      "meaningsTr": [
+        "niyet etmek, amaçlamak"
+      ],
+      "examples": [
+        {
+          "en": "I intend to study abroad next year.",
+          "tr": "Gelecek yıl yurt dışında okumaya niyetliyim."
+        },
+        {
+          "en": "The book is intended for beginners.",
+          "tr": "Kitap yeni başlayanlar için hazırlandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "intend-verb-q1",
+          "type": "vocabulary",
+          "prompt": "I did not ____ to hurt your feelings; it was only a joke.",
+          "options": [
+            "intend",
+            "pretend",
+            "extend",
+            "defend",
+            "attend"
+          ],
+          "answer": "intend",
+          "explanationTr": "Kırmaya 'niyet etmemiştir'. 'only a joke' ipucudur."
+        },
+        {
+          "key": "intend-verb-q2",
+          "type": "vocabulary",
+          "prompt": "These seats are ____ for elderly passengers and pregnant women.",
+          "options": [
+            "attended",
+            "intended",
+            "extended",
+            "pretended",
+            "offended"
+          ],
+          "answer": "intended",
+          "explanationTr": "'be intended for': ... için ayrılmış, tasarlanmış olmak."
+        },
+        {
+          "key": "intend-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The law was ____ to protect small shops, but it had the opposite effect.",
+          "options": [
+            "pretended",
+            "attended",
+            "intended",
+            "tended",
+            "extended"
+          ],
+          "answer": "intended",
+          "explanationTr": "Yasanın 'amacı' korumaktı, ama sonuç tersi oldu."
+        }
+      ]
+    },
+    {
+      "key": "intention-noun",
+      "lemma": "intention",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "intend-verb",
+      "highlight": "tent",
+      "formationTr": "in- (-e doğru) + tent (uzanma) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "niyet, amaç"
+      ],
+      "examples": [
+        {
+          "en": "It was not my intention to upset you.",
+          "tr": "Niyetim seni üzmek değildi."
+        },
+        {
+          "en": "He has no intention of selling the house.",
+          "tr": "Evi satmaya hiç niyeti yok."
+        }
+      ],
+      "questions": [
+        {
+          "key": "intention-noun-q1",
+          "type": "vocabulary",
+          "prompt": "She announced her ____ to run for president at a press conference.",
+          "options": [
+            "attention",
+            "tension",
+            "extension",
+            "intention",
+            "invention"
+          ],
+          "answer": "intention",
+          "explanationTr": "Başkan adayı olma 'niyetini' açıklamıştır. attention 'dikkat' demektir."
+        },
+        {
+          "key": "intention-noun-q2",
+          "type": "vocabulary",
+          "prompt": "His ____ were good, but his advice only made things worse.",
+          "options": [
+            "inventions",
+            "extensions",
+            "tensions",
+            "exceptions",
+            "intentions"
+          ],
+          "answer": "intentions",
+          "explanationTr": "'good intentions': iyi niyet. but, sonucun kötü olduğunu gösterir."
+        },
+        {
+          "key": "intention-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The company has no ____ of closing the plant, despite rumours in the press.",
+          "options": [
+            "attention",
+            "extension",
+            "tension",
+            "exception",
+            "intention"
+          ],
+          "answer": "intention",
+          "explanationTr": "'have no intention of doing something': bir şeyi yapmaya niyeti olmamak."
+        }
+      ]
+    },
+    {
+      "key": "intentionally-adverb",
+      "lemma": "intentionally",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "intention-noun",
+      "highlight": "tent",
+      "formationTr": "intention + -al (sıfat) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kasten, bilerek"
+      ],
+      "examples": [
+        {
+          "en": "I am sure he did not break it intentionally.",
+          "tr": "Onu bilerek kırmadığından eminim."
+        },
+        {
+          "en": "The question was intentionally difficult.",
+          "tr": "Soru bilerek zor hazırlanmıştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "intentionally-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "Police believe that the fire was started ____, as petrol was found at the scene.",
+          "options": [
+            "intentionally",
+            "unknowingly",
+            "accidentally",
+            "mistakenly",
+            "extensively"
+          ],
+          "answer": "intentionally",
+          "explanationTr": "Benzin bulunduğuna göre yangın 'kasten' çıkarılmıştır. accidentally 'kazara' tersidir."
+        },
+        {
+          "key": "intentionally-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The author ____ left the ending open so that readers could imagine their own.",
+          "options": [
+            "extensively",
+            "hardly",
+            "intentionally",
+            "unwillingly",
+            "accidentally"
+          ],
+          "answer": "intentionally",
+          "explanationTr": "Okur düşünsün diye son 'bilerek' açık bırakılmıştır."
+        },
+        {
+          "key": "intentionally-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "She ____ ignored his calls because she was still angry with him.",
+          "options": [
+            "accidentally",
+            "intentionally",
+            "tensely",
+            "unknowingly",
+            "mutually"
+          ],
+          "answer": "intentionally",
+          "explanationTr": "Kızgın olduğu için aramalara 'bilerek' yanıt vermemiştir."
+        }
+      ]
+    },
+    {
+      "key": "attend-verb",
+      "lemma": "attend",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tend",
+      "formationTr": "at- (-e doğru) + tend (uzanmak)",
+      "literalTr": "(dikkatini) -e uzatmak",
+      "meaningsTr": [
+        "katılmak, gitmek",
+        "ilgilenmek"
+      ],
+      "examples": [
+        {
+          "en": "More than a hundred people attended the meeting.",
+          "tr": "Toplantıya yüzden fazla kişi katıldı."
+        },
+        {
+          "en": "The nurse attended to the injured man.",
+          "tr": "Hemşire yaralı adamla ilgilendi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "attend-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Children in this country must ____ school until the age of sixteen.",
+          "options": [
+            "tend",
+            "pretend",
+            "intend",
+            "attend",
+            "extend"
+          ],
+          "answer": "attend",
+          "explanationTr": "'attend school': okula gitmek. intend 'niyet etmek' demektir."
+        },
+        {
+          "key": "attend-verb-q2",
+          "type": "vocabulary",
+          "prompt": "He could not ____ his brother's wedding because he was in hospital.",
+          "options": [
+            "extend",
+            "contend",
+            "intend",
+            "attend",
+            "pretend"
+          ],
+          "answer": "attend",
+          "explanationTr": "Hastanede olduğu için düğüne 'katılamamıştır'."
+        },
+        {
+          "key": "attend-verb-q3",
+          "type": "preposition",
+          "prompt": "I will join you later; I have some urgent business to attend ____ first.",
+          "options": [
+            "to",
+            "of",
+            "with",
+            "for",
+            "at"
+          ],
+          "answer": "to",
+          "explanationTr": "'attend to something': bir işle ilgilenmek. to olmadan fiil 'katılmak' demektir."
+        }
+      ]
+    },
+    {
+      "key": "attendance-noun",
+      "lemma": "attendance",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "attend-verb",
+      "highlight": "tend",
+      "formationTr": "attend + -ance (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "katılım, devam"
+      ],
+      "examples": [
+        {
+          "en": "Attendance at the lectures is compulsory.",
+          "tr": "Derslere devam zorunludur."
+        },
+        {
+          "en": "The attendance was lower than last year.",
+          "tr": "Katılım geçen yıldan düşüktü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "attendance-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The pupil's poor ____ worried his teachers: he had missed thirty days since September.",
+          "options": [
+            "distance",
+            "assistance",
+            "appearance",
+            "importance",
+            "attendance"
+          ],
+          "answer": "attendance",
+          "explanationTr": "Otuz gün gelmeyen öğrencinin 'devamı' kötüdür."
+        },
+        {
+          "key": "attendance-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Church ____ has fallen sharply, and many churches now stand empty.",
+          "options": [
+            "insurance",
+            "ignorance",
+            "attendance",
+            "acceptance",
+            "resistance"
+          ],
+          "answer": "attendance",
+          "explanationTr": "Kiliseler boş kaldığına göre kiliseye 'katılım, gitme' azalmıştır."
+        },
+        {
+          "key": "attendance-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Average ____ at the club's home matches rose to forty thousand this season.",
+          "options": [
+            "entrance",
+            "attendance",
+            "distance",
+            "performance",
+            "resistance"
+          ],
+          "answer": "attendance",
+          "explanationTr": "Maçlara gelen seyirci sayısı yani 'katılım' artmıştır."
+        }
+      ]
+    },
+    {
+      "key": "attention-noun",
+      "lemma": "attention",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "attend-verb",
+      "highlight": "tent",
+      "formationTr": "at- (-e doğru) + tent (uzanma) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "dikkat",
+        "ilgi"
+      ],
+      "examples": [
+        {
+          "en": "Pay attention to the road.",
+          "tr": "Dikkatini yola ver."
+        },
+        {
+          "en": "The baby needs constant attention.",
+          "tr": "Bebek sürekli ilgi ister."
+        }
+      ],
+      "questions": [
+        {
+          "key": "attention-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The bright colours of the flower attract the ____ of insects.",
+          "options": [
+            "tension",
+            "extension",
+            "intention",
+            "attention",
+            "exception"
+          ],
+          "answer": "attention",
+          "explanationTr": "'attract attention': dikkat çekmek. intention 'niyet' demektir."
+        },
+        {
+          "key": "attention-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The speaker tried to hold the students' ____ by telling funny stories.",
+          "options": [
+            "intention",
+            "attention",
+            "attraction",
+            "extension",
+            "tension"
+          ],
+          "answer": "attention",
+          "explanationTr": "Komik hikâyelerle öğrencilerin 'dikkati' canlı tutulur."
+        },
+        {
+          "key": "attention-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The article draws ____ to the difficult conditions in refugee camps.",
+          "options": [
+            "tension",
+            "intention",
+            "extension",
+            "invention",
+            "attention"
+          ],
+          "answer": "attention",
+          "explanationTr": "'draw attention to': -e dikkat çekmek."
+        }
+      ]
+    },
+    {
+      "key": "attentive-adjective",
+      "lemma": "attentive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "attention-noun",
+      "highlight": "tent",
+      "formationTr": "at- (-e doğru) + tent (uzanma) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "dikkatli",
+        "ilgili, nazik"
+      ],
+      "examples": [
+        {
+          "en": "The singer thanked the attentive audience.",
+          "tr": "Şarkıcı dikkatle dinleyen seyirciye teşekkür etti."
+        },
+        {
+          "en": "The staff were friendly and attentive.",
+          "tr": "Personel güler yüzlü ve ilgiliydi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "attentive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "A good listener is ____, noticing not only the words but also the tone of voice.",
+          "options": [
+            "intensive",
+            "extensive",
+            "attentive",
+            "careless",
+            "offensive"
+          ],
+          "answer": "attentive",
+          "explanationTr": "Ses tonunu bile fark eden dinleyici 'dikkatli'dir. careless 'dikkatsiz' tersidir."
+        },
+        {
+          "key": "attentive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The waiter was so ____ that our glasses were never empty.",
+          "options": [
+            "attentive",
+            "inactive",
+            "forgetful",
+            "extensive",
+            "tentative"
+          ],
+          "answer": "attentive",
+          "explanationTr": "Bardakları hiç boş bırakmayan garson 'ilgili'dir."
+        },
+        {
+          "key": "attentive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Pupils are usually more ____ in the morning than after lunch, when they feel sleepy.",
+          "options": [
+            "attentive",
+            "extensive",
+            "offensive",
+            "passive",
+            "inattentive"
+          ],
+          "answer": "attentive",
+          "explanationTr": "Uykulu olmanın karşısına 'dikkatli' olmak konuyor."
+        }
+      ]
+    },
+    {
+      "key": "intense-adjective",
+      "lemma": "intense",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tens",
+      "formationTr": "in- (-e doğru) + tens (gerilmiş) + -e",
+      "literalTr": "iyice gerilmiş",
+      "meaningsTr": [
+        "şiddetli, yoğun"
+      ],
+      "examples": [
+        {
+          "en": "The heat in the desert is intense.",
+          "tr": "Çöldeki sıcak çok şiddetlidir."
+        },
+        {
+          "en": "He was under intense pressure at work.",
+          "tr": "İşte yoğun baskı altındaydı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "intense-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The pain was so ____ that she could not speak or move.",
+          "options": [
+            "extensive",
+            "slight",
+            "intense",
+            "mild",
+            "timid"
+          ],
+          "answer": "intense",
+          "explanationTr": "Konuşturmayan ağrı 'şiddetli'dir. mild ve slight 'hafif' demektir."
+        },
+        {
+          "key": "intense-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "After hours of ____ fighting, the soldiers finally took control of the bridge.",
+          "options": [
+            "mild",
+            "intent",
+            "tender",
+            "extinct",
+            "intense"
+          ],
+          "answer": "intense",
+          "explanationTr": "Saatler süren 'şiddetli' çatışmadan söz ediliyor."
+        },
+        {
+          "key": "intense-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Competition for places at the school is ____, with twenty applicants for each one.",
+          "options": [
+            "intent",
+            "intense",
+            "absent",
+            "weak",
+            "tender"
+          ],
+          "answer": "intense",
+          "explanationTr": "Bir yere yirmi başvuru varsa rekabet 'yoğun'dur."
+        }
+      ]
+    },
+    {
+      "key": "intensive-adjective",
+      "lemma": "intensive",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "intense-adjective",
+      "highlight": "tens",
+      "formationTr": "intense + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yoğun, sıkı (kısa sürede çok çalışma)"
+      ],
+      "examples": [
+        {
+          "en": "She took an intensive English course.",
+          "tr": "Yoğun bir İngilizce kursuna gitti."
+        },
+        {
+          "en": "The patient is still in intensive care.",
+          "tr": "Hasta hâlâ yoğun bakımda."
+        }
+      ],
+      "questions": [
+        {
+          "key": "intensive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "After four weeks of ____ training, eight hours a day, the recruits were ready.",
+          "options": [
+            "addictive",
+            "elusive",
+            "defective",
+            "intensive",
+            "inactive"
+          ],
+          "answer": "intensive",
+          "explanationTr": "Dört hafta boyunca günde sekiz saat eğitim 'yoğun' eğitimdir."
+        },
+        {
+          "key": "intensive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The injured driver was taken to the ____ care unit in a critical condition.",
+          "options": [
+            "extensive",
+            "inclusive",
+            "defensive",
+            "intensive",
+            "attentive"
+          ],
+          "answer": "intensive",
+          "explanationTr": "'intensive care unit': yoğun bakım ünitesi."
+        },
+        {
+          "key": "intensive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "____ farming produces a great deal of food from a small area of land.",
+          "options": [
+            "Intensive",
+            "Attentive",
+            "Offensive",
+            "Passive",
+            "Defensive"
+          ],
+          "answer": "Intensive",
+          "explanationTr": "Küçük alandan çok ürün alan tarım 'yoğun' tarımdır."
+        }
+      ]
+    },
+    {
+      "key": "intensity-noun",
+      "lemma": "intensity",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "intense-adjective",
+      "highlight": "tens",
+      "formationTr": "intense + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "şiddet, yoğunluk"
+      ],
+      "examples": [
+        {
+          "en": "The storm grew in intensity during the night.",
+          "tr": "Fırtına gece boyunca şiddetlendi."
+        },
+        {
+          "en": "You can change the intensity of the light.",
+          "tr": "Işığın şiddetini değiştirebilirsiniz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "intensity-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of an earthquake is felt most strongly near its centre.",
+          "options": [
+            "quantity",
+            "intensity",
+            "density",
+            "identity",
+            "university"
+          ],
+          "answer": "intensity",
+          "explanationTr": "Merkeze yakın yerde depremin 'şiddeti' daha çok hissedilir. identity 'kimlik' demektir."
+        },
+        {
+          "key": "intensity-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Runners should increase the ____ of their training gradually to avoid injury.",
+          "options": [
+            "necessity",
+            "electricity",
+            "intensity",
+            "publicity",
+            "identity"
+          ],
+          "answer": "intensity",
+          "explanationTr": "Sakatlanmamak için antrenmanın 'yoğunluğu' yavaş yavaş artırılır."
+        },
+        {
+          "key": "intensity-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The fire burned with such ____ that even the metal doors melted.",
+          "options": [
+            "simplicity",
+            "identity",
+            "generosity",
+            "density",
+            "intensity"
+          ],
+          "answer": "intensity",
+          "explanationTr": "Metali eriten yangın büyük bir 'şiddetle' yanmıştır."
+        }
+      ]
+    },
+    {
+      "key": "tense-adjective",
+      "lemma": "tense",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tens",
+      "formationTr": "tens (gerilmiş) + -e",
+      "literalTr": "gerilmiş",
+      "meaningsTr": [
+        "gergin"
+      ],
+      "examples": [
+        {
+          "en": "She was tense before the exam.",
+          "tr": "Sınavdan önce gergindi."
+        },
+        {
+          "en": "The muscles in his neck were tense.",
+          "tr": "Boynundaki kaslar gergindi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "tense-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The atmosphere in the room was ____ as everyone waited for the jury's decision.",
+          "options": [
+            "dense",
+            "tender",
+            "relaxed",
+            "extinct",
+            "tense"
+          ],
+          "answer": "tense",
+          "explanationTr": "Kararı bekleyenlerin olduğu ortam 'gergin'dir. relaxed 'rahat' tersidir."
+        },
+        {
+          "key": "tense-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Take a deep breath and relax; you look very ____.",
+          "options": [
+            "tender",
+            "extensive",
+            "tense",
+            "dense",
+            "calm"
+          ],
+          "answer": "tense",
+          "explanationTr": "Rahatlaması söylenen kişi 'gergin' görünmektedir."
+        },
+        {
+          "key": "tense-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Relations between the two countries became ____ after the border was closed.",
+          "options": [
+            "friendly",
+            "tense",
+            "tender",
+            "dense",
+            "warm"
+          ],
+          "answer": "tense",
+          "explanationTr": "Sınır kapatılınca ilişkiler 'gerginleşir'."
+        }
+      ]
+    },
+    {
+      "key": "tension-noun",
+      "lemma": "tension",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "tense-adjective",
+      "highlight": "tens",
+      "formationTr": "tens (gerilmiş) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "gerginlik, gerilim"
+      ],
+      "examples": [
+        {
+          "en": "Humour can reduce tension in a meeting.",
+          "tr": "Mizah toplantıdaki gerginliği azaltabilir."
+        },
+        {
+          "en": "There is racial tension in the city.",
+          "tr": "Şehirde ırklar arası gerginlik var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "tension-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The visit of the foreign minister helped to ease the ____ between the two neighbours.",
+          "options": [
+            "tension",
+            "pension",
+            "attention",
+            "extension",
+            "intention"
+          ],
+          "answer": "tension",
+          "explanationTr": "'ease the tension': gerginliği azaltmak."
+        },
+        {
+          "key": "tension-noun-q2",
+          "type": "vocabulary",
+          "prompt": "If there is too much ____ in the rope, it will break.",
+          "options": [
+            "attention",
+            "extension",
+            "intention",
+            "tension",
+            "pension"
+          ],
+          "answer": "tension",
+          "explanationTr": "Aşırı 'gerilim' ipi koparır."
+        },
+        {
+          "key": "tension-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Massage can relieve the ____ in your shoulders after a long day at the computer.",
+          "options": [
+            "intention",
+            "tension",
+            "mention",
+            "extension",
+            "mission"
+          ],
+          "answer": "tension",
+          "explanationTr": "Masaj omuzlardaki 'gerginliği' giderir."
+        }
+      ]
+    },
+    {
+      "key": "pretend-verb",
+      "lemma": "pretend",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tend",
+      "formationTr": "pre- (öne) + tend (uzatmak)",
+      "literalTr": "öne (bir bahane) uzatmak",
+      "meaningsTr": [
+        "-mış gibi yapmak, numara yapmak"
+      ],
+      "examples": [
+        {
+          "en": "He pretended to be asleep.",
+          "tr": "Uyuyormuş gibi yaptı."
+        },
+        {
+          "en": "Let's pretend that we did not see it.",
+          "tr": "Onu görmemiş gibi yapalım."
+        }
+      ],
+      "questions": [
+        {
+          "key": "pretend-verb-q1",
+          "type": "vocabulary",
+          "prompt": "She did not like the present, but she ____ to be pleased with it.",
+          "options": [
+            "pretended",
+            "extended",
+            "attended",
+            "intended",
+            "tended"
+          ],
+          "answer": "pretended",
+          "explanationTr": "Beğenmediği hâlde sevinmiş 'gibi yapmıştır'."
+        },
+        {
+          "key": "pretend-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The thief entered the building by ____ to be a delivery man.",
+          "options": [
+            "extending",
+            "contending",
+            "attending",
+            "pretending",
+            "intending"
+          ],
+          "answer": "pretending",
+          "explanationTr": "Hırsız kendini kurye 'gibi göstererek' içeri girmiştir."
+        },
+        {
+          "key": "pretend-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Some animals ____ to be dead when they are attacked, and the enemy goes away.",
+          "options": [
+            "contend",
+            "attend",
+            "intend",
+            "extend",
+            "pretend"
+          ],
+          "answer": "pretend",
+          "explanationTr": "Saldırıya uğrayınca ölü 'taklidi yaparlar'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1200 @@
+{
+  "key": "ven",
+  "form": "ven / vent",
+  "meaningTr": "gelmek",
+  "origin": "Latince venire: gelmek",
+  "order": 2,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "ventilate",
+      "reasonTr": "Latince ventus (rüzgâr) kelimesinden gelir. 'vent' burada gelmek değil, havadır."
+    },
+    {
+      "word": "vendor",
+      "reasonTr": "Latince vendere (satmak) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "prevent-verb",
+      "lemma": "prevent",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vent",
+      "formationTr": "pre- (önce) + vent (gelmek)",
+      "literalTr": "önünden gelmek",
+      "meaningsTr": [
+        "önlemek",
+        "engel olmak"
+      ],
+      "examples": [
+        {
+          "en": "Regular exercise can prevent many heart problems.",
+          "tr": "Düzenli egzersiz birçok kalp sorununu önleyebilir."
+        },
+        {
+          "en": "Heavy snow prevented the rescue team from reaching the village.",
+          "tr": "Yoğun kar, kurtarma ekibinin köye ulaşmasını engelledi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "prevent-verb-q1",
+          "type": "preposition",
+          "prompt": "Strong winds prevented the ship ____ entering the harbour until the next morning.",
+          "options": [
+            "about",
+            "from",
+            "into",
+            "for",
+            "on"
+          ],
+          "answer": "from",
+          "explanationTr": "'prevent somebody/something from doing' kalıbı kullanılır: bir şeyin yapılmasını engellemek."
+        },
+        {
+          "key": "prevent-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Wearing a seat belt can ____ serious injuries in a car accident.",
+          "options": [
+            "intervene",
+            "provide",
+            "invent",
+            "cause",
+            "prevent"
+          ],
+          "answer": "prevent",
+          "explanationTr": "Emniyet kemeri ciddi yaralanmaları 'önler'. intervene doğrudan nesne almaz."
+        },
+        {
+          "key": "prevent-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The guards ____ journalists from entering the building where the leaders were meeting.",
+          "options": [
+            "permitted",
+            "encouraged",
+            "invited",
+            "prevented",
+            "persuaded"
+          ],
+          "answer": "prevented",
+          "explanationTr": "'prevent somebody from doing something' kalıbı. Diğer fiiller burada from ile kullanılmaz."
+        }
+      ]
+    },
+    {
+      "key": "prevention-noun",
+      "lemma": "prevention",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "prevent-verb",
+      "highlight": "vent",
+      "formationTr": "prevent + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "önleme",
+        "engelleme"
+      ],
+      "examples": [
+        {
+          "en": "The ministry spends more on disease prevention than on treatment.",
+          "tr": "Bakanlık, hastalıkları önlemeye tedaviden daha çok harcıyor."
+        },
+        {
+          "en": "Fire prevention is part of every engineer's training.",
+          "tr": "Yangını önleme, her mühendisin eğitiminin bir parçasıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "prevention-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Vaccination and clean water are the most effective tools for the ____ of infectious diseases.",
+          "options": [
+            "prevention",
+            "imitation",
+            "decoration",
+            "celebration",
+            "pronunciation"
+          ],
+          "answer": "prevention",
+          "explanationTr": "Aşı ve temiz su, bulaşıcı hastalıkların 'önlenmesi' için kullanılan araçlardır."
+        },
+        {
+          "key": "prevention-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Doctors say that ____ is better than cure, so they encourage healthy people to have regular check-ups.",
+          "options": [
+            "inflammation",
+            "prevention",
+            "invention",
+            "infection",
+            "convention"
+          ],
+          "answer": "prevention",
+          "explanationTr": "'Prevention is better than cure': önlemek tedavi etmekten iyidir. Sağlıklı insanların kontrole gitmesi önlemdir."
+        },
+        {
+          "key": "prevention-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The leaflet gives advice on fire ____, for example never leaving a hot pan alone in the kitchen.",
+          "options": [
+            "convention",
+            "reputation",
+            "prevention",
+            "attention",
+            "invention"
+          ],
+          "answer": "prevention",
+          "explanationTr": "Ocaktaki tavayı yalnız bırakmamak yangını 'önleme' tavsiyesidir: fire prevention."
+        }
+      ]
+    },
+    {
+      "key": "preventive-adjective",
+      "lemma": "preventive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "prevent-verb",
+      "highlight": "vent",
+      "formationTr": "prevent + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "önleyici",
+        "koruyucu"
+      ],
+      "examples": [
+        {
+          "en": "Preventive medicine aims to keep people from becoming ill.",
+          "tr": "Koruyucu hekimlik, insanların hastalanmasını önlemeyi amaçlar."
+        },
+        {
+          "en": "The airline carries out preventive maintenance every month.",
+          "tr": "Havayolu şirketi her ay önleyici bakım yapar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "preventive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Checking the brakes before they fail is a ____ measure that saves both money and lives.",
+          "options": [
+            "talkative",
+            "primitive",
+            "secretive",
+            "festive",
+            "preventive"
+          ],
+          "answer": "preventive",
+          "explanationTr": "Frenler bozulmadan önce yapılan kontrol 'önleyici' bir tedbirdir: preventive measure."
+        },
+        {
+          "key": "preventive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Vaccines are ____: they are given to healthy people so that they will not become ill later.",
+          "options": [
+            "preventive",
+            "talkative",
+            "inventive",
+            "destructive",
+            "addictive"
+          ],
+          "answer": "preventive",
+          "explanationTr": "Hastalanmamak için yapıldığına göre aşılar 'önleyici'dir. inventive 'yaratıcı' demektir."
+        },
+        {
+          "key": "preventive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Regular cleaning is a form of ____ maintenance that keeps machines from breaking down.",
+          "options": [
+            "defective",
+            "inventive",
+            "excessive",
+            "preventive",
+            "offensive"
+          ],
+          "answer": "preventive",
+          "explanationTr": "'preventive maintenance': arıza çıkmadan yapılan 'önleyici' bakım."
+        }
+      ]
+    },
+    {
+      "key": "invent-verb",
+      "lemma": "invent",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vent",
+      "formationTr": "in- (üzerine) + vent (gelmek)",
+      "literalTr": "üzerine gelmek, bulmak",
+      "meaningsTr": [
+        "icat etmek",
+        "uydurmak"
+      ],
+      "examples": [
+        {
+          "en": "The telescope was invented in the early seventeenth century.",
+          "tr": "Teleskop on yedinci yüzyılın başında icat edildi."
+        },
+        {
+          "en": "He invented an excuse for missing the seminar.",
+          "tr": "Seminere gelmeyişi için bir bahane uydurdu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "invent-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Before the microscope was ____, scientists had no idea that bacteria existed.",
+          "options": [
+            "forgiven",
+            "interviewed",
+            "invited",
+            "punished",
+            "invented"
+          ],
+          "answer": "invented",
+          "explanationTr": "Bakterilerin varlığı mikroskop 'icat edilene' kadar bilinmiyordu."
+        },
+        {
+          "key": "invent-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Alexander Graham Bell is usually given credit for ____ the telephone in 1876.",
+          "options": [
+            "discovering",
+            "inviting",
+            "inventing",
+            "investing",
+            "preventing"
+          ],
+          "answer": "inventing",
+          "explanationTr": "Telefon daha önce yoktu, yani 'icat edildi'. discover zaten var olan bir şeyi 'keşfetmek' demektir."
+        },
+        {
+          "key": "invent-verb-q3",
+          "type": "vocabulary",
+          "prompt": "He ____ an excuse about a sick relative because he did not want to admit that he had overslept.",
+          "options": [
+            "accepted",
+            "invested",
+            "prevented",
+            "discovered",
+            "invented"
+          ],
+          "answer": "invented",
+          "explanationTr": "invent burada 'uydurmak' demektir. Gerçeği söylemek istemediği için bahane uydurmuştur."
+        }
+      ]
+    },
+    {
+      "key": "invention-noun",
+      "lemma": "invention",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "invent-verb",
+      "highlight": "vent",
+      "formationTr": "invent + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "icat",
+        "buluş"
+      ],
+      "examples": [
+        {
+          "en": "The invention of printing made books much cheaper.",
+          "tr": "Matbaanın icadı kitapları çok ucuzlattı."
+        },
+        {
+          "en": "She applied for a patent to protect her invention.",
+          "tr": "Buluşunu korumak için patent başvurusu yaptı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "invention-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of the steam engine made it possible to run factories far from rivers.",
+          "options": [
+            "hesitation",
+            "intention",
+            "invitation",
+            "invention",
+            "reputation"
+          ],
+          "answer": "invention",
+          "explanationTr": "Fabrikaları nehirlerden bağımsız kılan şey buhar makinesinin 'icadı'dır. 'intention' (niyet) ile karıştırmayın."
+        },
+        {
+          "key": "invention-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Before the ____ of the printing press, books had to be copied by hand.",
+          "options": [
+            "invention",
+            "invasion",
+            "prevention",
+            "convention",
+            "intervention"
+          ],
+          "answer": "invention",
+          "explanationTr": "Matbaanın 'icadından' önce kitaplar elle çoğaltılıyordu."
+        },
+        {
+          "key": "invention-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The wheel is often described as the most important ____ in human history.",
+          "options": [
+            "convention",
+            "invention",
+            "infection",
+            "intention",
+            "invitation"
+          ],
+          "answer": "invention",
+          "explanationTr": "Tekerlek insanın bulduğu bir şeydir, yani 'icat'tır. intention 'niyet', convention 'gelenek' demektir."
+        }
+      ]
+    },
+    {
+      "key": "event-noun",
+      "lemma": "event",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vent",
+      "formationTr": "e- (dışarı) + vent (gelmek)",
+      "literalTr": "ortaya çıkan şey",
+      "meaningsTr": [
+        "olay",
+        "etkinlik"
+      ],
+      "examples": [
+        {
+          "en": "The book describes the events that led to the war.",
+          "tr": "Kitap, savaşa yol açan olayları anlatıyor."
+        },
+        {
+          "en": "The museum organises free events for children.",
+          "tr": "Müze, çocuklar için ücretsiz etkinlikler düzenliyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "event-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The eruption of the volcano was the most destructive natural ____ of the century.",
+          "options": [
+            "opinion",
+            "habit",
+            "event",
+            "advice",
+            "skill"
+          ],
+          "answer": "event",
+          "explanationTr": "Yanardağ patlaması bir doğa 'olayı'dır: natural event."
+        },
+        {
+          "key": "event-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The Olympic Games are one of the most-watched sporting ____ in the world.",
+          "options": [
+            "inventions",
+            "opinions",
+            "revenues",
+            "events",
+            "habits"
+          ],
+          "answer": "events",
+          "explanationTr": "'sporting event': spor etkinliği. Olimpiyatlar dünyanın en çok izlenen etkinliklerindendir."
+        },
+        {
+          "key": "event-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The old man could clearly remember the ____ of his childhood but not what he had eaten that morning.",
+          "options": [
+            "ornaments",
+            "revenues",
+            "events",
+            "audiences",
+            "instruments"
+          ],
+          "answer": "events",
+          "explanationTr": "Yaşlı adamın çocukluğundan hatırladığı şeyler 'olaylar'dır."
+        }
+      ]
+    },
+    {
+      "key": "eventual-adjective",
+      "lemma": "eventual",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "event-noun",
+      "highlight": "vent",
+      "formationTr": "event + -ual (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sonunda gerçekleşen",
+        "nihai"
+      ],
+      "examples": [
+        {
+          "en": "The delays led to the eventual cancellation of the project.",
+          "tr": "Gecikmeler, projenin sonunda iptal edilmesine yol açtı."
+        },
+        {
+          "en": "Nobody could predict the eventual winner of the election.",
+          "tr": "Seçimin nihai galibini kimse tahmin edemedi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "eventual-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Years of falling sales resulted in the ____ closure of the factory in 2019.",
+          "options": [
+            "curious",
+            "fluent",
+            "edible",
+            "eventual",
+            "polite"
+          ],
+          "answer": "eventual",
+          "explanationTr": "Yıllar süren düşüşün 'sonunda gelen' kapanış anlatılıyor. 'eventual' Türkçedeki 'evantüel' (olası) anlamına gelmez."
+        },
+        {
+          "key": "eventual-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Although he was last after the first lap, the Kenyan runner was the ____ winner of the race.",
+          "options": [
+            "eventual",
+            "gradual",
+            "mutual",
+            "annual",
+            "initial"
+          ],
+          "answer": "eventual",
+          "explanationTr": "Başta sonuncuyken yarışı 'sonunda' kazanan kişi: the eventual winner."
+        },
+        {
+          "key": "eventual-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Small cracks in the dam, if ignored, could lead to its ____ collapse.",
+          "options": [
+            "mutual",
+            "punctual",
+            "visual",
+            "previous",
+            "eventual"
+          ],
+          "answer": "eventual",
+          "explanationTr": "Çatlaklar görmezden gelinirse baraj 'sonunda' çöker. eventual 'nihai' demektir, 'olası' değil."
+        }
+      ]
+    },
+    {
+      "key": "eventually-adverb",
+      "lemma": "eventually",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "eventual-adjective",
+      "highlight": "vent",
+      "formationTr": "eventual + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sonunda",
+        "en sonunda"
+      ],
+      "examples": [
+        {
+          "en": "After three failed attempts, the climbers eventually reached the top.",
+          "tr": "Üç başarısız denemeden sonra dağcılar sonunda zirveye ulaştı."
+        },
+        {
+          "en": "Without treatment, the infection eventually spreads to the lungs.",
+          "tr": "Tedavi edilmezse enfeksiyon sonunda akciğerlere yayılır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "eventually-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The talks went on for eleven months, but the two sides ____ signed an agreement.",
+          "options": [
+            "accidentally",
+            "eventually",
+            "fluently",
+            "rarely",
+            "barely"
+          ],
+          "answer": "eventually",
+          "explanationTr": "On bir ay süren görüşmelerin ardından anlaşma 'sonunda' imzalanmıştır."
+        },
+        {
+          "key": "eventually-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "It took her six attempts, but she ____ passed the driving test.",
+          "options": [
+            "rarely",
+            "eventually",
+            "previously",
+            "hardly",
+            "initially"
+          ],
+          "answer": "eventually",
+          "explanationTr": "Altı denemeden 'sonra, en sonunda' geçmiştir. Türkçedeki 'eventual' sözcüğüyle karıştırma."
+        },
+        {
+          "key": "eventually-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "If the ice keeps melting at this speed, the island will ____ disappear under the sea.",
+          "options": [
+            "eventually",
+            "hardly",
+            "recently",
+            "formerly",
+            "previously"
+          ],
+          "answer": "eventually",
+          "explanationTr": "Bu hızla giderse ada 'en sonunda' yok olur. Diğer zarflar geçmişi anlatır ya da anlamı bozar."
+        }
+      ]
+    },
+    {
+      "key": "intervene-verb",
+      "lemma": "intervene",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "ven",
+      "formationTr": "inter- (arasına) + ven (gelmek)",
+      "literalTr": "araya gelmek",
+      "meaningsTr": [
+        "müdahale etmek",
+        "araya girmek"
+      ],
+      "examples": [
+        {
+          "en": "The police intervened before the argument became violent.",
+          "tr": "Tartışma şiddete dönüşmeden polis müdahale etti."
+        },
+        {
+          "en": "The central bank intervened to stop the fall of the currency.",
+          "tr": "Merkez bankası, paranın değer kaybını durdurmak için müdahale etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "intervene-verb-q1",
+          "type": "preposition",
+          "prompt": "The United Nations decided to intervene ____ the conflict after the ceasefire collapsed.",
+          "options": [
+            "of",
+            "from",
+            "for",
+            "in",
+            "at"
+          ],
+          "answer": "in",
+          "explanationTr": "'intervene in something' bir şeye müdahale etmek demektir. Türkçedeki '-e' eki yüzünden başka edat seçmeyin."
+        },
+        {
+          "key": "intervene-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The fight stopped only when a teacher ____ and separated the two boys.",
+          "options": [
+            "withdrew",
+            "invented",
+            "interviewed",
+            "hesitated",
+            "intervened"
+          ],
+          "answer": "intervened",
+          "explanationTr": "Öğretmen 'araya girip' çocukları ayırmıştır. inter- 'arasına', ven 'gelmek' demektir."
+        },
+        {
+          "key": "intervene-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Animal experts advise people not to ____ when they see a young bird on the ground, as its parents are usually nearby.",
+          "options": [
+            "resign",
+            "prevent",
+            "intervene",
+            "invent",
+            "retire"
+          ],
+          "answer": "intervene",
+          "explanationTr": "Anne babası yakında olduğu için kuşa 'müdahale etmemek' önerilir. prevent nesnesiz kullanılamaz."
+        }
+      ]
+    },
+    {
+      "key": "intervention-noun",
+      "lemma": "intervention",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "intervene-verb",
+      "highlight": "vent",
+      "formationTr": "inter- (arasına) + vent (gelmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "müdahale"
+      ],
+      "examples": [
+        {
+          "en": "Early medical intervention increases the chance of survival.",
+          "tr": "Erken tıbbi müdahale hayatta kalma şansını artırır."
+        },
+        {
+          "en": "Some economists oppose government intervention in the market.",
+          "tr": "Bazı ekonomistler devletin piyasaya müdahalesine karşıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "intervention-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Without rapid surgical ____, the patient would have lost the use of his hand.",
+          "options": [
+            "intervention",
+            "tradition",
+            "exhibition",
+            "translation",
+            "imagination"
+          ],
+          "answer": "intervention",
+          "explanationTr": "Hastanın elini kurtaran şey hızlı bir cerrahi 'müdahale'dir: surgical intervention."
+        },
+        {
+          "key": "intervention-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Early ____ can help children with reading difficulties before they fall behind their classmates.",
+          "options": [
+            "retirement",
+            "convention",
+            "invention",
+            "intervention",
+            "imitation"
+          ],
+          "answer": "intervention",
+          "explanationTr": "'early intervention': erken müdahale. Çocuklar geride kalmadan destek verilir."
+        },
+        {
+          "key": "intervention-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The strike ended without government ____, as the two sides reached an agreement on their own.",
+          "options": [
+            "possession",
+            "intervention",
+            "prevention",
+            "invention",
+            "convention"
+          ],
+          "answer": "intervention",
+          "explanationTr": "Taraflar 'kendi başlarına' anlaştıysa hükümetin 'müdahalesine' gerek kalmamıştır."
+        }
+      ]
+    },
+    {
+      "key": "convention-noun",
+      "lemma": "convention",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vent",
+      "formationTr": "con- (birlikte) + vent (gelmek) + -ion (isim yapar)",
+      "literalTr": "bir araya gelme",
+      "meaningsTr": [
+        "gelenek, yerleşik kural",
+        "kongre",
+        "sözleşme"
+      ],
+      "examples": [
+        {
+          "en": "By convention, the oldest member opens the meeting.",
+          "tr": "Gelenek gereği toplantıyı en yaşlı üye açar."
+        },
+        {
+          "en": "Most countries have signed the convention on children's rights.",
+          "tr": "Çoğu ülke çocuk hakları sözleşmesini imzaladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "convention-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Shaking hands when meeting someone is a social ____ that is not shared by every culture.",
+          "options": [
+            "territory",
+            "emergency",
+            "convention",
+            "machine",
+            "disease"
+          ],
+          "answer": "convention",
+          "explanationTr": "El sıkışmak her kültürde bulunmayan toplumsal bir 'gelenek'tir: social convention."
+        },
+        {
+          "key": "convention-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Thousands of dentists will attend the annual ____ in Vienna to discuss new treatments.",
+          "options": [
+            "intention",
+            "prevention",
+            "invention",
+            "convention",
+            "intervention"
+          ],
+          "answer": "convention",
+          "explanationTr": "Burada convention 'kongre' demektir. attend fiili ve binlerce katılımcı ipucudur."
+        },
+        {
+          "key": "convention-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Under the international ____ signed by 140 states, torture is forbidden in all circumstances.",
+          "options": [
+            "convention",
+            "intervention",
+            "exhibition",
+            "competition",
+            "invention"
+          ],
+          "answer": "convention",
+          "explanationTr": "Devletlerin imzaladığı metin 'uluslararası sözleşme'dir: international convention."
+        }
+      ]
+    },
+    {
+      "key": "conventional-adjective",
+      "lemma": "conventional",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "convention-noun",
+      "highlight": "vent",
+      "formationTr": "convention + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "geleneksel",
+        "alışılmış"
+      ],
+      "examples": [
+        {
+          "en": "Solar panels are replacing conventional sources of energy.",
+          "tr": "Güneş panelleri geleneksel enerji kaynaklarının yerini alıyor."
+        },
+        {
+          "en": "The new drug works faster than conventional treatments.",
+          "tr": "Yeni ilaç, alışılmış tedavilerden daha hızlı etki ediyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conventional-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Unlike ____ farming, organic farming avoids the use of artificial pesticides.",
+          "options": [
+            "fictional",
+            "emotional",
+            "conventional",
+            "accidental",
+            "occasional"
+          ],
+          "answer": "conventional",
+          "explanationTr": "Organik tarımın karşıtı olarak verilen 'geleneksel, alışılmış' tarımdır: conventional farming."
+        },
+        {
+          "key": "conventional-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The artist rejected ____ methods and painted with sand, coffee and even mud.",
+          "options": [
+            "accidental",
+            "fictional",
+            "conventional",
+            "intentional",
+            "seasonal"
+          ],
+          "answer": "conventional",
+          "explanationTr": "Kum ve kahveyle boyayan ressam 'alışılmış, geleneksel' yöntemleri reddetmiştir."
+        },
+        {
+          "key": "conventional-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The couple chose a ____ wedding, with a white dress and a large cake, just like their parents had.",
+          "options": [
+            "fictional",
+            "conventional",
+            "confidential",
+            "revolutionary",
+            "controversial"
+          ],
+          "answer": "conventional",
+          "explanationTr": "Anne babalarınınki gibi bir düğün 'geleneksel' düğündür."
+        }
+      ]
+    },
+    {
+      "key": "unconventional-adjective",
+      "lemma": "unconventional",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "conventional-adjective",
+      "highlight": "vent",
+      "formationTr": "un- (olumsuz) + conventional",
+      "literalTr": null,
+      "meaningsTr": [
+        "alışılmadık",
+        "sıra dışı"
+      ],
+      "examples": [
+        {
+          "en": "Her unconventional teaching methods surprised the older professors.",
+          "tr": "Alışılmadık öğretim yöntemleri yaşlı profesörleri şaşırttı."
+        },
+        {
+          "en": "The architect is known for his unconventional use of glass.",
+          "tr": "Mimar, camı sıra dışı kullanmasıyla tanınır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "unconventional-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "His approach was so ____ that no other doctor had ever tried anything similar.",
+          "options": [
+            "uninhabited",
+            "unpaid",
+            "unemployed",
+            "uneducated",
+            "unconventional"
+          ],
+          "answer": "unconventional",
+          "explanationTr": "Başka hiçbir doktorun denemediği bir yaklaşım 'alışılmadık' bir yaklaşımdır."
+        },
+        {
+          "key": "unconventional-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The teacher's ____ methods, such as giving lessons in the forest, surprised many parents at first.",
+          "options": [
+            "unpaid",
+            "unemployed",
+            "unavailable",
+            "unchanged",
+            "unconventional"
+          ],
+          "answer": "unconventional",
+          "explanationTr": "Ormanda ders vermek velileri şaşırttığına göre yöntemler 'alışılmadık'tır."
+        },
+        {
+          "key": "unconventional-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Working from midnight until eight is rather ____, but the writer says it suits her perfectly.",
+          "options": [
+            "unconventional",
+            "unanswered",
+            "uninhabited",
+            "unlimited",
+            "undamaged"
+          ],
+          "answer": "unconventional",
+          "explanationTr": "Gece yarısından sabaha kadar çalışmak 'alışılmadık' bir düzendir."
+        }
+      ]
+    },
+    {
+      "key": "convenient-adjective",
+      "lemma": "convenient",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ven",
+      "formationTr": "con- (birlikte) + ven (gelmek) + -ient (sıfat yapar)",
+      "literalTr": "bir araya uyan",
+      "meaningsTr": [
+        "elverişli",
+        "uygun, pratik"
+      ],
+      "examples": [
+        {
+          "en": "Online banking is convenient for people who live far from a branch.",
+          "tr": "İnternet bankacılığı, şubeye uzak yaşayanlar için pratiktir."
+        },
+        {
+          "en": "We need to find a time that is convenient for everyone.",
+          "tr": "Herkese uygun bir zaman bulmalıyız."
+        }
+      ],
+      "questions": [
+        {
+          "key": "convenient-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "For most commuters, the underground is more ____ than driving, as they do not have to look for a parking space.",
+          "options": [
+            "patient",
+            "silent",
+            "convenient",
+            "obedient",
+            "ancient"
+          ],
+          "answer": "convenient",
+          "explanationTr": "Park yeri aramak gerekmediği için metro daha 'pratik, elverişli'dir."
+        },
+        {
+          "key": "convenient-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Please let us know which day would be most ____ for you, and we will arrange the meeting.",
+          "options": [
+            "obedient",
+            "ancient",
+            "fluent",
+            "resistant",
+            "convenient"
+          ],
+          "answer": "convenient",
+          "explanationTr": "'convenient for somebody': biri için uygun. Toplantı günü sorulurken en çok kullanılan kalıptır."
+        },
+        {
+          "key": "convenient-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Online banking is ____ because customers can pay their bills at any time without leaving home.",
+          "options": [
+            "harmful",
+            "temporary",
+            "exhausting",
+            "convenient",
+            "complicated"
+          ],
+          "answer": "convenient",
+          "explanationTr": "Evden çıkmadan her saatte ödeme yapmak 'pratik, elverişli'dir."
+        }
+      ]
+    },
+    {
+      "key": "inconvenience-noun",
+      "lemma": "inconvenience",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "convenient-adjective",
+      "highlight": "ven",
+      "formationTr": "in- (olumsuz) + convenience (elverişlilik)",
+      "literalTr": null,
+      "meaningsTr": [
+        "rahatsızlık",
+        "zahmet"
+      ],
+      "examples": [
+        {
+          "en": "We apologise for any inconvenience caused by the repairs.",
+          "tr": "Onarımın yol açtığı rahatsızlık için özür dileriz."
+        },
+        {
+          "en": "The strike caused serious inconvenience to travellers.",
+          "tr": "Grev, yolculara ciddi zahmet verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inconvenience-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The airline apologised to its passengers for the ____ caused by the long delay.",
+          "options": [
+            "inconvenience",
+            "influence",
+            "independence",
+            "audience",
+            "intelligence"
+          ],
+          "answer": "inconvenience",
+          "explanationTr": "Uzun gecikmenin yol açtığı ve özür dilenen şey 'rahatsızlık'tır."
+        },
+        {
+          "key": "inconvenience-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The road works will cause some ____ to local residents, but they will be finished within a week.",
+          "options": [
+            "convenience",
+            "inconvenience",
+            "assistance",
+            "improvement",
+            "benefit"
+          ],
+          "answer": "inconvenience",
+          "explanationTr": "'but' olumsuz bir şeyi yumuşatıyor: çalışmalar biraz 'rahatsızlık' verecek ama kısa sürecek."
+        },
+        {
+          "key": "inconvenience-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The only ____ of living in the village is that the nearest shop is ten kilometres away.",
+          "options": [
+            "advantage",
+            "benefit",
+            "inconvenience",
+            "convenience",
+            "preference"
+          ],
+          "answer": "inconvenience",
+          "explanationTr": "En yakın dükkanın on kilometre uzakta olması bir 'zahmet, elverişsizlik'tir."
+        }
+      ]
+    },
+    {
+      "key": "revenue-noun",
+      "lemma": "revenue",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ven",
+      "formationTr": "re- (geri) + ven (gelmek)",
+      "literalTr": "geri gelen",
+      "meaningsTr": [
+        "gelir"
+      ],
+      "examples": [
+        {
+          "en": "Tourism is the island's main source of revenue.",
+          "tr": "Turizm adanın başlıca gelir kaynağıdır."
+        },
+        {
+          "en": "The company's annual revenue rose by ten per cent.",
+          "tr": "Şirketin yıllık geliri yüzde on arttı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "revenue-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The government plans to increase tax ____ in order to pay for new hospitals.",
+          "options": [
+            "rescue",
+            "venue",
+            "queue",
+            "avenue",
+            "revenue"
+          ],
+          "answer": "revenue",
+          "explanationTr": "Yeni hastaneleri ödemek için artırılacak olan vergi 'geliri'dir: tax revenue."
+        },
+        {
+          "key": "revenue-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The football club gets most of its ____ from ticket sales and television rights.",
+          "options": [
+            "revenue",
+            "avenue",
+            "expense",
+            "venue",
+            "debt"
+          ],
+          "answer": "revenue",
+          "explanationTr": "Bilet satışı ve yayın hakları kulübe para getirir, yani 'gelir' kaynağıdır."
+        },
+        {
+          "key": "revenue-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The newspaper lost most of its advertising ____ when companies moved their adverts to the Internet.",
+          "options": [
+            "expense",
+            "rescue",
+            "residue",
+            "revenue",
+            "venue"
+          ],
+          "answer": "revenue",
+          "explanationTr": "Reklamlar internete taşınınca gazete reklam 'gelirini' kaybetmiştir."
+        }
+      ]
+    },
+    {
+      "key": "circumvent-verb",
+      "lemma": "circumvent",
+      "pos": "verb",
+      "level": "C2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "vent",
+      "formationTr": "circum- (çevresinden) + vent (gelmek)",
+      "literalTr": "çevresinden dolaşmak",
+      "meaningsTr": [
+        "(kuralı, engeli) aşmak, etrafından dolaşmak"
+      ],
+      "examples": [
+        {
+          "en": "Some firms circumvent the law by registering abroad.",
+          "tr": "Bazı şirketler yurt dışında kayıt yaptırarak yasanın etrafından dolaşıyor."
+        },
+        {
+          "en": "Researchers found a way to circumvent the technical problem.",
+          "tr": "Araştırmacılar teknik sorunu aşmanın bir yolunu buldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "circumvent-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Companies that try to ____ environmental regulations by moving their waste abroad may now face heavy fines.",
+          "options": [
+            "accompany",
+            "circumvent",
+            "inhabit",
+            "congratulate",
+            "memorise"
+          ],
+          "answer": "circumvent",
+          "explanationTr": "Atığını yurt dışına taşıyıp ceza alan şirketler kuralların 'etrafından dolaşmaya' çalışmaktadır."
+        },
+        {
+          "key": "circumvent-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Some users found a way to ____ the security system and entered the site without a password.",
+          "options": [
+            "install",
+            "respect",
+            "circumvent",
+            "prevent",
+            "strengthen"
+          ],
+          "answer": "circumvent",
+          "explanationTr": "Şifresiz girdiklerine göre güvenlik sisteminin 'etrafından dolaşmışlardır'. circum- 'çevresinde' demektir."
+        },
+        {
+          "key": "circumvent-verb-q3",
+          "type": "vocabulary",
+          "prompt": "By opening an office abroad, the firm managed to ____ the ban on direct sales.",
+          "options": [
+            "introduce",
+            "announce",
+            "enforce",
+            "invent",
+            "circumvent"
+          ],
+          "answer": "circumvent",
+          "explanationTr": "Yurt dışında ofis açarak yasağı 'aşmışlardır'. enforce 'uygulatmak' demektir."
+        }
+      ]
+    }
+  ]
+}

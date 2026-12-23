@@ -1,0 +1,530 @@
+{
+  "key": "modallar",
+  "order": 2,
+  "title": "Modal fiiller",
+  "summaryTr": "Olasılık, zorunluluk, izin ve geçmişe dönük yorum.",
+  "topics": [
+    {
+      "key": "ability-permission",
+      "title": "Yetenek ve izin",
+      "summaryTr": "can, could, be able to, may, be allowed to",
+      "cards": [
+        {
+          "key": "can-could",
+          "title": "can ve could",
+          "pattern": "can / could + V1",
+          "textTr": "\"can\" bugünkü yeteneği ve genel olasılığı, \"could\" geçmişteki genel yeteneği anlatır.",
+          "examples": [
+            {
+              "en": "Bats *can find* their way in total darkness.",
+              "tr": "Yarasalar tam karanlıkta yollarını bulabilir."
+            },
+            {
+              "en": "Mozart *could play* the piano at the age of four.",
+              "tr": "Mozart dört yaşında piyano çalabiliyordu."
+            }
+          ]
+        },
+        {
+          "key": "be-able-to",
+          "title": "be able to: her zamana girer",
+          "pattern": "am / was / will be / have been able to + V1",
+          "textTr": "\"can\" çekimlenemediği yerde kullanılır. Geçmişte tek seferlik bir başarı için \"could\" değil \"was able to\" gerekir.",
+          "examples": [
+            {
+              "en": "After hours of work, they *were able to rescue* the miners.",
+              "tr": "Saatler süren çalışmadan sonra madencileri kurtarabildiler."
+            },
+            {
+              "en": "Doctors *have been able to control* the disease.",
+              "tr": "Doktorlar hastalığı kontrol altına alabildi."
+            }
+          ],
+          "warningTr": "Olumsuzda fark yoktur: \"couldn't\" tek seferlik başarısızlık için de kullanılır."
+        },
+        {
+          "key": "permission",
+          "title": "İzin: can, may, be allowed to",
+          "pattern": "can / may / be allowed to + V1",
+          "textTr": "\"may\" resmî izin dilidir. Geçmişte verilen tek bir izin için \"was allowed to\" kullanılır.",
+          "examples": [
+            {
+              "en": "Visitors *may not take* photographs in this area.",
+              "tr": "Ziyaretçiler bu alanda fotoğraf çekemez."
+            },
+            {
+              "en": "The journalist *was allowed to enter* the prison.",
+              "tr": "Gazetecinin hapishaneye girmesine izin verildi."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "ability-permission-q1",
+          "prompt": "Although the storm was violent, all the sailors ____ reach the shore safely.",
+          "options": [
+            "could have",
+            "may",
+            "can",
+            "are able to",
+            "were able to"
+          ],
+          "answer": "were able to",
+          "explanationTr": "Geçmişte bir kez elde edilen başarı için was / were able to kullanılır."
+        },
+        {
+          "key": "ability-permission-q2",
+          "prompt": "With this new device, blind people ____ read printed texts in the near future.",
+          "options": [
+            "could have",
+            "will be able to",
+            "were able to",
+            "have been able to",
+            "had to"
+          ],
+          "answer": "will be able to",
+          "explanationTr": "\"in the near future\" geleceği gösterir; can geleceğe çekilemez."
+        },
+        {
+          "key": "ability-permission-q3",
+          "prompt": "In many countries, young people are not ____ to buy alcohol until they turn eighteen.",
+          "options": [
+            "capable",
+            "let",
+            "willing",
+            "allowed",
+            "enough"
+          ],
+          "answer": "allowed",
+          "explanationTr": "\"be allowed to\" izin verilmek demektir. \"let\" edilgen kullanılmaz, \"capable\" ise of ister."
+        }
+      ]
+    },
+    {
+      "key": "obligation",
+      "title": "Zorunluluk ve tavsiye",
+      "summaryTr": "must, have to, should, need",
+      "cards": [
+        {
+          "key": "must-have-to",
+          "title": "must ve have to",
+          "pattern": "must / have to + V1",
+          "textTr": "İkisi de zorunluluk bildirir. \"must\" çoğu zaman konuşanın kararını ya da yazılı kuralı, \"have to\" dışarıdan gelen zorunluluğu anlatır. Geçmişi \"had to\"dur.",
+          "examples": [
+            {
+              "en": "All drivers *must wear* a seat belt.",
+              "tr": "Bütün sürücüler emniyet kemeri takmak zorundadır."
+            },
+            {
+              "en": "The factory *had to close* because of the crisis.",
+              "tr": "Fabrika kriz yüzünden kapanmak zorunda kaldı."
+            }
+          ]
+        },
+        {
+          "key": "mustnt-dont-have-to",
+          "title": "mustn't ve don't have to",
+          "pattern": "mustn't: yasak\ndon't have to, needn't: gerek yok",
+          "textTr": "Olumluda benzerler, olumsuzda tamamen ayrılırlar.",
+          "examples": [
+            {
+              "en": "You *must not touch* this wire.",
+              "tr": "Bu tele dokunmamalısın."
+            },
+            {
+              "en": "You *do not have to pay*; the museum is free.",
+              "tr": "Ödemek zorunda değilsin, müze ücretsiz."
+            }
+          ],
+          "warningTr": "Cümlede \"free\", \"optional\" ya da \"it is up to you\" gibi bir ipucu varsa cevap \"don't have to\"dur."
+        },
+        {
+          "key": "should-ought-to",
+          "title": "should, ought to, had better",
+          "pattern": "should / ought to / had better + V1",
+          "textTr": "Tavsiye ve beklenti bildirirler. \"had better\" daha güçlüdür, \"yoksa kötü olur\" uyarısı taşır.",
+          "examples": [
+            {
+              "en": "Children *should sleep* at least nine hours.",
+              "tr": "Çocuklar en az dokuz saat uyumalı."
+            },
+            {
+              "en": "You *had better see* a doctor before it gets worse.",
+              "tr": "Daha kötüleşmeden bir doktora görünsen iyi olur."
+            }
+          ]
+        },
+        {
+          "key": "need-forms",
+          "title": "need ve be supposed to",
+          "pattern": "need to V1\nbe supposed to V1",
+          "textTr": "\"need to\" gereklilik, \"be supposed to\" ise kurala ya da plana göre yapılması beklenen şeyi anlatır.",
+          "examples": [
+            {
+              "en": "Farmers *need to use* water more carefully.",
+              "tr": "Çiftçilerin suyu daha dikkatli kullanması gerekiyor."
+            },
+            {
+              "en": "The train *was supposed to arrive* at six, but it was late.",
+              "tr": "Trenin altıda gelmesi gerekiyordu ama gecikti."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "obligation-q1",
+          "prompt": "You ____ bring your own laptop, as the library provides computers for everyone.",
+          "options": [
+            "mustn't",
+            "don't have to",
+            "can't",
+            "shouldn't have",
+            "may not have"
+          ],
+          "answer": "don't have to",
+          "explanationTr": "Kütüphane bilgisayar veriyor, yani getirmek gerekli değil. Yasak yok."
+        },
+        {
+          "key": "obligation-q2",
+          "prompt": "During the war, many families ____ leave their homes and move to safer areas.",
+          "options": [
+            "must",
+            "should",
+            "ought to",
+            "had to",
+            "have to"
+          ],
+          "answer": "had to",
+          "explanationTr": "Geçmişteki zorunluluk \"had to\" ile anlatılır."
+        },
+        {
+          "key": "obligation-q3",
+          "prompt": "The new bridge was ____ to open last month, but there were technical problems.",
+          "options": [
+            "supposed",
+            "unlikely",
+            "capable",
+            "used",
+            "had"
+          ],
+          "answer": "supposed",
+          "explanationTr": "Plana göre olması beklenen ama olmayan bir olay anlatılıyor."
+        }
+      ]
+    },
+    {
+      "key": "possibility-deduction",
+      "title": "Olasılık ve çıkarım",
+      "summaryTr": "may, might, could, must, can't",
+      "cards": [
+        {
+          "key": "may-might-could",
+          "title": "may, might, could: belki",
+          "pattern": "may / might / could + V1",
+          "textTr": "Emin olmadığın durumlarda kullanılır. Bilimsel metinlerde sonucu yumuşatmak için çok sık geçer.",
+          "examples": [
+            {
+              "en": "This treatment *may reduce* the risk of heart disease.",
+              "tr": "Bu tedavi kalp hastalığı riskini azaltabilir."
+            },
+            {
+              "en": "The painting *might be* a copy.",
+              "tr": "Tablo bir kopya olabilir."
+            }
+          ]
+        },
+        {
+          "key": "must-cant",
+          "title": "must ve can't: neredeyse eminim",
+          "pattern": "must + V1: kesin öyle\ncan't + V1: kesin öyle değil",
+          "textTr": "Eldeki kanıta bakarak bir sonuca varırsın.",
+          "examples": [
+            {
+              "en": "He has three houses; he *must be* rich.",
+              "tr": "Üç evi var, zengin olmalı."
+            },
+            {
+              "en": "That *can't be* true; the records say the opposite.",
+              "tr": "Bu doğru olamaz, kayıtlar tersini söylüyor."
+            }
+          ],
+          "warningTr": "Çıkarım anlamındaki \"must\"ın olumsuzu \"mustn't\" değil \"can't\"tir."
+        },
+        {
+          "key": "degrees",
+          "title": "Kesinlik sıralaması",
+          "textTr": "Şıklarda birden çok modal varsa cümledeki kanıta bak: kanıt güçlüyse must / can't, zayıfsa may / might / could.",
+          "points": [
+            "must: yaklaşık yüzde yüz, kanıt var",
+            "should: öyle olması beklenir",
+            "may / might / could: belki",
+            "can't: olması imkânsız"
+          ],
+          "examples": [
+            {
+              "en": "She left an hour ago, so she *should be* home by now.",
+              "tr": "Bir saat önce çıktı, şimdiye evde olması gerekir."
+            },
+            {
+              "en": "The noise *could be* an animal.",
+              "tr": "Ses bir hayvandan geliyor olabilir."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "possibility-deduction-q1",
+          "prompt": "The lights are off and nobody is answering the door, so they ____ be at home.",
+          "options": [
+            "must",
+            "should",
+            "can't",
+            "need to",
+            "have to"
+          ],
+          "answer": "can't",
+          "explanationTr": "Kanıtlar evde olmadıklarını gösteriyor; güçlü olumsuz çıkarım can't ile yapılır."
+        },
+        {
+          "key": "possibility-deduction-q2",
+          "prompt": "The results are not certain yet, but the drug ____ help patients with asthma.",
+          "options": [
+            "must",
+            "can't",
+            "had to",
+            "needn't",
+            "might"
+          ],
+          "answer": "might",
+          "explanationTr": "\"not certain yet\" belirsizlik gösterir, bu yüzden might uygundur."
+        },
+        {
+          "key": "possibility-deduction-q3",
+          "prompt": "She speaks six languages fluently; she ____ be very talented.",
+          "options": [
+            "can't",
+            "must",
+            "needn't",
+            "is able to",
+            "would rather"
+          ],
+          "answer": "must",
+          "explanationTr": "Güçlü bir kanıta dayanan olumlu çıkarım must ile yapılır."
+        }
+      ]
+    },
+    {
+      "key": "modal-perfect",
+      "title": "Modal + have + V3",
+      "summaryTr": "Geçmişe bugünden bakıp yorum yapmak.",
+      "cards": [
+        {
+          "key": "must-have-v3",
+          "title": "must have V3 ve can't have V3",
+          "pattern": "must have V3: kesin yapmıştır\ncan't have V3: yapmış olamaz",
+          "textTr": "Geçmişteki bir olay hakkında kanıta dayalı çıkarımdır.",
+          "examples": [
+            {
+              "en": "The streets are wet; it *must have rained*.",
+              "tr": "Sokaklar ıslak, yağmur yağmış olmalı."
+            },
+            {
+              "en": "He *can't have written* this letter; he was only two then.",
+              "tr": "Bu mektubu yazmış olamaz, o zaman iki yaşındaydı."
+            }
+          ]
+        },
+        {
+          "key": "should-have-v3",
+          "title": "should have V3: pişmanlık ve eleştiri",
+          "pattern": "should / ought to have V3",
+          "textTr": "Yapılması gerekiyordu ama yapılmadı. Olumsuzunda ise yapıldı ama yapılmamalıydı.",
+          "examples": [
+            {
+              "en": "The government *should have acted* earlier.",
+              "tr": "Hükûmet daha erken harekete geçmeliydi."
+            },
+            {
+              "en": "You *shouldn't have told* him the secret.",
+              "tr": "Ona sırrı söylememeliydin."
+            }
+          ]
+        },
+        {
+          "key": "could-might-have-v3",
+          "title": "could have V3 ve might have V3",
+          "pattern": "could have V3: yapabilirdi\nmay, might have V3: yapmış olabilir",
+          "textTr": "\"could have V3\" çoğu zaman gerçekleşmemiş bir imkânı, \"may / might have V3\" geçmişe dair zayıf tahmini anlatır.",
+          "examples": [
+            {
+              "en": "The accident *could have been* much worse.",
+              "tr": "Kaza çok daha kötü olabilirdi."
+            },
+            {
+              "en": "The disease *may have spread* from animals to humans.",
+              "tr": "Hastalık hayvanlardan insanlara geçmiş olabilir."
+            }
+          ]
+        },
+        {
+          "key": "neednt-have-v3",
+          "title": "needn't have V3",
+          "pattern": "needn't have V3: gerek yoktu ama yaptı",
+          "textTr": "\"didn't need to\" ise sadece gerek olmadığını söyler, yapılıp yapılmadığını belirtmez.",
+          "examples": [
+            {
+              "en": "We *needn't have hurried*; the meeting was cancelled.",
+              "tr": "Acele etmemize gerek yokmuş, toplantı iptal oldu."
+            },
+            {
+              "en": "I *didn't need to hurry*, so I walked.",
+              "tr": "Acele etmem gerekmiyordu, bu yüzden yürüdüm."
+            }
+          ],
+          "warningTr": "\"must have V3\" zorunluluk değil çıkarımdır. Geçmişteki zorunluluk \"had to\"dur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "modal-perfect-q1",
+          "prompt": "The ancient builders ____ advanced mathematical knowledge; otherwise, they could not have built such a temple.",
+          "options": [
+            "should have had",
+            "needn't have had",
+            "must have had",
+            "had better have",
+            "can't have had"
+          ],
+          "answer": "must have had",
+          "explanationTr": "Tapınak kanıttır; geçmişe dair güçlü çıkarım must have V3 ile yapılır."
+        },
+        {
+          "key": "modal-perfect-q2",
+          "prompt": "The captain ____ the storm warning, but he ignored it and many people died.",
+          "options": [
+            "must have taken seriously",
+            "can't have taken seriously",
+            "needn't have taken seriously",
+            "might take seriously",
+            "should have taken seriously"
+          ],
+          "answer": "should have taken seriously",
+          "explanationTr": "Yapması gerekirdi ama yapmadı; eleştiri should have V3 ile kurulur."
+        },
+        {
+          "key": "modal-perfect-q3",
+          "prompt": "We ____ so much food; only five guests came.",
+          "options": [
+            "must have prepared",
+            "needn't have prepared",
+            "can't have prepared",
+            "should have prepared",
+            "may have prepared"
+          ],
+          "answer": "needn't have prepared",
+          "explanationTr": "Yemek hazırlandı ama gereksizdi; bunu needn't have V3 anlatır."
+        }
+      ]
+    },
+    {
+      "key": "used-to-would",
+      "title": "used to, be used to, would rather",
+      "summaryTr": "Birbirine benzeyen ama ayrı üç yapı.",
+      "cards": [
+        {
+          "key": "used-to",
+          "title": "used to ve would: eskiden yapardı",
+          "pattern": "used to + V1\nwould + V1",
+          "textTr": "Artık olmayan geçmiş alışkanlıkları anlatır. \"would\" yalnızca eylemlerle kullanılır, durum fiilleriyle kullanılmaz.",
+          "examples": [
+            {
+              "en": "This region *used to be* covered with forests.",
+              "tr": "Bu bölge eskiden ormanlarla kaplıydı."
+            },
+            {
+              "en": "Every summer, the whole family *would travel* to the coast.",
+              "tr": "Her yaz bütün aile sahile giderdi."
+            }
+          ]
+        },
+        {
+          "key": "be-used-to",
+          "title": "be used to ve get used to: alışık olmak, alışmak",
+          "pattern": "be / get used to + V-ing ya da isim",
+          "textTr": "Buradaki \"to\" bir edattır, bu yüzden arkasından V-ing gelir.",
+          "examples": [
+            {
+              "en": "Nurses *are used to working* at night.",
+              "tr": "Hemşireler gece çalışmaya alışıktır."
+            },
+            {
+              "en": "It took him years to *get used to* the cold.",
+              "tr": "Soğuğa alışması yıllar aldı."
+            }
+          ],
+          "warningTr": "\"be used to + V1\" ise \"için kullanılmak\" demektir: \"This tool is used to cut metal.\""
+        },
+        {
+          "key": "would-rather",
+          "title": "would rather ve would prefer",
+          "pattern": "would rather V1 than V1\nwould prefer to V1 rather than V1",
+          "textTr": "Tercih bildirir. Başka birinin yapmasını istersen \"would rather + özne + V2\" olur.",
+          "examples": [
+            {
+              "en": "Many people *would rather work* from home *than commute*.",
+              "tr": "Birçok kişi işe gidip gelmektense evden çalışmayı tercih eder."
+            },
+            {
+              "en": "I *would rather* you *did not smoke* here.",
+              "tr": "Burada sigara içmemeni tercih ederim."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "used-to-would-q1",
+          "prompt": "People living in the Arctic are used to ____ long periods without sunlight.",
+          "options": [
+            "experience",
+            "experienced",
+            "experiencing",
+            "be experiencing",
+            "have experienced"
+          ],
+          "answer": "experiencing",
+          "explanationTr": "\"be used to\" yapısındaki to edattır, arkasından V-ing gelir."
+        },
+        {
+          "key": "used-to-would-q2",
+          "prompt": "This building ____ a prison, but now it is a popular hotel.",
+          "options": [
+            "would be",
+            "is used to being",
+            "was used to be",
+            "gets used to being",
+            "used to be"
+          ],
+          "answer": "used to be",
+          "explanationTr": "Artık geçerli olmayan geçmiş durum used to ile anlatılır; would durum fiiliyle kullanılmaz."
+        },
+        {
+          "key": "used-to-would-q3",
+          "prompt": "He would rather ____ the job than work under such conditions.",
+          "options": [
+            "to quit",
+            "quit",
+            "quitting",
+            "quitted to",
+            "be quitting to"
+          ],
+          "answer": "quit",
+          "explanationTr": "\"would rather\" yalın fiil (V1) ister."
+        }
+      ]
+    }
+  ]
+}

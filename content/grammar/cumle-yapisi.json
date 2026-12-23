@@ -1,0 +1,528 @@
+{
+  "key": "cumle-yapisi",
+  "order": 12,
+  "title": "Cümle yapısı",
+  "summaryTr": "Özne ve fiil uyumu, devrik cümle, vurgu ve paralellik.",
+  "topics": [
+    {
+      "key": "subject-verb-agreement",
+      "title": "Özne ve fiil uyumu",
+      "summaryTr": "Asıl özneyi bul, aradakilere aldanma.",
+      "cards": [
+        {
+          "key": "find-subject",
+          "title": "Araya giren kelimeler",
+          "pattern": "asıl özne + (of ..., with ..., which ...) + fiil",
+          "textTr": "Özne ile fiil arasına giren isim fiili etkilemez.",
+          "examples": [
+            {
+              "en": "The *quality* of these products *is* poor.",
+              "tr": "Bu ürünlerin kalitesi düşük."
+            },
+            {
+              "en": "The *manager*, along with his assistants, *was* arrested.",
+              "tr": "Müdür, yardımcılarıyla birlikte tutuklandı."
+            }
+          ]
+        },
+        {
+          "key": "singular-subjects",
+          "title": "Hep tekil olanlar",
+          "pattern": "each, every, everyone, nobody, one of, V-ing, that-cümlesi + tekil fiil",
+          "textTr": "Ders adları, süre, para ve uzaklık da bütün olarak tekil sayılır.",
+          "examples": [
+            {
+              "en": "*One of the reasons is* poverty.",
+              "tr": "Nedenlerden biri yoksulluktur."
+            },
+            {
+              "en": "*Ten kilometres is* a long way to walk.",
+              "tr": "On kilometre yürümek için uzun bir yoldur."
+            },
+            {
+              "en": "*Physics is* her favourite subject.",
+              "tr": "Fizik en sevdiği derstir."
+            }
+          ]
+        },
+        {
+          "key": "plural-subjects",
+          "title": "Hep çoğul olanlar",
+          "pattern": "people, police, cattle, the + sıfat, both + çoğul fiil",
+          "textTr": "Görünüşte \"-s\" yoktur ama çoğul sayılırlar.",
+          "examples": [
+            {
+              "en": "The *police are* looking for the thief.",
+              "tr": "Polis hırsızı arıyor."
+            },
+            {
+              "en": "*Both are* correct.",
+              "tr": "İkisi de doğru."
+            }
+          ]
+        },
+        {
+          "key": "fraction-agreement",
+          "title": "Oranlar",
+          "pattern": "half, most, some, two thirds, ten per cent + of + isim: fiil isme uyar",
+          "textTr": "\"of\"tan sonraki isim çoğulsa fiil çoğul, sayılamazsa tekildir.",
+          "examples": [
+            {
+              "en": "*Two thirds of the students are* women.",
+              "tr": "Öğrencilerin üçte ikisi kadın."
+            },
+            {
+              "en": "*Two thirds of the water is* salty.",
+              "tr": "Suyun üçte ikisi tuzlu."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "subject-verb-agreement-q1",
+          "prompt": "One of the most common causes of road accidents ____ tiredness.",
+          "options": [
+            "are",
+            "were",
+            "is",
+            "have been",
+            "being"
+          ],
+          "answer": "is",
+          "explanationTr": "Asıl özne \"one\"dır, fiil tekil olur."
+        },
+        {
+          "key": "subject-verb-agreement-q2",
+          "prompt": "The teacher, as well as her students, ____ excited about the trip.",
+          "options": [
+            "were",
+            "are",
+            "have been",
+            "being",
+            "was"
+          ],
+          "answer": "was",
+          "explanationTr": "\"as well as\" ile gelen kısım özneyi değiştirmez: teacher was."
+        },
+        {
+          "key": "subject-verb-agreement-q3",
+          "prompt": "Most of the information on this website ____ out of date.",
+          "options": [
+            "are",
+            "is",
+            "were",
+            "have been",
+            "being"
+          ],
+          "answer": "is",
+          "explanationTr": "\"most of\" sonrasında fiil isme uyar; \"information\" sayılamaz."
+        }
+      ]
+    },
+    {
+      "key": "inversion",
+      "title": "Devrik cümle (Inversion)",
+      "summaryTr": "Never have I seen...",
+      "cards": [
+        {
+          "key": "negative-inversion",
+          "title": "Olumsuz anlamlı kelime başta",
+          "pattern": "Never, Seldom, Rarely, Hardly, Little, Nowhere + yardımcı fiil + özne + V",
+          "textTr": "Bu kelimeler vurgu için başa geçerse cümle soru gibi dizilir.",
+          "examples": [
+            {
+              "en": "*Never have I seen* such a beautiful view.",
+              "tr": "Hiç bu kadar güzel bir manzara görmedim."
+            },
+            {
+              "en": "*Rarely does it rain* here in summer.",
+              "tr": "Yazın burada nadiren yağmur yağar."
+            }
+          ]
+        },
+        {
+          "key": "no-phrases",
+          "title": "Under no circumstances, At no time",
+          "pattern": "Under no circumstances, In no way, On no account, At no time + yardımcı fiil + özne",
+          "textTr": "\"Hiçbir koşulda, hiçbir şekilde\" gibi kalıplar da devrik cümle ister.",
+          "examples": [
+            {
+              "en": "*Under no circumstances should you open* this door.",
+              "tr": "Hiçbir koşulda bu kapıyı açmamalısın."
+            },
+            {
+              "en": "*At no time did he mention* the problem.",
+              "tr": "Hiçbir zaman sorundan söz etmedi."
+            }
+          ]
+        },
+        {
+          "key": "only-inversion",
+          "title": "Only ile başlayanlar",
+          "pattern": "Only when, Only after, Only by, Not until + ... + yardımcı fiil + özne + V",
+          "textTr": "Devriklik ilk parçada değil, ikinci parçada olur.",
+          "examples": [
+            {
+              "en": "*Only when* he left *did I understand* the truth.",
+              "tr": "Gerçeği ancak o gidince anladım."
+            },
+            {
+              "en": "*Not until* 1920 *were women allowed* to vote there.",
+              "tr": "Orada kadınların oy vermesine ancak 1920'de izin verildi."
+            }
+          ]
+        },
+        {
+          "key": "so-such-place",
+          "title": "So, Such ve yer ifadesi",
+          "pattern": "So + sıfat + be + özne + that\nyer ifadesi + fiil + özne",
+          "textTr": "Yer ifadesi başa gelince fiil özneden önce gelebilir. Burada \"do / did\" eklenmez.",
+          "examples": [
+            {
+              "en": "*So strong was the wind that* trees fell down.",
+              "tr": "Rüzgâr o kadar güçlüydü ki ağaçlar devrildi."
+            },
+            {
+              "en": "*On the hill stands an old castle*.",
+              "tr": "Tepede eski bir kale duruyor."
+            }
+          ],
+          "warningTr": "\"Only\" doğrudan özneyi anlatıyorsa devriklik olmaz: \"Only a few people know this.\""
+        }
+      ],
+      "questions": [
+        {
+          "key": "inversion-q1",
+          "prompt": "Seldom ____ such a detailed study of the subject.",
+          "options": [
+            "we have seen",
+            "have we seen",
+            "we saw",
+            "seen we have",
+            "we see"
+          ],
+          "answer": "have we seen",
+          "explanationTr": "\"Seldom\" başta olduğu için yardımcı fiil özneden önce gelir."
+        },
+        {
+          "key": "inversion-q2",
+          "prompt": "Only after the war ended ____ to their homes.",
+          "options": [
+            "the families returned",
+            "returned the families",
+            "the families did return",
+            "did the families return",
+            "do the families returned"
+          ],
+          "answer": "did the families return",
+          "explanationTr": "\"Only after\" ile başlayan cümlede ikinci parça devrik olur."
+        },
+        {
+          "key": "inversion-q3",
+          "prompt": "Under no circumstances ____ the machine without permission.",
+          "options": [
+            "should workers use",
+            "workers should use",
+            "workers use",
+            "use workers",
+            "workers are using"
+          ],
+          "answer": "should workers use",
+          "explanationTr": "Olumsuz kalıp başta; yardımcı fiil + özne sırası gerekir."
+        }
+      ]
+    },
+    {
+      "key": "emphasis",
+      "title": "Vurgu yapıları",
+      "summaryTr": "It is ... that, What ... is, do + V1",
+      "cards": [
+        {
+          "key": "it-cleft",
+          "title": "It is ... that / who",
+          "pattern": "It + is / was + vurgulanan + that / who + cümlenin kalanı",
+          "textTr": "\"Başkası değil, tam olarak o\" demektir.",
+          "examples": [
+            {
+              "en": "*It was Edison who* invented this device.",
+              "tr": "Bu aleti icat eden Edison'dı."
+            },
+            {
+              "en": "*It is in winter that* the disease spreads.",
+              "tr": "Hastalığın yayıldığı dönem kıştır."
+            }
+          ]
+        },
+        {
+          "key": "what-cleft",
+          "title": "What ... is",
+          "pattern": "What + eksik cümle + is / was + vurgulanan",
+          "textTr": "Önce merak uyandırır, sonra bilgiyi verir.",
+          "examples": [
+            {
+              "en": "*What we need is* more time.",
+              "tr": "İhtiyacımız olan şey daha çok zaman."
+            },
+            {
+              "en": "*What makes the city special is* its history.",
+              "tr": "Şehri özel yapan şey tarihidir."
+            }
+          ]
+        },
+        {
+          "key": "emphatic-do",
+          "title": "do, does, did + V1",
+          "pattern": "do / does / did + V1",
+          "textTr": "Olumlu cümlede \"gerçekten\" anlamı katar.",
+          "examples": [
+            {
+              "en": "Exercise *does help* people sleep better.",
+              "tr": "Egzersiz gerçekten daha iyi uyumaya yardım eder."
+            },
+            {
+              "en": "He *did apologise*, but nobody heard him.",
+              "tr": "Özür diledi aslında, ama kimse duymadı."
+            }
+          ],
+          "warningTr": "\"It was not until ... that\" yapısında \"that\"ten sonra cümle düz kalır: \"It was not until 1990 that the wall was removed.\""
+        }
+      ],
+      "questions": [
+        {
+          "key": "emphasis-q1",
+          "prompt": "It was the invention of the printing press ____ made books cheaper.",
+          "options": [
+            "that",
+            "what",
+            "whose",
+            "where",
+            "whom"
+          ],
+          "answer": "that",
+          "explanationTr": "\"It was ... that\" vurgu yapısıdır."
+        },
+        {
+          "key": "emphasis-q2",
+          "prompt": "It was not until the 1960s ____ the dangers of smoking were widely accepted.",
+          "options": [
+            "when did",
+            "which",
+            "that",
+            "than",
+            "what"
+          ],
+          "answer": "that",
+          "explanationTr": "\"It was not until ... that\" kalıbıdır."
+        },
+        {
+          "key": "emphasis-q3",
+          "prompt": "____ worries doctors most is the rapid spread of the virus.",
+          "options": [
+            "That",
+            "Which",
+            "It",
+            "Whether",
+            "What"
+          ],
+          "answer": "What",
+          "explanationTr": "\"worries\" fiilinin öznesi eksik: \"endişelendiren şey\" what ile kurulur."
+        }
+      ]
+    },
+    {
+      "key": "parallelism",
+      "title": "Paralellik",
+      "summaryTr": "Bağlanan parçalar aynı türden olmalı.",
+      "cards": [
+        {
+          "key": "parallel-lists",
+          "title": "Listelerde aynı tür",
+          "pattern": "isim, isim ve isim\nV-ing, V-ing ve V-ing\nto V, V ve V",
+          "textTr": "\"and, or, but\" iki yanına aynı yapıyı ister.",
+          "examples": [
+            {
+              "en": "She likes *swimming, cycling and reading*.",
+              "tr": "Yüzmeyi, bisiklete binmeyi ve okumayı sever."
+            },
+            {
+              "en": "The aim is *to reduce* costs and *to increase* quality.",
+              "tr": "Amaç maliyeti azaltmak ve kaliteyi artırmaktır."
+            }
+          ]
+        },
+        {
+          "key": "parallel-comparison",
+          "title": "Karşılaştırmada denk parçalar",
+          "pattern": "aynı tür + than / as + aynı tür",
+          "textTr": "İnsanla insanı, fiyatla fiyatı karşılaştır.",
+          "examples": [
+            {
+              "en": "*Preventing* a disease is easier than *curing* it.",
+              "tr": "Bir hastalığı önlemek onu iyileştirmekten daha kolaydır."
+            },
+            {
+              "en": "*The prices* in this shop are lower than *those* in the market.",
+              "tr": "Bu dükkândaki fiyatlar pazardakilerden daha düşük."
+            }
+          ]
+        },
+        {
+          "key": "parallel-verbs",
+          "title": "Fiillerde aynı zaman",
+          "pattern": "özne + V2, V2 and V2",
+          "textTr": "Aynı öznenin yaptığı sıralı işlerde zaman değişmez.",
+          "examples": [
+            {
+              "en": "He *opened* the door, *looked* inside and *left*.",
+              "tr": "Kapıyı açtı, içeri baktı ve gitti."
+            },
+            {
+              "en": "The machine *cuts*, *washes* and *dries* the vegetables.",
+              "tr": "Makine sebzeleri keser, yıkar ve kurutur."
+            }
+          ],
+          "warningTr": "Cümle tamamlamada bağlaçtan önceki yapıya bak: \"and\" yanındaki parça aynı biçimde devam eder."
+        }
+      ],
+      "questions": [
+        {
+          "key": "parallelism-q1",
+          "prompt": "The programme helps people to find a job, manage their money and ____ healthy habits.",
+          "options": [
+            "developing",
+            "develop",
+            "developed",
+            "to developing",
+            "develops"
+          ],
+          "answer": "develop",
+          "explanationTr": "\"to find, manage and develop\" aynı biçimde sıralanır."
+        },
+        {
+          "key": "parallelism-q2",
+          "prompt": "Reading a novel is often more enjoyable than ____ its film version.",
+          "options": [
+            "watch",
+            "watched",
+            "to be watched",
+            "watching",
+            "watches"
+          ],
+          "answer": "watching",
+          "explanationTr": "\"Reading\" ile karşılaştırılan da -ing olmalıdır."
+        },
+        {
+          "key": "parallelism-q3",
+          "prompt": "The lecture was long, boring and ____.",
+          "options": [
+            "confusing",
+            "confusion",
+            "confuse",
+            "confusingly",
+            "to confuse"
+          ],
+          "answer": "confusing",
+          "explanationTr": "\"long, boring\" sıfattır, üçüncü parça da sıfat olmalıdır."
+        }
+      ]
+    },
+    {
+      "key": "agreement-short",
+      "title": "Kısa cevaplar ve tekrardan kaçınma",
+      "summaryTr": "So do I, neither do I, question tags",
+      "cards": [
+        {
+          "key": "so-neither",
+          "title": "so ve neither ile katılma",
+          "pattern": "So + yardımcı fiil + özne: ben de\nNeither, Nor + yardımcı fiil + özne: ben de (olumsuz)",
+          "textTr": "Diyalog sorularında sık çıkar. Yardımcı fiil önceki cümleye uyar.",
+          "examples": [
+            {
+              "en": "\"I like jazz.\" \"*So do I*.\"",
+              "tr": "\"Caz severim.\" \"Ben de.\""
+            },
+            {
+              "en": "He cannot drive, and *neither can* his wife.",
+              "tr": "O araba kullanamaz, karısı da kullanamaz."
+            }
+          ]
+        },
+        {
+          "key": "question-tags",
+          "title": "Değil mi? (Question tags)",
+          "pattern": "olumlu cümle, olumsuz ek?\nolumsuz cümle, olumlu ek?",
+          "textTr": "Ek, cümlenin yardımcı fiiliyle kurulur.",
+          "examples": [
+            {
+              "en": "The museum *is* open today, *isn't it*?",
+              "tr": "Müze bugün açık, değil mi?"
+            },
+            {
+              "en": "She *hardly ever* complains, *does she*?",
+              "tr": "Neredeyse hiç şikâyet etmez, değil mi?"
+            }
+          ],
+          "warningTr": "\"never, hardly, seldom\" cümleyi olumsuz yapar, bu yüzden ek olumlu olur."
+        },
+        {
+          "key": "substitution",
+          "title": "do so, so, not",
+          "pattern": "do so: öyle yapmak\nI think so\nI hope not",
+          "textTr": "Aynı fiili ya da cümleyi tekrar etmemek için kullanılır.",
+          "examples": [
+            {
+              "en": "If you want to apply, *do so* before May.",
+              "tr": "Başvurmak istiyorsan mayıstan önce yap."
+            },
+            {
+              "en": "\"Will it rain?\" \"I *hope not*.\"",
+              "tr": "\"Yağmur yağacak mı?\" \"Umarım yağmaz.\""
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "agreement-short-q1",
+          "prompt": "The first experiment did not succeed, and ____ the second one.",
+          "options": [
+            "so did",
+            "neither was",
+            "so was",
+            "either did",
+            "neither did"
+          ],
+          "answer": "neither did",
+          "explanationTr": "İlk cümle \"did not\" ile olumsuz: neither did."
+        },
+        {
+          "key": "agreement-short-q2",
+          "prompt": "Your brother has never been abroad, ____?",
+          "options": [
+            "hasn't he",
+            "has he",
+            "does he",
+            "is he",
+            "isn't he"
+          ],
+          "answer": "has he",
+          "explanationTr": "\"never\" cümleyi olumsuz yapar, ek olumlu olur: has he."
+        },
+        {
+          "key": "agreement-short-q3",
+          "prompt": "Solar panels are becoming cheaper, and ____ electric cars.",
+          "options": [
+            "so do",
+            "neither are",
+            "so have",
+            "so are",
+            "either are"
+          ],
+          "answer": "so are",
+          "explanationTr": "Olumlu cümle ve \"are\": so are."
+        }
+      ]
+    }
+  ]
+}

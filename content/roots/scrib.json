@@ -1,0 +1,1120 @@
+{
+  "key": "scrib",
+  "form": "scrib / script",
+  "meaningTr": "yazmak",
+  "origin": "Latince scribere: yazmak, çizmek",
+  "order": 12,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "scrub",
+      "reasonTr": "'Ovalamak' anlamındaki bu fiil Cermen dillerinden gelir. Yazmakla ilgisi yoktur."
+    },
+    {
+      "word": "strip",
+      "reasonTr": "'Soymak' anlamındaki bu kelime eski İngilizceden gelir; script'e yalnızca harfleri benzer."
+    }
+  ],
+  "words": [
+    {
+      "key": "describe-verb",
+      "lemma": "describe",
+      "pos": "verb",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "scrib",
+      "formationTr": "de- (aşağı) + scrib (yazmak)",
+      "literalTr": "aşağıya yazmak",
+      "meaningsTr": [
+        "tarif etmek, betimlemek"
+      ],
+      "examples": [
+        {
+          "en": "Can you describe the man you saw?",
+          "tr": "Gördüğün adamı tarif edebilir misin?"
+        },
+        {
+          "en": "The book describes life in a small village.",
+          "tr": "Kitap küçük bir köydeki yaşamı anlatıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "describe-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The witness was asked to ____ the thief's face so that an artist could draw it.",
+          "options": [
+            "prescribe",
+            "destroy",
+            "describe",
+            "deserve",
+            "subscribe"
+          ],
+          "answer": "describe",
+          "explanationTr": "Ressamın çizebilmesi için tanığın hırsızın yüzünü 'tarif etmesi' gerekir. prescribe 'reçete yazmak' demektir."
+        },
+        {
+          "key": "describe-verb-q2",
+          "type": "vocabulary",
+          "prompt": "In her diary, the queen ____ the long journey in great detail.",
+          "options": [
+            "described",
+            "demanded",
+            "deserved",
+            "inscribed",
+            "subscribed"
+          ],
+          "answer": "described",
+          "explanationTr": "Günlüğünde yolculuğu ayrıntılı biçimde 'anlatmıştır'."
+        },
+        {
+          "key": "describe-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Patients often ____ the pain as a burning feeling in the chest.",
+          "options": [
+            "destroy",
+            "prescribe",
+            "deny",
+            "describe",
+            "ascribe"
+          ],
+          "answer": "describe",
+          "explanationTr": "'describe something as': bir şeyi ... diye tarif etmek. Hasta ağrısını yanma diye tarif eder."
+        }
+      ]
+    },
+    {
+      "key": "description-noun",
+      "lemma": "description",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "describe-verb",
+      "highlight": "script",
+      "formationTr": "de- (aşağı) + script (yazılmış) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tarif, betimleme, açıklama"
+      ],
+      "examples": [
+        {
+          "en": "The police have a detailed description of the car.",
+          "tr": "Poliste arabanın ayrıntılı bir tarifi var."
+        },
+        {
+          "en": "Read the job description carefully.",
+          "tr": "İş tanımını dikkatle okuyun."
+        }
+      ],
+      "questions": [
+        {
+          "key": "description-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The hotel did not match the ____ on the website, which had promised a sea view.",
+          "options": [
+            "subscription",
+            "prescription",
+            "destruction",
+            "conclusion",
+            "description"
+          ],
+          "answer": "description",
+          "explanationTr": "Otel, internet sitesindeki 'açıklamaya, tarife' uymamıştır."
+        },
+        {
+          "key": "description-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The novel opens with a long ____ of the fog that covers the city.",
+          "options": [
+            "inscription",
+            "description",
+            "destination",
+            "permission",
+            "subscription"
+          ],
+          "answer": "description",
+          "explanationTr": "Roman, sisin uzun bir 'betimlemesi' ile başlar."
+        },
+        {
+          "key": "description-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The beauty of the valley is beyond ____; you have to see it for yourself.",
+          "options": [
+            "transcription",
+            "digestion",
+            "description",
+            "prescription",
+            "discussion"
+          ],
+          "answer": "description",
+          "explanationTr": "'beyond description': sözle anlatılamaz. Bu yüzden gidip görmek gerekir."
+        }
+      ]
+    },
+    {
+      "key": "descriptive-adjective",
+      "lemma": "descriptive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "describe-verb",
+      "highlight": "script",
+      "formationTr": "de- (aşağı) + script (yazılmış) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "betimleyici, tanımlayıcı"
+      ],
+      "examples": [
+        {
+          "en": "Her style is rich and descriptive.",
+          "tr": "Üslubu zengin ve betimleyicidir."
+        },
+        {
+          "en": "This is a descriptive study of rural schools.",
+          "tr": "Bu, kırsal okullar üzerine betimleyici bir çalışmadır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "descriptive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The poem is highly ____, helping readers picture every colour and shape in the garden.",
+          "options": [
+            "defective",
+            "protective",
+            "deceptive",
+            "descriptive",
+            "destructive"
+          ],
+          "answer": "descriptive",
+          "explanationTr": "Okurun gözünde canlandırmasını sağlayan şiir 'betimleyici'dir. destructive 'yıkıcı' demektir."
+        },
+        {
+          "key": "descriptive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The first chapter is purely ____: it presents the data without trying to explain them.",
+          "options": [
+            "excessive",
+            "exclusive",
+            "impulsive",
+            "persuasive",
+            "descriptive"
+          ],
+          "answer": "descriptive",
+          "explanationTr": "Veriyi açıklamadan yalnızca sunan bölüm 'betimleyici'dir."
+        },
+        {
+          "key": "descriptive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Give your files short but ____ names so that anyone can guess what they contain.",
+          "options": [
+            "deceptive",
+            "defensive",
+            "descriptive",
+            "aggressive",
+            "expensive"
+          ],
+          "answer": "descriptive",
+          "explanationTr": "İçeriği tahmin ettiren dosya adı 'tanımlayıcı' bir addır."
+        }
+      ]
+    },
+    {
+      "key": "indescribable-adjective",
+      "lemma": "indescribable",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "describe-verb",
+      "highlight": "scrib",
+      "formationTr": "in- (olumsuz) + describe + -able (-ebilir)",
+      "literalTr": null,
+      "meaningsTr": [
+        "anlatılamaz, tarifsiz"
+      ],
+      "examples": [
+        {
+          "en": "The smell was indescribable.",
+          "tr": "Koku tarif edilemezdi."
+        },
+        {
+          "en": "They felt indescribable joy when the baby was born.",
+          "tr": "Bebek doğunca tarifsiz bir sevinç duydular."
+        }
+      ],
+      "questions": [
+        {
+          "key": "indescribable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Words failed him; the horror of what he had seen was ____.",
+          "options": [
+            "indescribable",
+            "inaudible",
+            "indifferent",
+            "inevitable",
+            "inexpensive"
+          ],
+          "answer": "indescribable",
+          "explanationTr": "'Words failed him' söyleyecek söz bulamadı demektir. Gördükleri 'anlatılamaz' korkunçluktadır."
+        },
+        {
+          "key": "indescribable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "She tried to tell us about the view from the summit, but said it was simply ____.",
+          "options": [
+            "inflexible",
+            "indescribable",
+            "incapable",
+            "indispensable",
+            "inconvenient"
+          ],
+          "answer": "indescribable",
+          "explanationTr": "Anlatmaya çalışıp başaramadığı manzara 'tarif edilemez'dir."
+        },
+        {
+          "key": "indescribable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Winning the gold medal after four failed attempts gave him ____ happiness.",
+          "options": [
+            "incomplete",
+            "insufficient",
+            "inaccurate",
+            "independent",
+            "indescribable"
+          ],
+          "answer": "indescribable",
+          "explanationTr": "Dört başarısızlıktan sonra gelen madalya 'tarifsiz' bir mutluluk verir."
+        }
+      ]
+    },
+    {
+      "key": "prescribe-verb",
+      "lemma": "prescribe",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "scrib",
+      "formationTr": "pre- (önce) + scrib (yazmak)",
+      "literalTr": "önceden yazmak",
+      "meaningsTr": [
+        "(ilaç) yazmak, reçete etmek",
+        "kural koymak"
+      ],
+      "examples": [
+        {
+          "en": "The doctor prescribed antibiotics for the infection.",
+          "tr": "Doktor enfeksiyon için antibiyotik yazdı."
+        },
+        {
+          "en": "The law prescribes a heavy fine for this crime.",
+          "tr": "Yasa bu suç için ağır bir para cezası öngörür."
+        }
+      ],
+      "questions": [
+        {
+          "key": "prescribe-verb-q1",
+          "type": "vocabulary",
+          "prompt": "In many countries, only licensed physicians may ____ strong painkillers.",
+          "options": [
+            "inscribe",
+            "prescribe",
+            "subscribe",
+            "describe",
+            "transcribe"
+          ],
+          "answer": "prescribe",
+          "explanationTr": "Güçlü ağrı kesicileri yalnızca hekimler 'reçete edebilir'. subscribe 'abone olmak' demektir."
+        },
+        {
+          "key": "prescribe-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Take the tablets exactly as ____, even if you feel better after two days.",
+          "options": [
+            "inscribed",
+            "predicted",
+            "subscribed",
+            "prescribed",
+            "preserved"
+          ],
+          "answer": "prescribed",
+          "explanationTr": "'as prescribed': reçetede yazıldığı gibi. İlaç hekimin söylediği biçimde alınmalıdır."
+        },
+        {
+          "key": "prescribe-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The regulations ____ how dangerous chemicals must be stored and labelled.",
+          "options": [
+            "subscribe",
+            "inscribe",
+            "prescribe",
+            "prevent",
+            "predict"
+          ],
+          "answer": "prescribe",
+          "explanationTr": "Yönetmelik kimyasalların nasıl saklanacağını 'kurala bağlar, belirler'."
+        }
+      ]
+    },
+    {
+      "key": "prescription-noun",
+      "lemma": "prescription",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "prescribe-verb",
+      "highlight": "script",
+      "formationTr": "pre- (önce) + script (yazılmış) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "reçete"
+      ],
+      "examples": [
+        {
+          "en": "You cannot buy this medicine without a prescription.",
+          "tr": "Bu ilacı reçetesiz alamazsınız."
+        },
+        {
+          "en": "The pharmacist could not read the prescription.",
+          "tr": "Eczacı reçeteyi okuyamadı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "prescription-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He took the doctor's ____ to the nearest chemist's and paid for the tablets.",
+          "options": [
+            "prescription",
+            "inscription",
+            "reception",
+            "description",
+            "subscription"
+          ],
+          "answer": "prescription",
+          "explanationTr": "Eczaneye götürülen şey doktorun 'reçetesi'dir."
+        },
+        {
+          "key": "prescription-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Antibiotics are available only on ____ because their misuse creates resistant bacteria.",
+          "options": [
+            "description",
+            "prescription",
+            "profession",
+            "production",
+            "impression"
+          ],
+          "answer": "prescription",
+          "explanationTr": "'on prescription': reçeteyle. Yanlış kullanım zararlı olduğu için reçetesiz satılmaz."
+        },
+        {
+          "key": "prescription-noun-q3",
+          "type": "vocabulary",
+          "prompt": "After the eye test, she was given a new ____ for her glasses.",
+          "options": [
+            "inscription",
+            "prediction",
+            "profession",
+            "possession",
+            "prescription"
+          ],
+          "answer": "prescription",
+          "explanationTr": "Göz muayenesinden sonra gözlük için yeni bir 'reçete' verilir."
+        }
+      ]
+    },
+    {
+      "key": "inscribe-verb",
+      "lemma": "inscribe",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "scrib",
+      "formationTr": "in- (içine) + scrib (yazmak)",
+      "literalTr": "içine yazmak",
+      "meaningsTr": [
+        "(taşa, metale) kazımak, yazmak"
+      ],
+      "examples": [
+        {
+          "en": "The names of the soldiers are inscribed on the wall.",
+          "tr": "Askerlerin adları duvara kazınmıştır."
+        },
+        {
+          "en": "He inscribed the book to his daughter.",
+          "tr": "Kitabı kızına ithaf ederek imzaladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inscribe-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The inside of the ring was ____ with the date of their wedding.",
+          "options": [
+            "inscribed",
+            "prescribed",
+            "inspected",
+            "described",
+            "subscribed"
+          ],
+          "answer": "inscribed",
+          "explanationTr": "Yüzüğün içine tarih 'kazınmıştı'. describe 'tarif etmek' demektir."
+        },
+        {
+          "key": "inscribe-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Ancient laws were often ____ in stone so that everybody could see them.",
+          "options": [
+            "subscribed",
+            "inherited",
+            "ascribed",
+            "inscribed",
+            "invested"
+          ],
+          "answer": "inscribed",
+          "explanationTr": "Eski yasalar herkes görsün diye taşa 'kazınırdı'."
+        },
+        {
+          "key": "inscribe-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Craftsmen ____ religious verses around the dome in gold letters.",
+          "options": [
+            "prescribed",
+            "insisted",
+            "inscribed",
+            "inhabited",
+            "subscribed"
+          ],
+          "answer": "inscribed",
+          "explanationTr": "Ustalar kubbenin çevresine ayetleri altın harflerle 'yazmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "inscription-noun",
+      "lemma": "inscription",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "inscribe-verb",
+      "highlight": "script",
+      "formationTr": "in- (içine) + script (yazılmış) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yazıt, kitabe"
+      ],
+      "examples": [
+        {
+          "en": "The inscription on the tomb is in Latin.",
+          "tr": "Mezardaki yazıt Latincedir."
+        },
+        {
+          "en": "Experts are trying to read the 3,000-year-old inscription.",
+          "tr": "Uzmanlar 3.000 yıllık yazıtı okumaya çalışıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inscription-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ above the gate tells us that the castle was completed in 1412.",
+          "options": [
+            "prescription",
+            "subscription",
+            "infection",
+            "intention",
+            "inscription"
+          ],
+          "answer": "inscription",
+          "explanationTr": "Kapının üstünde tarihi bildiren şey 'kitabe, yazıt'tır."
+        },
+        {
+          "key": "inscription-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Archaeologists dated the temple by studying a Greek ____ carved into one of its columns.",
+          "options": [
+            "institution",
+            "instruction",
+            "subscription",
+            "inscription",
+            "description"
+          ],
+          "answer": "inscription",
+          "explanationTr": "Sütuna oyulmuş olan şey bir 'yazıt'tır. carved 'oyulmuş' demektir."
+        },
+        {
+          "key": "inscription-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The old coin is so worn that its ____ can no longer be read.",
+          "options": [
+            "intention",
+            "inscription",
+            "prescription",
+            "digestion",
+            "inspection"
+          ],
+          "answer": "inscription",
+          "explanationTr": "Aşınmış paranın üzerindeki 'yazı' okunamaz."
+        }
+      ]
+    },
+    {
+      "key": "subscribe-verb",
+      "lemma": "subscribe",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "scrib",
+      "formationTr": "sub- (alt) + scrib (yazmak)",
+      "literalTr": "altına (adını) yazmak",
+      "meaningsTr": [
+        "abone olmak"
+      ],
+      "examples": [
+        {
+          "en": "I subscribe to two science magazines.",
+          "tr": "İki bilim dergisine aboneyim."
+        },
+        {
+          "en": "Millions of people have subscribed to the channel.",
+          "tr": "Milyonlarca kişi kanala abone oldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "subscribe-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Readers who ____ before June will get the first three issues of the magazine free.",
+          "options": [
+            "subscribe",
+            "prescribe",
+            "describe",
+            "suppress",
+            "transcribe"
+          ],
+          "answer": "subscribe",
+          "explanationTr": "İlk üç sayıyı ücretsiz alacak olanlar 'abone olan' okurlardır."
+        },
+        {
+          "key": "subscribe-verb-q2",
+          "type": "preposition",
+          "prompt": "More than half of the households in the city subscribe ____ an online film service.",
+          "options": [
+            "for",
+            "with",
+            "to",
+            "of",
+            "at"
+          ],
+          "answer": "to",
+          "explanationTr": "'subscribe to something': bir şeye abone olmak. Bu fiil to ile kullanılır."
+        },
+        {
+          "key": "subscribe-verb-q3",
+          "type": "vocabulary",
+          "prompt": "To watch the matches live, viewers have to ____ and pay a small fee every month.",
+          "options": [
+            "surrender",
+            "subscribe",
+            "transcribe",
+            "describe",
+            "prescribe"
+          ],
+          "answer": "subscribe",
+          "explanationTr": "Her ay küçük bir ücret ödeyerek izlemek için 'abone olmak' gerekir."
+        }
+      ]
+    },
+    {
+      "key": "subscription-noun",
+      "lemma": "subscription",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "subscribe-verb",
+      "highlight": "script",
+      "formationTr": "sub- (alt) + script (yazılmış) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "abonelik"
+      ],
+      "examples": [
+        {
+          "en": "My subscription expires at the end of the month.",
+          "tr": "Aboneliğim ay sonunda bitiyor."
+        },
+        {
+          "en": "The app offers a yearly subscription.",
+          "tr": "Uygulama yıllık abonelik sunuyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "subscription-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He cancelled his ____ to the newspaper because he now reads the news on his phone.",
+          "options": [
+            "inscription",
+            "description",
+            "prescription",
+            "suspicion",
+            "subscription"
+          ],
+          "answer": "subscription",
+          "explanationTr": "İptal edilen şey gazete 'aboneliği'dir. prescription 'reçete' demektir."
+        },
+        {
+          "key": "subscription-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The library pays a large annual ____ so that students can use the scientific databases.",
+          "options": [
+            "subscription",
+            "inscription",
+            "superstition",
+            "destruction",
+            "description"
+          ],
+          "answer": "subscription",
+          "explanationTr": "Veri tabanları için her yıl 'abonelik ücreti' ödenir."
+        },
+        {
+          "key": "subscription-noun-q3",
+          "type": "vocabulary",
+          "prompt": "After the free trial, a monthly ____ of ten dollars will be charged to your card.",
+          "options": [
+            "substitution",
+            "prescription",
+            "subscription",
+            "suggestion",
+            "inscription"
+          ],
+          "answer": "subscription",
+          "explanationTr": "Deneme bitince aylık 'abonelik' ücreti alınır."
+        }
+      ]
+    },
+    {
+      "key": "script-noun",
+      "lemma": "script",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "script",
+      "formationTr": "script (yazılmış şey)",
+      "literalTr": "yazılmış olan",
+      "meaningsTr": [
+        "senaryo, metin",
+        "el yazısı, alfabe"
+      ],
+      "examples": [
+        {
+          "en": "The actors learned the script in a week.",
+          "tr": "Oyuncular senaryoyu bir haftada ezberledi."
+        },
+        {
+          "en": "The letter was written in Arabic script.",
+          "tr": "Mektup Arap harfleriyle yazılmıştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "script-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The director asked the writer to change the ____ because the ending was too sad.",
+          "options": [
+            "screen",
+            "scripture",
+            "scale",
+            "script",
+            "scheme"
+          ],
+          "answer": "script",
+          "explanationTr": "Sonu hüzünlü olduğu için değiştirilen şey 'senaryo'dur."
+        },
+        {
+          "key": "script-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The language was once written in its own ____, but it now uses the Latin alphabet.",
+          "options": [
+            "budget",
+            "script",
+            "screen",
+            "speech",
+            "scholar"
+          ],
+          "answer": "script",
+          "explanationTr": "Eskiden kendine özgü bir 'alfabesi, yazısı' vardı. 'but now' karşıtlığı bunu gösterir."
+        },
+        {
+          "key": "script-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The news presenter lost her place in the ____ and had to stop for a moment.",
+          "options": [
+            "statue",
+            "storm",
+            "stable",
+            "strike",
+            "script"
+          ],
+          "answer": "script",
+          "explanationTr": "Sunucu okuduğu 'metinde' yerini kaybetmiştir."
+        }
+      ]
+    },
+    {
+      "key": "manuscript-noun",
+      "lemma": "manuscript",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "script-noun",
+      "highlight": "script",
+      "formationTr": "manu- (el) + script (yazılmış)",
+      "literalTr": "elle yazılmış",
+      "meaningsTr": [
+        "el yazması",
+        "(yayımlanmamış) kitap metni"
+      ],
+      "examples": [
+        {
+          "en": "The library owns a rare medieval manuscript.",
+          "tr": "Kütüphanenin nadir bir Orta Çağ el yazması var."
+        },
+        {
+          "en": "She sent her manuscript to three publishers.",
+          "tr": "Kitabının metnini üç yayınevine gönderdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "manuscript-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Before printing was invented, monks spent months copying each ____ by hand.",
+          "options": [
+            "merchant",
+            "monument",
+            "management",
+            "manuscript",
+            "manufacturer"
+          ],
+          "answer": "manuscript",
+          "explanationTr": "Matbaadan önce elle çoğaltılan şey 'el yazması'dır."
+        },
+        {
+          "key": "manuscript-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The editor read the author's ____ and suggested cutting two chapters before publication.",
+          "options": [
+            "mansion",
+            "prescription",
+            "manuscript",
+            "machinery",
+            "ministry"
+          ],
+          "answer": "manuscript",
+          "explanationTr": "Yayımdan önce editörün okuduğu şey yazarın 'kitap metni'dir."
+        },
+        {
+          "key": "manuscript-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The only surviving ____ of the poem was damaged in a fire in 1731.",
+          "options": [
+            "manuscript",
+            "mechanism",
+            "maintenance",
+            "majority",
+            "passenger"
+          ],
+          "answer": "manuscript",
+          "explanationTr": "Şiirin günümüze kalan tek 'el yazması' yangında zarar görmüştür."
+        }
+      ]
+    },
+    {
+      "key": "transcribe-verb",
+      "lemma": "transcribe",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "scrib",
+      "formationTr": "trans- (öteye) + scrib (yazmak)",
+      "literalTr": "başka yere yazmak",
+      "meaningsTr": [
+        "(konuşmayı) yazıya dökmek"
+      ],
+      "examples": [
+        {
+          "en": "The interviews were recorded and then transcribed.",
+          "tr": "Görüşmeler kaydedildi, sonra yazıya döküldü."
+        },
+        {
+          "en": "It took her hours to transcribe the old letters.",
+          "tr": "Eski mektupları temize geçirmek saatlerini aldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "transcribe-verb-q1",
+          "type": "vocabulary",
+          "prompt": "New software can ____ a one-hour lecture into text in less than a minute.",
+          "options": [
+            "prescribe",
+            "subscribe",
+            "transport",
+            "transcribe",
+            "transmit"
+          ],
+          "answer": "transcribe",
+          "explanationTr": "Dersi metne 'dökmek' transcribe'dır. transport 'taşımak', transmit 'iletmek' demektir."
+        },
+        {
+          "key": "transcribe-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Court reporters must ____ every word that is spoken during a trial.",
+          "options": [
+            "transform",
+            "transplant",
+            "transcribe",
+            "subscribe",
+            "prescribe"
+          ],
+          "answer": "transcribe",
+          "explanationTr": "Mahkemede söylenen her sözü 'yazıya geçirmek' gerekir."
+        },
+        {
+          "key": "transcribe-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The composer's students ____ the melodies he played, since he never wrote them down himself.",
+          "options": [
+            "transferred",
+            "subscribed",
+            "prescribed",
+            "transported",
+            "transcribed"
+          ],
+          "answer": "transcribed",
+          "explanationTr": "Besteci yazmadığı için ezgileri öğrencileri 'kâğıda dökmüştür'."
+        }
+      ]
+    },
+    {
+      "key": "transcript-noun",
+      "lemma": "transcript",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "transcribe-verb",
+      "highlight": "script",
+      "formationTr": "trans- (öteye) + script (yazılmış)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yazılı döküm",
+        "not belgesi, transkript"
+      ],
+      "examples": [
+        {
+          "en": "A full transcript of the speech is available online.",
+          "tr": "Konuşmanın tam dökümü internette var."
+        },
+        {
+          "en": "The university asked for a copy of my transcript.",
+          "tr": "Üniversite not belgemin bir kopyasını istedi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "transcript-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The podcast provides a written ____ of each episode for listeners who are deaf.",
+          "options": [
+            "transcript",
+            "transplant",
+            "prescription",
+            "transport",
+            "transfer"
+          ],
+          "answer": "transcript",
+          "explanationTr": "İşitme engelliler için her bölümün 'yazılı dökümü' verilir."
+        },
+        {
+          "key": "transcript-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Applicants must submit an official ____ showing the grades they received in every course.",
+          "options": [
+            "inspection",
+            "transcript",
+            "inscription",
+            "abstract",
+            "instrument"
+          ],
+          "answer": "transcript",
+          "explanationTr": "Bütün derslerin notunu gösteren belge 'transkript'tir."
+        },
+        {
+          "key": "transcript-noun-q3",
+          "type": "vocabulary",
+          "prompt": "According to the ____ of the phone call, the pilot reported the problem twice.",
+          "options": [
+            "transcript",
+            "tradition",
+            "transplant",
+            "transition",
+            "prescription"
+          ],
+          "answer": "transcript",
+          "explanationTr": "Telefon konuşmasının 'yazılı dökümüne' göre pilot sorunu iki kez bildirmiştir."
+        }
+      ]
+    },
+    {
+      "key": "ascribe-verb",
+      "lemma": "ascribe",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "scrib",
+      "formationTr": "a- (-e doğru) + scrib (yazmak)",
+      "literalTr": "birinin hanesine yazmak",
+      "meaningsTr": [
+        "(bir nedene, kişiye) bağlamak, atfetmek"
+      ],
+      "examples": [
+        {
+          "en": "He ascribes his success to hard work.",
+          "tr": "Başarısını çok çalışmaya bağlıyor."
+        },
+        {
+          "en": "The painting was once ascribed to Raphael.",
+          "tr": "Tablo bir zamanlar Raffaello'ya atfedilmişti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "ascribe-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Doctors ____ the rise in asthma to increasing air pollution.",
+          "options": [
+            "abandon",
+            "describe",
+            "prescribe",
+            "ascribe",
+            "subscribe"
+          ],
+          "answer": "ascribe",
+          "explanationTr": "'ascribe something to something': bir şeyi bir nedene 'bağlamak'. Astım artışı hava kirliliğine bağlanıyor."
+        },
+        {
+          "key": "ascribe-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The saying is often ____ to Einstein, but there is no evidence that he ever said it.",
+          "options": [
+            "prescribed",
+            "ascribed",
+            "subscribed",
+            "inscribed",
+            "described"
+          ],
+          "answer": "ascribed",
+          "explanationTr": "Sözün Einstein'a ait olduğuna kanıt yok, yine de ona 'atfedilir'."
+        },
+        {
+          "key": "ascribe-verb-q3",
+          "type": "preposition",
+          "prompt": "Historians ascribe the fall of the city ____ a long drought rather than to war.",
+          "options": [
+            "with",
+            "from",
+            "to",
+            "by",
+            "for"
+          ],
+          "answer": "to",
+          "explanationTr": "'ascribe A to B': A'yı B'ye bağlamak. Cümledeki ikinci to da ipucudur."
+        }
+      ]
+    },
+    {
+      "key": "scribble-verb",
+      "lemma": "scribble",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "scrib",
+      "formationTr": "scrib (yazmak) + -le (sık sık, küçük küçük)",
+      "literalTr": null,
+      "meaningsTr": [
+        "karalamak, çabucak yazmak"
+      ],
+      "examples": [
+        {
+          "en": "She scribbled a note and left.",
+          "tr": "Çabucak bir not karalayıp çıktı."
+        },
+        {
+          "en": "The child scribbled on the wall with a crayon.",
+          "tr": "Çocuk pastel boyayla duvarı karaladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "scribble-verb-q1",
+          "type": "vocabulary",
+          "prompt": "In a hurry, he ____ his phone number on the back of an envelope.",
+          "options": [
+            "whispered",
+            "described",
+            "scattered",
+            "scrubbed",
+            "scribbled"
+          ],
+          "answer": "scribbled",
+          "explanationTr": "Acele ettiği için numarasını zarfın arkasına 'karaladı'. scrub 'ovalamak' demektir."
+        },
+        {
+          "key": "scribble-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Nobody could read the message because it had been ____ in the dark.",
+          "options": [
+            "swallowed",
+            "scribbled",
+            "subscribed",
+            "sprinkled",
+            "squeezed"
+          ],
+          "answer": "scribbled",
+          "explanationTr": "Karanlıkta 'karalanan' notu kimse okuyamaz."
+        },
+        {
+          "key": "scribble-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Students were ____ in their notebooks, trying to keep up with the fast lecturer.",
+          "options": [
+            "stumbling",
+            "sweeping",
+            "subscribing",
+            "scribbling",
+            "sprinkling"
+          ],
+          "answer": "scribbling",
+          "explanationTr": "Hızlı konuşan hocaya yetişmek için defterlerine 'çabuk çabuk yazıyorlardı'."
+        }
+      ]
+    }
+  ]
+}

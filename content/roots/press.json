@@ -1,0 +1,1191 @@
+{
+  "key": "press",
+  "form": "press",
+  "meaningTr": "basmak, bastırmak",
+  "origin": "Latince premere (press-): basmak, sıkmak",
+  "order": 13,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "precious",
+      "reasonTr": "'Değerli' anlamındaki bu kelime Latince pretium (fiyat) kelimesinden gelir; basmakla ilgisi yoktur."
+    }
+  ],
+  "words": [
+    {
+      "key": "press-verb",
+      "lemma": "press",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "press",
+      "formationTr": "press (basmak)",
+      "literalTr": null,
+      "meaningsTr": [
+        "basmak",
+        "baskı yapmak, zorlamak"
+      ],
+      "examples": [
+        {
+          "en": "Press the red button to stop the machine.",
+          "tr": "Makineyi durdurmak için kırmızı düğmeye basın."
+        },
+        {
+          "en": "Reporters pressed the minister for an answer.",
+          "tr": "Muhabirler bakanı cevap vermesi için sıkıştırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "press-verb-q1",
+          "type": "vocabulary",
+          "prompt": "To open the emergency exit, ____ the green handle down firmly.",
+          "options": [
+            "praise",
+            "present",
+            "press",
+            "pretend",
+            "print"
+          ],
+          "answer": "press",
+          "explanationTr": "Acil çıkışı açmak için kola 'bastırmak' gerekir."
+        },
+        {
+          "key": "press-verb-q2",
+          "type": "vocabulary",
+          "prompt": "She ____ her ear against the door, trying to hear what they were saying.",
+          "options": [
+            "prepared",
+            "praised",
+            "impressed",
+            "pretended",
+            "pressed"
+          ],
+          "answer": "pressed",
+          "explanationTr": "İçeriyi duymak için kulağını kapıya 'bastırmıştır, dayamıştır'."
+        },
+        {
+          "key": "press-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The workers are ____ the government to raise the minimum wage.",
+          "options": [
+            "pressing",
+            "impressing",
+            "expressing",
+            "praising",
+            "preserving"
+          ],
+          "answer": "pressing",
+          "explanationTr": "'press somebody to do something': birini bir şey yapmaya zorlamak, ona baskı yapmak."
+        }
+      ]
+    },
+    {
+      "key": "pressure-noun",
+      "lemma": "pressure",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "press-verb",
+      "highlight": "press",
+      "formationTr": "press + -ure (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "basınç",
+        "baskı"
+      ],
+      "examples": [
+        {
+          "en": "High blood pressure can damage the heart.",
+          "tr": "Yüksek kan basıncı kalbe zarar verebilir."
+        },
+        {
+          "en": "He resigned under pressure from the media.",
+          "tr": "Medyanın baskısıyla istifa etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "pressure-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Water ____ increases as divers go deeper into the ocean.",
+          "options": [
+            "leisure",
+            "pleasure",
+            "procedure",
+            "treasure",
+            "pressure"
+          ],
+          "answer": "pressure",
+          "explanationTr": "Derine indikçe suyun 'basıncı' artar. pleasure 'zevk', treasure 'hazine' demektir."
+        },
+        {
+          "key": "pressure-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Many teenagers start smoking because of ____ from their friends.",
+          "options": [
+            "pressure",
+            "exposure",
+            "treasure",
+            "failure",
+            "pleasure"
+          ],
+          "answer": "pressure",
+          "explanationTr": "Gençleri sigaraya başlatan şey arkadaş 'baskısı'dır."
+        },
+        {
+          "key": "pressure-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The firm is under ____ to reduce its prices, as cheaper rivals are winning its customers.",
+          "options": [
+            "exposure",
+            "procedure",
+            "pressure",
+            "treasure",
+            "leisure"
+          ],
+          "answer": "pressure",
+          "explanationTr": "'under pressure to do something': bir şeyi yapması için baskı altında olmak."
+        }
+      ]
+    },
+    {
+      "key": "express-verb",
+      "lemma": "express",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "press",
+      "formationTr": "ex- (dışarı) + press (bastırmak)",
+      "literalTr": "dışarı bastırmak",
+      "meaningsTr": [
+        "ifade etmek, dile getirmek"
+      ],
+      "examples": [
+        {
+          "en": "He finds it hard to express his feelings.",
+          "tr": "Duygularını ifade etmekte zorlanıyor."
+        },
+        {
+          "en": "Several members expressed doubts about the plan.",
+          "tr": "Birkaç üye planla ilgili kuşkularını dile getirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "express-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Babies cannot speak, so they ____ hunger by crying.",
+          "options": [
+            "suppress",
+            "express",
+            "compress",
+            "impress",
+            "explore"
+          ],
+          "answer": "express",
+          "explanationTr": "Bebekler açlığı ağlayarak 'ifade eder'. suppress 'bastırmak' tersini söyler."
+        },
+        {
+          "key": "express-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Local people have ____ concern that the new airport will be too noisy.",
+          "options": [
+            "explored",
+            "depressed",
+            "compressed",
+            "expressed",
+            "impressed"
+          ],
+          "answer": "expressed",
+          "explanationTr": "'express concern': kaygısını dile getirmek."
+        },
+        {
+          "key": "express-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The artist ____ his anger at the war through dark colours and broken shapes.",
+          "options": [
+            "impressed",
+            "expressed",
+            "oppressed",
+            "compressed",
+            "exploded"
+          ],
+          "answer": "expressed",
+          "explanationTr": "Ressam öfkesini renk ve biçimle 'dışa vurmuştur'."
+        }
+      ]
+    },
+    {
+      "key": "expression-noun",
+      "lemma": "expression",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "express-verb",
+      "highlight": "press",
+      "formationTr": "express + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ifade",
+        "deyim",
+        "yüz ifadesi"
+      ],
+      "examples": [
+        {
+          "en": "I could tell from her expression that something was wrong.",
+          "tr": "Yüz ifadesinden bir sorun olduğunu anladım."
+        },
+        {
+          "en": "\"Break a leg\" is an expression used in the theatre.",
+          "tr": "\"Break a leg\" tiyatroda kullanılan bir deyimdir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "expression-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The boy listened with a puzzled ____ on his face, as he had not understood the question.",
+          "options": [
+            "impression",
+            "extension",
+            "depression",
+            "expression",
+            "compression"
+          ],
+          "answer": "expression",
+          "explanationTr": "Soruyu anlamayan çocuğun yüzünde şaşkın bir 'ifade' vardır. impression 'izlenim' demektir."
+        },
+        {
+          "key": "expression-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Freedom of ____ allows citizens to criticise the government openly.",
+          "options": [
+            "oppression",
+            "exception",
+            "depression",
+            "impression",
+            "expression"
+          ],
+          "answer": "expression",
+          "explanationTr": "'freedom of expression': ifade özgürlüğü. Hükûmeti eleştirebilmek bunun örneğidir."
+        },
+        {
+          "key": "expression-noun-q3",
+          "type": "vocabulary",
+          "prompt": "\"Under the weather\" is an informal ____ that means \"slightly ill\".",
+          "options": [
+            "expression",
+            "exhibition",
+            "impression",
+            "operation",
+            "compression"
+          ],
+          "answer": "expression",
+          "explanationTr": "Anlamı açıklanan söz öbeği bir 'deyim'dir."
+        }
+      ]
+    },
+    {
+      "key": "expressive-adjective",
+      "lemma": "expressive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "express-verb",
+      "highlight": "press",
+      "formationTr": "express + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "anlamlı, duygusunu belli eden"
+      ],
+      "examples": [
+        {
+          "en": "The actress has large, expressive eyes.",
+          "tr": "Oyuncunun iri, anlamlı gözleri var."
+        },
+        {
+          "en": "His poems are simple but highly expressive.",
+          "tr": "Şiirleri yalın ama son derece etkileyici bir anlatıma sahip."
+        }
+      ],
+      "questions": [
+        {
+          "key": "expressive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The dancer's movements were so ____ that we understood the story without a single word.",
+          "options": [
+            "expensive",
+            "exclusive",
+            "expressive",
+            "excessive",
+            "extensive"
+          ],
+          "answer": "expressive",
+          "explanationTr": "Tek söz olmadan hikâyeyi anlatan hareketler 'duyguyu iyi yansıtan' hareketlerdir."
+        },
+        {
+          "key": "expressive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "She has a very ____ face; you always know at once whether she is pleased or annoyed.",
+          "options": [
+            "passive",
+            "expressive",
+            "explosive",
+            "expensive",
+            "oppressive"
+          ],
+          "answer": "expressive",
+          "explanationTr": "Ne hissettiği hemen belli olan yüz 'anlamlı, ifadeli' bir yüzdür."
+        },
+        {
+          "key": "expressive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "A good storyteller needs an ____ voice that can change from fear to joy in a moment.",
+          "options": [
+            "expressive",
+            "offensive",
+            "exclusive",
+            "intensive",
+            "extensive"
+          ],
+          "answer": "expressive",
+          "explanationTr": "Korkudan sevince geçebilen ses 'duyguları yansıtan' bir sestir."
+        }
+      ]
+    },
+    {
+      "key": "impress-verb",
+      "lemma": "impress",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "press",
+      "formationTr": "im- (içine) + press (bastırmak)",
+      "literalTr": "iz bırakmak",
+      "meaningsTr": [
+        "etkilemek, hayran bırakmak"
+      ],
+      "examples": [
+        {
+          "en": "His honesty impressed everyone.",
+          "tr": "Dürüstlüğü herkesi etkiledi."
+        },
+        {
+          "en": "I was impressed by the size of the building.",
+          "tr": "Binanın büyüklüğünden etkilendim."
+        }
+      ],
+      "questions": [
+        {
+          "key": "impress-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The young pianist ____ the judges so much that they gave her the first prize.",
+          "options": [
+            "expressed",
+            "compressed",
+            "impressed",
+            "oppressed",
+            "suppressed"
+          ],
+          "answer": "impressed",
+          "explanationTr": "Birincilik verildiğine göre piyanist jüriyi 'çok etkilemiştir'."
+        },
+        {
+          "key": "impress-verb-q2",
+          "type": "vocabulary",
+          "prompt": "He bought an expensive car only to ____ his neighbours.",
+          "options": [
+            "improve",
+            "repress",
+            "suppress",
+            "express",
+            "impress"
+          ],
+          "answer": "impress",
+          "explanationTr": "Pahalı arabayı komşularını 'etkilemek, hayran bırakmak' için almıştır."
+        },
+        {
+          "key": "impress-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The manager was not ____ with the report, which was full of spelling mistakes.",
+          "options": [
+            "compressed",
+            "expressed",
+            "improved",
+            "impressed",
+            "imposed"
+          ],
+          "answer": "impressed",
+          "explanationTr": "Yanlışlarla dolu rapor müdürü 'etkilemez', yani beğenilmez."
+        }
+      ]
+    },
+    {
+      "key": "impression-noun",
+      "lemma": "impression",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "impress-verb",
+      "highlight": "press",
+      "formationTr": "impress + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "izlenim, etki"
+      ],
+      "examples": [
+        {
+          "en": "First impressions are often wrong.",
+          "tr": "İlk izlenimler çoğu zaman yanlıştır."
+        },
+        {
+          "en": "She made a good impression at the interview.",
+          "tr": "Görüşmede iyi bir izlenim bıraktı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "impression-noun-q1",
+          "type": "vocabulary",
+          "prompt": "I got the ____ that he was hiding something, because he kept changing the subject.",
+          "options": [
+            "oppression",
+            "depression",
+            "expression",
+            "impression",
+            "intention"
+          ],
+          "answer": "impression",
+          "explanationTr": "'get the impression that': ... izlenimine kapılmak. Konuyu değiştirmesi bunu uyandırmıştır."
+        },
+        {
+          "key": "impression-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The tidy streets left a lasting ____ on the visitors.",
+          "options": [
+            "suppression",
+            "impression",
+            "expression",
+            "impatience",
+            "compression"
+          ],
+          "answer": "impression",
+          "explanationTr": "'leave a lasting impression': kalıcı bir etki bırakmak."
+        },
+        {
+          "key": "impression-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The photographs give the false ____ that the rooms are large; they are actually tiny.",
+          "options": [
+            "commission",
+            "instruction",
+            "impression",
+            "permission",
+            "expression"
+          ],
+          "answer": "impression",
+          "explanationTr": "Fotoğraflar odaların büyük olduğu yönünde yanlış bir 'izlenim' verir."
+        }
+      ]
+    },
+    {
+      "key": "impressive-adjective",
+      "lemma": "impressive",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "impress-verb",
+      "highlight": "press",
+      "formationTr": "impress + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "etkileyici"
+      ],
+      "examples": [
+        {
+          "en": "The results of the first year are impressive.",
+          "tr": "İlk yılın sonuçları etkileyici."
+        },
+        {
+          "en": "The castle has an impressive entrance.",
+          "tr": "Kalenin etkileyici bir girişi var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "impressive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Learning five languages before the age of twenty is an ____ achievement.",
+          "options": [
+            "impressive",
+            "aggressive",
+            "offensive",
+            "exclusive",
+            "excessive"
+          ],
+          "answer": "impressive",
+          "explanationTr": "Yirmi yaşından önce beş dil öğrenmek 'etkileyici' bir başarıdır."
+        },
+        {
+          "key": "impressive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The team's record is ____: it has not lost a match for three years.",
+          "options": [
+            "defensive",
+            "expensive",
+            "passive",
+            "oppressive",
+            "impressive"
+          ],
+          "answer": "impressive",
+          "explanationTr": "Üç yıldır yenilmemek 'etkileyici' bir derecedir."
+        },
+        {
+          "key": "impressive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Although the building looks ____ from outside, its rooms are small and dark.",
+          "options": [
+            "excessive",
+            "impressive",
+            "unimpressive",
+            "aggressive",
+            "oppressive"
+          ],
+          "answer": "impressive",
+          "explanationTr": "Although karşıtlık kurar: dışı 'etkileyici', içi küçük ve karanlık."
+        }
+      ]
+    },
+    {
+      "key": "depression-noun",
+      "lemma": "depression",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "press",
+      "formationTr": "de- (aşağı) + press (bastırmak) + -ion (isim yapar)",
+      "literalTr": "aşağı bastırılma",
+      "meaningsTr": [
+        "depresyon",
+        "ekonomik bunalım"
+      ],
+      "examples": [
+        {
+          "en": "Regular exercise can reduce the symptoms of depression.",
+          "tr": "Düzenli egzersiz depresyon belirtilerini azaltabilir."
+        },
+        {
+          "en": "Millions lost their jobs during the Great Depression.",
+          "tr": "Büyük Buhran sırasında milyonlarca insan işini kaybetti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "depression-noun-q1",
+          "type": "vocabulary",
+          "prompt": "People suffering from ____ often lose interest in activities they used to enjoy.",
+          "options": [
+            "depression",
+            "suppression",
+            "impression",
+            "compression",
+            "expression"
+          ],
+          "answer": "depression",
+          "explanationTr": "Eskiden sevdiği şeylere ilgi duymamak 'depresyon' belirtisidir."
+        },
+        {
+          "key": "depression-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The banking crisis led to an economic ____ in which thousands of firms went bankrupt.",
+          "options": [
+            "expansion",
+            "progression",
+            "expression",
+            "impression",
+            "depression"
+          ],
+          "answer": "depression",
+          "explanationTr": "Binlerce şirketin batması ekonomik 'bunalım'dır. expansion 'büyüme' tersini söyler."
+        },
+        {
+          "key": "depression-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Short winter days may cause a mild form of ____ that disappears in spring.",
+          "options": [
+            "expression",
+            "impression",
+            "depression",
+            "devotion",
+            "digestion"
+          ],
+          "answer": "depression",
+          "explanationTr": "Baharda geçen, kış günlerine bağlı durum hafif bir 'depresyon'dur."
+        }
+      ]
+    },
+    {
+      "key": "depressed-adjective",
+      "lemma": "depressed",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "depression-noun",
+      "highlight": "press",
+      "formationTr": "de- (aşağı) + press (bastırmak) + -ed (sıfat yapar)",
+      "literalTr": "aşağı bastırılmış",
+      "meaningsTr": [
+        "depresyonda, çok üzgün",
+        "(bölge) ekonomisi kötü"
+      ],
+      "examples": [
+        {
+          "en": "He has been depressed since he lost his job.",
+          "tr": "İşini kaybettiğinden beri depresyonda."
+        },
+        {
+          "en": "The government will invest in depressed areas.",
+          "tr": "Hükûmet ekonomisi zayıf bölgelere yatırım yapacak."
+        }
+      ],
+      "questions": [
+        {
+          "key": "depressed-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "She felt so ____ after the divorce that she stopped seeing her friends.",
+          "options": [
+            "delighted",
+            "impressed",
+            "expressed",
+            "depressed",
+            "compressed"
+          ],
+          "answer": "depressed",
+          "explanationTr": "Arkadaşlarını görmeyi bırakacak kadar 'çökkün' hissetmiştir. impressed 'etkilenmiş' demektir."
+        },
+        {
+          "key": "depressed-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Doctors check whether patients who sleep badly are also ____ and in need of support.",
+          "options": [
+            "depressed",
+            "pressed",
+            "impressed",
+            "delighted",
+            "refreshed"
+          ],
+          "answer": "depressed",
+          "explanationTr": "Kötü uyuyan ve desteğe ihtiyaç duyan hasta 'depresyonda' olabilir."
+        },
+        {
+          "key": "depressed-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "When the shipyard shut, the whole region became economically ____, and young people moved away.",
+          "options": [
+            "developed",
+            "advanced",
+            "refreshed",
+            "depressed",
+            "impressed"
+          ],
+          "answer": "depressed",
+          "explanationTr": "Gençlerin göç ettiği bölge ekonomik olarak 'çökmüş'tür."
+        }
+      ]
+    },
+    {
+      "key": "suppress-verb",
+      "lemma": "suppress",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "press",
+      "formationTr": "sup- (alttan) + press (bastırmak)",
+      "literalTr": "altta tutmak",
+      "meaningsTr": [
+        "bastırmak",
+        "gizlemek, engellemek"
+      ],
+      "examples": [
+        {
+          "en": "The army suppressed the revolt.",
+          "tr": "Ordu ayaklanmayı bastırdı."
+        },
+        {
+          "en": "He tried to suppress a yawn.",
+          "tr": "Esnemesini bastırmaya çalıştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "suppress-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The drug ____ the immune system so that the body does not reject the new organ.",
+          "options": [
+            "supports",
+            "surprises",
+            "impresses",
+            "expresses",
+            "suppresses"
+          ],
+          "answer": "suppresses",
+          "explanationTr": "Yeni organın reddedilmemesi için bağışıklık sistemi 'baskılanır'. supports tersini söyler."
+        },
+        {
+          "key": "suppress-verb-q2",
+          "type": "vocabulary",
+          "prompt": "She could not ____ a smile when she saw his funny hat.",
+          "options": [
+            "oppress",
+            "support",
+            "suppress",
+            "surprise",
+            "impress"
+          ],
+          "answer": "suppress",
+          "explanationTr": "Gülümsemesini 'tutamamıştır'."
+        },
+        {
+          "key": "suppress-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The company was accused of ____ a study that showed its product was unsafe.",
+          "options": [
+            "supplying",
+            "suppressing",
+            "impressing",
+            "surprising",
+            "expressing"
+          ],
+          "answer": "suppressing",
+          "explanationTr": "Ürünün güvensiz olduğunu gösteren çalışmayı 'gizlemekle' suçlanıyor."
+        }
+      ]
+    },
+    {
+      "key": "suppression-noun",
+      "lemma": "suppression",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "suppress-verb",
+      "highlight": "press",
+      "formationTr": "suppress + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bastırma",
+        "engelleme"
+      ],
+      "examples": [
+        {
+          "en": "The suppression of the protest shocked the world.",
+          "tr": "Protestonun bastırılması dünyayı sarstı."
+        },
+        {
+          "en": "Constant suppression of anger may harm your health.",
+          "tr": "Öfkeyi sürekli bastırmak sağlığa zarar verebilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "suppression-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Journalists condemned the ____ of news about the prison riot.",
+          "options": [
+            "suppression",
+            "profession",
+            "expression",
+            "succession",
+            "impression"
+          ],
+          "answer": "suppression",
+          "explanationTr": "Gazeteciler haberin 'engellenmesini' kınar. expression 'ifade' olsaydı kınamazlardı."
+        },
+        {
+          "key": "suppression-noun-q2",
+          "type": "vocabulary",
+          "prompt": "One side effect of the medicine is the ____ of appetite, so patients may lose weight.",
+          "options": [
+            "expression",
+            "possession",
+            "impression",
+            "progression",
+            "suppression"
+          ],
+          "answer": "suppression",
+          "explanationTr": "Kilo kaybına yol açan, iştahın 'baskılanması'dır."
+        },
+        {
+          "key": "suppression-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The brutal ____ of the uprising left hundreds of people dead.",
+          "options": [
+            "supervision",
+            "suppression",
+            "expression",
+            "impression",
+            "suggestion"
+          ],
+          "answer": "suppression",
+          "explanationTr": "Yüzlerce ölüme yol açan, ayaklanmanın acımasızca 'bastırılması'dır."
+        }
+      ]
+    },
+    {
+      "key": "oppress-verb",
+      "lemma": "oppress",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "press",
+      "formationTr": "op- (karşı) + press (bastırmak)",
+      "literalTr": "üstüne basmak",
+      "meaningsTr": [
+        "ezmek, zulmetmek"
+      ],
+      "examples": [
+        {
+          "en": "The king oppressed the poor with heavy taxes.",
+          "tr": "Kral, ağır vergilerle yoksulları ezdi."
+        },
+        {
+          "en": "For centuries, the tribe was oppressed by its neighbours.",
+          "tr": "Kabile yüzyıllarca komşuları tarafından ezildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "oppress-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The dictator ____ his people, putting anyone who criticised him in prison.",
+          "options": [
+            "expressed",
+            "rewarded",
+            "oppressed",
+            "supported",
+            "impressed"
+          ],
+          "answer": "oppressed",
+          "explanationTr": "Eleştireni hapse atan diktatör halkını 'ezmiştir, zulmetmiştir'."
+        },
+        {
+          "key": "oppress-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The movement was founded to defend women who had long been ____ by unjust laws.",
+          "options": [
+            "composed",
+            "honoured",
+            "expressed",
+            "oppressed",
+            "impressed"
+          ],
+          "answer": "oppressed",
+          "explanationTr": "Adil olmayan yasalarla 'ezilen' kadınlar savunuluyor."
+        },
+        {
+          "key": "oppress-verb-q3",
+          "type": "vocabulary",
+          "prompt": "A government that ____ minorities cannot call itself democratic.",
+          "options": [
+            "impresses",
+            "opens",
+            "expresses",
+            "oppresses",
+            "protects"
+          ],
+          "answer": "oppresses",
+          "explanationTr": "Azınlıkları 'ezen' bir hükûmet demokratik sayılmaz. protects tersini söyler."
+        }
+      ]
+    },
+    {
+      "key": "oppression-noun",
+      "lemma": "oppression",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "oppress-verb",
+      "highlight": "press",
+      "formationTr": "oppress + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "baskı, zulüm"
+      ],
+      "examples": [
+        {
+          "en": "They left their country to escape oppression.",
+          "tr": "Zulümden kaçmak için ülkelerini terk ettiler."
+        },
+        {
+          "en": "The novel is about the oppression of workers.",
+          "tr": "Roman, işçilerin ezilmesini anlatıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "oppression-noun-q1",
+          "type": "vocabulary",
+          "prompt": "After decades of ____ under foreign rule, the nation finally won its freedom.",
+          "options": [
+            "expression",
+            "oppression",
+            "concession",
+            "permission",
+            "impression"
+          ],
+          "answer": "oppression",
+          "explanationTr": "Özgürlükten önce yabancı yönetim altında 'baskı, zulüm' vardı."
+        },
+        {
+          "key": "oppression-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Her speeches gave hope to people who faced racial ____ every day.",
+          "options": [
+            "possession",
+            "impression",
+            "oppression",
+            "expression",
+            "permission"
+          ],
+          "answer": "oppression",
+          "explanationTr": "Umuda ihtiyaç duyan insanlar ırk temelli 'baskıyla' karşılaşıyordu."
+        },
+        {
+          "key": "oppression-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The museum reminds visitors of the ____ suffered by slaves on the plantations.",
+          "options": [
+            "oppression",
+            "compression",
+            "progression",
+            "expression",
+            "impression"
+          ],
+          "answer": "oppression",
+          "explanationTr": "Kölelerin çektiği şey 'zulüm'dür. suffer 'çekmek, acı çekmek' demektir."
+        }
+      ]
+    },
+    {
+      "key": "repress-verb",
+      "lemma": "repress",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "press",
+      "formationTr": "re- (geri) + press (bastırmak)",
+      "literalTr": "geri bastırmak",
+      "meaningsTr": [
+        "(duyguyu, anıyı) içine atmak",
+        "bastırmak"
+      ],
+      "examples": [
+        {
+          "en": "He repressed his anger and said nothing.",
+          "tr": "Öfkesini içine attı ve hiçbir şey söylemedi."
+        },
+        {
+          "en": "The regime represses all forms of protest.",
+          "tr": "Rejim her türlü protestoyu bastırıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "repress-verb-q1",
+          "type": "vocabulary",
+          "prompt": "According to the psychologist, some patients unconsciously ____ painful childhood memories.",
+          "options": [
+            "recommend",
+            "impress",
+            "compress",
+            "represent",
+            "repress"
+          ],
+          "answer": "repress",
+          "explanationTr": "Acı veren anıların bilinçsizce 'bastırılması' anlatılıyor. impress 'etkilemek' demektir."
+        },
+        {
+          "key": "repress-verb-q2",
+          "type": "vocabulary",
+          "prompt": "If you always ____ your emotions, they may come out later as physical illness.",
+          "options": [
+            "represent",
+            "impress",
+            "repress",
+            "express",
+            "replace"
+          ],
+          "answer": "repress",
+          "explanationTr": "Duygularını hep 'içine atan' kişide hastalık görülebilir."
+        },
+        {
+          "key": "repress-verb-q3",
+          "type": "vocabulary",
+          "prompt": "She could hardly ____ her tears while she was reading the farewell letter.",
+          "options": [
+            "replace",
+            "repair",
+            "impress",
+            "compress",
+            "repress"
+          ],
+          "answer": "repress",
+          "explanationTr": "Veda mektubunu okurken gözyaşlarını 'zor tutmuştur'."
+        }
+      ]
+    },
+    {
+      "key": "compress-verb",
+      "lemma": "compress",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "press",
+      "formationTr": "com- (bir araya) + press (bastırmak)",
+      "literalTr": "bir araya bastırmak",
+      "meaningsTr": [
+        "sıkıştırmak",
+        "kısaltmak"
+      ],
+      "examples": [
+        {
+          "en": "The machine compresses paper into blocks.",
+          "tr": "Makine kâğıdı sıkıştırıp blok hâline getirir."
+        },
+        {
+          "en": "He compressed the report into two pages.",
+          "tr": "Raporu iki sayfaya sığdırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compress-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Large files must be ____ before they can be sent by email.",
+          "options": [
+            "expressed",
+            "compressed",
+            "oppressed",
+            "depressed",
+            "impressed"
+          ],
+          "answer": "compressed",
+          "explanationTr": "Büyük dosyalar gönderilmeden önce 'sıkıştırılır'."
+        },
+        {
+          "key": "compress-verb-q2",
+          "type": "vocabulary",
+          "prompt": "When air is ____ inside a cylinder, its temperature rises.",
+          "options": [
+            "compressed",
+            "impressed",
+            "suppressed",
+            "expressed",
+            "confessed"
+          ],
+          "answer": "compressed",
+          "explanationTr": "Hava silindirde 'sıkıştırılınca' ısınır."
+        },
+        {
+          "key": "compress-verb-q3",
+          "type": "vocabulary",
+          "prompt": "A swollen disc can ____ a nerve in the back and cause severe pain in the leg.",
+          "options": [
+            "express",
+            "impress",
+            "comfort",
+            "compress",
+            "confess"
+          ],
+          "answer": "compress",
+          "explanationTr": "Şişen disk sinire 'baskı yapar, onu sıkıştırır'."
+        }
+      ]
+    },
+    {
+      "key": "compression-noun",
+      "lemma": "compression",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "compress-verb",
+      "highlight": "press",
+      "formationTr": "compress + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sıkıştırma"
+      ],
+      "examples": [
+        {
+          "en": "Data compression saves storage space.",
+          "tr": "Veri sıkıştırma depolama alanından tasarruf sağlar."
+        },
+        {
+          "en": "Wood resists compression well.",
+          "tr": "Ahşap sıkışmaya karşı iyi dayanır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compression-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Coal forms when plant remains are subjected to heat and ____ for millions of years.",
+          "options": [
+            "impression",
+            "profession",
+            "compression",
+            "confession",
+            "expression"
+          ],
+          "answer": "compression",
+          "explanationTr": "Kömür, ısı ve 'sıkışma, basınç' altında oluşur."
+        },
+        {
+          "key": "compression-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ of the image reduced its size, but some of the detail was lost.",
+          "options": [
+            "possession",
+            "compression",
+            "impression",
+            "concession",
+            "expression"
+          ],
+          "answer": "compression",
+          "explanationTr": "Görüntünün boyutunu küçülten işlem 'sıkıştırma'dır."
+        },
+        {
+          "key": "compression-noun-q3",
+          "type": "vocabulary",
+          "prompt": "During CPR, each chest ____ should be about five centimetres deep.",
+          "options": [
+            "impression",
+            "confession",
+            "procession",
+            "commission",
+            "compression"
+          ],
+          "answer": "compression",
+          "explanationTr": "Kalp masajında yapılan, göğse 'bastırma'dır."
+        }
+      ]
+    }
+  ]
+}

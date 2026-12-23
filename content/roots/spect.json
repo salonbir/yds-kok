@@ -1,0 +1,1121 @@
+{
+  "key": "spect",
+  "form": "spect",
+  "meaningTr": "bakmak",
+  "origin": "Latince specere: bakmak",
+  "order": 6,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "hospice",
+      "reasonTr": "Latince hospes (misafir, ev sahibi) kelimesinden gelir; 'spic' harfleri tesadüftür."
+    }
+  ],
+  "words": [
+    {
+      "key": "inspect-verb",
+      "lemma": "inspect",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spect",
+      "formationTr": "in- (içine) + spect (bakmak)",
+      "literalTr": "içine bakmak",
+      "meaningsTr": [
+        "denetlemek",
+        "incelemek"
+      ],
+      "examples": [
+        {
+          "en": "Officials inspect the restaurant twice a year.",
+          "tr": "Görevliler restoranı yılda iki kez denetler."
+        },
+        {
+          "en": "The engineer inspected the bridge for cracks.",
+          "tr": "Mühendis, köprüde çatlak olup olmadığını inceledi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inspect-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Health officials regularly ____ restaurants to make sure that the kitchens are clean.",
+          "options": [
+            "inherit",
+            "inspect",
+            "insult",
+            "install",
+            "inspire"
+          ],
+          "answer": "inspect",
+          "explanationTr": "Mutfakların temizliğinden emin olmak için restoranlar 'denetlenir'."
+        },
+        {
+          "key": "inspect-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Before each flight, engineers carefully ____ the aircraft for any signs of damage.",
+          "options": [
+            "inspect",
+            "expect",
+            "neglect",
+            "suspect",
+            "respect"
+          ],
+          "answer": "inspect",
+          "explanationTr": "Mühendisler hasar olup olmadığını görmek için uçağı 'inceler'. in- 'içine', spect 'bakmak' demektir."
+        },
+        {
+          "key": "inspect-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The customs officer opened the suitcase and ____ its contents one by one.",
+          "options": [
+            "inspected",
+            "expected",
+            "ignored",
+            "respected",
+            "suspected"
+          ],
+          "answer": "inspected",
+          "explanationTr": "Bavulu açıp içindekilere tek tek bakmak 'incelemek'tir. ignore 'görmezden gelmek' olurdu."
+        }
+      ]
+    },
+    {
+      "key": "inspection-noun",
+      "lemma": "inspection",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "inspect-verb",
+      "highlight": "spect",
+      "formationTr": "inspect + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "denetim",
+        "inceleme"
+      ],
+      "examples": [
+        {
+          "en": "The factory failed its safety inspection.",
+          "tr": "Fabrika güvenlik denetiminden geçemedi."
+        },
+        {
+          "en": "On closer inspection, the painting turned out to be a copy.",
+          "tr": "Daha yakından incelenince tablonun kopya olduğu anlaşıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inspection-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The school kitchen was closed after a health ____ revealed serious hygiene problems.",
+          "options": [
+            "invention",
+            "imitation",
+            "invitation",
+            "inspection",
+            "intention"
+          ],
+          "answer": "inspection",
+          "explanationTr": "Hijyen sorunlarını ortaya çıkaran şey bir sağlık 'denetimi'dir."
+        },
+        {
+          "key": "inspection-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The car seemed to be in good condition, but a careful ____ showed that the brakes were badly worn.",
+          "options": [
+            "suspicion",
+            "production",
+            "inspection",
+            "correction",
+            "permission"
+          ],
+          "answer": "inspection",
+          "explanationTr": "Frenlerin aşındığını ortaya çıkaran şey dikkatli bir 'inceleme'dir."
+        },
+        {
+          "key": "inspection-noun-q3",
+          "type": "vocabulary",
+          "prompt": "All lifts in the building must undergo a safety ____ once a year.",
+          "options": [
+            "invention",
+            "suspicion",
+            "intention",
+            "conclusion",
+            "inspection"
+          ],
+          "answer": "inspection",
+          "explanationTr": "'undergo an inspection': denetimden geçmek. Asansörler yılda bir güvenlik denetiminden geçer."
+        }
+      ]
+    },
+    {
+      "key": "inspector-noun",
+      "lemma": "inspector",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "inspect-verb",
+      "highlight": "spect",
+      "formationTr": "inspect + -or (yapan)",
+      "literalTr": null,
+      "meaningsTr": [
+        "müfettiş",
+        "denetçi"
+      ],
+      "examples": [
+        {
+          "en": "The inspector asked to see the company's records.",
+          "tr": "Müfettiş şirketin kayıtlarını görmek istedi."
+        },
+        {
+          "en": "Safety inspectors visit the mine every month.",
+          "tr": "Güvenlik denetçileri madeni her ay ziyaret eder."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inspector-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A safety ____ visited the building site and ordered the company to stop work immediately.",
+          "options": [
+            "inspector",
+            "inventor",
+            "spectator",
+            "ancestor",
+            "translator"
+          ],
+          "answer": "inspector",
+          "explanationTr": "Şantiyeyi gezip işi durdurabilen kişi güvenlik 'denetçisi'dir."
+        },
+        {
+          "key": "inspector-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The fire ____ concluded that the blaze had been caused by an electrical fault.",
+          "options": [
+            "narrator",
+            "inspector",
+            "competitor",
+            "spectator",
+            "conductor"
+          ],
+          "answer": "inspector",
+          "explanationTr": "Yangının nedenini inceleyip sonuca varan kişi yangın 'müfettişi'dir. spectator 'seyirci' demektir."
+        },
+        {
+          "key": "inspector-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ticket ____ fined two passengers who were travelling without a valid ticket.",
+          "options": [
+            "spectator",
+            "ancestor",
+            "inventor",
+            "inspector",
+            "contractor"
+          ],
+          "answer": "inspector",
+          "explanationTr": "Biletsiz yolcuya ceza yazan kişi 'bilet kontrolörü'dür: ticket inspector."
+        }
+      ]
+    },
+    {
+      "key": "respect-verb",
+      "lemma": "respect",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spect",
+      "formationTr": "re- (geri, tekrar) + spect (bakmak)",
+      "literalTr": "dönüp bakmak",
+      "meaningsTr": [
+        "saygı duymak",
+        "uymak"
+      ],
+      "examples": [
+        {
+          "en": "Students respect teachers who treat them fairly.",
+          "tr": "Öğrenciler kendilerine adil davranan öğretmenlere saygı duyar."
+        },
+        {
+          "en": "Visitors must respect local customs.",
+          "tr": "Ziyaretçiler yerel geleneklere saygı göstermelidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "respect-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Even her political opponents ____ her because she always kept her promises.",
+          "options": [
+            "respected",
+            "resigned",
+            "replaced",
+            "rejected",
+            "resembled"
+          ],
+          "answer": "respected",
+          "explanationTr": "Sözünü tutan birine rakipleri bile 'saygı duyar'. 'Even' kelimesi beklenmeyen olumlu tavrı gösterir."
+        },
+        {
+          "key": "respect-verb-q2",
+          "type": "vocabulary",
+          "prompt": "I ____ your opinion, even though I do not agree with it.",
+          "options": [
+            "reject",
+            "suspect",
+            "neglect",
+            "inspect",
+            "respect"
+          ],
+          "answer": "respect",
+          "explanationTr": "even though karşıtlık kurar: katılmasa da görüşüne 'saygı duyuyor'."
+        },
+        {
+          "key": "respect-verb-q3",
+          "type": "vocabulary",
+          "prompt": "She is widely ____ for her honesty, and even her rivals speak well of her.",
+          "options": [
+            "inspected",
+            "rejected",
+            "neglected",
+            "respected",
+            "suspected"
+          ],
+          "answer": "respected",
+          "explanationTr": "Rakipleri bile iyi konuştuğuna göre dürüstlüğüyle 'saygı görüyor': be respected for."
+        }
+      ]
+    },
+    {
+      "key": "respectively-adverb",
+      "lemma": "respectively",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "respect-verb",
+      "highlight": "spect",
+      "formationTr": "respective (her birine ait) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sırasıyla"
+      ],
+      "examples": [
+        {
+          "en": "Ali and Ece are 12 and 15 years old respectively.",
+          "tr": "Ali ve Ece sırasıyla 12 ve 15 yaşındadır."
+        },
+        {
+          "en": "Sales rose by 3% and 7% in May and June respectively.",
+          "tr": "Satışlar mayıs ve haziranda sırasıyla %3 ve %7 arttı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "respectively-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "Paris and Rome are the capitals of France and Italy, ____.",
+          "options": [
+            "reluctantly",
+            "repeatedly",
+            "respectively",
+            "respectfully",
+            "relatively"
+          ],
+          "answer": "respectively",
+          "explanationTr": "Paris-Fransa ve Roma-İtalya eşleşmesi 'sırasıyla' anlamı ister. 'respectfully' saygıyla demektir."
+        },
+        {
+          "key": "respectively-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The first and second prizes went to Maria and John ____.",
+          "options": [
+            "repeatedly",
+            "respectively",
+            "respectfully",
+            "recently",
+            "relatively"
+          ],
+          "answer": "respectively",
+          "explanationTr": "Birincilik Maria'ya, ikincilik John'a 'sırasıyla' gitmiştir. respectfully 'saygıyla' demektir, karıştırma."
+        },
+        {
+          "key": "respectively-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The populations of the two towns are 12,000 and 45,000, ____.",
+          "options": [
+            "respectively",
+            "consequently",
+            "respectfully",
+            "respectably",
+            "constantly"
+          ],
+          "answer": "respectively",
+          "explanationTr": "İki kasaba ve iki sayı 'sırasıyla' eşleştiriliyor. respectfully 'saygıyla' demektir."
+        }
+      ]
+    },
+    {
+      "key": "respectable-adjective",
+      "lemma": "respectable",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "respect-verb",
+      "highlight": "spect",
+      "formationTr": "respect + -able (-ebilir)",
+      "literalTr": null,
+      "meaningsTr": [
+        "saygın",
+        "hatırı sayılır"
+      ],
+      "examples": [
+        {
+          "en": "He comes from a respectable family.",
+          "tr": "Saygın bir aileden geliyor."
+        },
+        {
+          "en": "The film earned a respectable sum in its first week.",
+          "tr": "Film ilk haftasında hatırı sayılır bir para kazandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "respectable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The scandal surprised everyone, as the banker had always been regarded as a ____ member of the community.",
+          "options": [
+            "respectable",
+            "disposable",
+            "portable",
+            "renewable",
+            "predictable"
+          ],
+          "answer": "respectable",
+          "explanationTr": "Skandalın şaşırtması, bankacının önceden 'saygın' biri sayılmasındandır."
+        },
+        {
+          "key": "respectable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "He put on a clean shirt and a tie in order to look ____ at the interview.",
+          "options": [
+            "suspicious",
+            "disposable",
+            "respectable",
+            "predictable",
+            "respective"
+          ],
+          "answer": "respectable",
+          "explanationTr": "Görüşmede temiz gömlek ve kravat 'saygın, düzgün' görünmek içindir. respective 'her birinin kendi' demektir."
+        },
+        {
+          "key": "respectable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The young team finished in a ____ fifth place, far better than anyone had predicted.",
+          "options": [
+            "respectful",
+            "respectable",
+            "respective",
+            "suspicious",
+            "disappointing"
+          ],
+          "answer": "respectable",
+          "explanationTr": "Tahmin edilenden çok daha iyi olan sonuç 'hatırı sayılır' bir sonuçtur. respectful 'saygılı' demektir."
+        }
+      ]
+    },
+    {
+      "key": "suspect-verb",
+      "lemma": "suspect",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spect",
+      "formationTr": "sus- (sub-, alttan) + spect (bakmak)",
+      "literalTr": "alttan alttan bakmak",
+      "meaningsTr": [
+        "şüphelenmek",
+        "(kötü bir şey) sanmak"
+      ],
+      "examples": [
+        {
+          "en": "Doctors suspected that the patient had an infection.",
+          "tr": "Doktorlar hastada enfeksiyon olduğundan şüphelendi."
+        },
+        {
+          "en": "The police suspect him of selling stolen cars.",
+          "tr": "Polis onun çalıntı araba sattığından şüpheleniyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "suspect-verb-q1",
+          "type": "preposition",
+          "prompt": "Three employees were suspected ____ leaking confidential documents to the press.",
+          "options": [
+            "from",
+            "with",
+            "for",
+            "to",
+            "of"
+          ],
+          "answer": "of",
+          "explanationTr": "'suspect somebody of doing something' kalıbı kullanılır: birinin bir şey yaptığından şüphelenmek."
+        },
+        {
+          "key": "suspect-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Doctors ____ that the illness is caused by a virus, but they have not been able to prove it yet.",
+          "options": [
+            "respect",
+            "deny",
+            "suspect",
+            "neglect",
+            "inspect"
+          ],
+          "answer": "suspect",
+          "explanationTr": "Henüz kanıtlanmadığı için doktorlar bunu 'sanıyor, şüpheleniyor'. deny 'inkar etmek' demektir."
+        },
+        {
+          "key": "suspect-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Nobody ____ that the quiet neighbour was a spy until the police arrested him.",
+          "options": [
+            "respected",
+            "inspected",
+            "neglected",
+            "suspected",
+            "protected"
+          ],
+          "answer": "suspected",
+          "explanationTr": "Polis tutuklayana kadar kimse casus olduğundan 'şüphelenmemiştir'."
+        }
+      ]
+    },
+    {
+      "key": "suspicion-noun",
+      "lemma": "suspicion",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "suspect-verb",
+      "highlight": "spic",
+      "formationTr": "su- (sub-, alttan) + spic (bakmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "şüphe"
+      ],
+      "examples": [
+        {
+          "en": "He was arrested on suspicion of murder.",
+          "tr": "Cinayet şüphesiyle tutuklandı."
+        },
+        {
+          "en": "Her strange behaviour aroused suspicion.",
+          "tr": "Tuhaf davranışları şüphe uyandırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "suspicion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The man's nervous answers aroused the ____ of the customs officer, who decided to search his bag.",
+          "options": [
+            "ambition",
+            "affection",
+            "suspicion",
+            "admiration",
+            "gratitude"
+          ],
+          "answer": "suspicion",
+          "explanationTr": "Gergin cevaplar ve çantanın aranması memurun 'şüphelendiğini' gösterir: arouse suspicion."
+        },
+        {
+          "key": "suspicion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Her friendly manner did not remove the ____ that she was hiding something from us.",
+          "options": [
+            "admission",
+            "permission",
+            "inspection",
+            "precision",
+            "suspicion"
+          ],
+          "answer": "suspicion",
+          "explanationTr": "Bir şey sakladığı 'şüphesi' ortadan kalkmamıştır. suspicion, that ile devam edebilir."
+        },
+        {
+          "key": "suspicion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "New drugs are often regarded with ____ until long-term studies show that they are safe.",
+          "options": [
+            "suspicion",
+            "inspection",
+            "gratitude",
+            "admiration",
+            "confidence"
+          ],
+          "answer": "suspicion",
+          "explanationTr": "Güvenli oldukları gösterilene kadar ilaçlara 'şüpheyle' bakılır. confidence 'güven' tersi olurdu."
+        }
+      ]
+    },
+    {
+      "key": "suspicious-adjective",
+      "lemma": "suspicious",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "suspicion-noun",
+      "highlight": "spic",
+      "formationTr": "suspicion + -ous (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "şüpheli",
+        "şüpheci"
+      ],
+      "examples": [
+        {
+          "en": "Please report any suspicious packages to the staff.",
+          "tr": "Lütfen şüpheli paketleri görevlilere bildirin."
+        },
+        {
+          "en": "Many people are suspicious of new technology.",
+          "tr": "Birçok insan yeni teknolojiye şüpheyle bakar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "suspicious-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Passengers should inform the staff if they notice any ____ bags left without an owner.",
+          "options": [
+            "generous",
+            "delicious",
+            "ambitious",
+            "nutritious",
+            "suspicious"
+          ],
+          "answer": "suspicious",
+          "explanationTr": "Sahipsiz bırakılmış çantalar 'şüpheli' görülür ve görevlilere bildirilir."
+        },
+        {
+          "key": "suspicious-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The bank noticed ____ activity on her account and blocked the card at once.",
+          "options": [
+            "ambitious",
+            "suspicious",
+            "cautious",
+            "delicious",
+            "nutritious"
+          ],
+          "answer": "suspicious",
+          "explanationTr": "Kartın hemen kapatılması hesapta 'şüpheli' bir hareket olduğunu gösterir. cautious 'dikkatli, tedbirli' demektir."
+        },
+        {
+          "key": "suspicious-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Many people are ____ of offers that seem too good to be true.",
+          "options": [
+            "proud",
+            "ashamed",
+            "capable",
+            "suspicious",
+            "typical"
+          ],
+          "answer": "suspicious",
+          "explanationTr": "'suspicious of': -e şüpheyle yaklaşan. Gerçek olamayacak kadar iyi teklifler kuşku uyandırır."
+        }
+      ]
+    },
+    {
+      "key": "aspect-noun",
+      "lemma": "aspect",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spect",
+      "formationTr": "a- (ad-, -e doğru) + spect (bakmak)",
+      "literalTr": "bakılan yön",
+      "meaningsTr": [
+        "yön, boyut"
+      ],
+      "examples": [
+        {
+          "en": "The report covers every aspect of the problem.",
+          "tr": "Rapor sorunun her yönünü ele alıyor."
+        },
+        {
+          "en": "Cost is only one aspect of the decision.",
+          "tr": "Maliyet, kararın yalnızca bir boyutu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "aspect-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Smoking damages almost every ____ of a person's health, from the lungs to the skin.",
+          "options": [
+            "aspect",
+            "address",
+            "insect",
+            "object",
+            "accent"
+          ],
+          "answer": "aspect",
+          "explanationTr": "Akciğerden cilde kadar sağlığın her 'yönü' kastediliyor: every aspect of."
+        },
+        {
+          "key": "aspect-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The most difficult ____ of learning Japanese is its writing system.",
+          "options": [
+            "suspect",
+            "accent",
+            "aspect",
+            "respect",
+            "insect"
+          ],
+          "answer": "aspect",
+          "explanationTr": "Yazı sistemi, Japonca öğrenmenin en zor 'yönü'dür: aspect of something."
+        },
+        {
+          "key": "aspect-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The course covers every ____ of running a small business, from finding customers to paying taxes.",
+          "options": [
+            "aspect",
+            "prospect",
+            "insect",
+            "asset",
+            "suspect"
+          ],
+          "answer": "aspect",
+          "explanationTr": "'from ... to ...' ile sayılanlar işletme yönetmenin farklı 'yönleri'dir."
+        }
+      ]
+    },
+    {
+      "key": "perspective-noun",
+      "lemma": "perspective",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spect",
+      "formationTr": "per- (içinden) + spect (bakmak) + -ive",
+      "literalTr": "içinden bakış",
+      "meaningsTr": [
+        "bakış açısı"
+      ],
+      "examples": [
+        {
+          "en": "The novel tells the story from a child's perspective.",
+          "tr": "Roman, hikâyeyi bir çocuğun bakış açısından anlatıyor."
+        },
+        {
+          "en": "Living abroad gave her a new perspective on her own culture.",
+          "tr": "Yurt dışında yaşamak ona kendi kültürüyle ilgili yeni bir bakış açısı kazandırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "perspective-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The documentary looks at the war from the ____ of ordinary soldiers rather than that of generals.",
+          "options": [
+            "adjective",
+            "perspective",
+            "incentive",
+            "objective",
+            "detective"
+          ],
+          "answer": "perspective",
+          "explanationTr": "Generallerin değil sıradan askerlerin 'bakış açısı' anlatılıyor: from the perspective of."
+        },
+        {
+          "key": "perspective-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The two brothers describe the same event from completely different ____.",
+          "options": [
+            "incentives",
+            "executives",
+            "detectives",
+            "objectives",
+            "perspectives"
+          ],
+          "answer": "perspectives",
+          "explanationTr": "Aynı olay farklı 'bakış açılarından' anlatılıyor: from a different perspective. objective 'hedef' demektir."
+        },
+        {
+          "key": "perspective-noun-q3",
+          "type": "vocabulary",
+          "prompt": "From an economic ____, closing the factory made sense, but its social cost was enormous.",
+          "options": [
+            "incentive",
+            "objective",
+            "adjective",
+            "perspective",
+            "initiative"
+          ],
+          "answer": "perspective",
+          "explanationTr": "'from an economic perspective': ekonomik açıdan. but ile ikinci bir bakış, toplumsal bedel geliyor."
+        }
+      ]
+    },
+    {
+      "key": "prospect-noun",
+      "lemma": "prospect",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spect",
+      "formationTr": "pro- (ileri) + spect (bakmak)",
+      "literalTr": "ileri bakış",
+      "meaningsTr": [
+        "ihtimal, beklenti",
+        "(çoğul) gelecek imkânları"
+      ],
+      "examples": [
+        {
+          "en": "There is little prospect of peace in the near future.",
+          "tr": "Yakın gelecekte barış ihtimali düşük."
+        },
+        {
+          "en": "A second language improves your job prospects.",
+          "tr": "İkinci bir dil iş imkânlarını artırır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "prospect-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Graduates who speak two foreign languages usually have better career ____ than those who speak none.",
+          "options": [
+            "accidents",
+            "insects",
+            "products",
+            "prospects",
+            "suspects"
+          ],
+          "answer": "prospects",
+          "explanationTr": "Dil bilen mezunların kariyer 'imkânları' daha iyidir: career prospects."
+        },
+        {
+          "key": "prospect-noun-q2",
+          "type": "vocabulary",
+          "prompt": "There is little ____ of finding any survivors, as five days have passed since the earthquake.",
+          "options": [
+            "prospect",
+            "aspect",
+            "respect",
+            "suspect",
+            "project"
+          ],
+          "answer": "prospect",
+          "explanationTr": "'little prospect of': -in pek ihtimali yok. Beş gün geçmesi umudu azaltmıştır."
+        },
+        {
+          "key": "prospect-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Faced with the ____ of losing their homes, the villagers decided to take the company to court.",
+          "options": [
+            "respect",
+            "spectator",
+            "prospect",
+            "aspect",
+            "inspector"
+          ],
+          "answer": "prospect",
+          "explanationTr": "'faced with the prospect of': ... ihtimaliyle karşı karşıya kalınca. Henüz olmamış ama beklenen bir şeydir."
+        }
+      ]
+    },
+    {
+      "key": "prospective-adjective",
+      "lemma": "prospective",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "prospect-noun",
+      "highlight": "spect",
+      "formationTr": "prospect + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "olası, müstakbel"
+      ],
+      "examples": [
+        {
+          "en": "Prospective students can visit the campus in May.",
+          "tr": "Aday öğrenciler mayısta kampüsü gezebilir."
+        },
+        {
+          "en": "The agent showed the flat to a prospective buyer.",
+          "tr": "Emlakçı daireyi olası bir alıcıya gösterdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "prospective-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The seller cleaned the whole house before showing it to ____ buyers.",
+          "options": [
+            "preventive",
+            "prospective",
+            "progressive",
+            "protective",
+            "productive"
+          ],
+          "answer": "prospective",
+          "explanationTr": "Evi henüz almamış ama alabilecek kişiler 'olası' alıcılardır: prospective buyers."
+        },
+        {
+          "key": "prospective-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The university holds an open day for ____ students who are thinking of applying next year.",
+          "options": [
+            "protective",
+            "prospective",
+            "retired",
+            "respective",
+            "former"
+          ],
+          "answer": "prospective",
+          "explanationTr": "Gelecek yıl başvurmayı düşünenler 'olası, müstakbel' öğrencilerdir. former 'eski' demektir."
+        },
+        {
+          "key": "prospective-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The company checks the references of all ____ employees before offering them a contract.",
+          "options": [
+            "retired",
+            "respective",
+            "former",
+            "previous",
+            "prospective"
+          ],
+          "answer": "prospective",
+          "explanationTr": "Sözleşme önerilmeden önce kontrol edildiğine göre bunlar 'aday' çalışanlardır."
+        }
+      ]
+    },
+    {
+      "key": "spectacular-adjective",
+      "lemma": "spectacular",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spect",
+      "formationTr": "spectacle (görülecek şey) + -ar (sıfat yapar)",
+      "literalTr": "bakılmaya değer",
+      "meaningsTr": [
+        "muhteşem",
+        "göz alıcı"
+      ],
+      "examples": [
+        {
+          "en": "The hotel offers spectacular views of the bay.",
+          "tr": "Otelin muhteşem bir körfez manzarası var."
+        },
+        {
+          "en": "The company achieved spectacular growth in Asia.",
+          "tr": "Şirket Asya'da göz alıcı bir büyüme sağladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "spectacular-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Tourists climb the hill at sunset to enjoy the ____ view over the whole valley.",
+          "options": [
+            "similar",
+            "spectacular",
+            "particular",
+            "muscular",
+            "circular"
+          ],
+          "answer": "spectacular",
+          "explanationTr": "Turistlerin izlemek için tepeye çıktığı manzara 'muhteşem'dir."
+        },
+        {
+          "key": "spectacular-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The firework display was so ____ that people talked about it for weeks.",
+          "options": [
+            "similar",
+            "particular",
+            "spectacular",
+            "ordinary",
+            "irregular"
+          ],
+          "answer": "spectacular",
+          "explanationTr": "Haftalarca konuşulan gösteri 'muhteşem' bir gösteridir. ordinary 'sıradan' tersi olurdu."
+        },
+        {
+          "key": "spectacular-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The team made a ____ comeback, scoring four goals in the last ten minutes.",
+          "options": [
+            "modest",
+            "muscular",
+            "circular",
+            "particular",
+            "spectacular"
+          ],
+          "answer": "spectacular",
+          "explanationTr": "Son on dakikada dört gol atmak 'göz alıcı, müthiş' bir geri dönüştür. modest 'mütevazı' demektir."
+        }
+      ]
+    },
+    {
+      "key": "spectator-noun",
+      "lemma": "spectator",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spect",
+      "formationTr": "spect (bakmak) + -ator (yapan)",
+      "literalTr": "bakan kişi",
+      "meaningsTr": [
+        "seyirci, izleyici"
+      ],
+      "examples": [
+        {
+          "en": "Thousands of spectators watched the final.",
+          "tr": "Finali binlerce seyirci izledi."
+        },
+        {
+          "en": "The stadium holds sixty thousand spectators.",
+          "tr": "Stadyum altmış bin seyirci alıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "spectator-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The race was cancelled after a car left the road and injured several ____ standing behind the fence.",
+          "options": [
+            "spectators",
+            "translators",
+            "conductors",
+            "ancestors",
+            "inspectors"
+          ],
+          "answer": "spectators",
+          "explanationTr": "Çitin arkasında yarışı izleyenler 'seyirciler'dir."
+        },
+        {
+          "key": "spectator-noun-q2",
+          "type": "vocabulary",
+          "prompt": "One of the ____ ran onto the pitch, and the match had to be stopped.",
+          "options": [
+            "spectators",
+            "ancestors",
+            "inspections",
+            "aspects",
+            "prospects"
+          ],
+          "answer": "spectators",
+          "explanationTr": "Sahaya giren kişi 'seyircilerden' biridir. aspect ve prospect insan için kullanılmaz."
+        },
+        {
+          "key": "spectator-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He used to play football himself, but since his injury he has been only a ____.",
+          "options": [
+            "conductor",
+            "spectator",
+            "narrator",
+            "contractor",
+            "prospect"
+          ],
+          "answer": "spectator",
+          "explanationTr": "Artık oynamayıp yalnızca izleyen kişi 'seyirci'dir."
+        }
+      ]
+    },
+    {
+      "key": "retrospect-noun",
+      "lemma": "retrospect",
+      "pos": "noun",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "spect",
+      "formationTr": "retro- (geriye) + spect (bakmak)",
+      "literalTr": "geriye bakış",
+      "meaningsTr": [
+        "geriye bakış",
+        "(in retrospect) geriye dönüp bakınca"
+      ],
+      "examples": [
+        {
+          "en": "In retrospect, the decision was a mistake.",
+          "tr": "Geriye dönüp bakınca karar bir hataydı."
+        },
+        {
+          "en": "The warning signs were obvious only in retrospect.",
+          "tr": "Uyarı işaretleri ancak geriye dönüp bakınca belliydi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "retrospect-noun-q1",
+          "type": "vocabulary",
+          "prompt": "In ____, it is easy to see that the bank should have been more careful before the crisis.",
+          "options": [
+            "advance",
+            "retrospect",
+            "return",
+            "detail",
+            "contrast"
+          ],
+          "answer": "retrospect",
+          "explanationTr": "'should have been' geçmişe bakıldığını gösterir: in retrospect (geriye dönüp bakınca)."
+        },
+        {
+          "key": "retrospect-noun-q2",
+          "type": "vocabulary",
+          "prompt": "I was angry when I lost that job, but in ____ it was the best thing that ever happened to me.",
+          "options": [
+            "public",
+            "respect",
+            "prospect",
+            "retrospect",
+            "advance"
+          ],
+          "answer": "retrospect",
+          "explanationTr": "'in retrospect': geriye dönüp bakınca. O günkü öfke ile bugünkü bakış karşılaştırılıyor."
+        },
+        {
+          "key": "retrospect-noun-q3",
+          "type": "vocabulary",
+          "prompt": "She now realises, in ____, that the warning signs had been there from the beginning.",
+          "options": [
+            "prospect",
+            "retrospect",
+            "danger",
+            "advance",
+            "return"
+          ],
+          "answer": "retrospect",
+          "explanationTr": "Şimdi geçmişe bakıp işaretleri fark ediyor: in retrospect. in advance 'önceden' demektir."
+        }
+      ]
+    }
+  ]
+}

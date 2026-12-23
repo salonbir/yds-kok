@@ -1,0 +1,467 @@
+{
+  "key": "isimler",
+  "order": 10,
+  "title": "İsimler ve belirleyiciler",
+  "summaryTr": "a, the, much, each, others: küçük kelime, büyük fark.",
+  "topics": [
+    {
+      "key": "countable-articles",
+      "title": "Sayılabilirlik ve a, an, the",
+      "summaryTr": "İsim sayılıyor mu, belli mi?",
+      "cards": [
+        {
+          "key": "countable",
+          "title": "Sayılabilen ve sayılamayan",
+          "pattern": "sayılamayan: -s almaz, a / an almaz, tekil fiil alır",
+          "textTr": "Türkçede sayılan bazı isimler İngilizcede sayılamaz.",
+          "points": [
+            "information, advice, news, knowledge, evidence",
+            "equipment, furniture, luggage",
+            "research, progress, damage, traffic"
+          ],
+          "examples": [
+            {
+              "en": "The *information is* useful.",
+              "tr": "Bilgi yararlı."
+            },
+            {
+              "en": "*Much research has* been done on this topic.",
+              "tr": "Bu konuda çok araştırma yapıldı."
+            }
+          ],
+          "warningTr": "\"informations, advices, researches\" sınavda her zaman yanlıştır. Tek parça için \"a piece of advice\" denir."
+        },
+        {
+          "key": "a-an-the",
+          "title": "a / an ve the",
+          "pattern": "a / an: herhangi biri, ilk kez\nthe: belli olan",
+          "textTr": "\"the\" ikimizin de bildiği ya da tek olan şey için kullanılır.",
+          "points": [
+            "the: en üstünlük (the best), sıra (the first), tek olan (the moon), okyanus ve nehir (the Nile)"
+          ],
+          "examples": [
+            {
+              "en": "I saw *a* bird. *The* bird was blue.",
+              "tr": "Bir kuş gördüm. Kuş maviydi."
+            },
+            {
+              "en": "*The* sun is *a* star.",
+              "tr": "Güneş bir yıldızdır."
+            }
+          ]
+        },
+        {
+          "key": "zero-article",
+          "title": "Hiçbir şey gelmeyen yerler",
+          "pattern": "genel anlamda çoğul ya da sayılamayan isim, artikelsiz",
+          "textTr": "Genelleme yaparken \"the\" kullanılmaz.",
+          "examples": [
+            {
+              "en": "*Children* need *love*.",
+              "tr": "Çocukların sevgiye ihtiyacı vardır."
+            },
+            {
+              "en": "*Life* was difficult in those days.",
+              "tr": "O günlerde hayat zordu."
+            }
+          ]
+        },
+        {
+          "key": "the-adjective",
+          "title": "the + sıfat = grup",
+          "pattern": "the + sıfat + çoğul fiil",
+          "textTr": "Bir insan topluluğunu anlatır.",
+          "examples": [
+            {
+              "en": "*The rich are* not always happy.",
+              "tr": "Zenginler her zaman mutlu değildir."
+            },
+            {
+              "en": "This law protects *the elderly*.",
+              "tr": "Bu yasa yaşlıları korur."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "countable-articles-q1",
+          "prompt": "The police did not find ____ evidence in the house.",
+          "options": [
+            "many",
+            "a few",
+            "several",
+            "an",
+            "much"
+          ],
+          "answer": "much",
+          "explanationTr": "\"evidence\" sayılamaz; olumsuz cümlede much kullanılır."
+        },
+        {
+          "key": "countable-articles-q2",
+          "prompt": "____ unemployed often have difficulty getting a loan from the bank.",
+          "options": [
+            "An",
+            "The",
+            "A",
+            "Every",
+            "Each"
+          ],
+          "answer": "The",
+          "explanationTr": "\"the + sıfat\" bir insan grubunu anlatır."
+        },
+        {
+          "key": "countable-articles-q3",
+          "prompt": "All the equipment in the laboratory ____ replaced last year.",
+          "options": [
+            "were",
+            "are",
+            "have been",
+            "was",
+            "being"
+          ],
+          "answer": "was",
+          "explanationTr": "\"equipment\" sayılamaz, tekil fiil alır; \"last year\" geçmiş ister."
+        }
+      ]
+    },
+    {
+      "key": "quantifiers",
+      "title": "Miktar bildirenler",
+      "summaryTr": "much, many, few, little, a number of",
+      "cards": [
+        {
+          "key": "much-many",
+          "title": "much, many, a lot of",
+          "pattern": "many, several, a number of + çoğul\nmuch, a great deal of, a large amount of + sayılamayan",
+          "textTr": "\"a lot of\" ve \"plenty of\" ikisiyle de kullanılır.",
+          "examples": [
+            {
+              "en": "*Many species* live in the forest.",
+              "tr": "Ormanda birçok tür yaşar."
+            },
+            {
+              "en": "It takes *a great deal of time*.",
+              "tr": "Çok zaman alır."
+            }
+          ]
+        },
+        {
+          "key": "few-little",
+          "title": "few, a few, little, a little",
+          "pattern": "few / little: yok denecek kadar az\na few / a little: biraz, var",
+          "textTr": "\"a\" olunca anlam olumluya döner. \"few\" çoğul, \"little\" sayılamayan isimle kullanılır.",
+          "examples": [
+            {
+              "en": "*Few* people survived.",
+              "tr": "Çok az kişi hayatta kaldı."
+            },
+            {
+              "en": "We still have *a little* time.",
+              "tr": "Hâlâ biraz zamanımız var."
+            }
+          ],
+          "warningTr": "\"only\" varsa \"only a few / only a little\" gelir. \"very\" varsa \"very few / very little\" gelir."
+        },
+        {
+          "key": "number-of",
+          "title": "a number of ve the number of",
+          "pattern": "a number of + çoğul isim + çoğul fiil\nthe number of + çoğul isim + tekil fiil",
+          "textTr": "Birincisi \"birçok\", ikincisi \"-nın sayısı\" demektir.",
+          "examples": [
+            {
+              "en": "*A number of students are* absent.",
+              "tr": "Birçok öğrenci yok."
+            },
+            {
+              "en": "*The number of students is* rising.",
+              "tr": "Öğrenci sayısı artıyor."
+            }
+          ]
+        },
+        {
+          "key": "all-each-every",
+          "title": "all, each, every, most",
+          "pattern": "each, every + tekil isim + tekil fiil\nall, most + çoğul ya da sayılamayan",
+          "textTr": "\"each of\" ve \"one of\" sonrasında isim çoğul, fiil tekil olur.",
+          "examples": [
+            {
+              "en": "*Every child has* the right to play.",
+              "tr": "Her çocuğun oyun oynama hakkı vardır."
+            },
+            {
+              "en": "*Each of the rooms has* a balcony.",
+              "tr": "Odaların her birinin balkonu var."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "quantifiers-q1",
+          "prompt": "The number of people living alone ____ increased sharply in recent years.",
+          "options": [
+            "have",
+            "are",
+            "has",
+            "were",
+            "having"
+          ],
+          "answer": "has",
+          "explanationTr": "\"The number of\" tekil fiil alır."
+        },
+        {
+          "key": "quantifiers-q2",
+          "prompt": "The desert receives very ____ rain, so only a few plants can grow there.",
+          "options": [
+            "few",
+            "much",
+            "many",
+            "a little",
+            "little"
+          ],
+          "answer": "little",
+          "explanationTr": "\"rain\" sayılamaz ve \"very\" var: very little."
+        },
+        {
+          "key": "quantifiers-q3",
+          "prompt": "____ of the patients in the study was given a different dose.",
+          "options": [
+            "All",
+            "Each",
+            "Most",
+            "Many",
+            "Few"
+          ],
+          "answer": "Each",
+          "explanationTr": "Fiil tekil (was), bu yüzden each gerekir."
+        }
+      ]
+    },
+    {
+      "key": "pronouns",
+      "title": "Zamirler",
+      "summaryTr": "it, one, that of, himself, each other",
+      "cards": [
+        {
+          "key": "reflexive",
+          "title": "Dönüşlü zamirler",
+          "pattern": "myself, yourself, himself, herself, itself, ourselves, themselves",
+          "textTr": "Özne ile nesne aynı kişiyse kullanılır. \"by himself\" tek başına demektir.",
+          "examples": [
+            {
+              "en": "He blamed *himself* for the accident.",
+              "tr": "Kaza için kendini suçladı."
+            },
+            {
+              "en": "She built the house *by herself*.",
+              "tr": "Evi tek başına yaptı."
+            }
+          ]
+        },
+        {
+          "key": "one-that",
+          "title": "Tekrardan kaçınmak: one, ones, that of, those of",
+          "pattern": "one / ones: aynı türden biri\nthat of, those of: -nınki",
+          "textTr": "Karşılaştırmalarda isim tekrar edilmez, yerine \"that of\" ya da \"those of\" gelir.",
+          "examples": [
+            {
+              "en": "This phone is better than the old *one*.",
+              "tr": "Bu telefon eskisinden daha iyi."
+            },
+            {
+              "en": "The climate of Izmir is milder than *that of* Ankara.",
+              "tr": "İzmir'in iklimi Ankara'nınkinden daha ılımandır."
+            }
+          ],
+          "warningTr": "İsim tekil ya da sayılamazsa \"that of\", çoğulsa \"those of\"."
+        },
+        {
+          "key": "each-other",
+          "title": "each other ve one another",
+          "pattern": "each other, one another: birbirini",
+          "textTr": "Karşılıklı eylem bildirir. \"themselves\" ise \"kendilerini\" demektir.",
+          "examples": [
+            {
+              "en": "The two brothers helped *each other*.",
+              "tr": "İki kardeş birbirine yardım etti."
+            },
+            {
+              "en": "They looked at *themselves* in the mirror.",
+              "tr": "Aynada kendilerine baktılar."
+            }
+          ]
+        },
+        {
+          "key": "empty-it",
+          "title": "Boş özne ve boş nesne it",
+          "pattern": "It is + sıfat + to V1 / that\nfind, make + it + sıfat + to V1",
+          "textTr": "\"it\" burada bir şeyin yerine geçmez, yalnızca yeri doldurur.",
+          "examples": [
+            {
+              "en": "*It* is impossible to predict earthquakes exactly.",
+              "tr": "Depremleri tam olarak tahmin etmek imkânsızdır."
+            },
+            {
+              "en": "The internet *makes it easy to* find information.",
+              "tr": "İnternet bilgi bulmayı kolaylaştırır."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "pronouns-q1",
+          "prompt": "The population of China is much larger than ____ of Turkey.",
+          "options": [
+            "those",
+            "one",
+            "that",
+            "it",
+            "this"
+          ],
+          "answer": "that",
+          "explanationTr": "Tekil isim (population) tekrar edilmiyor: that of."
+        },
+        {
+          "key": "pronouns-q2",
+          "prompt": "The old woman lives by ____ in a small cottage near the forest.",
+          "options": [
+            "her",
+            "hers",
+            "she",
+            "itself",
+            "herself"
+          ],
+          "answer": "herself",
+          "explanationTr": "\"by herself\" tek başına demektir."
+        },
+        {
+          "key": "pronouns-q3",
+          "prompt": "New machines have made ____ possible to finish the work in a few hours.",
+          "options": [
+            "that",
+            "it",
+            "this",
+            "them",
+            "which"
+          ],
+          "answer": "it",
+          "explanationTr": "\"make it possible to\" kalıbında boş nesne it gerekir."
+        }
+      ]
+    },
+    {
+      "key": "other-another",
+      "title": "another, other, others, the other",
+      "summaryTr": "Bir tane daha mı, kalan mı?",
+      "cards": [
+        {
+          "key": "another",
+          "title": "another",
+          "pattern": "another + tekil isim\nanother + sayı + çoğul isim",
+          "textTr": "\"Bir tane daha, başka bir\" demektir.",
+          "examples": [
+            {
+              "en": "Would you like *another* cup?",
+              "tr": "Bir fincan daha ister misin?"
+            },
+            {
+              "en": "We need *another ten* minutes.",
+              "tr": "On dakikaya daha ihtiyacımız var."
+            }
+          ]
+        },
+        {
+          "key": "other-others",
+          "title": "other ve others",
+          "pattern": "other + çoğul isim\nothers = other + isim",
+          "textTr": "\"others\" zamirdir, arkasına isim gelmez.",
+          "examples": [
+            {
+              "en": "Some people like tea; *other people* prefer coffee.",
+              "tr": "Bazıları çay sever, diğerleri kahveyi tercih eder."
+            },
+            {
+              "en": "Some people like tea; *others* prefer coffee.",
+              "tr": "Bazıları çay sever, diğerleri kahveyi tercih eder."
+            }
+          ]
+        },
+        {
+          "key": "the-other",
+          "title": "the other ve the others",
+          "pattern": "the other: ikiden kalan\nthe others: gruptan kalanların hepsi",
+          "textTr": "\"the\" geldiyse geriye kalan bellidir.",
+          "examples": [
+            {
+              "en": "I have two sisters. One is a doctor, *the other* is a pilot.",
+              "tr": "İki kız kardeşim var. Biri doktor, diğeri pilot."
+            },
+            {
+              "en": "Only five passed; *the others* failed.",
+              "tr": "Yalnızca beşi geçti, diğerleri kaldı."
+            }
+          ]
+        },
+        {
+          "key": "both-either-neither",
+          "title": "İki şey için: both, either, neither",
+          "pattern": "both + çoğul\neither: ikisinden biri\nneither: ikisinden hiçbiri",
+          "textTr": "Üç ya da daha fazlası için \"all, any, none\" kullanılır.",
+          "examples": [
+            {
+              "en": "*Neither* of the two methods worked.",
+              "tr": "İki yöntemden hiçbiri işe yaramadı."
+            },
+            {
+              "en": "*None* of the students knew the answer.",
+              "tr": "Öğrencilerin hiçbiri cevabı bilmiyordu."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "other-another-q1",
+          "prompt": "Mars has two moons; one is called Phobos and ____ is called Deimos.",
+          "options": [
+            "another",
+            "the other",
+            "other",
+            "others",
+            "the others"
+          ],
+          "answer": "the other",
+          "explanationTr": "İki şeyden kalan tek şey: the other."
+        },
+        {
+          "key": "other-another-q2",
+          "prompt": "Some animals hunt at night, while ____ are active during the day.",
+          "options": [
+            "other",
+            "another",
+            "the other",
+            "others",
+            "each other"
+          ],
+          "answer": "others",
+          "explanationTr": "Arkasında isim yok ve çoğul: others."
+        },
+        {
+          "key": "other-another-q3",
+          "prompt": "The hospital needs ____ three doctors to work in the emergency room.",
+          "options": [
+            "another",
+            "other",
+            "others",
+            "the others",
+            "each"
+          ],
+          "answer": "another",
+          "explanationTr": "\"another + sayı + çoğul isim\" üç doktor daha demektir."
+        }
+      ]
+    }
+  ]
+}

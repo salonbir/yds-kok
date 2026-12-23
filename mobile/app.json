@@ -1,0 +1,107 @@
+{
+  "expo": {
+    "name": "Kök",
+    "slug": "yds-kok",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ydskok.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B6B4F",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ydskok.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "backgroundColor": "#F1F5F2",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#0E1512"
+          }
+        }
+      ],
+      "expo-font",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      "expo-asset",
+      "./plugins/with-hourly-widgets.js",
+      [
+        "expo-widgets",
+        {
+          "enableAndroid": true,
+          "widgets": [
+            {
+              "name": "WordWidget",
+              "displayName": "Kelime",
+              "description": "Çalıştığın kelimeler gün içinde sırayla çıkar.",
+              "ios": {
+                "supportedFamilies": [
+                  "accessoryRectangular",
+                  "accessoryInline",
+                  "systemSmall",
+                  "systemMedium"
+                ],
+                "initialLayout": "./src/widgets/words.ios.tsx"
+              },
+              "android": {
+                "targetCellWidth": 4,
+                "targetCellHeight": 2,
+                "minWidth": 250,
+                "minHeight": 110,
+                "initialLayout": "./src/widgets/words.android.tsx"
+              }
+            },
+            {
+              "name": "FamilyWidget",
+              "displayName": "Kelime ailesi",
+              "description": "Kök ve ailesinden öğrendiğin kelimeler bir arada.",
+              "ios": {
+                "supportedFamilies": [
+                  "systemLarge"
+                ],
+                "initialLayout": "./src/widgets/words.ios.tsx"
+              },
+              "android": {
+                "targetCellWidth": 4,
+                "targetCellHeight": 4,
+                "minWidth": 250,
+                "minHeight": 250,
+                "initialLayout": "./src/widgets/words.android.tsx"
+              }
+            }
+          ]
+        }
+      ]
+    ],
+    "scheme": "ydskok",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

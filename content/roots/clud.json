@@ -1,0 +1,1122 @@
+{
+  "key": "clud",
+  "form": "clud / clus / clos",
+  "meaningTr": "kapatmak",
+  "origin": "Latince claudere (claus-): kapatmak",
+  "order": 17,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "clue",
+      "reasonTr": "'İpucu' anlamındaki bu kelime eski İngilizcedeki 'iplik yumağı' kelimesinden gelir. Kapatmakla ilgisi yoktur."
+    },
+    {
+      "word": "cloth",
+      "reasonTr": "Eski İngilizcedeki 'kumaş' kelimesinden gelir; 'clo' harfleri tesadüftür."
+    }
+  ],
+  "words": [
+    {
+      "key": "include-verb",
+      "lemma": "include",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "clud",
+      "formationTr": "in- (içine) + clud (kapatmak)",
+      "literalTr": "içine kapatmak",
+      "meaningsTr": [
+        "içermek, dahil etmek"
+      ],
+      "examples": [
+        {
+          "en": "The price includes breakfast.",
+          "tr": "Fiyata kahvaltı dahildir."
+        },
+        {
+          "en": "Please include your phone number in the letter.",
+          "tr": "Lütfen mektuba telefon numaranızı da yazın."
+        }
+      ],
+      "questions": [
+        {
+          "key": "include-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The tour ____ a visit to the old palace, so you do not need to buy a separate ticket.",
+          "options": [
+            "excludes",
+            "concludes",
+            "includes",
+            "discloses",
+            "precludes"
+          ],
+          "answer": "includes",
+          "explanationTr": "Ayrı bilet gerekmediğine göre tur saray gezisini 'içerir'. exclude 'dışında bırakmak' demektir."
+        },
+        {
+          "key": "include-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Common symptoms of the disease ____ fever, coughing and headaches.",
+          "options": [
+            "enclose",
+            "disclose",
+            "exclude",
+            "include",
+            "conclude"
+          ],
+          "answer": "include",
+          "explanationTr": "Belirtiler arasında ateş, öksürük ve baş ağrısı 'vardır'."
+        },
+        {
+          "key": "include-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The new edition has been extended to ____ a chapter on climate change.",
+          "options": [
+            "include",
+            "conclude",
+            "preclude",
+            "disclose",
+            "exclude"
+          ],
+          "answer": "include",
+          "explanationTr": "Kitap yeni bir bölümü 'içerecek' biçimde genişletilmiştir."
+        }
+      ]
+    },
+    {
+      "key": "inclusion-noun",
+      "lemma": "inclusion",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "include-verb",
+      "highlight": "clus",
+      "formationTr": "in- (içine) + clus (kapatılmış) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "dahil etme, kapsama"
+      ],
+      "examples": [
+        {
+          "en": "His inclusion in the team surprised everyone.",
+          "tr": "Takıma alınması herkesi şaşırttı."
+        },
+        {
+          "en": "The school supports the inclusion of disabled students.",
+          "tr": "Okul, engelli öğrencilerin kapsanmasını destekliyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inclusion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of women's football in the Olympics increased interest in the sport.",
+          "options": [
+            "inclusion",
+            "illusion",
+            "confusion",
+            "exclusion",
+            "conclusion"
+          ],
+          "answer": "inclusion",
+          "explanationTr": "Kadın futbolunun olimpiyatlara 'dahil edilmesi' ilgiyi artırmıştır."
+        },
+        {
+          "key": "inclusion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Writers were asked to send their best poems for ____ in the new collection.",
+          "options": [
+            "occasion",
+            "invasion",
+            "inclusion",
+            "confusion",
+            "conclusion"
+          ],
+          "answer": "inclusion",
+          "explanationTr": "Şiirler yeni kitaba 'alınmak' üzere istenmiştir."
+        },
+        {
+          "key": "inclusion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The programme aims at the social ____ of immigrants by offering free language courses.",
+          "options": [
+            "division",
+            "explosion",
+            "conclusion",
+            "exclusion",
+            "inclusion"
+          ],
+          "answer": "inclusion",
+          "explanationTr": "Ücretsiz dil kursu göçmenlerin topluma 'katılmasını' amaçlar. exclusion 'dışlanma' tersidir."
+        }
+      ]
+    },
+    {
+      "key": "inclusive-adjective",
+      "lemma": "inclusive",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "include-verb",
+      "highlight": "clus",
+      "formationTr": "in- (içine) + clus (kapatılmış) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kapsayıcı",
+        "her şey dahil"
+      ],
+      "examples": [
+        {
+          "en": "We are trying to build a more inclusive society.",
+          "tr": "Daha kapsayıcı bir toplum kurmaya çalışıyoruz."
+        },
+        {
+          "en": "The rent is inclusive of heating.",
+          "tr": "Kiraya ısıtma dahildir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inclusive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "An ____ classroom welcomes every child, whatever their abilities or background.",
+          "options": [
+            "expensive",
+            "inclusive",
+            "offensive",
+            "exclusive",
+            "excessive"
+          ],
+          "answer": "inclusive",
+          "explanationTr": "Her çocuğu kabul eden sınıf 'kapsayıcı'dır. exclusive 'yalnızca belirli kişilere açık' demektir."
+        },
+        {
+          "key": "inclusive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The hotel offers an all-____ holiday, with meals, drinks and activities in one price.",
+          "options": [
+            "conclusive",
+            "intensive",
+            "exclusive",
+            "inclusive",
+            "impressive"
+          ],
+          "answer": "inclusive",
+          "explanationTr": "'all-inclusive': her şey dahil. Yemek, içecek ve etkinlikler tek fiyattadır."
+        },
+        {
+          "key": "inclusive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The new wording of the law is more ____, covering part-time as well as full-time workers.",
+          "options": [
+            "expensive",
+            "passive",
+            "inclusive",
+            "elusive",
+            "exclusive"
+          ],
+          "answer": "inclusive",
+          "explanationTr": "Yarı zamanlıları da kapsayan metin daha 'kapsayıcı'dır."
+        }
+      ]
+    },
+    {
+      "key": "exclude-verb",
+      "lemma": "exclude",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "clud",
+      "formationTr": "ex- (dışarı) + clud (kapatmak)",
+      "literalTr": "dışarıda bırakıp kapatmak",
+      "meaningsTr": [
+        "dışında bırakmak, hariç tutmak"
+      ],
+      "examples": [
+        {
+          "en": "The figures exclude children under five.",
+          "tr": "Rakamlar beş yaş altı çocukları kapsamıyor."
+        },
+        {
+          "en": "Some girls felt excluded from the group.",
+          "tr": "Bazı kızlar gruptan dışlandığını hissetti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "exclude-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Patients with heart problems were ____ from the trial because the drug might harm them.",
+          "options": [
+            "concluded",
+            "enclosed",
+            "included",
+            "disclosed",
+            "excluded"
+          ],
+          "answer": "excluded",
+          "explanationTr": "Zarar görebilecekleri için bu hastalar deneyin 'dışında tutulmuştur'."
+        },
+        {
+          "key": "exclude-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Until 1920, American women were ____ from voting in national elections.",
+          "options": [
+            "concluded",
+            "excluded",
+            "included",
+            "disclosed",
+            "enclosed"
+          ],
+          "answer": "excluded",
+          "explanationTr": "O tarihe kadar kadınlar oy vermenin 'dışında bırakılmıştır'."
+        },
+        {
+          "key": "exclude-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The price of the flight ____ meals, which must be paid for on board.",
+          "options": [
+            "excludes",
+            "includes",
+            "discloses",
+            "encloses",
+            "concludes"
+          ],
+          "answer": "excludes",
+          "explanationTr": "Yemek uçakta ayrıca ödendiğine göre bilete 'dahil değildir'."
+        }
+      ]
+    },
+    {
+      "key": "exclusion-noun",
+      "lemma": "exclusion",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "exclude-verb",
+      "highlight": "clus",
+      "formationTr": "ex- (dışarı) + clus (kapatılmış) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "dışlama, hariç tutma"
+      ],
+      "examples": [
+        {
+          "en": "Poverty often leads to social exclusion.",
+          "tr": "Yoksulluk çoğu zaman toplumsal dışlanmaya yol açar."
+        },
+        {
+          "en": "The exclusion of the press angered reporters.",
+          "tr": "Basının içeri alınmaması muhabirleri kızdırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "exclusion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "His ____ from the national team was a result of his bad behaviour.",
+          "options": [
+            "inclusion",
+            "admission",
+            "conclusion",
+            "exclusion",
+            "occasion"
+          ],
+          "answer": "exclusion",
+          "explanationTr": "Kötü davranışın sonucu takımdan 'çıkarılmak'tır. inclusion tersini söyler."
+        },
+        {
+          "key": "exclusion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "She studied chemistry to the ____ of all other subjects and failed history.",
+          "options": [
+            "extension",
+            "exclusion",
+            "inclusion",
+            "attention",
+            "conclusion"
+          ],
+          "answer": "exclusion",
+          "explanationTr": "'to the exclusion of': dışındaki her şeyi bir yana bırakarak. Bu yüzden tarihten kalmıştır."
+        },
+        {
+          "key": "exclusion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Read the insurance policy carefully, especially the list of ____ such as flood damage.",
+          "options": [
+            "exclusions",
+            "occasions",
+            "conclusions",
+            "decisions",
+            "inclusions"
+          ],
+          "answer": "exclusions",
+          "explanationTr": "Sigortanın karşılamadığı durumlar 'kapsam dışı' durumlardır."
+        }
+      ]
+    },
+    {
+      "key": "exclusive-adjective",
+      "lemma": "exclusive",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "exclude-verb",
+      "highlight": "clus",
+      "formationTr": "ex- (dışarı) + clus (kapatılmış) + -ive (sıfat yapar)",
+      "literalTr": "başkalarına kapalı",
+      "meaningsTr": [
+        "yalnızca belirli kişilere ait, özel",
+        "seçkin, pahalı"
+      ],
+      "examples": [
+        {
+          "en": "They live in an exclusive part of the city.",
+          "tr": "Şehrin seçkin bir semtinde oturuyorlar."
+        },
+        {
+          "en": "The magazine got an exclusive interview with the star.",
+          "tr": "Dergi, yıldızla özel bir röportaj yaptı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "exclusive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Members have ____ use of the pool, which is closed to other guests.",
+          "options": [
+            "expressive",
+            "excessive",
+            "exclusive",
+            "inclusive",
+            "defensive"
+          ],
+          "answer": "exclusive",
+          "explanationTr": "Havuz başkalarına kapalı olduğuna göre kullanımı üyelere 'özel'dir."
+        },
+        {
+          "key": "exclusive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The restaurant is so ____ that only the very rich can afford to eat there.",
+          "options": [
+            "inclusive",
+            "ordinary",
+            "explosive",
+            "exclusive",
+            "extensive"
+          ],
+          "answer": "exclusive",
+          "explanationTr": "Yalnızca çok zenginlerin gidebildiği yer 'seçkin' bir yerdir."
+        },
+        {
+          "key": "exclusive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Work and family life need not be mutually ____; it is possible to enjoy both.",
+          "options": [
+            "excessive",
+            "expensive",
+            "inclusive",
+            "conclusive",
+            "exclusive"
+          ],
+          "answer": "exclusive",
+          "explanationTr": "'mutually exclusive': birbirini dışlayan. İkisi birlikte olabiliyorsa birbirini dışlamaz."
+        }
+      ]
+    },
+    {
+      "key": "exclusively-adverb",
+      "lemma": "exclusively",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "exclusive-adjective",
+      "highlight": "clus",
+      "formationTr": "exclusive + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yalnızca, sadece"
+      ],
+      "examples": [
+        {
+          "en": "This car park is exclusively for staff.",
+          "tr": "Bu otopark yalnızca personel içindir."
+        },
+        {
+          "en": "Pandas live almost exclusively on bamboo.",
+          "tr": "Pandalar neredeyse yalnızca bambuyla beslenir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "exclusively-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The club was once ____ for men, but it now accepts women as well.",
+          "options": [
+            "exactly",
+            "exclusively",
+            "extensively",
+            "equally",
+            "excessively"
+          ],
+          "answer": "exclusively",
+          "explanationTr": "Artık kadınları da kabul ediyorsa eskiden 'yalnızca' erkeklere açıktı."
+        },
+        {
+          "key": "exclusively-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The perfume is sold ____ in this shop; you will not find it anywhere else.",
+          "options": [
+            "extensively",
+            "equally",
+            "exclusively",
+            "excessively",
+            "mutually"
+          ],
+          "answer": "exclusively",
+          "explanationTr": "Başka hiçbir yerde bulunmadığına göre 'yalnızca' burada satılır."
+        },
+        {
+          "key": "exclusively-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The disease affects children almost ____; cases in adults are extremely rare.",
+          "options": [
+            "exclusively",
+            "expensively",
+            "mistakenly",
+            "inclusively",
+            "equally"
+          ],
+          "answer": "exclusively",
+          "explanationTr": "Yetişkinlerde çok seyrek görülüyorsa hastalık neredeyse 'yalnızca' çocukları etkiler."
+        }
+      ]
+    },
+    {
+      "key": "conclude-verb",
+      "lemma": "conclude",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "clud",
+      "formationTr": "con- (tamamen) + clud (kapatmak)",
+      "literalTr": "tamamen kapatmak",
+      "meaningsTr": [
+        "sonuca varmak",
+        "bitirmek"
+      ],
+      "examples": [
+        {
+          "en": "The study concluded that the drug was safe.",
+          "tr": "Çalışma, ilacın güvenli olduğu sonucuna vardı."
+        },
+        {
+          "en": "She concluded her speech with a joke.",
+          "tr": "Konuşmasını bir fıkrayla bitirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conclude-verb-q1",
+          "type": "vocabulary",
+          "prompt": "From the footprints, the detective ____ that two people had entered the house.",
+          "options": [
+            "included",
+            "precluded",
+            "excluded",
+            "concluded",
+            "enclosed"
+          ],
+          "answer": "concluded",
+          "explanationTr": "Dedektif ayak izlerinden bir 'sonuca varmıştır'. that cümlesi alması ipucudur."
+        },
+        {
+          "key": "conclude-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The week-long festival will ____ with a firework display on its last night.",
+          "options": [
+            "include",
+            "preclude",
+            "exclude",
+            "disclose",
+            "conclude"
+          ],
+          "answer": "conclude",
+          "explanationTr": "Son gece havai fişekle festival 'sona erecektir'. exclude 'dışında bırakmak' demektir."
+        },
+        {
+          "key": "conclude-verb-q3",
+          "type": "vocabulary",
+          "prompt": "After examining the wreck, experts ____ that the ship had hit a rock.",
+          "options": [
+            "disturbed",
+            "excluded",
+            "included",
+            "enclosed",
+            "concluded"
+          ],
+          "answer": "concluded",
+          "explanationTr": "Uzmanlar enkazı inceleyip bir 'sonuca varmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "conclusion-noun",
+      "lemma": "conclusion",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "conclude-verb",
+      "highlight": "clus",
+      "formationTr": "con- (tamamen) + clus (kapatılmış) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sonuç, varılan yargı",
+        "bitiş"
+      ],
+      "examples": [
+        {
+          "en": "I came to the conclusion that he was lying.",
+          "tr": "Yalan söylediği sonucuna vardım."
+        },
+        {
+          "en": "The conclusion of the book is disappointing.",
+          "tr": "Kitabın sonu hayal kırıklığı yaratıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conclusion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Do not jump to ____ before you have heard both sides of the story.",
+          "options": [
+            "conclusions",
+            "occasions",
+            "inclusions",
+            "confusions",
+            "exclusions"
+          ],
+          "answer": "conclusions",
+          "explanationTr": "'jump to conclusions': acele hüküm vermek. İki tarafı dinlemeden sonuca varılmaz."
+        },
+        {
+          "key": "conclusion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The data are too limited to draw any firm ____ about the cause of the disease.",
+          "options": [
+            "illusion",
+            "inclusion",
+            "conclusion",
+            "occasion",
+            "exclusion"
+          ],
+          "answer": "conclusion",
+          "explanationTr": "'draw a conclusion': sonuç çıkarmak. Veri az olduğu için kesin sonuç çıkmaz."
+        },
+        {
+          "key": "conclusion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "In ____, I would like to thank everyone who has helped with this research.",
+          "options": [
+            "exclusion",
+            "confusion",
+            "illusion",
+            "conclusion",
+            "inclusion"
+          ],
+          "answer": "conclusion",
+          "explanationTr": "'in conclusion': sonuç olarak, bitirirken. Teşekkür konuşmanın sonunda yapılır."
+        }
+      ]
+    },
+    {
+      "key": "conclusive-adjective",
+      "lemma": "conclusive",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "conclusion-noun",
+      "highlight": "clus",
+      "formationTr": "con- (tamamen) + clus (kapatılmış) + -ive (sıfat yapar)",
+      "literalTr": "tartışmayı kapatan",
+      "meaningsTr": [
+        "kesin, şüphe bırakmayan"
+      ],
+      "examples": [
+        {
+          "en": "There is no conclusive proof of life on Mars.",
+          "tr": "Mars'ta yaşam olduğuna dair kesin bir kanıt yok."
+        },
+        {
+          "en": "The test results were conclusive.",
+          "tr": "Test sonuçları kesindi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conclusive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "DNA provided ____ evidence that the man was the father of the child.",
+          "options": [
+            "elusive",
+            "conclusive",
+            "excessive",
+            "exclusive",
+            "doubtful"
+          ],
+          "answer": "conclusive",
+          "explanationTr": "DNA'nın sunduğu kanıt 'kesin' kanıttır. doubtful 'kuşkulu' tersidir."
+        },
+        {
+          "key": "conclusive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The team won a ____ victory, beating their rivals by nine goals to nil.",
+          "options": [
+            "conclusive",
+            "narrow",
+            "passive",
+            "reclusive",
+            "defensive"
+          ],
+          "answer": "conclusive",
+          "explanationTr": "Dokuz farkla kazanmak 'kesin, tartışmasız' bir galibiyettir."
+        },
+        {
+          "key": "conclusive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Without ____ proof, the court could not find the banker guilty.",
+          "options": [
+            "expensive",
+            "inclusive",
+            "offensive",
+            "conclusive",
+            "exclusive"
+          ],
+          "answer": "conclusive",
+          "explanationTr": "Mahkûmiyet için 'kesin' kanıt gerekir."
+        }
+      ]
+    },
+    {
+      "key": "inconclusive-adjective",
+      "lemma": "inconclusive",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "conclusive-adjective",
+      "highlight": "clus",
+      "formationTr": "in- (olumsuz) + conclusive",
+      "literalTr": null,
+      "meaningsTr": [
+        "kesin sonuç vermeyen"
+      ],
+      "examples": [
+        {
+          "en": "The first blood test was inconclusive.",
+          "tr": "İlk kan testi kesin sonuç vermedi."
+        },
+        {
+          "en": "The discussion was long but inconclusive.",
+          "tr": "Tartışma uzun sürdü ama bir sonuca varmadı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inconclusive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "As the evidence was ____, the police had to let the suspect go.",
+          "options": [
+            "impressive",
+            "inclusive",
+            "inconclusive",
+            "exclusive",
+            "conclusive"
+          ],
+          "answer": "inconclusive",
+          "explanationTr": "Şüpheli bırakıldığına göre kanıt 'kesin sonuç vermemiştir'."
+        },
+        {
+          "key": "inconclusive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The results of the study are ____, and further research with more patients is needed.",
+          "options": [
+            "conclusive",
+            "inconclusive",
+            "exclusive",
+            "decisive",
+            "inexpensive"
+          ],
+          "answer": "inconclusive",
+          "explanationTr": "Yeni araştırma gerektiğine göre sonuçlar 'kesin değildir'."
+        },
+        {
+          "key": "inconclusive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The vote was ____, with both candidates receiving exactly the same number of votes.",
+          "options": [
+            "explosive",
+            "inclusive",
+            "decisive",
+            "exclusive",
+            "inconclusive"
+          ],
+          "answer": "inconclusive",
+          "explanationTr": "Oylar eşit çıkınca oylama 'sonuç vermemiştir'. decisive 'belirleyici' tersidir."
+        }
+      ]
+    },
+    {
+      "key": "preclude-verb",
+      "lemma": "preclude",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "clud",
+      "formationTr": "pre- (önce) + clud (kapatmak)",
+      "literalTr": "yolu önceden kapatmak",
+      "meaningsTr": [
+        "olanaksız kılmak, engellemek"
+      ],
+      "examples": [
+        {
+          "en": "His injury precludes him from playing.",
+          "tr": "Sakatlığı oynamasını engelliyor."
+        },
+        {
+          "en": "Lack of money precluded any further research.",
+          "tr": "Parasızlık daha fazla araştırmayı olanaksız kıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "preclude-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The steep, rocky ground ____ the use of heavy machinery, so everything is done by hand.",
+          "options": [
+            "precludes",
+            "predicts",
+            "includes",
+            "discloses",
+            "concludes"
+          ],
+          "answer": "precludes",
+          "explanationTr": "Her şey elle yapıldığına göre arazi makine kullanımını 'engeller'."
+        },
+        {
+          "key": "preclude-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Signing this agreement does not ____ you from working for other companies.",
+          "options": [
+            "include",
+            "conclude",
+            "disclose",
+            "preclude",
+            "predict"
+          ],
+          "answer": "preclude",
+          "explanationTr": "'preclude somebody from doing something': birinin bir şey yapmasını engellemek."
+        },
+        {
+          "key": "preclude-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Bad visibility ____ any attempt to land the helicopter on the ship.",
+          "options": [
+            "disclosed",
+            "concluded",
+            "included",
+            "encouraged",
+            "precluded"
+          ],
+          "answer": "precluded",
+          "explanationTr": "Kötü görüş inişi 'olanaksız kılmıştır'. encourage tersini söyler."
+        }
+      ]
+    },
+    {
+      "key": "secluded-adjective",
+      "lemma": "secluded",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "clud",
+      "formationTr": "se- (ayrı) + clud (kapatmak) + -ed (sıfat yapar)",
+      "literalTr": "ayrı kapatılmış",
+      "meaningsTr": [
+        "tenha, gözlerden uzak"
+      ],
+      "examples": [
+        {
+          "en": "They found a secluded beach.",
+          "tr": "Tenha bir kumsal buldular."
+        },
+        {
+          "en": "The house stands in a secluded valley.",
+          "tr": "Ev, gözlerden uzak bir vadide duruyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "secluded-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "To escape the crowds, the writer rented a ____ cottage deep in the forest.",
+          "options": [
+            "delayed",
+            "secluded",
+            "crowded",
+            "celebrated",
+            "populated"
+          ],
+          "answer": "secluded",
+          "explanationTr": "Kalabalıktan kaçan yazar ormanda 'gözlerden uzak' bir ev tutmuştur."
+        },
+        {
+          "key": "secluded-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The monks chose this ____ spot because no road led to it.",
+          "options": [
+            "delayed",
+            "concluded",
+            "secluded",
+            "educated",
+            "crowded"
+          ],
+          "answer": "secluded",
+          "explanationTr": "Yolu olmayan yer 'tenha, ıssız' bir yerdir."
+        },
+        {
+          "key": "secluded-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The film star leads a ____ life and is hardly ever seen in public.",
+          "options": [
+            "delayed",
+            "secluded",
+            "crowded",
+            "concluded",
+            "populated"
+          ],
+          "answer": "secluded",
+          "explanationTr": "Halk içinde pek görülmeyen yıldız 'inzivada' bir hayat sürer."
+        }
+      ]
+    },
+    {
+      "key": "disclose-verb",
+      "lemma": "disclose",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "clos",
+      "formationTr": "dis- (tersi) + clos (kapatmak)",
+      "literalTr": "kapalı olanı açmak",
+      "meaningsTr": [
+        "(gizli bir şeyi) açıklamak"
+      ],
+      "examples": [
+        {
+          "en": "The bank refused to disclose the names.",
+          "tr": "Banka isimleri açıklamayı reddetti."
+        },
+        {
+          "en": "He disclosed that he had been ill for months.",
+          "tr": "Aylardır hasta olduğunu açıkladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "disclose-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Doctors must not ____ information about their patients without permission.",
+          "options": [
+            "disclose",
+            "enclose",
+            "include",
+            "conclude",
+            "exclude"
+          ],
+          "answer": "disclose",
+          "explanationTr": "Hekim, hastası hakkındaki bilgiyi izinsiz 'açıklayamaz'. enclose 'eklemek, çevrelemek' demektir."
+        },
+        {
+          "key": "disclose-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Politicians are required to ____ all the gifts they receive from companies.",
+          "options": [
+            "dispose",
+            "conclude",
+            "disclose",
+            "enclose",
+            "preclude"
+          ],
+          "answer": "disclose",
+          "explanationTr": "Siyasetçiler aldıkları hediyeleri 'açıklamak' zorundadır."
+        },
+        {
+          "key": "disclose-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The spy was arrested for ____ military secrets to a foreign government.",
+          "options": [
+            "concluding",
+            "excluding",
+            "including",
+            "enclosing",
+            "disclosing"
+          ],
+          "answer": "disclosing",
+          "explanationTr": "Casus askerî sırları yabancı bir hükûmete 'açıklamaktan' tutuklanmıştır."
+        }
+      ]
+    },
+    {
+      "key": "disclosure-noun",
+      "lemma": "disclosure",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "disclose-verb",
+      "highlight": "clos",
+      "formationTr": "disclose + -ure (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "açıklama, ifşa"
+      ],
+      "examples": [
+        {
+          "en": "The disclosure of his salary caused anger.",
+          "tr": "Maaşının açıklanması öfkeye yol açtı."
+        },
+        {
+          "en": "The law demands full disclosure of the risks.",
+          "tr": "Yasa, risklerin tam olarak açıklanmasını ister."
+        }
+      ],
+      "questions": [
+        {
+          "key": "disclosure-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The minister resigned after the ____ that he had accepted money from a builder.",
+          "options": [
+            "departure",
+            "procedure",
+            "enclosure",
+            "disclosure",
+            "pressure"
+          ],
+          "answer": "disclosure",
+          "explanationTr": "Bakanı istifa ettiren, para aldığının 'açığa çıkması'dır."
+        },
+        {
+          "key": "disclosure-noun-q2",
+          "type": "vocabulary",
+          "prompt": "To protect the witness, the judge banned the ____ of her identity.",
+          "options": [
+            "conclusion",
+            "leisure",
+            "closure",
+            "procedure",
+            "disclosure"
+          ],
+          "answer": "disclosure",
+          "explanationTr": "Tanığı korumak için kimliğinin 'açıklanması' yasaklanmıştır."
+        },
+        {
+          "key": "disclosure-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Unauthorised ____ of customer data may cost the company millions in fines.",
+          "options": [
+            "failure",
+            "measure",
+            "disclosure",
+            "enclosure",
+            "pleasure"
+          ],
+          "answer": "disclosure",
+          "explanationTr": "Müşteri verisinin izinsiz 'ifşa edilmesi' cezaya yol açar."
+        }
+      ]
+    },
+    {
+      "key": "enclose-verb",
+      "lemma": "enclose",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "clos",
+      "formationTr": "en- (içine) + clos (kapatmak)",
+      "literalTr": "içine kapatmak",
+      "meaningsTr": [
+        "etrafını çevirmek",
+        "(zarfa) eklemek"
+      ],
+      "examples": [
+        {
+          "en": "A high wall encloses the garden.",
+          "tr": "Yüksek bir duvar bahçeyi çevreliyor."
+        },
+        {
+          "en": "I enclose a copy of my passport.",
+          "tr": "Pasaportumun bir kopyasını ekliyorum."
+        }
+      ],
+      "questions": [
+        {
+          "key": "enclose-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The farmer ____ the field with a wire fence to keep the sheep in.",
+          "options": [
+            "excluded",
+            "disclosed",
+            "concluded",
+            "enclosed",
+            "opened"
+          ],
+          "answer": "enclosed",
+          "explanationTr": "Koyunlar kaçmasın diye tarlanın 'etrafı çevrilmiştir'."
+        },
+        {
+          "key": "enclose-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Please ____ a recent photograph with your application form.",
+          "options": [
+            "disclose",
+            "enclose",
+            "preclude",
+            "exclude",
+            "conclude"
+          ],
+          "answer": "enclose",
+          "explanationTr": "Başvuru formunun yanına, zarfa bir fotoğraf 'eklenmesi' isteniyor."
+        },
+        {
+          "key": "enclose-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The ancient city was completely ____ by thick stone walls with four gates.",
+          "options": [
+            "enclosed",
+            "included",
+            "excluded",
+            "disclosed",
+            "concluded"
+          ],
+          "answer": "enclosed",
+          "explanationTr": "Kalın surlar kenti bütünüyle 'çevreliyordu'."
+        }
+      ]
+    }
+  ]
+}

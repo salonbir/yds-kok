@@ -1,0 +1,668 @@
+{
+  "key": "fiilimsiler",
+  "order": 5,
+  "title": "Gerund ve Infinitive",
+  "summaryTr": "Fiilden sonra -ing mi gelir, to mu?",
+  "topics": [
+    {
+      "key": "gerund",
+      "title": "Gerund: V-ing kullanan yapılar",
+      "summaryTr": "Özne, nesne ve edat arkası.",
+      "cards": [
+        {
+          "key": "gerund-subject",
+          "title": "Cümlenin öznesi olarak -ing",
+          "pattern": "V-ing + ... + tekil fiil",
+          "textTr": "Bir eylemin adını söylerken V-ing özne olur. Arkasından gelen fiil tekildir.",
+          "examples": [
+            {
+              "en": "*Learning* a language *takes* time.",
+              "tr": "Dil öğrenmek zaman alır."
+            },
+            {
+              "en": "*Eating* too much sugar *damages* the teeth.",
+              "tr": "Çok fazla şeker yemek dişlere zarar verir."
+            }
+          ]
+        },
+        {
+          "key": "gerund-verbs",
+          "title": "Arkasından -ing isteyen fiiller",
+          "pattern": "enjoy, avoid, finish, consider, suggest, deny, admit + V-ing",
+          "textTr": "Bu fiiller \"to\" almaz. En sık çıkanları birlikte ezberle.",
+          "points": [
+            "enjoy, mind, dislike, can't stand",
+            "avoid, escape, risk, postpone, delay",
+            "admit, deny, mention, suggest, recommend",
+            "finish, quit, give up, keep, carry on",
+            "consider, imagine, involve, practise, miss"
+          ],
+          "examples": [
+            {
+              "en": "The minister *denied taking* the money.",
+              "tr": "Bakan parayı aldığını inkâr etti."
+            },
+            {
+              "en": "Doctors *recommend walking* every day.",
+              "tr": "Doktorlar her gün yürümeyi öneriyor."
+            }
+          ]
+        },
+        {
+          "key": "preposition-gerund",
+          "title": "Edattan sonra her zaman -ing",
+          "pattern": "in, on, of, about, without, by, before, after + V-ing",
+          "textTr": "Edatın arkasındaki fiil hep -ing alır.",
+          "examples": [
+            {
+              "en": "She left *without saying* goodbye.",
+              "tr": "Hoşça kal demeden gitti."
+            },
+            {
+              "en": "You can improve your memory *by sleeping* well.",
+              "tr": "İyi uyuyarak hafızanı geliştirebilirsin."
+            }
+          ]
+        },
+        {
+          "key": "to-as-preposition",
+          "title": "Edat olan \"to\"",
+          "pattern": "look forward to, be used to, object to, be opposed to, contribute to, be devoted to + V-ing",
+          "textTr": "Buradaki \"to\" mastar değil edattır. Sınavın en sevdiği tuzaktır.",
+          "examples": [
+            {
+              "en": "We *look forward to hearing* from you.",
+              "tr": "Sizden haber almayı dört gözle bekliyoruz."
+            },
+            {
+              "en": "Many residents *object to building* a new airport.",
+              "tr": "Birçok sakin yeni bir havaalanı yapılmasına karşı çıkıyor."
+            }
+          ],
+          "warningTr": "Emin olmak için \"to\"dan sonra isim koymayı dene: \"look forward to the holiday\" oluyorsa \"to\" edattır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "gerund-q1",
+          "prompt": "The suspect admitted ____ the documents to a foreign company.",
+          "options": [
+            "to sell",
+            "sell",
+            "selling",
+            "sold",
+            "to have sold"
+          ],
+          "answer": "selling",
+          "explanationTr": "\"admit\" fiili arkasından -ing ister."
+        },
+        {
+          "key": "gerund-q2",
+          "prompt": "Scientists who devote their lives to ____ rare diseases deserve more support.",
+          "options": [
+            "study",
+            "studied",
+            "have studied",
+            "be studying",
+            "studying"
+          ],
+          "answer": "studying",
+          "explanationTr": "\"devote ... to\" yapısındaki to edattır, -ing gelir."
+        },
+        {
+          "key": "gerund-q3",
+          "prompt": "You cannot expect to succeed without ____ hard.",
+          "options": [
+            "to work",
+            "working",
+            "work",
+            "worked",
+            "to working"
+          ],
+          "answer": "working",
+          "explanationTr": "Edattan (without) sonra fiil -ing alır."
+        }
+      ]
+    },
+    {
+      "key": "infinitive",
+      "title": "Infinitive: to V1 kullanan yapılar",
+      "summaryTr": "Amaç, plan, istek ve sıfat arkası.",
+      "cards": [
+        {
+          "key": "infinitive-verbs",
+          "title": "Arkasından to isteyen fiiller",
+          "pattern": "decide, want, plan, hope, refuse, manage, fail, tend + to V1",
+          "textTr": "Çoğu geleceğe, niyete ya da karara bakar.",
+          "points": [
+            "want, hope, wish, expect, plan, intend, aim",
+            "decide, agree, refuse, promise, offer, threaten",
+            "manage, fail, afford, tend, seem, appear, learn"
+          ],
+          "examples": [
+            {
+              "en": "The company *plans to open* ten new stores.",
+              "tr": "Şirket on yeni mağaza açmayı planlıyor."
+            },
+            {
+              "en": "Older people *tend to sleep* less.",
+              "tr": "Yaşlı insanlar daha az uyuma eğilimindedir."
+            }
+          ]
+        },
+        {
+          "key": "verb-object-to",
+          "title": "Fiil + kişi + to V1",
+          "pattern": "allow, enable, encourage, force, advise, persuade, cause + nesne + to V1",
+          "textTr": "Birine bir şey yaptıran, izin veren ya da öğüt veren fiiller bu düzeni kullanır.",
+          "examples": [
+            {
+              "en": "The new law *allows companies to hire* foreign workers.",
+              "tr": "Yeni yasa şirketlerin yabancı işçi almasına izin veriyor."
+            },
+            {
+              "en": "The internet *enables people to work* from home.",
+              "tr": "İnternet insanların evden çalışmasını sağlıyor."
+            }
+          ],
+          "warningTr": "Kişi yoksa \"allow, advise, permit, recommend\" -ing alır: \"They do not allow smoking here.\""
+        },
+        {
+          "key": "infinitive-purpose",
+          "title": "Amaç: to, in order to, so as to",
+          "pattern": "to / in order to / so as to + V1",
+          "textTr": "\"-mek için\" demektir. Olumsuzu \"in order not to\" ya da \"so as not to\" olur.",
+          "examples": [
+            {
+              "en": "He moved to Berlin *to study* music.",
+              "tr": "Müzik okumak için Berlin'e taşındı."
+            },
+            {
+              "en": "She spoke quietly *so as not to wake* the baby.",
+              "tr": "Bebeği uyandırmamak için sessizce konuştu."
+            }
+          ]
+        },
+        {
+          "key": "adjective-infinitive",
+          "title": "Sıfat ve isimden sonra to",
+          "pattern": "It is + sıfat + (for + kişi) + to V1\nthe first, the only, the last + isim + to V1",
+          "textTr": "\"It is difficult to...\", \"the ability to...\" ve \"the first person to...\" kalıpları akademik metinlerde çok geçer.",
+          "examples": [
+            {
+              "en": "*It is essential for* students *to read* widely.",
+              "tr": "Öğrencilerin çok okuması şarttır."
+            },
+            {
+              "en": "She was *the first woman to win* the prize.",
+              "tr": "Ödülü kazanan ilk kadındı."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "infinitive-q1",
+          "prompt": "The new software enables teachers ____ each student's progress.",
+          "options": [
+            "following",
+            "follow",
+            "followed",
+            "to following",
+            "to follow"
+          ],
+          "answer": "to follow",
+          "explanationTr": "\"enable + nesne\" yapısı to V1 ister."
+        },
+        {
+          "key": "infinitive-q2",
+          "prompt": "The two countries failed ____ an agreement on fishing rights.",
+          "options": [
+            "reaching",
+            "to reach",
+            "reach",
+            "reached",
+            "to reaching"
+          ],
+          "answer": "to reach",
+          "explanationTr": "\"fail\" fiili to V1 alır."
+        },
+        {
+          "key": "infinitive-q3",
+          "prompt": "Yuri Gagarin was the first human ____ into space.",
+          "options": [
+            "travel",
+            "travels",
+            "to be travelled",
+            "to travel",
+            "travelled to"
+          ],
+          "answer": "to travel",
+          "explanationTr": "\"the first + isim\" yapısından sonra to V1 gelir."
+        }
+      ]
+    },
+    {
+      "key": "gerund-or-infinitive",
+      "title": "İkisini de alan fiiller",
+      "summaryTr": "Anlam değişiyorsa dikkat.",
+      "cards": [
+        {
+          "key": "remember-forget",
+          "title": "remember ve forget",
+          "pattern": "+ V-ing: yaptığını hatırla\n+ to V1: yapacağını hatırla",
+          "textTr": "\"-ing\" geriye, \"to\" ileriye bakar.",
+          "examples": [
+            {
+              "en": "I *remember meeting* him in Paris.",
+              "tr": "Onunla Paris'te tanıştığımı hatırlıyorum."
+            },
+            {
+              "en": "*Remember to lock* the door.",
+              "tr": "Kapıyı kilitlemeyi unutma."
+            }
+          ]
+        },
+        {
+          "key": "stop-try",
+          "title": "stop ve try",
+          "pattern": "stop V-ing: bırakmak\nstop to V1: yapmak için durmak",
+          "textTr": "\"try V-ing\" bir yolu denemek, \"try to V1\" çabalamak demektir.",
+          "examples": [
+            {
+              "en": "He *stopped smoking* two years ago.",
+              "tr": "İki yıl önce sigarayı bıraktı."
+            },
+            {
+              "en": "We *stopped to take* a photo.",
+              "tr": "Fotoğraf çekmek için durduk."
+            },
+            {
+              "en": "*Try restarting* the computer.",
+              "tr": "Bilgisayarı yeniden başlatmayı dene."
+            }
+          ]
+        },
+        {
+          "key": "regret-mean-go-on",
+          "title": "regret, mean, go on",
+          "pattern": "regret V-ing: pişman olmak\nregret to V1: üzülerek bildirmek",
+          "textTr": "\"mean V-ing\" anlamına gelmek, \"mean to V1\" niyet etmektir. \"go on V-ing\" aynı işe devam, \"go on to V1\" sonra başka işe geçiştir.",
+          "examples": [
+            {
+              "en": "She *regrets leaving* school early.",
+              "tr": "Okulu erken bıraktığına pişman."
+            },
+            {
+              "en": "Being a doctor *means working* long hours.",
+              "tr": "Doktor olmak uzun saatler çalışmak demektir."
+            },
+            {
+              "en": "He *went on to become* president.",
+              "tr": "Sonrasında başkan oldu."
+            }
+          ]
+        },
+        {
+          "key": "same-meaning",
+          "title": "Anlamı değişmeyenler",
+          "pattern": "begin, start, continue, like, love, hate, prefer",
+          "textTr": "Bu fiillerde iki biçim de doğrudur, soru bunlardan gelmez.",
+          "examples": [
+            {
+              "en": "It *started raining*. It *started to rain*.",
+              "tr": "Yağmur yağmaya başladı."
+            },
+            {
+              "en": "Prices *continue to rise*.",
+              "tr": "Fiyatlar yükselmeye devam ediyor."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "gerund-or-infinitive-q1",
+          "prompt": "On the way home, the driver stopped ____ some petrol.",
+          "options": [
+            "buying",
+            "buy",
+            "bought",
+            "to buying",
+            "to buy"
+          ],
+          "answer": "to buy",
+          "explanationTr": "Benzin almak için durdu; amaç anlamında stop to V1 kullanılır."
+        },
+        {
+          "key": "gerund-or-infinitive-q2",
+          "prompt": "I clearly remember ____ the letter to you last week.",
+          "options": [
+            "to give",
+            "giving",
+            "give",
+            "gave",
+            "to be given"
+          ],
+          "answer": "giving",
+          "explanationTr": "\"last week\" olmuş bir olaydır; geçmişi hatırlamak -ing ister."
+        },
+        {
+          "key": "gerund-or-infinitive-q3",
+          "prompt": "After winning a local contest, she went on ____ one of the best-known singers in Europe.",
+          "options": [
+            "becoming",
+            "become",
+            "became",
+            "to become",
+            "to becoming"
+          ],
+          "answer": "to become",
+          "explanationTr": "Bir işten sonra yeni bir aşamaya geçmek \"go on to V1\" ile anlatılır."
+        }
+      ]
+    },
+    {
+      "key": "perfect-passive-forms",
+      "title": "Having done, to have done, being done",
+      "summaryTr": "Zamanı ve etken / edilgeni gösteren biçimler.",
+      "cards": [
+        {
+          "key": "perfect-forms",
+          "title": "Daha önce olduysa: having V3, to have V3",
+          "pattern": "having V3 / to have V3",
+          "textTr": "Eylem ana fiilden önce olduysa bu biçimler kullanılır.",
+          "examples": [
+            {
+              "en": "He denied *having met* the spy.",
+              "tr": "Casusla görüşmüş olduğunu inkâr etti."
+            },
+            {
+              "en": "She seems *to have forgotten* our appointment.",
+              "tr": "Randevumuzu unutmuşa benziyor."
+            }
+          ]
+        },
+        {
+          "key": "passive-forms",
+          "title": "Edilgen biçimler",
+          "pattern": "being V3, to be V3\nhaving been V3, to have been V3",
+          "textTr": "Özne işi yapmıyor, işten etkileniyorsa edilgen biçim seçilir.",
+          "examples": [
+            {
+              "en": "Nobody likes *being lied to*.",
+              "tr": "Kimse kendisine yalan söylenmesinden hoşlanmaz."
+            },
+            {
+              "en": "The statue is thought *to have been stolen*.",
+              "tr": "Heykelin çalınmış olduğu düşünülüyor."
+            }
+          ]
+        },
+        {
+          "key": "choose-form",
+          "title": "Dört soruda doğru biçim",
+          "textTr": "Şıklar birbirine benziyorsa sırayla sor.",
+          "points": [
+            "1. Önceki kelime -ing mi ister, to mu?",
+            "2. Özne işi yapıyor mu, işten mi etkileniyor?",
+            "3. Eylem ana fiilden önce mi oldu?",
+            "4. Kalan şık cümlede anlamlı mı?"
+          ],
+          "examples": [
+            {
+              "en": "The boy was proud of *having been chosen* as captain.",
+              "tr": "Çocuk kaptan seçilmiş olmaktan gurur duyuyordu."
+            },
+            {
+              "en": "These rules need *to be followed* carefully.",
+              "tr": "Bu kurallara dikkatle uyulması gerekiyor."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "perfect-passive-forms-q1",
+          "prompt": "The ancient city appears ____ by an earthquake around 500 BC.",
+          "options": [
+            "to destroy",
+            "to have been destroyed",
+            "to have destroyed",
+            "being destroyed",
+            "destroying"
+          ],
+          "answer": "to have been destroyed",
+          "explanationTr": "\"appear\" to ister, şehir yıkılır (edilgen) ve olay çok önce olmuştur."
+        },
+        {
+          "key": "perfect-passive-forms-q2",
+          "prompt": "The actor complained of ____ unfairly by the press.",
+          "options": [
+            "treating",
+            "to be treated",
+            "treat",
+            "being treated",
+            "having treated"
+          ],
+          "answer": "being treated",
+          "explanationTr": "Edattan sonra -ing gelir; \"by the press\" edilgen olduğunu gösterir."
+        },
+        {
+          "key": "perfect-passive-forms-q3",
+          "prompt": "He was accused of ____ secret information years before.",
+          "options": [
+            "having sold",
+            "to have sold",
+            "being sold",
+            "sell",
+            "having been sold"
+          ],
+          "answer": "having sold",
+          "explanationTr": "\"of\" -ing ister; satma işi daha önce olmuştur ve özne işi yapandır."
+        }
+      ]
+    },
+    {
+      "key": "bare-infinitive",
+      "title": "Yalın fiil isteyen yapılar",
+      "summaryTr": "make, let, help, see, hear",
+      "cards": [
+        {
+          "key": "make-let-help",
+          "title": "make, let, help",
+          "pattern": "make / let + nesne + V1\nhelp + nesne + (to) V1",
+          "textTr": "\"make\" zorlar, \"let\" izin verir. \"help\" iki biçimi de kabul eder.",
+          "examples": [
+            {
+              "en": "Stress can *make people eat* more.",
+              "tr": "Stres insanların daha çok yemesine yol açabilir."
+            },
+            {
+              "en": "This app *helps children to learn* new words.",
+              "tr": "Bu uygulama çocukların yeni kelimeler öğrenmesine yardım eder."
+            }
+          ]
+        },
+        {
+          "key": "perception-verbs",
+          "title": "see, hear, watch, notice, feel",
+          "pattern": "see + nesne + V1: baştan sona\n+ V-ing: o sırada olurken",
+          "textTr": "Algı fiillerinde eylemin tamamını gördüysen V1, bir parçasını gördüysen V-ing kullanılır.",
+          "examples": [
+            {
+              "en": "I *saw him cross* the road.",
+              "tr": "Yolu geçtiğini gördüm, baştan sona."
+            },
+            {
+              "en": "We *heard someone crying* next door.",
+              "tr": "Yan tarafta birinin ağladığını duyduk."
+            }
+          ]
+        },
+        {
+          "key": "useful-ing-phrases",
+          "title": "Kalıp hâlinde -ing isteyenler",
+          "pattern": "can't help, be worth, have difficulty (in), spend time, it's no use, there is no point in + V-ing",
+          "textTr": "Bu kalıplar bütün olarak ezberlenir.",
+          "examples": [
+            {
+              "en": "Many students *have difficulty concentrating*.",
+              "tr": "Birçok öğrenci odaklanmakta zorlanır."
+            },
+            {
+              "en": "The museum *is worth visiting*.",
+              "tr": "Müze gezilmeye değer."
+            },
+            {
+              "en": "She *spends* two hours a day *reading*.",
+              "tr": "Günde iki saatini okuyarak geçirir."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "key": "bare-infinitive-q1",
+          "prompt": "Elderly patients often have difficulty ____ small print.",
+          "options": [
+            "to read",
+            "read",
+            "to reading",
+            "be read",
+            "reading"
+          ],
+          "answer": "reading",
+          "explanationTr": "\"have difficulty\" kalıbı -ing ister."
+        },
+        {
+          "key": "bare-infinitive-q2",
+          "prompt": "The strict new rules made many employees ____ their jobs.",
+          "options": [
+            "to leave",
+            "leave",
+            "leaving",
+            "left",
+            "have left"
+          ],
+          "answer": "leave",
+          "explanationTr": "\"make + nesne\" yalın fiil (V1) alır."
+        },
+        {
+          "key": "bare-infinitive-q3",
+          "prompt": "It is no use ____ about the past; we should plan for the future.",
+          "options": [
+            "to worrying",
+            "worry",
+            "worried",
+            "worrying",
+            "be worried"
+          ],
+          "answer": "worrying",
+          "explanationTr": "\"It is no use\" kalıbı -ing ile kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "too-enough",
+      "title": "too, enough, so, such",
+      "summaryTr": "Fazla mı, yeterli mi, öyle ki mi?",
+      "cards": [
+        {
+          "key": "too-to",
+          "title": "too ... to: yapamayacak kadar",
+          "pattern": "too + sıfat / zarf + (for kişi) + to V1",
+          "textTr": "Cümle olumlu görünse de sonuç olumsuzdur.",
+          "examples": [
+            {
+              "en": "The soup is *too hot to eat*.",
+              "tr": "Çorba yenemeyecek kadar sıcak."
+            },
+            {
+              "en": "The text was *too difficult for* children *to understand*.",
+              "tr": "Metin çocukların anlayamayacağı kadar zordu."
+            }
+          ]
+        },
+        {
+          "key": "enough-to",
+          "title": "enough ... to: yapacak kadar",
+          "pattern": "sıfat / zarf + enough + to V1\nenough + isim + to V1",
+          "textTr": "\"enough\" sıfattan sonra, isimden önce gelir.",
+          "examples": [
+            {
+              "en": "He is *old enough to vote*.",
+              "tr": "Oy verecek yaşta."
+            },
+            {
+              "en": "We do not have *enough money to buy* a house.",
+              "tr": "Ev alacak kadar paramız yok."
+            }
+          ]
+        },
+        {
+          "key": "so-such-that",
+          "title": "so ... that ve such ... that",
+          "pattern": "so + sıfat / zarf + that\nsuch + (a) + sıfat + isim + that",
+          "textTr": "\"O kadar ... ki\" demektir. \"many, much, few, little\" önünde isim olsa bile \"so\" kullanılır.",
+          "examples": [
+            {
+              "en": "The noise was *so loud that* nobody could sleep.",
+              "tr": "Gürültü o kadar yüksekti ki kimse uyuyamadı."
+            },
+            {
+              "en": "It was *such a boring film that* we left early.",
+              "tr": "O kadar sıkıcı bir filmdi ki erken çıktık."
+            },
+            {
+              "en": "There were *so many people that* we could not enter.",
+              "tr": "O kadar çok insan vardı ki giremedik."
+            }
+          ],
+          "warningTr": "Boşluktan sonra \"a / an\" ya da sıfat + çoğul isim varsa \"such\" seç."
+        }
+      ],
+      "questions": [
+        {
+          "key": "too-enough-q1",
+          "prompt": "It was ____ an expensive operation that few patients could afford it.",
+          "options": [
+            "so",
+            "such",
+            "too",
+            "enough",
+            "very"
+          ],
+          "answer": "such",
+          "explanationTr": "\"an + sıfat + isim + that\" düzeni such ister."
+        },
+        {
+          "key": "too-enough-q2",
+          "prompt": "The box was ____ heavy for the old man to carry.",
+          "options": [
+            "so",
+            "such",
+            "enough",
+            "too",
+            "much"
+          ],
+          "answer": "too",
+          "explanationTr": "\"too + sıfat + for kişi + to V1\" kalıbı kullanılmış."
+        },
+        {
+          "key": "too-enough-q3",
+          "prompt": "The bridge is not strong ____ to carry heavy trucks.",
+          "options": [
+            "enough",
+            "too",
+            "so",
+            "such",
+            "very"
+          ],
+          "answer": "enough",
+          "explanationTr": "\"enough\" sıfattan sonra gelir ve to V1 alır."
+        }
+      ]
+    }
+  ]
+}

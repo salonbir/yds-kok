@@ -1,0 +1,1260 @@
+{
+  "key": "dict",
+  "form": "dict / dic",
+  "meaningTr": "söylemek",
+  "origin": "Latince dicere: söylemek ve onunla akraba dicare: bildirmek, ilan etmek",
+  "order": 16,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "medicine",
+      "reasonTr": "Latince mederi (iyileştirmek) fiilinden gelir. 'dic' harfleri burada söylemek demek değildir."
+    },
+    {
+      "word": "ridiculous",
+      "reasonTr": "Latince ridere (gülmek) fiilinden gelir; 'dic' yalnızca harf benzerliğidir."
+    }
+  ],
+  "words": [
+    {
+      "key": "predict-verb",
+      "lemma": "predict",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "dict",
+      "formationTr": "pre- (önce) + dict (söylemek)",
+      "literalTr": "önceden söylemek",
+      "meaningsTr": [
+        "tahmin etmek, öngörmek"
+      ],
+      "examples": [
+        {
+          "en": "Nobody can predict the future.",
+          "tr": "Kimse geleceği tahmin edemez."
+        },
+        {
+          "en": "Scientists predicted the eruption two days before.",
+          "tr": "Bilim insanları patlamayı iki gün önceden tahmin etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "predict-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Computer models help experts ____ the path of a hurricane several days in advance.",
+          "options": [
+            "addict",
+            "prevent",
+            "contradict",
+            "prefer",
+            "predict"
+          ],
+          "answer": "predict",
+          "explanationTr": "'in advance' önceden demektir. Kasırganın yolu 'tahmin edilir'. contradict 'çelişmek' demektir."
+        },
+        {
+          "key": "predict-verb-q2",
+          "type": "vocabulary",
+          "prompt": "It is difficult to ____ how the public will react to the new law.",
+          "options": [
+            "protect",
+            "dedicate",
+            "predict",
+            "dictate",
+            "forbid"
+          ],
+          "answer": "predict",
+          "explanationTr": "Halkın nasıl tepki vereceğini 'tahmin etmek' zordur."
+        },
+        {
+          "key": "predict-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Few analysts had ____ that the small company would become a world leader.",
+          "options": [
+            "prevented",
+            "predicted",
+            "permitted",
+            "dedicated",
+            "contradicted"
+          ],
+          "answer": "predicted",
+          "explanationTr": "Az sayıda uzman bunu 'öngörmüştü'. Arkasından that cümlesi gelir."
+        }
+      ]
+    },
+    {
+      "key": "prediction-noun",
+      "lemma": "prediction",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "predict-verb",
+      "highlight": "dict",
+      "formationTr": "predict + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tahmin, öngörü"
+      ],
+      "examples": [
+        {
+          "en": "His prediction about the election was wrong.",
+          "tr": "Seçimle ilgili tahmini yanlıştı."
+        },
+        {
+          "en": "It is too early to make a prediction.",
+          "tr": "Tahminde bulunmak için çok erken."
+        }
+      ],
+      "questions": [
+        {
+          "key": "prediction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Contrary to all ____, the weakest team in the league won the cup.",
+          "options": [
+            "addictions",
+            "dictators",
+            "professions",
+            "indications",
+            "predictions"
+          ],
+          "answer": "predictions",
+          "explanationTr": "En zayıf takımın kazanması bütün 'tahminlerin' tersidir."
+        },
+        {
+          "key": "prediction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The scientist's ____ that the glacier would disappear by 2020 came true.",
+          "options": [
+            "dedication",
+            "protection",
+            "contradiction",
+            "prediction",
+            "addiction"
+          ],
+          "answer": "prediction",
+          "explanationTr": "2020 için önceden söylenen ve gerçekleşen şey bir 'öngörü'dür."
+        },
+        {
+          "key": "prediction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Weather ____ for more than ten days ahead are rarely reliable.",
+          "options": [
+            "directions",
+            "contradictions",
+            "predictions",
+            "productions",
+            "addictions"
+          ],
+          "answer": "predictions",
+          "explanationTr": "On günden uzun hava 'tahminleri' pek güvenilir değildir."
+        }
+      ]
+    },
+    {
+      "key": "predictable-adjective",
+      "lemma": "predictable",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "predict-verb",
+      "highlight": "dict",
+      "formationTr": "predict + -able (-ebilir)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tahmin edilebilir"
+      ],
+      "examples": [
+        {
+          "en": "The ending of the film was predictable.",
+          "tr": "Filmin sonu tahmin edilebilirdi."
+        },
+        {
+          "en": "The tides follow a predictable pattern.",
+          "tr": "Gelgitler tahmin edilebilir bir düzen izler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "predictable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The story was so ____ that I guessed the murderer after ten pages.",
+          "options": [
+            "predictable",
+            "unpredictable",
+            "profitable",
+            "acceptable",
+            "surprising"
+          ],
+          "answer": "predictable",
+          "explanationTr": "Katili on sayfada bulduran öykü 'tahmin edilebilir'dir."
+        },
+        {
+          "key": "predictable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Children feel safer when their day follows a ____ routine.",
+          "options": [
+            "questionable",
+            "disposable",
+            "remarkable",
+            "predictable",
+            "vulnerable"
+          ],
+          "answer": "predictable",
+          "explanationTr": "Çocuğa güven veren düzen, ne olacağı 'önceden bilinen' düzendir."
+        },
+        {
+          "key": "predictable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Unlike human drivers, traffic lights are completely ____: they change every sixty seconds.",
+          "options": [
+            "suitable",
+            "comfortable",
+            "portable",
+            "accidental",
+            "predictable"
+          ],
+          "answer": "predictable",
+          "explanationTr": "Her altmış saniyede bir değişen ışık 'ne yapacağı bilinen' bir ışıktır."
+        }
+      ]
+    },
+    {
+      "key": "unpredictable-adjective",
+      "lemma": "unpredictable",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "predictable-adjective",
+      "highlight": "dict",
+      "formationTr": "un- (olumsuz) + predictable",
+      "literalTr": null,
+      "meaningsTr": [
+        "tahmin edilemez, ne yapacağı belli olmayan"
+      ],
+      "examples": [
+        {
+          "en": "The weather in the mountains is unpredictable.",
+          "tr": "Dağlarda havanın ne yapacağı belli olmaz."
+        },
+        {
+          "en": "He has an unpredictable temper.",
+          "tr": "Ne zaman öfkeleneceği belli olmaz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "unpredictable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Working with wild animals is dangerous because their behaviour is ____.",
+          "options": [
+            "unpredictable",
+            "unanimous",
+            "unavoidable",
+            "uneducated",
+            "unemployed"
+          ],
+          "answer": "unpredictable",
+          "explanationTr": "Yabani hayvanın ne yapacağı 'belli olmadığı' için tehlikelidir."
+        },
+        {
+          "key": "unpredictable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Oil prices have been so ____ lately that companies cannot plan their budgets.",
+          "options": [
+            "uninhabited",
+            "unwilling",
+            "unpredictable",
+            "unforgettable",
+            "predictable"
+          ],
+          "answer": "unpredictable",
+          "explanationTr": "Plan yapılamadığına göre fiyatlar 'öngörülemez' durumdadır."
+        },
+        {
+          "key": "unpredictable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The match was thrilling and ____, with the lead changing hands six times.",
+          "options": [
+            "unavailable",
+            "unpredictable",
+            "unlimited",
+            "uneventful",
+            "unreadable"
+          ],
+          "answer": "unpredictable",
+          "explanationTr": "Üstünlüğün altı kez el değiştirdiği maç 'tahmin edilemez' bir maçtır."
+        }
+      ]
+    },
+    {
+      "key": "contradict-verb",
+      "lemma": "contradict",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "dict",
+      "formationTr": "contra- (karşı) + dict (söylemek)",
+      "literalTr": "karşısını söylemek",
+      "meaningsTr": [
+        "çelişmek",
+        "aksini söylemek"
+      ],
+      "examples": [
+        {
+          "en": "The two reports contradict each other.",
+          "tr": "İki rapor birbiriyle çelişiyor."
+        },
+        {
+          "en": "He gets angry when anyone contradicts him.",
+          "tr": "Biri aksini söyleyince kızar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "contradict-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The results of the second experiment ____ the first, so the test must be repeated.",
+          "options": [
+            "indicate",
+            "contradict",
+            "confirm",
+            "dedicate",
+            "predict"
+          ],
+          "answer": "contradict",
+          "explanationTr": "Deney yinelendiğine göre sonuçlar 'çelişiyor'. confirm 'doğrulamak' tersini söyler."
+        },
+        {
+          "key": "contradict-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The witness ____ himself, saying first that he was at home and then that he was at work.",
+          "options": [
+            "contradicted",
+            "introduced",
+            "dictated",
+            "predicted",
+            "dedicated"
+          ],
+          "answer": "contradicted",
+          "explanationTr": "'contradict oneself': kendisiyle çelişmek. Önce evde, sonra işte olduğunu söylemiştir."
+        },
+        {
+          "key": "contradict-verb-q3",
+          "type": "vocabulary",
+          "prompt": "New evidence that ____ a popular theory is often met with doubt at first.",
+          "options": [
+            "dedicates",
+            "dictates",
+            "supports",
+            "predicts",
+            "contradicts"
+          ],
+          "answer": "contradicts",
+          "explanationTr": "Kuşkuyla karşılanan, yaygın kuramla 'çelişen' kanıttır."
+        }
+      ]
+    },
+    {
+      "key": "contradiction-noun",
+      "lemma": "contradiction",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "contradict-verb",
+      "highlight": "dict",
+      "formationTr": "contradict + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "çelişki"
+      ],
+      "examples": [
+        {
+          "en": "There is a contradiction between his words and his actions.",
+          "tr": "Sözleri ile davranışları arasında bir çelişki var."
+        },
+        {
+          "en": "The lawyer found several contradictions in the statement.",
+          "tr": "Avukat ifadede birkaç çelişki buldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "contradiction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The phrase \"a silent scream\" contains a ____, since a scream is by definition loud.",
+          "options": [
+            "conclusion",
+            "decision",
+            "contradiction",
+            "construction",
+            "prediction"
+          ],
+          "answer": "contradiction",
+          "explanationTr": "Çığlık tanımı gereği seslidir. 'Sessiz çığlık' bir 'çelişki' içerir."
+        },
+        {
+          "key": "contradiction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "It is a strange ____ that a country so rich in water should suffer from thirst.",
+          "options": [
+            "dictation",
+            "production",
+            "addiction",
+            "contradiction",
+            "direction"
+          ],
+          "answer": "contradiction",
+          "explanationTr": "Suyu bol ülkenin susuz kalması garip bir 'çelişki'dir."
+        },
+        {
+          "key": "contradiction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "If you see any ____ between the two versions of the contract, inform us immediately.",
+          "options": [
+            "tradition",
+            "dedication",
+            "addiction",
+            "prediction",
+            "contradiction"
+          ],
+          "answer": "contradiction",
+          "explanationTr": "İki metin arasında görülebilecek şey 'çelişki, uyuşmazlık'tır."
+        }
+      ]
+    },
+    {
+      "key": "contradictory-adjective",
+      "lemma": "contradictory",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "contradict-verb",
+      "highlight": "dict",
+      "formationTr": "contradict + -ory (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "çelişkili"
+      ],
+      "examples": [
+        {
+          "en": "We received contradictory information about the accident.",
+          "tr": "Kaza hakkında çelişkili bilgiler aldık."
+        },
+        {
+          "en": "His two statements are contradictory.",
+          "tr": "İki ifadesi birbiriyle çelişiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "contradictory-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Parents are confused by ____ advice: one expert recommends the diet, another warns against it.",
+          "options": [
+            "predictable",
+            "satisfactory",
+            "contradictory",
+            "introductory",
+            "compulsory"
+          ],
+          "answer": "contradictory",
+          "explanationTr": "Biri önerip öteki uyarıyorsa tavsiyeler 'çelişkili'dir."
+        },
+        {
+          "key": "contradictory-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Studies on coffee have produced ____ results, some finding it harmful and others beneficial.",
+          "options": [
+            "contradictory",
+            "identical",
+            "obligatory",
+            "satisfactory",
+            "similar"
+          ],
+          "answer": "contradictory",
+          "explanationTr": "Kimine göre zararlı, kimine göre yararlı: sonuçlar 'çelişkili'dir."
+        },
+        {
+          "key": "contradictory-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The two witnesses gave ____ accounts, so the police did not know whom to believe.",
+          "options": [
+            "introductory",
+            "compulsory",
+            "identical",
+            "contradictory",
+            "consistent"
+          ],
+          "answer": "contradictory",
+          "explanationTr": "Polis kime inanacağını bilmediğine göre anlatılanlar 'çelişkili'dir."
+        }
+      ]
+    },
+    {
+      "key": "indicate-verb",
+      "lemma": "indicate",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "dic",
+      "formationTr": "in- (-e doğru) + dic (bildirmek) + -ate (fiil yapar)",
+      "literalTr": "-e doğru bildirmek",
+      "meaningsTr": [
+        "göstermek, belirtmek"
+      ],
+      "examples": [
+        {
+          "en": "The sign indicates the way to the exit.",
+          "tr": "Tabela çıkış yolunu gösteriyor."
+        },
+        {
+          "en": "Studies indicate that walking lowers stress.",
+          "tr": "Çalışmalar yürümenin stresi azalttığını gösteriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "indicate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "A red light on the panel ____ that the battery is almost empty.",
+          "options": [
+            "dictates",
+            "indicates",
+            "hesitates",
+            "imitates",
+            "dedicates"
+          ],
+          "answer": "indicates",
+          "explanationTr": "Kırmızı ışık pilin bitmek üzere olduğunu 'gösterir'."
+        },
+        {
+          "key": "indicate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Please ____ on the form whether you would like a vegetarian meal.",
+          "options": [
+            "predict",
+            "educate",
+            "indicate",
+            "dedicate",
+            "investigate"
+          ],
+          "answer": "indicate",
+          "explanationTr": "Forma etsiz yemek isteyip istemediğinizi 'belirtmeniz' isteniyor."
+        },
+        {
+          "key": "indicate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Tree rings ____ not only the age of a tree but also the climate it lived in.",
+          "options": [
+            "contradict",
+            "dedicate",
+            "participate",
+            "irritate",
+            "indicate"
+          ],
+          "answer": "indicate",
+          "explanationTr": "Ağaç halkaları yaşı ve iklimi 'gösterir'."
+        }
+      ]
+    },
+    {
+      "key": "indication-noun",
+      "lemma": "indication",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "indicate-verb",
+      "highlight": "dic",
+      "formationTr": "indicate + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "belirti, işaret"
+      ],
+      "examples": [
+        {
+          "en": "There is no indication that the prices will fall.",
+          "tr": "Fiyatların düşeceğine dair bir belirti yok."
+        },
+        {
+          "en": "His silence was an indication of his anger.",
+          "tr": "Sessizliği öfkesinin bir işaretiydi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "indication-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A sudden loss of weight may be an ____ of a serious illness.",
+          "options": [
+            "imitation",
+            "addiction",
+            "education",
+            "indication",
+            "invitation"
+          ],
+          "answer": "indication",
+          "explanationTr": "Ani kilo kaybı ciddi bir hastalığın 'belirtisi' olabilir."
+        },
+        {
+          "key": "indication-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The empty shelves give a clear ____ of how serious the food shortage is.",
+          "options": [
+            "indication",
+            "prediction",
+            "addiction",
+            "medication",
+            "dedication"
+          ],
+          "answer": "indication",
+          "explanationTr": "Boş raflar kıtlığın ne kadar ciddi olduğunun açık bir 'göstergesi'dir."
+        },
+        {
+          "key": "indication-noun-q3",
+          "type": "vocabulary",
+          "prompt": "She gave no ____ of being nervous, although her heart was beating fast.",
+          "options": [
+            "addiction",
+            "indication",
+            "application",
+            "education",
+            "dictation"
+          ],
+          "answer": "indication",
+          "explanationTr": "Kalbi hızlı atsa da gergin olduğuna dair hiçbir 'işaret' vermemiştir."
+        }
+      ]
+    },
+    {
+      "key": "indicator-noun",
+      "lemma": "indicator",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "indicate-verb",
+      "highlight": "dic",
+      "formationTr": "indicate + -or (yapan)",
+      "literalTr": null,
+      "meaningsTr": [
+        "gösterge"
+      ],
+      "examples": [
+        {
+          "en": "Unemployment is an important economic indicator.",
+          "tr": "İşsizlik önemli bir ekonomik göstergedir."
+        },
+        {
+          "en": "The fuel indicator is not working.",
+          "tr": "Yakıt göstergesi çalışmıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "indicator-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Infant mortality is often used as an ____ of a country's level of health care.",
+          "options": [
+            "investigator",
+            "instructor",
+            "indicator",
+            "operator",
+            "ancestor"
+          ],
+          "answer": "indicator",
+          "explanationTr": "Bebek ölüm oranı sağlık düzeyinin 'göstergesi' olarak kullanılır."
+        },
+        {
+          "key": "indicator-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Frogs are sensitive to pollution, which makes them good ____ of water quality.",
+          "options": [
+            "spectators",
+            "dictators",
+            "inventors",
+            "educators",
+            "indicators"
+          ],
+          "answer": "indicators",
+          "explanationTr": "Kirliliğe duyarlı kurbağalar su kalitesinin iyi 'göstergeleri'dir."
+        },
+        {
+          "key": "indicator-noun-q3",
+          "type": "vocabulary",
+          "prompt": "School grades are not always a reliable ____ of future success.",
+          "options": [
+            "indicator",
+            "creator",
+            "dictator",
+            "conductor",
+            "contractor"
+          ],
+          "answer": "indicator",
+          "explanationTr": "Okul notu gelecekteki başarının her zaman güvenilir 'göstergesi' değildir."
+        }
+      ]
+    },
+    {
+      "key": "dictate-verb",
+      "lemma": "dictate",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "dict",
+      "formationTr": "dict (söylemek) + -ate (fiil yapar)",
+      "literalTr": "söyleyip durmak",
+      "meaningsTr": [
+        "yazdırmak, dikte etmek",
+        "belirlemek, zorla kabul ettirmek"
+      ],
+      "examples": [
+        {
+          "en": "She dictated a letter to her secretary.",
+          "tr": "Sekreterine bir mektup yazdırdı."
+        },
+        {
+          "en": "You cannot dictate how others should live.",
+          "tr": "Başkalarının nasıl yaşayacağını sen belirleyemezsin."
+        }
+      ],
+      "questions": [
+        {
+          "key": "dictate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "As his hands were injured, the author had to ____ his last novel to an assistant.",
+          "options": [
+            "contradict",
+            "dictate",
+            "predict",
+            "indicate",
+            "educate"
+          ],
+          "answer": "dictate",
+          "explanationTr": "Elleri yaralı yazar romanını yardımcısına 'yazdırmıştır'."
+        },
+        {
+          "key": "dictate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The winners of the war were able to ____ the terms of the peace agreement.",
+          "options": [
+            "imitate",
+            "addict",
+            "predict",
+            "dictate",
+            "educate"
+          ],
+          "answer": "dictate",
+          "explanationTr": "Savaşı kazananlar barış koşullarını 'dayatabilmiştir'."
+        },
+        {
+          "key": "dictate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "In small apartments, the available space ____ what furniture you can buy.",
+          "options": [
+            "predicts",
+            "educates",
+            "dictates",
+            "dedicates",
+            "contradicts"
+          ],
+          "answer": "dictates",
+          "explanationTr": "Küçük evde hangi mobilyanın alınacağını yer 'belirler'."
+        }
+      ]
+    },
+    {
+      "key": "dictator-noun",
+      "lemma": "dictator",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "dictate-verb",
+      "highlight": "dict",
+      "formationTr": "dictate + -or (yapan)",
+      "literalTr": null,
+      "meaningsTr": [
+        "diktatör"
+      ],
+      "examples": [
+        {
+          "en": "The dictator ruled the country for thirty years.",
+          "tr": "Diktatör ülkeyi otuz yıl yönetti."
+        },
+        {
+          "en": "People celebrated when the dictator fell.",
+          "tr": "Diktatör devrilince halk kutlama yaptı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "dictator-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ closed the parliament and banned all newspapers that criticised him.",
+          "options": [
+            "educator",
+            "translator",
+            "indicator",
+            "spectator",
+            "dictator"
+          ],
+          "answer": "dictator",
+          "explanationTr": "Meclisi kapatıp gazeteleri yasaklayan kişi bir 'diktatör'dür."
+        },
+        {
+          "key": "dictator-noun-q2",
+          "type": "vocabulary",
+          "prompt": "After the ____ fled abroad, the country held its first free elections in forty years.",
+          "options": [
+            "dictator",
+            "conductor",
+            "ambassador",
+            "inventor",
+            "indicator"
+          ],
+          "answer": "dictator",
+          "explanationTr": "Kırk yıl sonra ilk özgür seçim, 'diktatör' kaçınca yapılmıştır."
+        },
+        {
+          "key": "dictator-noun-q3",
+          "type": "vocabulary",
+          "prompt": "No one dared to disagree with the ____, who had absolute power over the army.",
+          "options": [
+            "investor",
+            "dictator",
+            "contractor",
+            "indicator",
+            "narrator"
+          ],
+          "answer": "dictator",
+          "explanationTr": "Mutlak güce sahip, itiraz edilemeyen kişi 'diktatör'dür."
+        }
+      ]
+    },
+    {
+      "key": "verdict-noun",
+      "lemma": "verdict",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "dict",
+      "formationTr": "ver- (doğru) + dict (söylenmiş)",
+      "literalTr": "doğru söz",
+      "meaningsTr": [
+        "(mahkemede) karar",
+        "görüş"
+      ],
+      "examples": [
+        {
+          "en": "The jury reached a verdict after three days.",
+          "tr": "Jüri üç gün sonra karara vardı."
+        },
+        {
+          "en": "What is your verdict on the new menu?",
+          "tr": "Yeni menü hakkındaki görüşün ne?"
+        }
+      ],
+      "questions": [
+        {
+          "key": "verdict-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The judge read out the ____: the accused was guilty of murder.",
+          "options": [
+            "addict",
+            "suspect",
+            "victim",
+            "verdict",
+            "witness"
+          ],
+          "answer": "verdict",
+          "explanationTr": "Yargıcın okuduğu ve 'suçlu' diyen şey mahkeme 'kararı'dır."
+        },
+        {
+          "key": "verdict-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The defendant wept with relief when the ____ of \"not guilty\" was announced.",
+          "options": [
+            "district",
+            "suspect",
+            "witness",
+            "verdict",
+            "conflict"
+          ],
+          "answer": "verdict",
+          "explanationTr": "\"not guilty\" (suçsuz) bir jüri 'kararı'dır."
+        },
+        {
+          "key": "verdict-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The jurors could not agree on a ____, so a new trial was ordered.",
+          "options": [
+            "contract",
+            "victim",
+            "district",
+            "crime",
+            "verdict"
+          ],
+          "answer": "verdict",
+          "explanationTr": "Jüri 'karar' üzerinde anlaşamadığı için yeni bir dava açılmıştır."
+        }
+      ]
+    },
+    {
+      "key": "addicted-adjective",
+      "lemma": "addicted",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "dict",
+      "formationTr": "ad- (-e doğru) + dict (söylemek) + -ed (sıfat yapar)",
+      "literalTr": "-e adanmış",
+      "meaningsTr": [
+        "bağımlı",
+        "düşkün"
+      ],
+      "examples": [
+        {
+          "en": "He is addicted to nicotine.",
+          "tr": "Nikotine bağımlı."
+        },
+        {
+          "en": "My brother is addicted to crime novels.",
+          "tr": "Kardeşim polisiye romanlara çok düşkün."
+        }
+      ],
+      "questions": [
+        {
+          "key": "addicted-adjective-q1",
+          "type": "preposition",
+          "prompt": "Some teenagers are so addicted ____ video games that they forget to eat.",
+          "options": [
+            "to",
+            "of",
+            "with",
+            "from",
+            "by"
+          ],
+          "answer": "to",
+          "explanationTr": "'addicted to something': bir şeye bağımlı. Bu sıfat to ile kullanılır."
+        },
+        {
+          "key": "addicted-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Patients can become ____ to these painkillers, so they are given for a short time only.",
+          "options": [
+            "connected",
+            "contradicted",
+            "addicted",
+            "predicted",
+            "dedicated"
+          ],
+          "answer": "addicted",
+          "explanationTr": "Ağrı kesicinin kısa süre verilmesi hastanın 'bağımlı' olmasını önlemek içindir."
+        },
+        {
+          "key": "addicted-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "She realised she was ____ to coffee when she got a headache on days without it.",
+          "options": [
+            "predicted",
+            "addicted",
+            "indifferent",
+            "allergic",
+            "opposed"
+          ],
+          "answer": "addicted",
+          "explanationTr": "Kahvesiz kalınca başı ağrıyan kişi kahveye 'bağımlı'dır."
+        }
+      ]
+    },
+    {
+      "key": "addiction-noun",
+      "lemma": "addiction",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "addicted-adjective",
+      "highlight": "dict",
+      "formationTr": "addict + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bağımlılık"
+      ],
+      "examples": [
+        {
+          "en": "Drug addiction destroys families.",
+          "tr": "Uyuşturucu bağımlılığı aileleri yıkar."
+        },
+        {
+          "en": "He finally overcame his addiction to gambling.",
+          "tr": "Sonunda kumar bağımlılığını yendi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "addiction-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The clinic helps smokers who want to break their ____ to cigarettes.",
+          "options": [
+            "prediction",
+            "application",
+            "contradiction",
+            "dedication",
+            "addiction"
+          ],
+          "answer": "addiction",
+          "explanationTr": "Sigarayı bırakmak isteyenler 'bağımlılıktan' kurtulmak ister."
+        },
+        {
+          "key": "addiction-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Internet ____ is a growing problem among students, some of whom spend ten hours a day online.",
+          "options": [
+            "addiction",
+            "dictation",
+            "prediction",
+            "direction",
+            "invention"
+          ],
+          "answer": "addiction",
+          "explanationTr": "Günde on saat çevrimiçi kalmak internet 'bağımlılığı'dır."
+        },
+        {
+          "key": "addiction-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Treating alcohol ____ requires medical support as well as strong will.",
+          "options": [
+            "contradiction",
+            "addiction",
+            "friction",
+            "production",
+            "prediction"
+          ],
+          "answer": "addiction",
+          "explanationTr": "Alkol 'bağımlılığı' tıbbi destek ve irade ister."
+        }
+      ]
+    },
+    {
+      "key": "addictive-adjective",
+      "lemma": "addictive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "addicted-adjective",
+      "highlight": "dict",
+      "formationTr": "addict + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bağımlılık yapan"
+      ],
+      "examples": [
+        {
+          "en": "Nicotine is highly addictive.",
+          "tr": "Nikotin son derece bağımlılık yapıcıdır."
+        },
+        {
+          "en": "This puzzle game is really addictive.",
+          "tr": "Bu bulmaca oyunu gerçekten bağımlılık yapıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "addictive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Doctors avoid prescribing ____ drugs, because patients find it hard to stop taking them.",
+          "options": [
+            "protective",
+            "effective",
+            "addictive",
+            "predictive",
+            "attractive"
+          ],
+          "answer": "addictive",
+          "explanationTr": "Hastanın bırakmakta zorlandığı ilaç 'bağımlılık yapan' ilaçtır."
+        },
+        {
+          "key": "addictive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Social media sites are designed to be ____, making users return dozens of times a day.",
+          "options": [
+            "exclusive",
+            "defective",
+            "destructive",
+            "addictive",
+            "passive"
+          ],
+          "answer": "addictive",
+          "explanationTr": "Günde defalarca geri döndüren site 'bağımlılık yapıcı' biçimde tasarlanmıştır."
+        },
+        {
+          "key": "addictive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Heroin is so ____ that a person may be unable to live without it after a few uses.",
+          "options": [
+            "sensitive",
+            "decisive",
+            "addictive",
+            "expensive",
+            "impressive"
+          ],
+          "answer": "addictive",
+          "explanationTr": "Birkaç kullanımdan sonra bırakılamayan madde çok 'bağımlılık yapıcı'dır."
+        }
+      ]
+    },
+    {
+      "key": "dedicate-verb",
+      "lemma": "dedicate",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "dic",
+      "formationTr": "de- (-den) + dic (bildirmek) + -ate (fiil yapar)",
+      "literalTr": "adamak üzere ilan etmek",
+      "meaningsTr": [
+        "adamak",
+        "ithaf etmek"
+      ],
+      "examples": [
+        {
+          "en": "She dedicated her life to helping refugees.",
+          "tr": "Hayatını mültecilere yardım etmeye adadı."
+        },
+        {
+          "en": "He dedicated the song to his mother.",
+          "tr": "Şarkıyı annesine ithaf etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "dedicate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Marie Curie ____ herself to science and rarely took a holiday.",
+          "options": [
+            "dedicated",
+            "predicted",
+            "indicated",
+            "dictated",
+            "contradicted"
+          ],
+          "answer": "dedicated",
+          "explanationTr": "'dedicate oneself to something': kendini bir şeye adamak."
+        },
+        {
+          "key": "dedicate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "One room of the museum is ____ to the history of the local railway.",
+          "options": [
+            "contradicted",
+            "dedicated",
+            "dictated",
+            "addicted",
+            "delivered"
+          ],
+          "answer": "dedicated",
+          "explanationTr": "Müzenin bir odası demiryolunun tarihine 'ayrılmıştır'."
+        },
+        {
+          "key": "dedicate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The author ____ his first book to the teacher who had encouraged him to write.",
+          "options": [
+            "dictated",
+            "addicted",
+            "indicated",
+            "predicted",
+            "dedicated"
+          ],
+          "answer": "dedicated",
+          "explanationTr": "Yazar ilk kitabını öğretmenine 'ithaf etmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "dedication-noun",
+      "lemma": "dedication",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "dedicate-verb",
+      "highlight": "dic",
+      "formationTr": "dedicate + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "adanmışlık, özveri"
+      ],
+      "examples": [
+        {
+          "en": "I admire her dedication to her patients.",
+          "tr": "Hastalarına olan özverisine hayranım."
+        },
+        {
+          "en": "Success in sport demands dedication.",
+          "tr": "Sporda başarı adanmışlık ister."
+        }
+      ],
+      "questions": [
+        {
+          "key": "dedication-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Becoming a surgeon takes years of ____ and hard work.",
+          "options": [
+            "indication",
+            "contradiction",
+            "addiction",
+            "dedication",
+            "prediction"
+          ],
+          "answer": "dedication",
+          "explanationTr": "Cerrah olmak yıllar süren 'adanmışlık' ister."
+        },
+        {
+          "key": "dedication-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The volunteers were praised for their ____, as many had worked through the night.",
+          "options": [
+            "indication",
+            "hesitation",
+            "medication",
+            "imitation",
+            "dedication"
+          ],
+          "answer": "dedication",
+          "explanationTr": "Gece boyunca çalışan gönüllüler 'özverileri' için övülmüştür."
+        },
+        {
+          "key": "dedication-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The headmaster thanked the retiring teacher for forty years of ____ to the school.",
+          "options": [
+            "contradiction",
+            "dedication",
+            "indication",
+            "prediction",
+            "dictation"
+          ],
+          "answer": "dedication",
+          "explanationTr": "Kırk yıllık hizmet okula 'adanmışlık' göstergesidir."
+        }
+      ]
+    }
+  ]
+}
