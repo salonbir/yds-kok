@@ -1,0 +1,76 @@
+# iPhone paketi: GitHub > Actions > TestFlight > Run workflow.
+# Expo'nun aylık ücretsiz paket hakkını kullanmaz; paket GitHub'ın Mac'inde hazırlanır.
+# Gereken tek gizli ayar: EXPO_TOKEN (Settings > Secrets and variables > Actions).
+name: TestFlight
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: testflight
+
+jobs:
+  ios:
+    # Expo SDK 58 is built with Xcode 27.1, the default of this image.
+    runs-on: xcode-27
+    # A stuck build must not eat the free minutes of the month.
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - name: Anahtar var mı?
+        working-directory: .
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+        run: |
+          if [ -z "$EXPO_TOKEN" ]; then
+            echo "::error::EXPO_TOKEN eklenmemiş. Settings > Secrets and variables > Actions > New repository secret"
+            exit 1
+          fi
+
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24.12.0
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+
+      - name: Kurulum
+        run: |
+          npm ci --no-audit --no-fund
+          npm install --global eas-cli@28.5.0 --no-audit --no-fund
+
+      - name: Testler
+        run: |
+          npx tsc --noEmit
+          npm test
+
+      - name: Paketi hazırla
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+        run: eas build --platform ios --profile testflight --local --non-interactive --freeze-credentials --output "$RUNNER_TEMP/kok.ipa"
+
+      - name: Paketi sakla
+        uses: actions/upload-artifact@v7
+        with:
+          name: kok-ipa
+          path: ${{ runner.temp }}/kok.ipa
+          if-no-files-found: error
+          retention-days: 3
+
+      # The first upload is done by hand: it creates the app at Apple and gives us its number.
+      # Once that number (ascAppId) is in eas.json, this step sends every build by itself.
+      - name: TestFlight'a gönder
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+        run: |
+          if jq -e '.submit.testflight.ios.ascAppId' eas.json > /dev/null; then
+            eas submit --platform ios --profile testflight --path "$RUNNER_TEMP/kok.ipa" --non-interactive
+          else
+            echo "::notice::Paket hazır. İlk gönderim bilgisayardan yapılacak."
+          fi
