@@ -1,10 +1,16 @@
 # iPhone paketi: GitHub > Actions > TestFlight > Run workflow.
-# Expo'nun aylık ücretsiz paket hakkını kullanmaz; paket GitHub'ın Mac'inde hazırlanır.
-# Gereken tek gizli ayar: EXPO_TOKEN (Settings > Secrets and variables > Actions).
+# Expo hesabı ve Expo'nun aylık paket hakkı kullanılmaz; paket GitHub'ın Mac'inde hazırlanır, imzalanır ve Apple'a gider.
+# Gizli ayarlar: DIST_P12, DIST_P12_PASSWORD, PROVISIONING_PROFILE, PROVISIONING_PROFILE_WIDGET, ASC_KEY, ASC_KEY_ID, ASC_ISSUER_ID.
 name: TestFlight
 
 on:
   workflow_dispatch:
+    inputs:
+      # GitHub sometimes has no free Mac of one kind while another is idle.
+      mac:
+        type: choice
+        options: [xcode-27, macos-26, macos-15]
+        default: xcode-27
 
 permissions:
   contents: read
@@ -13,64 +19,125 @@ concurrency:
   group: testflight
 
 jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.12.0
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npx tsc --noEmit
+      - run: npm test
+
   ios:
+    needs: test
     # Expo SDK 58 is built with Xcode 27.1, the default of this image.
-    runs-on: xcode-27
+    runs-on: ${{ inputs.mac || 'xcode-27' }}
     # A stuck build must not eat the free minutes of the month.
     timeout-minutes: 60
     defaults:
       run:
         working-directory: mobile
+    env:
+      APP_ID: com.ydskok.app
+      WIDGET: ExpoWidgetsTarget
+      # First TestFlight builds run without a server; lessons and audio are inside the app.
+      EXPO_PUBLIC_OFFLINE: '1'
     steps:
-      - name: Anahtar var mı?
-        working-directory: .
-        env:
-          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
-        run: |
-          if [ -z "$EXPO_TOKEN" ]; then
-            echo "::error::EXPO_TOKEN eklenmemiş. Settings > Secrets and variables > Actions > New repository secret"
-            exit 1
-          fi
-
-      - uses: actions/checkout@v7
-
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 24.12.0
           cache: npm
           cache-dependency-path: mobile/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: xcodebuild -version && xcrun --sdk iphoneos --show-sdk-version
+      - run: npx expo prebuild --platform ios
 
-      - name: Kurulum
+      - name: İmza dosyaları
+        env:
+          P12: ${{ secrets.DIST_P12 }}
+          P12_PASSWORD: ${{ secrets.DIST_P12_PASSWORD }}
+          PROFILE: ${{ secrets.PROVISIONING_PROFILE }}
+          PROFILE_WIDGET: ${{ secrets.PROVISIONING_PROFILE_WIDGET }}
+          ASC_KEY: ${{ secrets.ASC_KEY }}
         run: |
-          npm ci --no-audit --no-fund
-          npm install --global eas-cli@28.5.0 --no-audit --no-fund
-
-      - name: Testler
-        run: |
-          npx tsc --noEmit
-          npm test
+          umask 077
+          cd "$RUNNER_TEMP"
+          # A new keychain with a password cannot be unlocked on macOS 27 Macs. This one is deleted at the end.
+          KEYCHAIN="$RUNNER_TEMP/build.keychain-db"; PASS=""
+          security create-keychain -p "$PASS" "$KEYCHAIN"
+          security set-keychain-settings -lut 7200 "$KEYCHAIN"
+          security unlock-keychain -p "$PASS" "$KEYCHAIN"
+          printf %s "$P12" | base64 --decode > dist.p12
+          security import dist.p12 -k "$KEYCHAIN" -P "$P12_PASSWORD" -T /usr/bin/codesign > /dev/null
+          security set-key-partition-list -S apple-tool:,apple: -s -k "$PASS" "$KEYCHAIN" > /dev/null
+          security list-keychains -d user -s "$KEYCHAIN" login.keychain-db
+          install_profile() { # name of the env variable for the profile's name, base64 content
+            printf %s "$2" | base64 --decode > "$1.mobileprovision"
+            security cms -D -i "$1.mobileprovision" > "$1.plist"
+            UUID=$(/usr/libexec/PlistBuddy -c 'Print UUID' "$1.plist")
+            for d in "$HOME/Library/MobileDevice/Provisioning Profiles" "$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"; do
+              mkdir -p "$d"; cp "$1.mobileprovision" "$d/$UUID.mobileprovision"
+            done
+            echo "$1=$(/usr/libexec/PlistBuddy -c 'Print Name' "$1.plist")" >> "$GITHUB_ENV"
+          }
+          install_profile PROFILE_NAME "$PROFILE"
+          install_profile WIDGET_PROFILE_NAME "$PROFILE_WIDGET"
+          echo "TEAM=$(/usr/libexec/PlistBuddy -c 'Print TeamIdentifier:0' PROFILE_NAME.plist)" >> "$GITHUB_ENV"
+          mkdir -p keys; printf '%s\n' "$ASC_KEY" > keys/AuthKey.p8
 
       - name: Paketi hazırla
-        env:
-          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
-        run: eas build --platform ios --profile testflight --local --non-interactive --freeze-credentials --output "$RUNNER_TEMP/kok.ipa"
+        run: |
+          set -o pipefail
+          node -e "
+            const { ProvisioningProfile } = require('expo/config-plugins').IOSConfig;
+            const set = (profileName, targetName) => ProvisioningProfile.setProvisioningProfileForPbxproj(process.cwd(), { targetName, profileName, appleTeamId: process.env.TEAM, buildConfiguration: 'Release' });
+            set(process.env.PROFILE_NAME);
+            set(process.env.WIDGET_PROFILE_NAME, process.env.WIDGET);
+          "
+          # Apple wants the same build number in the app and in the widget.
+          for f in ios/*/Info.plist; do /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $((100 + GITHUB_RUN_NUMBER))" "$f"; done
+          WS=$(ls -d ios/*.xcworkspace)
+          xcodebuild archive -workspace "$WS" -scheme "$(basename "$WS" .xcworkspace)" -configuration Release -destination generic/platform=iOS -archivePath "$RUNNER_TEMP/app.xcarchive" COMPILER_INDEX_STORE_ENABLE=NO > xcode.log 2>&1 || { grep -E 'error:' xcode.log | head -30; tail -40 xcode.log; exit 1; }
 
-      - name: Paketi sakla
-        uses: actions/upload-artifact@v7
-        with:
-          name: kok-ipa
-          path: ${{ runner.temp }}/kok.ipa
-          if-no-files-found: error
-          retention-days: 3
+      - name: Paketi imzala
+        run: |
+          cd "$RUNNER_TEMP"
+          cat > export.plist <<P
+          <?xml version="1.0" encoding="UTF-8"?>
+          <plist version="1.0"><dict>
+          <key>method</key><string>app-store-connect</string>
+          <key>signingStyle</key><string>manual</string>
+          <key>teamID</key><string>$TEAM</string>
+          <key>manageAppVersionAndBuildNumber</key><false/>
+          <key>provisioningProfiles</key><dict>
+          <key>$APP_ID</key><string>$PROFILE_NAME</string>
+          <key>$APP_ID.$WIDGET</key><string>$WIDGET_PROFILE_NAME</string>
+          </dict>
+          </dict></plist>
+          P
+          xcodebuild -exportArchive -archivePath app.xcarchive -exportOptionsPlist export.plist -exportPath out
 
-      # The first upload is done by hand: it creates the app at Apple and gives us its number.
-      # Once that number (ascAppId) is in eas.json, this step sends every build by itself.
       - name: TestFlight'a gönder
         env:
-          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
         run: |
-          if jq -e '.submit.testflight.ios.ascAppId' eas.json > /dev/null; then
-            eas submit --platform ios --profile testflight --path "$RUNNER_TEMP/kok.ipa" --non-interactive
-          else
-            echo "::notice::Paket hazır. İlk gönderim bilgisayardan yapılacak."
-          fi
+          cd "$RUNNER_TEMP"
+          mv keys/AuthKey.p8 "keys/AuthKey_$ASC_KEY_ID.p8"
+          API_PRIVATE_KEYS_DIR="$RUNNER_TEMP/keys" xcrun altool --upload-app --type ios --file "$(ls out/*.ipa)" --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID"
+          echo "Paket $((100 + GITHUB_RUN_NUMBER)) gönderildi" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: İmza dosyalarını sil
+        if: always()
+        run: |
+          security delete-keychain "$RUNNER_TEMP/build.keychain-db" || true
+          rm -rf "$RUNNER_TEMP"/keys "$RUNNER_TEMP"/dist.p12 "$RUNNER_TEMP"/*.mobileprovision
