@@ -6,8 +6,9 @@ import type { WidgetFamily, WidgetWord } from '@/core/widget';
 
 // The code after 'widget' runs on its own outside the app: everything it uses has to be inside the function.
 
-export type WordProps = { word: WidgetWord | null };
-export type FamilyProps = { family: WidgetFamily | null };
+// Nothing to show means the field is left out, never null: iOS cannot store null and the app would close as it opens.
+export type WordProps = { word?: WidgetWord };
+export type FamilyProps = { family?: WidgetFamily };
 
 /** One word: on the lock screen in the colours of the system, on the home screen in the colour of its root. */
 const WordView = ({ word }: WordProps, environment: WidgetEnvironment) => {
@@ -96,5 +97,5 @@ const FamilyView = ({ family }: FamilyProps) => {
   );
 };
 
-export const WordWidget = createWidget<WordProps>('WordWidget', WordView, { word: null });
-export const FamilyWidget = createWidget<FamilyProps>('FamilyWidget', FamilyView, { family: null });
+export const WordWidget = createWidget<WordProps>('WordWidget', WordView, {});
+export const FamilyWidget = createWidget<FamilyProps>('FamilyWidget', FamilyView, {});

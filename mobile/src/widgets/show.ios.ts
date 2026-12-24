@@ -10,9 +10,9 @@ export function showOnWidgets(words: WidgetWord[], family: WidgetFamily | null, 
   const { WordWidget, FamilyWidget } = require('./words') as typeof import('./words.ios');
   const times = changeTimes(now);
   if (words.length > 1) WordWidget.updateTimeline(times.map((date, i) => ({ date, props: { word: words[i % words.length] } })));
-  else WordWidget.updateSnapshot({ word: words[0] ?? null });
+  else WordWidget.updateSnapshot(words.length > 0 ? { word: words[0] } : {});
 
   const lists = family ? pages(family.rows, FAMILY_PAGE) : [];
   if (family && lists.length > 1) FamilyWidget.updateTimeline(times.map((date, i) => ({ date, props: { family: { ...family, rows: lists[i % lists.length] } } })));
-  else FamilyWidget.updateSnapshot({ family });
+  else FamilyWidget.updateSnapshot(family ? { family } : {});
 }
