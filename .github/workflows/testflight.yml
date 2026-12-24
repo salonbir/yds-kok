@@ -59,7 +59,14 @@ jobs:
           cache-dependency-path: mobile/package-lock.json
       - run: npm ci --no-audit --no-fund
       - run: xcodebuild -version && xcrun --sdk iphoneos --show-sdk-version
-      - run: npx expo prebuild --platform ios
+      # Set before prebuild, so the app and the widget get the same build number.
+      - run: |
+          node -e "
+            const fs = require('fs'), app = JSON.parse(fs.readFileSync('app.json', 'utf8'));
+            app.expo.ios.buildNumber = String(100 + Number(process.env.GITHUB_RUN_NUMBER));
+            fs.writeFileSync('app.json', JSON.stringify(app, null, 2));
+          "
+          npx expo prebuild --platform ios
 
       - name: İmza dosyaları
         env:
@@ -103,8 +110,6 @@ jobs:
             set(process.env.PROFILE_NAME);
             set(process.env.WIDGET_PROFILE_NAME, process.env.WIDGET);
           "
-          # Apple wants the same build number in the app and in the widget.
-          for f in ios/*/Info.plist; do /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $((100 + GITHUB_RUN_NUMBER))" "$f"; done
           WS=$(ls -d ios/*.xcworkspace)
           xcodebuild archive -workspace "$WS" -scheme "$(basename "$WS" .xcworkspace)" -configuration Release -destination generic/platform=iOS -archivePath "$RUNNER_TEMP/app.xcarchive" COMPILER_INDEX_STORE_ENABLE=NO > xcode.log 2>&1 || { grep -E 'error:' xcode.log | head -30; tail -40 xcode.log; exit 1; }
 
