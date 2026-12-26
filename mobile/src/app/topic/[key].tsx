@@ -3,10 +3,12 @@ import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { isTopicOpen } from '@/core/access';
 import { isLearned, nextTopic, topicScore, type GrammarTopic } from '@/core/grammar';
 import { markTopic, useStore } from '@/data/store';
 import { Button, Card, LearnedTick, RoundButton, Screen, Section, Txt } from '@/ui/components';
 import { GrammarCardView, GrammarQuestionView } from '@/ui/grammar';
+import { PremiumCard, useFreePart } from '@/ui/premium';
 import { stopSpeaking } from '@/ui/sound';
 import { BRAND, onDeep } from '@/ui/theme';
 
@@ -24,6 +26,8 @@ function Topic({ topic }: { topic: GrammarTopic }) {
   const insets = useSafeAreaInsets();
   const grammar = useStore((s) => s.grammar);
   const mine = useStore((s) => s.myGrammar);
+  const open = useStore((s) => isTopicOpen(s.grammar, s.premium, topic.key));
+  const free = useFreePart();
   const [results, setResults] = useState<boolean[]>([]);
   useEffect(() => stopSpeaking, []);
 
@@ -33,8 +37,7 @@ function Topic({ topic }: { topic: GrammarTopic }) {
   const right = results.filter(Boolean).length;
   const { answered, right: rightNow, mistakes } = topicScore(mine, topic);
   const finished = results.length === topic.questions.length;
-  return (
-    <Screen heroColor={BRAND} hero={(
+  const hero = (
       <View style={{ backgroundColor: BRAND, paddingTop: insets.top + 14, paddingBottom: 26, paddingHorizontal: 18, gap: 14 }}>
         <RoundButton icon="chevron-back" label="Geri" onPress={back} />
         <View style={{ gap: 4 }}>
@@ -43,7 +46,16 @@ function Topic({ topic }: { topic: GrammarTopic }) {
           <Txt style={{ color: onDeep.soft }}>{topic.summaryTr}</Txt>
         </View>
       </View>
-    )}>
+  );
+  if (!open) {
+    return (
+      <Screen heroColor={BRAND} hero={hero}>
+        <PremiumCard title="Bu konu abonelikle açılır" text={`İçinde ${topic.cards.length} kart ve ${topic.questions.length} soru var. Ücretsiz olarak ${free} açık.`} />
+      </Screen>
+    );
+  }
+  return (
+    <Screen heroColor={BRAND} hero={hero}>
       {topic.cards.map((card, i) => <GrammarCardView key={card.key} card={card} number={i + 1} total={topic.cards.length} />)}
       <Section title="Kendini dene" text={answered > 0 ? `Son durumun: ${answered} soruda ${rightNow} doğru. İstersen yeniden çöz.` : 'Cevabı ve nedenini hemen görürsün.'}>
         {topic.questions.map((question, i) => (

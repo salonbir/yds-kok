@@ -1,5 +1,5 @@
 import { dayKey } from './days.ts';
-import { allWords, currentRoot, nextNewWords } from './session.ts';
+import { allWords, nextNew, type Source } from './session.ts';
 import type { ProgressMap, Root, Word } from './types.ts';
 
 // What the phone's home and lock screen show. The widgets run outside the app and cannot read its data,
@@ -48,11 +48,10 @@ function toWidgetWord(root: Root, word: Word, color: string): WidgetWord {
  * Words the user worked on today and words that are due take turns; after those come the words that are due
  * soonest. Someone who has not started yet sees the words of the first lesson.
  */
-export function pickWords(roots: Root[], progress: ProgressMap, now: Date, limit = WORD_LIMIT): Word[] {
+export function pickWords(roots: Root[], progress: ProgressMap, now: Date, limit = WORD_LIMIT, source: Source = { roots, level: 'A1' }): Word[] {
   const seen = allWords(roots).filter((word) => word.key in progress);
   if (seen.length === 0) {
-    const root = currentRoot(roots, progress);
-    return root ? nextNewWords(root, progress, 4) : [];
+    return nextNew(source, progress).words.slice(0, 4);
   }
   const time = (word: Word, field: 'dueAt' | 'lastAnsweredAt') => Date.parse(progress[word.key][field]);
   const isToday = (word: Word) => dayKey(new Date(time(word, 'lastAnsweredAt'))) === dayKey(now);
@@ -69,16 +68,16 @@ export function pickWords(roots: Root[], progress: ProgressMap, now: Date, limit
   return [...picked, ...later].slice(0, limit);
 }
 
-export function widgetWords(roots: Root[], progress: ProgressMap, now: Date, colorOf: (rootKey: string) => string): WidgetWord[] {
-  return pickWords(roots, progress, now).map((word) => {
+export function widgetWords(roots: Root[], progress: ProgressMap, now: Date, colorOf: (rootKey: string) => string, source?: Source): WidgetWord[] {
+  return pickWords(roots, progress, now, WORD_LIMIT, source).map((word) => {
     const root = rootOf(roots, word);
     return toWidgetWord(root, word, colorOf(root.key));
   });
 }
 
 /** The family of the word the user worked on last. Only words already taught are listed; the count shows how many are left. */
-export function widgetFamily(roots: Root[], progress: ProgressMap, now: Date, colorOf: (rootKey: string) => string): WidgetFamily | null {
-  const words = pickWords(roots, progress, now, allWords(roots).length);
+export function widgetFamily(roots: Root[], progress: ProgressMap, now: Date, colorOf: (rootKey: string) => string, source?: Source): WidgetFamily | null {
+  const words = pickWords(roots, progress, now, allWords(roots).length, source);
   if (words.length === 0) return null;
   const root = rootOf(roots, words[0]);
   const color = colorOf(root.key);

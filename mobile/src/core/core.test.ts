@@ -3,6 +3,11 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
+import { FREE_ROOTS, isRootOpen, isTopicOpen, isWordOpen, openRoots } from './access.ts';
+import { ARCHIVE_FROM, loadPacked, QUEUE, unpack, type Rows } from './archive.ts';
+import { answerPlacement, placementQuestion, startPlacement } from './placement.ts';
+import { PLANS, shownPlans } from './plans.ts';
+import { planReminders, REMINDER_DAYS } from './reminder.ts';
 import { dayKey, daysUntil, streak, type Days } from './days.ts';
 import { applyAnswer, isOpenMistake, withQueue } from './progress.ts';
 import {
@@ -10,7 +15,7 @@ import {
   type GrammarCategory, type GrammarChanges, type GrammarQuestion, type MyGrammar,
 } from './grammar.ts';
 import { parseFormation } from './formation.ts';
-import { advance, currentRoot, dailySession, isPlayable, isHalfway, isUnfinished, LESSON, nextNewWords, rootProgress, stepBack, suggestedTest, testSession, wordOfTheDay } from './session.ts';
+import { advance, currentRoot, dailySession, isPlayable, isHalfway, isUnfinished, LESSON, LEVELS, nextNew, nextNewWords, rootProgress, stepBack, suggestedTest, testSession, wordOfTheDay } from './session.ts';
 import { ApiError, syncOnce, type Api, type LocalData } from './sync.ts';
 import { familyTree, TREE } from './tree.ts';
 import { changeTimes, FAMILY_PAGE, pages, pickWords, widgetFamily, widgetWords, WORD_LIMIT } from './widget.ts';
@@ -470,4 +475,137 @@ test('the word of the day stays all day and does not repeat soon', () => {
   assert.equal(on(5, 0), on(5, 23));
   assert.equal(new Set(Array.from({ length: 200 }, (_, i) => on(i + 1, 12))).size, 200);
   assert.equal(wordOfTheDay([], new Date()), null);
+});
+
+const allRoots = (): Root[] => json('mobile/src/content/roots.json');
+
+test('without a subscription only the first families give new words, and nothing studied is ever closed', () => {
+  const roots = allRoots();
+  const source = { roots: openRoots(roots, false), level: 'A1' as const };
+  let progress: ProgressMap = {};
+  for (let i = 0; i < 100; i++) {
+    const { words } = nextNew(source, progress);
+    if (words.length === 0) break;
+    progress = { ...progress, ...seen(...words.map((word) => word.key)) };
+  }
+  const free = roots.slice(0, FREE_ROOTS).flatMap((root) => root.words.map((word) => word.key));
+  assert.deepEqual(Object.keys(progress).sort(), [...free].sort());
+
+  const closed = roots[FREE_ROOTS].words[0].key;
+  assert.equal(isWordOpen(roots, false, {}, closed), false);
+  assert.equal(isWordOpen(roots, true, {}, closed), true);
+  assert.equal(isWordOpen(roots, false, seen(closed), closed), true);
+  assert.equal(isRootOpen(roots, false, roots[FREE_ROOTS].key), false);
+  // A word studied before the subscription ended still comes up for review.
+  const review = dailySession(roots, seen(closed), T0 + 48 * 3_600_000, () => 0, { roots: [], level: 'A1' })!;
+  assert.deepEqual(review.steps.map((step) => step.type === 'question' && step.wordKey), [closed]);
+
+  const topics = json('mobile/src/content/grammar.json') as GrammarCategory[];
+  assert.equal(isTopicOpen(topics, false, topics[0].topics[0].key), true);
+  assert.equal(isTopicOpen(topics, false, topics[1].topics[0].key), false);
+});
+
+test('a higher start level puts easier words last, and every word is still taught once', () => {
+  const roots = allRoots();
+  for (const level of LEVELS) {
+    let progress: ProgressMap = {};
+    const order: string[] = [];
+    for (;;) {
+      const { words } = nextNew({ roots, level }, progress);
+      if (words.length === 0) break;
+      order.push(...words.map((word) => word.key));
+      progress = { ...progress, ...seen(...words.map((word) => word.key)) };
+    }
+    assert.equal(new Set(order).size, 494);
+    assert.equal(order.length, 494);
+    const levelOf = new Map(roots.flatMap((root) => root.words).map((word) => [word.key, LEVELS.indexOf(word.level)]));
+    const start = LEVELS.indexOf(level);
+    const firstEasy = order.findIndex((key) => levelOf.get(key)! < start);
+    if (firstEasy >= 0) assert.ok(order.slice(firstEasy).every((key) => levelOf.get(key)! < start));
+  }
+});
+
+test('the level test stops at the level that is too hard', () => {
+  const roots = allRoots();
+  const run = (answers: boolean[]) => {
+    let test = startPlacement(roots, () => 0.4);
+    for (const answer of answers) {
+      assert.equal(test.level, null);
+      assert.ok(placementQuestion(test));
+      test = answerPlacement(test, answer);
+    }
+    return test.level;
+  };
+  const [yes, no] = [true, false];
+  assert.equal(run([no, no]), 'A1');
+  assert.equal(run([yes, no, yes, no, no]), 'B1');
+  assert.equal(run([yes, yes, yes, yes, no, yes, no]), 'B2');
+  assert.equal(run([yes, yes, yes, yes, yes, yes, no, no]), 'C1');
+  assert.equal(run([yes, yes, yes, yes, yes, yes, yes, yes]), 'C1');
+  assert.equal(run([yes, yes, yes]), null);
+  for (let i = 0; i < 200; i++) {
+    const { questions } = startPlacement(roots);
+    assert.deepEqual(questions.map((block) => block.length), [3, 3, 3, 3]);
+    assert.equal(new Set(questions.flat().map((question) => question.key)).size, 12);
+  }
+});
+
+test('reminders skip a day already studied and count down to the exam', () => {
+  const goal: Goal = { exam: 'yds', examDate: '2027-03-28' };
+  const now = new Date(2027, 2, 27, 10);
+  const plan = planReminders(now, { hour: 21, minute: 0 }, goal, false);
+  assert.equal(plan.length, REMINDER_DAYS);
+  assert.deepEqual(plan.slice(0, 3).map((item) => item.title), ['Sınava 1 gün kaldı', 'Bugün sınav günü', 'Bugünkü dersin hazır']);
+  assert.ok(plan.every((item) => item.at > now && item.at.getHours() === 21));
+  assert.equal(dayKey(planReminders(now, { hour: 21, minute: 0 }, goal, true)[0].at), '2027-03-28');
+  assert.equal(dayKey(planReminders(now, { hour: 8, minute: 0 }, goal, false)[0].at), '2027-03-28');
+});
+
+test('old answers are packed without changing the progress or losing one, also when the app dies halfway', () => {
+  const rows = (map: Map<string, string>, dieAfter = Infinity): Rows => {
+    let left = dieAfter;
+    const change = (work: () => void) => {
+      if (left-- <= 0) throw new Error('died');
+      work();
+    };
+    return {
+      keys: (prefix) => [...map.keys()].filter((key) => key.startsWith(prefix)),
+      read: (key, fallback) => (map.has(key) ? JSON.parse(map.get(key)!) : fallback),
+      write: (key, value) => change(() => map.set(key, JSON.stringify(value))),
+      remove: (key) => change(() => map.delete(key)),
+    };
+  };
+  const words = sist.words.map((word) => word.key);
+  const answers = Array.from({ length: 450 }, (_, i) => answer(`a${i}`, i * 5, i % 7 !== 0, words[i % words.length]));
+  const expected = withQueue({}, answers);
+  const add = (map: Map<string, string>, from: number, to: number) => answers.slice(from, to).forEach((item) => map.set(QUEUE + item.id, JSON.stringify(item)));
+
+  for (const dieAfter of [0, 1, 2, 100, 210, 211, Infinity]) {
+    const map = new Map<string, string>();
+    add(map, 0, 210);
+    loadPacked(rows(map), {});
+    add(map, 210, 430);
+    try {
+      loadPacked(rows(map, dieAfter), {});
+    } catch (error) {
+      assert.equal((error as Error).message, 'died');
+    }
+    add(map, 430, 450);
+    const { progress, queue } = loadPacked(rows(map), {});
+    assert.deepEqual(withQueue(progress, queue), expected);
+    assert.ok(queue.length < ARCHIVE_FROM);
+    const all = unpack(rows(map));
+    assert.deepEqual(all.map((item) => item.id).sort(), answers.map((item) => item.id).sort());
+    assert.deepEqual(withQueue({}, all), expected);
+  }
+});
+
+test('plans are shown in order with an honest saving', () => {
+  const plan = (id: string, price: number) => ({ id, price, currency: 'TRY', displayPrice: `₺${price}`, trialDays: 0 });
+  const [month, half, year] = PLANS.map((item) => item.id);
+  const shown = shownPlans([plan(year, 449.99), plan('other', 1), plan(month, 99.99), plan(half, 299.99)]);
+  assert.deepEqual(shown.map((item) => [item.name, item.saving]), [['Aylık', 0], ['6 aylık', 49], ['Yıllık', 62]]);
+  assert.equal(shown[0].perMonth, null);
+  assert.match(shown[1].perMonth!, /50,00/);
+  assert.equal(shownPlans([plan(half, 299.99)])[0].saving, 0);
 });

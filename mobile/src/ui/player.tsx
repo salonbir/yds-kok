@@ -3,11 +3,12 @@ import { Redirect, router } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { Pressable, View } from 'react-native';
 
-import { allWords, dailySession, type Session, type Slot } from '@/core/session';
+import { allWords, dailySession, nextNew, type Session, type Slot } from '@/core/session';
 import type { Question, Word } from '@/core/types';
-import { closeSession, useStore } from '@/data/store';
+import { closeSession, useSource, useStore } from '@/data/store';
 
 import { Bar, Button, Card, Ring, Screen, Section, Txt } from './components';
+import { PremiumCard } from './premium';
 import { prepareSound, stopSpeaking } from './sound';
 import { newLesson, testName } from './start';
 import { ExamStep, LearnStep, MatchStep, QuestionStep, RootStep, SlotContext } from './steps';
@@ -93,6 +94,9 @@ function Summary({ slot, session }: { slot: Slot; session: Session }) {
   const tests = useStore((s) => s.tests);
   const progress = useStore((s) => s.progress);
   const [now] = useState(() => Date.now());
+  const source = useSource();
+  const premium = useStore((s) => s.premium);
+  const reminder = useStore((s) => s.reminder);
   const words = allWords(roots);
   const missed = words.filter((word) => session.missed.includes(word.key));
   // A new word that was missed is already in the list above this one.
@@ -105,7 +109,8 @@ function Summary({ slot, session }: { slot: Slot; session: Session }) {
     closeSession(slot);
   };
   // Whoever wants to go on should not have to find the way back to the first page.
-  const canGoOn = session.kind === 'daily' && dailySession(roots, progress, now) !== null;
+  const canGoOn = session.kind === 'daily' && dailySession(roots, progress, now, Math.random, source) !== null;
+  const freeDone = session.kind === 'daily' && !premium && !nextNew(source, progress).root;
   return (
     <Screen footer={canGoOn ? (
       <View style={{ gap: 10 }}>
@@ -122,6 +127,14 @@ function Summary({ slot, session }: { slot: Slot; session: Session }) {
         <Txt style={{ textAlign: 'center' }}>{verdict(session)}</Txt>
         {before ? <Txt variant="soft">Önceki denemen %{share(before.correct, before.total)}, bu %{share(session.correct, total)}.</Txt> : null}
       </View>
+      {freeDone ? <PremiumCard title="Ücretsiz kökleri bitirdin" text="Gördüğün kelimeleri tekrar etmeye ücretsiz devam edebilirsin. Yeni kökler için abonelik gerekiyor." /> : null}
+      {session.kind === 'daily' && reminder === undefined ? (
+        <Card style={{ gap: 12 }}>
+          <Txt variant="heading">Yarın hatırlatayım mı?</Txt>
+          <Txt variant="soft">Kelimeler aralıklı tekrarla akılda kalır. Saatini seç, çalıştığın gün rahatsız etmem.</Txt>
+          <Button kind="secondary" icon="notifications" label="Saat seç" onPress={() => router.push('/reminder')} />
+        </Card>
+      ) : null}
       {session.kind === 'exam' ? <ExamReview session={session} words={words} /> : missed.length > 0 ? (
         <Section title="Bir daha bak" text="Kelimeye dokun, anlamını ve cümlelerini gör.">
           <Card style={{ paddingVertical: 8 }}>{missed.map((word) => <WordRow key={word.key} word={word} />)}</Card>

@@ -7,12 +7,13 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { dayKey, daysUntil, streak } from '@/core/days';
 import { parseFormation } from '@/core/formation';
 import { allTopics, isLearned, nextTopic } from '@/core/grammar';
-import { allWords, currentRoot, dueWords, isHalfway, LESSON, lessonMinutes, nextNewWords, rootProgress, testWords, wordOfTheDay } from '@/core/session';
+import { allWords, dueWords, isHalfway, LESSON, lessonMinutes, nextNew, rootProgress, testWords, wordOfTheDay } from '@/core/session';
 import type { ProgressMap, Root, Word } from '@/core/types';
-import { getState, useStore } from '@/data/store';
+import { getState, useSource, useStore } from '@/data/store';
 import { Bar, Button, Card, Lemma, POS, Screen, SpeakButton, Txt } from '@/ui/components';
 import { examLabel, longDate } from '@/ui/goal';
 import { openTopic } from '@/ui/grammar';
+import { openPremium } from '@/ui/premium';
 import { openLesson } from '@/ui/start';
 import { BRAND, font, onDeep, rootColor, useColors, useRootColor } from '@/ui/theme';
 import { FamilyTree } from '@/ui/tree';
@@ -40,7 +41,7 @@ export default function Today() {
     setNow(new Date());
     setVisit(Object.values(getState().days).reduce((sum, day) => sum + day.answers, 0));
   }, []));
-  const root = currentRoot(roots, progress);
+  const { root, words: fresh } = nextNew(useSource(), progress);
   const rootDeep = useRootColor(root?.key);
   const deep = root ? rootDeep : BRAND;
   if (!goal) return null;
@@ -74,7 +75,7 @@ export default function Today() {
               </View>
             ) : null}
           </View>
-          <LessonPanel root={root} now={now} />
+          <LessonPanel root={root} fresh={fresh} now={now} />
         </View>
       </View>
     )}>
@@ -138,23 +139,24 @@ function pace(words: number, days: number): string {
 }
 
 /** The next lesson with the words that are really in it. */
-function LessonPanel({ root, now }: { root: Root | undefined; now: Date }) {
+function LessonPanel({ root, fresh, now }: { root: Root | undefined; fresh: Word[]; now: Date }) {
   const roots = useStore((s) => s.roots);
   const progress = useStore((s) => s.progress);
   const lesson = useStore((s) => s.lesson);
+  const premium = useStore((s) => s.premium);
   const doneToday = useStore((s) => s.days[dayKey(now)]?.lessonDone ?? false);
   const due = dueWords(roots, progress, now.getTime()).slice(0, LESSON.review);
-  const fresh = root ? nextNewWords(root, progress, LESSON.fresh) : [];
   const resume = isHalfway(lesson) ? lesson : null;
 
   if (!resume && due.length + fresh.length === 0) {
     const dates = Object.values(progress).map((word) => Date.parse(word.dueAt)).filter((time) => time > now.getTime());
     return (
       <View style={{ gap: 6, paddingVertical: 24 }}>
-        <Txt variant="title" style={{ color: onDeep.ink }}>Bütün kelimeleri gördün</Txt>
+        <Txt variant="title" style={{ color: onDeep.ink }}>{premium ? 'Bütün kelimeleri gördün' : 'Ücretsiz kökleri bitirdin'}</Txt>
         <Txt style={{ color: onDeep.soft }}>
           {dates.length > 0 ? `Sıradaki tekrar ${longDate(dayKey(new Date(Math.min(...dates))))}. O güne kadar test çözebilir ya da gramer çalışabilirsin.` : 'Test çözebilir ya da gramer çalışabilirsin.'}
         </Txt>
+        {premium ? null : <View style={{ marginTop: 10 }}><Button kind="light" label="Diğer kökleri aç" onPress={openPremium} /></View>}
       </View>
     );
   }

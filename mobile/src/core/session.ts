@@ -57,13 +57,13 @@ export function stepBack(session: Session): Session | null {
   return canReturn ? { ...session, index: session.index - 1 } : null;
 }
 
-const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 /** The size of one lesson, not of a day: the user may take as many lessons as they like. */
 export const LESSON = { review: 20, fresh: 6 } as const;
 export const TEST_SIZE = 10;
 const MATCH_SIZE = 4;
 
-type Random = () => number;
+export type Random = () => number;
 
 export function shuffle<T>(items: readonly T[], random: Random = Math.random): T[] {
   const result = [...items];
@@ -90,10 +90,23 @@ export function dueWords(roots: Root[], progress: ProgressMap, now: number): Wor
     .sort((a, b) => Date.parse(progress[a.key].dueAt) - Date.parse(progress[b.key].dueAt));
 }
 
-/** Easier words first, but never a derived word before the word it comes from. */
-export function nextNewWords(root: Root, progress: ProgressMap, limit: number): Word[] {
+const isBelow = (word: Word, level: Level) => LEVELS.indexOf(word.level) < LEVELS.indexOf(level);
+const isFresh = (word: Word, progress: ProgressMap, level: Level) => !(word.key in progress) && !isBelow(word, level);
+
+/** What new words are taken from: the families the user may open, and the level the user starts at. */
+export type Source = { roots: Root[]; level: Level };
+
+/** The level to teach now. Words below the user's level come last, the harder of them first. */
+export function teachingLevel({ roots, level }: Source, progress: ProgressMap): Level {
+  const words = allWords(roots);
+  return LEVELS.slice(0, LEVELS.indexOf(level) + 1).reverse().find((from) => words.some((word) => isFresh(word, progress, from))) ?? 'A1';
+}
+
+/** Easier words first, but never a derived word before the word it comes from. Words below `level` count as known. */
+export function nextNewWords(root: Root, progress: ProgressMap, limit: number, level: Level = 'A1'): Word[] {
   const picked: Word[] = [];
-  const known = (key: string) => key in progress || picked.some((word) => word.key === key);
+  const known = (key: string) => key in progress || picked.some((word) => word.key === key)
+    || root.words.some((word) => word.key === key && isBelow(word, level));
   while (picked.length < limit) {
     const candidates = root.words.filter((word) => !known(word.key) && (!word.parentKey || known(word.parentKey)));
     if (candidates.length === 0) break;
@@ -114,9 +127,16 @@ export function wordOfTheDay(roots: Root[], now: Date): { root: Root; word: Word
 }
 
 /** The root to study: one already started if there is any, otherwise the next untouched one. */
-export function currentRoot(roots: Root[], progress: ProgressMap): Root | undefined {
-  const unfinished = roots.filter((root) => root.words.some((word) => !(word.key in progress)));
+export function currentRoot(roots: Root[], progress: ProgressMap, level: Level = 'A1'): Root | undefined {
+  const unfinished = roots.filter((root) => root.words.some((word) => isFresh(word, progress, level)));
   return unfinished.find((root) => root.words.some((word) => word.key in progress)) ?? unfinished[0];
+}
+
+/** The family and the words of the next lesson, for the lesson itself and for the page that announces it. */
+export function nextNew(source: Source, progress: ProgressMap): { root: Root | undefined; words: Word[] } {
+  const level = teachingLevel(source, progress);
+  const root = currentRoot(source.roots, progress, level);
+  return { root, words: root ? nextNewWords(root, progress, LESSON.fresh, level) : [] };
 }
 
 /** "project" the noun and "project" the verb look the same on a card, so only one of them can be matched. */
@@ -136,14 +156,14 @@ function start(kind: SessionKind, steps: Step[]): Session | null {
   return steps.length === 0 ? null : { kind, steps, index: 0, answer: null, correct: 0, wrong: 0, missed: [], given: {} };
 }
 
+/** Words that were taught are always reviewed; `source` only says where new ones come from. */
 export function dailySession(
-  roots: Root[], progress: ProgressMap, now: number, random: Random = Math.random,
+  roots: Root[], progress: ProgressMap, now: number, random: Random = Math.random, source: Source = { roots, level: 'A1' },
 ): Session | null {
   const steps = questionSteps(dueWords(roots, progress, now).slice(0, LESSON.review), random);
 
-  const root = currentRoot(roots, progress);
+  const { root, words } = nextNew(source, progress);
   if (root) {
-    const words = nextNewWords(root, progress, LESSON.fresh);
     if (!root.words.some((word) => word.key in progress)) steps.push({ type: 'root', rootKey: root.key });
     steps.push(...words.map((word): Step => ({ type: 'learn', wordKey: word.key })));
     const pairs = matchable(words);

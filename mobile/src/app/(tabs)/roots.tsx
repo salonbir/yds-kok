@@ -4,9 +4,10 @@ import { useDeferredValue, useMemo, useState } from 'react';
 import { FlatList, Pressable, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { currentRoot, rootProgress } from '@/core/session';
+import { isRootOpen } from '@/core/access';
+import { nextNew, rootProgress } from '@/core/session';
 import type { Root, Word } from '@/core/types';
-import { useStore } from '@/data/store';
+import { useSource, useStore } from '@/data/store';
 import { Bar, Card, LearnedTick, SearchField, Txt } from '@/ui/components';
 import { font, useColors } from '@/ui/theme';
 import { RootTile, WordRow } from '@/ui/word';
@@ -23,7 +24,7 @@ export default function Roots() {
   const [query, setQuery] = useState('');
   const search = useDeferredValue(query.trim());
 
-  const now = currentRoot(roots, progress);
+  const now = nextNew(useSource(), progress).root;
   const learnedRoots = roots.filter((root) => rootProgress(root, progress).done).length;
 
   // Without a search the roots are listed, in the order of the lessons; with one, the words themselves are the answer.
@@ -75,6 +76,7 @@ export default function Roots() {
 function RootCard({ root, current }: { root: Root; current: boolean }) {
   const color = useColors();
   const progress = useStore((s) => s.progress);
+  const open = useStore((s) => isRootOpen(s.roots, s.premium, root.key));
   const { seen, learned, done } = rootProgress(root, progress);
   const total = root.words.length;
   const [form, ...others] = root.form.split(' / ');
@@ -89,7 +91,8 @@ function RootCard({ root, current }: { root: Root; current: boolean }) {
             {others.length > 0 ? <Txt variant="small">{others.join(', ')} olarak da geçer</Txt> : null}
             <Txt variant="soft">{done ? `${total} kelimenin hepsini öğrendin` : learned > 0 ? `${learned} / ${total} kelime öğrendin` : seen > 0 ? `${total} kelime, ${seen} tanesini gördün` : `${total} kelime`}</Txt>
           </View>
-          {done ? <LearnedTick size={28} /> : <Ionicons name="chevron-forward" size={20} color={color.soft} />}
+          {done ? <LearnedTick size={28} /> : open ? <Ionicons name="chevron-forward" size={20} color={color.soft} />
+            : <Ionicons name="lock-closed" size={20} color={color.soft} accessibilityLabel="Abonelikle açılır" />}
         </View>
         {seen > 0 && !done ? <Bar value={learned / total} label={`${root.form} kökünde öğrenilen kelimeler`} /> : null}
         {current ? <Txt variant="small" style={{ color: color.link, fontFamily: font.strong }}>Dersler şimdi bu kökte</Txt> : null}

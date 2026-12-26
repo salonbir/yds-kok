@@ -1,18 +1,22 @@
 import * as Crypto from 'expo-crypto';
-import { useSyncExternalStore } from 'react';
+import { useMemo, useSyncExternalStore } from 'react';
 
 import { GRAMMAR, ROOTS } from '@/content';
+import { loadPacked, QUEUE, unpack, type Rows } from '@/core/archive';
+import { openRoots } from '@/core/access';
 import { dayKey, EMPTY_DAY, type Days } from '@/core/days';
 import {
   allUnsent, answerGrammar, EMPTY_GRAMMAR, grammarSent, setLearned, setNote, unsentGrammar, withUnsent,
   type GrammarCategory, type GrammarQuestion, type MyGrammar,
 } from '@/core/grammar';
 import { withQueue } from '@/core/progress';
-import { advance, allWords, isPlayable, slotOf, stepBack, type Session, type Slot, type TestKind } from '@/core/session';
+import type { ReminderTime } from '@/core/reminder';
+import { advance, allWords, isPlayable, slotOf, stepBack, type Session, type Slot, type Source, type TestKind } from '@/core/session';
 import { ApiError, syncOnce, type LocalData } from '@/core/sync';
-import type { Goal, ProgressMap, Question, QueuedAnswer, Root } from '@/core/types';
+import type { Goal, Level, ProgressMap, Question, QueuedAnswer, Root } from '@/core/types';
 
 import { api, deleteAccount, fetchGrammar, fetchRoots, HAS_SERVER } from './api';
+import { SELLS } from './shop';
 import { keys, read, remove, write } from './storage';
 import { getToken, setToken } from './token';
 
@@ -34,13 +38,21 @@ export type State = {
   tests: TestResult[];
   waiting: number;
   sync: 'idle' | 'busy' | 'failed';
+  /** Where new words start, from the level test. */
+  level: Level;
+  /** Null when the user wants none, undefined when never asked. */
+  reminder: ReminderTime | null | undefined;
+  /** True while everything is open. */
+  premium: boolean;
 };
 
-const QUEUE = 'queue:';
-const readQueue = () => keys(QUEUE).map((key) => read<QueuedAnswer | null>(key, null)).filter((a) => a !== null);
-
+const rows: Rows = { keys, read, write, remove };
 let serverProgress = read<ProgressMap>('progress', {});
-let queue = readQueue();
+let queue: QueuedAnswer[];
+if (HAS_SERVER) queue = unpack(rows);
+else ({ progress: serverProgress, queue } = loadPacked(rows, serverProgress));
+/** Until when the store last said the subscription runs, so everything stays open without a connection. */
+const PREMIUM = 'premium-until';
 let state: State = load();
 
 function readSession(slot: Slot, roots: Root[]): Session | null {
@@ -64,6 +76,9 @@ function load(): State {
     tests: read<TestResult[]>('tests', []),
     waiting: queue.length,
     sync: 'idle',
+    level: read<Level>('level', 'A1'),
+    reminder: read<ReminderTime | null | undefined>('reminder', undefined),
+    premium: !SELLS || read<number>(PREMIUM, 0) > Date.now(),
   };
 }
 
@@ -85,6 +100,32 @@ export function useStore<T>(selector: (state: State) => T): T {
 
 /** For code that runs on a tap; screens use useStore. */
 export const getState = (): Readonly<State> => state;
+
+/** The source of new words for this user. */
+export const sourceOf = ({ roots, premium, level }: Pick<State, 'roots' | 'premium' | 'level'>): Source => ({ roots: openRoots(roots, premium), level });
+export function useSource(): Source {
+  const roots = useStore((s) => s.roots);
+  const premium = useStore((s) => s.premium);
+  const level = useStore((s) => s.level);
+  return useMemo(() => sourceOf({ roots, premium, level }), [roots, premium, level]);
+}
+
+export function setLevel(level: Level): void {
+  write('level', level);
+  set({ level });
+}
+
+export function setReminder(reminder: ReminderTime | null): void {
+  write('reminder', reminder);
+  set({ reminder });
+}
+
+export function setPremiumUntil(until: number | null): void {
+  if (until === null) remove(PREMIUM);
+  else write(PREMIUM, until);
+  const premium = !SELLS || (until ?? 0) > Date.now();
+  if (premium !== state.premium) set({ premium });
+}
 
 function progressChanged() {
   write('progress', serverProgress);
@@ -277,7 +318,8 @@ export function deleteEverything(): Promise<void> {
       }
     }
     await setToken(null);
-    keys('').filter((key) => key !== 'roots' && key !== 'grammar').forEach(remove);
+    // The subscription belongs to the Apple account, not to what is deleted here.
+    keys('').filter((key) => key !== 'roots' && key !== 'grammar' && key !== PREMIUM).forEach(remove);
     serverProgress = {};
     queue = [];
     set({ ...load(), roots: state.roots, grammar: state.grammar });

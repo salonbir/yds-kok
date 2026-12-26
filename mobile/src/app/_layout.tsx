@@ -7,7 +7,9 @@ import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
 import { AppState, View } from 'react-native';
 
+import { checkPremium, startPremium } from '@/data/premium';
 import { refreshContent, sync, useStore } from '@/data/store';
+import { useReminders } from '@/reminders/useReminders';
 import { Button, Txt } from '@/ui/components';
 import { DialogHost } from '@/ui/dialog';
 import { font, useColors } from '@/ui/theme';
@@ -39,12 +41,16 @@ export default function Layout() {
   const failed = useStore((s) => s.sync === 'failed');
   const ready = fontsLoaded || fontError !== null;
   useWidgets();
+  useReminders();
 
   useEffect(() => {
     void refreshContent();
     sync();
+    startPremium();
     const subscription = AppState.addEventListener('change', (next) => {
-      if (next === 'active') sync();
+      if (next !== 'active') return;
+      sync();
+      checkPremium();
     });
     return () => subscription.remove();
   }, []);
@@ -75,6 +81,10 @@ export default function Layout() {
           <Stack.Screen name="topic/[key]" />
           <Stack.Screen name="grammar-mistakes" options={{ headerShown: true, title: 'Gramer yanlışlarım', headerBackTitle: 'Geri', headerTintColor: color.link }} />
           <Stack.Screen name="notes" options={{ headerShown: true, title: 'Notlarım', headerBackTitle: 'Geri', headerTintColor: color.link }} />
+          <Stack.Screen name="premium" />
+          <Stack.Screen name="reminder" options={{ headerShown: true, title: 'Hatırlatma', headerBackTitle: 'Geri', headerTintColor: color.link }} />
+          <Stack.Screen name="placement" options={{ headerShown: true, title: 'Seviye testi', headerBackTitle: 'Geri', headerTintColor: color.link }} />
+          <Stack.Screen name="legal/[page]" options={{ headerShown: true, title: '', headerBackTitle: 'Geri', headerTintColor: color.link }} />
           <Stack.Screen name="widget" options={{ headerShown: true, title: 'Ekranında kelime', headerBackTitle: 'Geri', headerTintColor: color.link }} />
         </Stack.Protected>
         <Stack.Protected guard={!hasGoal}>

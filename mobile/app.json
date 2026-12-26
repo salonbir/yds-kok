@@ -10,6 +10,11 @@
       "supportsTablet": true,
       "bundleIdentifier": "com.ydskok.app",
       "infoPlist": {
+        "CFBundleDevelopmentRegion": "tr",
+        "CFBundleLocalizations": [
+          "tr"
+        ],
+        "CFBundleAllowMixedLocalizations": true,
         "ITSAppUsesNonExemptEncryption": false
       }
     },
@@ -108,6 +113,13 @@
             }
           ]
         }
+      ],
+      "expo-iap",
+      [
+        "expo-notifications",
+        {
+          "enableRemoteNotifications": false
+        }
       ]
     ],
     "scheme": "ydskok",
@@ -139,6 +151,13 @@
           }
         },
         "projectId": "f757f60a-af0d-4aa8-9c83-eedb680f33c0"
+      }
+    },
+    "locales": {
+      "tr": {
+        "ios": {
+          "CFBundleDisplayName": "Kök"
+        }
       }
     }
   }

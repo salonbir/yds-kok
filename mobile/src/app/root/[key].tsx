@@ -2,10 +2,12 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { isRootOpen } from '@/core/access';
 import { rootProgress, TEST_SIZE } from '@/core/session';
 import type { Word } from '@/core/types';
 import { useStore } from '@/data/store';
 import { Bar, Button, Card, LearnedTick, RoundButton, Screen, Section, Txt } from '@/ui/components';
+import { PremiumCard, useFreePart } from '@/ui/premium';
 import { startTest } from '@/ui/start';
 import { font, onDeep, useColors, useRootColor } from '@/ui/theme';
 import { FamilyTree, TreeLegend } from '@/ui/tree';
@@ -18,6 +20,8 @@ export default function RootScreen() {
   const deep = useRootColor(key);
   const root = useStore((s) => s.roots.find((r) => r.key === key));
   const progress = useStore((s) => s.progress);
+  const open = useStore((s) => isRootOpen(s.roots, s.premium, key));
+  const free = useFreePart();
   const back = () => (router.canGoBack() ? router.back() : router.replace('/roots'));
   if (!root) return <Screen><Txt>Bu kök bulunamadı.</Txt><Button label="Geri dön" onPress={back} /></Screen>;
 
@@ -38,6 +42,7 @@ export default function RootScreen() {
       </View>
     )}>
       {seen > 0 ? <Button icon="flash" label={`Bu aileden ${Math.min(seen, TEST_SIZE)} soru çöz`} onPress={() => startTest('root', root.key)} /> : null}
+      {open ? null : <PremiumCard title="Bu aile abonelikle açılır" text={`Aşağıda aileyi görebilirsin. Kelimelerin nasıl oluştuğu, cümleleri ve dersleri abonelikle açılır. Ücretsiz olarak ${free} açık.`} />}
       <Section title={`${root.words.length} kelimelik aile`} text="Türeyen kelimeler, türedikleri kelimenin altında. Ayrıntı için kelimeye dokun.">
         <Card style={{ gap: 10 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>

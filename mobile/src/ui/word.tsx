@@ -4,6 +4,7 @@ import { Pressable, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { parseFormation } from '@/core/formation';
+import { isWordOpen } from '@/core/access';
 import type { Root, Word } from '@/core/types';
 import { useStore } from '@/data/store';
 
@@ -75,6 +76,7 @@ export const openWord = (word: Word) => router.push({ pathname: '/word/[key]', p
 export function WordRow({ word, depth = 0, note }: { word: Word; depth?: number; note?: string }) {
   const color = useColors();
   const stage = useStore((s) => s.progress[word.key]?.stage);
+  const open = useStore((s) => isWordOpen(s.roots, s.premium, s.progress, word.key));
   return (
     <Pressable accessibilityRole="link" onPress={() => openWord(word)}
       style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 60, paddingVertical: 8, paddingLeft: depth * 18, opacity: pressed ? 0.6 : 1 })}>
@@ -83,7 +85,7 @@ export function WordRow({ word, depth = 0, note }: { word: Word; depth?: number;
         <Lemma word={word} size={20} />
         <Txt variant="soft" numberOfLines={1}>{word.level} · {word.meaningsTr[0]}</Txt>
       </View>
-      {note ? <Txt variant="small">{note}</Txt> : stage === 'learned' ? <LearnedTick /> : <StageDots stage={stage} />}
+      {!open ? <Ionicons name="lock-closed" size={18} color={color.soft} accessibilityLabel="Abonelikle açılır" /> : note ? <Txt variant="small">{note}</Txt> : stage === 'learned' ? <LearnedTick /> : <StageDots stage={stage} />}
       <Ionicons name="chevron-forward" size={18} color={color.soft} />
     </Pressable>
   );

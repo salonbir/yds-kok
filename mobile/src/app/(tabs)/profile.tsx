@@ -1,14 +1,20 @@
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { Pressable, View } from 'react-native';
 
 import { streak } from '@/core/days';
 import type { Stage } from '@/core/types';
+import { SUPPORT_EMAIL } from '@/content/legal';
 import { HAS_SERVER } from '@/data/api';
+import { SELLS } from '@/data/shop';
 import { deleteEverything, sync, useStore } from '@/data/store';
 import { Button, Card, IconBadge, Screen, Section, STAGE, StageDots, Txt, type IconName } from '@/ui/components';
 import { examLabel, longDate } from '@/ui/goal';
+import { openMail } from '@/ui/mail';
 import { confirmDanger, notify } from '@/ui/notify';
+import { openPremium } from '@/ui/premium';
+import { clock } from '@/ui/reminder';
 import { BRAND, font, onDeep, useColors } from '@/ui/theme';
 import { WeekBars } from '@/ui/week';
 
@@ -30,6 +36,9 @@ export default function Profile() {
   const goal = useStore((s) => s.goal);
   const progress = useStore((s) => s.progress);
   const days = useStore((s) => s.days);
+  const premium = useStore((s) => s.premium);
+  const reminder = useStore((s) => s.reminder);
+  const level = useStore((s) => s.level);
   const waiting = useStore((s) => s.waiting);
   const status = useStore((s) => s.sync);
   const [now, setNow] = useState(() => new Date());
@@ -43,7 +52,7 @@ export default function Profile() {
     <Screen>
       <View style={{ gap: 4 }}>
         <Txt variant="title" accessibilityRole="header">Profil</Txt>
-        <Txt variant="soft">Hedefin, ne kadar yol aldığın ve hesabın.</Txt>
+        <Txt variant="soft">Hedefin, ne kadar yol aldığın ve ayarların.</Txt>
       </View>
       <Pressable accessibilityRole="button" accessibilityLabel="Hedefi değiştir" onPress={() => router.push('/goal')}
         style={({ pressed }) => ({ backgroundColor: BRAND, borderRadius: 26, padding: 20, flexDirection: 'row', alignItems: 'center', gap: 14, opacity: pressed ? 0.85 : 1 })}>
@@ -94,25 +103,52 @@ export default function Profile() {
         </Pressable>
       </Section>
 
-      <Section title="Hesabın">
+      <Section title="Ayarlar">
+        <Card style={{ paddingVertical: 6 }}>
+          {SELLS ? <Row icon="star" title="Abonelik" value={premium ? 'Açık' : 'Ücretsiz sürüm'} onPress={openPremium} /> : null}
+          <Row icon="notifications" title="Hatırlatma" value={reminder ? `Her gün ${clock(reminder)}` : 'Kapalı'} onPress={() => router.push('/reminder')} />
+          <Row icon="speedometer" title="Seviye testi" value={level === 'A1' ? 'En baştan' : `${level} seviyesinden`} onPress={() => router.push('/placement')} />
+        </Card>
+      </Section>
+
+      <Section title="Verilerin">
         <Card style={{ gap: 14 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
             <IconBadge name={!HAS_SERVER ? 'phone-portrait' : status === 'failed' ? 'cloud-offline' : 'cloud-done'} />
             <Txt variant="soft" style={{ flex: 1 }}>
-              {!HAS_SERVER ? 'Deneme sürümü: ilerlemen ve gramer notların yalnızca bu telefonda duruyor. İnternet gerekmez.'
+              {!HAS_SERVER ? 'İlerlemen ve gramer notların yalnızca bu telefonda duruyor. Hesap ve internet gerekmez.'
                 : status === 'busy' ? 'Sunucuya gönderiliyor…'
                 : status === 'failed' ? `Sunucuya ulaşılamadı. ${waiting > 0 ? `${waiting} cevap telefonda güvende, bağlantı gelince gönderilecek.` : 'Bağlantı gelince yeniden denenecek.'}`
                 : 'Kelime ilerlemen ve gramer notların sunucuda kayıtlı.'}
             </Txt>
           </View>
           {status === 'failed' ? <Button kind="secondary" label="Şimdi dene" onPress={sync} /> : null}
-          <Txt variant="small">Misafir olarak kullanıyorsun. Uygulamayı silersen ya da telefon değiştirirsen ilerlemen ve notların geri getirilemez.</Txt>
+          <Txt variant="small">{HAS_SERVER ? 'Misafir olarak kullanıyorsun. Uygulamayı silersen ya da telefon değiştirirsen ilerlemen ve notların geri getirilemez.' : 'Uygulamayı silersen ilerlemen de silinir. Yeni telefonuna geçerken eskisinin yedeğinden kurarsan yanında gelir.'}</Txt>
+        </Card>
+      </Section>
+      <Section title="Hakkında">
+        <Card style={{ paddingVertical: 6 }}>
+          {SUPPORT_EMAIL ? <Row icon="mail" title="Bize yaz" onPress={openMail} /> : null}
+          <Row icon="shield-checkmark" title="Gizlilik" onPress={() => router.push({ pathname: '/legal/[page]', params: { page: 'gizlilik' } })} />
+          <Row icon="document-text" title="Kullanım koşulları" onPress={() => router.push({ pathname: '/legal/[page]', params: { page: 'kosullar' } })} />
         </Card>
       </Section>
       <Pressable accessibilityRole="button" onPress={confirmDelete} style={{ minHeight: 48, justifyContent: 'center' }}>
         <Txt variant="strong" style={{ color: color.wrongInk, textAlign: 'center' }}>Verilerimi sil</Txt>
       </Pressable>
     </Screen>
+  );
+}
+
+function Row({ icon, title, value, onPress }: { icon: IconName; title: string; value?: string; onPress: () => void }) {
+  const color = useColors();
+  return (
+    <Pressable accessibilityRole="link" onPress={onPress} style={({ pressed }) => ({ minHeight: 60, flexDirection: 'row', alignItems: 'center', gap: 14, opacity: pressed ? 0.6 : 1 })}>
+      <IconBadge name={icon} />
+      <Txt variant="strong" style={{ flex: 1 }}>{title}</Txt>
+      {value ? <Txt variant="soft">{value}</Txt> : null}
+      <Ionicons name="chevron-forward" size={18} color={color.soft} />
+    </Pressable>
   );
 }
 

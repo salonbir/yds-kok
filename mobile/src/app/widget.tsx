@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Platform, View, type StyleProp, type ViewStyle } from 'react-native';
 
 import { FAMILY_PAGE, widgetFamily, widgetWords, type WidgetWord } from '@/core/widget';
-import { useStore } from '@/data/store';
+import { useSource, useStore } from '@/data/store';
 import { Card, Chip, Screen, Section, Txt } from '@/ui/components';
 import { font, onDeep, rootColor, useColors } from '@/ui/theme';
 
@@ -32,11 +32,12 @@ const STEPS: Record<Phone, { title: string; text: string; steps: string[] }[]> =
 export default function WidgetGuide() {
   const roots = useStore((s) => s.roots);
   const progress = useStore((s) => s.progress);
+  const source = useSource();
   const [now] = useState(() => new Date());
   const [phone, setPhone] = useState<Phone>(Platform.OS === 'android' ? 'android' : 'ios');
   const colorOf = (key: string) => rootColor(roots, key);
-  const words = widgetWords(roots, progress, now, colorOf);
-  const family = widgetFamily(roots, progress, now, colorOf);
+  const words = widgetWords(roots, progress, now, colorOf, source);
+  const family = widgetFamily(roots, progress, now, colorOf, source);
   const started = Object.keys(progress).length > 0;
   return (
     <Screen top={false}>

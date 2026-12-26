@@ -20,7 +20,7 @@ export function DialogHost() {
           <Txt variant="heading" accessibilityRole="header">{open.title}</Txt>
           <Txt variant="soft">{open.text}</Txt>
           <View style={{ gap: 10, marginTop: 10 }}>
-            {action ? <Button kind="danger" label={action.label} onPress={() => { close(); action.onPress(); }} /> : null}
+            {action ? <Button kind={action.harmless ? 'primary' : 'danger'} label={action.label} onPress={() => { close(); action.onPress(); }} /> : null}
             <Button kind="secondary" label={action ? 'Vazgeç' : 'Tamam'} onPress={close} />
           </View>
         </Pressable>

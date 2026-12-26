@@ -3,6 +3,7 @@ import { router } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { Pressable, TextInput, View } from 'react-native';
 
+import { isTopicOpen } from '@/core/access';
 import {
   isLearned, markedParts, NOTE_LIMIT, noteOf, plain, topicScore,
   type GrammarCard, type GrammarQuestion, type GrammarTopic,
@@ -26,6 +27,7 @@ export function TopicRow({ topic }: { topic: GrammarTopic }) {
   const color = useColors();
   const mine = useStore((s) => s.myGrammar);
   const learned = isLearned(mine, topic);
+  const open = useStore((s) => isTopicOpen(s.grammar, s.premium, topic.key));
   const hasNote = topic.cards.some((card) => noteOf(mine, card.key) !== '');
   const { answered, right } = topicScore(mine, topic);
   return (
@@ -36,7 +38,8 @@ export function TopicRow({ topic }: { topic: GrammarTopic }) {
           <Txt variant="soft">{topic.summaryTr}</Txt>
           <Txt variant="small">{topic.cards.length} kart, {answered > 0 ? `${answered} soruda ${right} doğru` : `${topic.questions.length} soru`}{hasNote ? ', notun var' : ''}</Txt>
         </View>
-        {learned ? <LearnedTick size={28} /> : <Ionicons name="chevron-forward" size={20} color={color.soft} />}
+        {learned ? <LearnedTick size={28} /> : open ? <Ionicons name="chevron-forward" size={20} color={color.soft} />
+          : <Ionicons name="lock-closed" size={20} color={color.soft} accessibilityLabel="Abonelikle açılır" />}
       </Card>
     </Pressable>
   );

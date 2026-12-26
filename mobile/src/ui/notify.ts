@@ -1,4 +1,4 @@
-type Dialog = { title: string; text: string; action?: { label: string; onPress: () => void } };
+type Dialog = { title: string; text: string; action?: { label: string; onPress: () => void; harmless?: true } };
 
 // Kept apart from the component that draws it: the sound code asks for dialogs, and the buttons use the sound code.
 let dialog: Dialog | null = null;
@@ -15,3 +15,5 @@ export const currentDialog = () => dialog;
 
 export const notify = (title: string, text: string): void => showDialog({ title, text });
 export const confirmDanger = (title: string, text: string, label: string, onPress: () => void): void => showDialog({ title, text, action: { label, onPress } });
+/** Like confirmDanger, for something that can do no harm. */
+export const confirmAction = (title: string, text: string, label: string, onPress: () => void): void => showDialog({ title, text, action: { label, onPress, harmless: true } });

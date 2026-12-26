@@ -134,7 +134,7 @@ export function MatchStep({ words, header }: { words: Word[]; header: React.Reac
   );
 }
 
-const Prompt = ({ question }: { question: Question }) => (
+export const Prompt = ({ question }: { question: Question }) => (
   <Card style={{ gap: 6 }}>
     <Txt variant="small">Boşluğa hangisi gelmeli?</Txt>
     <Txt variant="reading" accessibilityLanguage="en" style={{ fontSize: 20, lineHeight: 31 }}>{question.prompt}</Txt>

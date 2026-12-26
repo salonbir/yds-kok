@@ -3,10 +3,11 @@ import { View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { applyAnswer } from '@/core/progress';
-import type { Goal, ProgressMap } from '@/core/types';
-import { setGoal } from '@/data/store';
+import type { Goal, Level, ProgressMap } from '@/core/types';
+import { setGoal, setLevel } from '@/data/store';
 import { Button, Lemma, Screen, Txt } from '@/ui/components';
 import { ExamPicker } from '@/ui/goal';
+import { PlacementTest } from '@/ui/placement';
 import { BRAND } from '@/ui/theme';
 import { FamilyTree } from '@/ui/tree';
 
@@ -38,10 +39,31 @@ export default function Onboarding() {
       </Screen>
     );
   }
+  // The goal is set last: it closes these pages.
+  const start = (level: Level) => {
+    if (!exam) return;
+    setLevel(level);
+    setGoal(exam);
+  };
+  if (page === 3) return <PlacementTest leave={null} doneLabel="İlk dersi hazırla" onDone={start} />;
+  if (page === 2) {
+    return (
+      <Screen footer={(
+        <View style={{ gap: 10 }}>
+          <Button label="Seviyemi ölç" onPress={() => setPage(3)} />
+          <Button label="En baştan başla" kind="secondary" onPress={() => start('A1')} />
+        </View>
+      )}>
+        <Txt variant="title">Nereden başlayalım?</Txt>
+        <Txt variant="soft" style={{ fontSize: 17, lineHeight: 26 }}>En çok 12 soruyla seviyeni bulayım. Zaten bildiğin kolay kelimelerle vakit kaybetme.</Txt>
+        <Txt variant="soft">İngilizceye yeni başlıyorsan ölçmeden, en baştan başlayabilirsin.</Txt>
+      </Screen>
+    );
+  }
   return (
     <Screen footer={(
       <View style={{ gap: 10 }}>
-        <Button label="İlk dersi hazırla" disabled={!exam} onPress={() => { if (exam) setGoal(exam); }} />
+        <Button label="Devam" disabled={!exam} onPress={() => setPage(2)} />
         <Button label="Geri" kind="secondary" onPress={() => setPage(0)} />
       </View>
     )}>

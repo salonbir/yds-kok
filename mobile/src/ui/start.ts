@@ -2,7 +2,7 @@ import { router } from 'expo-router';
 
 import { dailySession, isHalfway, testSession, type TestKind } from '@/core/session';
 import type { Root } from '@/core/types';
-import { getState, saveSession } from '@/data/store';
+import { getState, saveSession, sourceOf } from '@/data/store';
 
 /** The one name of a test, the same on the test page, during the test and in the results. */
 export const testName = (kind: TestKind, rootKey: string | undefined, roots: Root[]) =>
@@ -10,8 +10,8 @@ export const testName = (kind: TestKind, rootKey: string | undefined, roots: Roo
 
 /** Prepares the next lesson. There is no limit to how many can be done in a day. */
 export function newLesson(): boolean {
-  const { roots, progress } = getState();
-  const next = dailySession(roots, progress, Date.now());
+  const state = getState();
+  const next = dailySession(state.roots, state.progress, Date.now(), Math.random, sourceOf(state));
   if (next) saveSession(next);
   return next !== null;
 }
