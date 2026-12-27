@@ -1,6 +1,6 @@
 import { Platform } from 'react-native';
 
-import type { StorePlan } from '@/core/plans';
+import type { MyPlan, StorePlan } from '@/core/plans';
 
 // Everything that talks to the store. The iPhone has the real one in shop.ios.ts. The web version is only used
 // while developing and has a pretend store there. Android has no subscriptions in Google Play yet, so nothing is
@@ -8,7 +8,7 @@ import type { StorePlan } from '@/core/plans';
 
 export const SELLS: boolean = Platform.OS === 'web';
 
-let bought = false;
+let bought: string | null = null;
 export async function loadPlans(): Promise<StorePlan[]> {
   if (!__DEV__) return [];
   const plan = (id: string, price: number, trialDays: number) => ({ id: `com.ydskok.app.${id}`, price, currency: 'TRY', displayPrice: `₺${price},00`, trialDays });
@@ -16,13 +16,17 @@ export async function loadPlans(): Promise<StorePlan[]> {
 }
 
 export type Bought = 'bought' | 'cancelled' | 'waiting';
-export async function buy(_id: string): Promise<Bought> {
-  bought = __DEV__;
+export async function buy(id: string): Promise<Bought> {
+  bought = __DEV__ ? id : null;
   return bought ? 'bought' : 'cancelled';
 }
 
-/** Until when the subscription runs, in milliseconds, or null without one. Throws if the store cannot be asked. */
-export const paidUntil = async (): Promise<number | null> => (bought ? Date.now() + 3_600_000 : null);
+export type Paid = { plan: MyPlan; until: number };
+/** The running subscription and until when it opens everything, or null without one. Throws if the store cannot be asked. */
+export async function paid(): Promise<Paid | null> {
+  const until = Date.now() + 3_600_000;
+  return bought ? { plan: { id: bought, endsAt: until, renews: true, next: null }, until } : null;
+}
 export async function restore(): Promise<void> {}
 export async function manage(): Promise<void> {}
 /** Calls back when a purchase arrives by itself: a renewal, or one a parent has approved. */

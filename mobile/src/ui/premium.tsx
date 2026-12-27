@@ -2,9 +2,23 @@ import { router } from 'expo-router';
 import { View } from 'react-native';
 
 import { FREE_CATEGORIES, FREE_ROOTS } from '@/core/access';
+import { dayKey } from '@/core/days';
+import { planName, planNote } from '@/core/plans';
 import { useStore } from '@/data/store';
 
 import { Button, Card, IconBadge, Txt } from './components';
+import { longDate } from './goal';
+
+/** The user's plan in words: its name, and when it renews, changes or ends. */
+export function useMyPlan(): { name: string; note: string | null } | null {
+  const premium = useStore((s) => s.premium);
+  const plan = useStore((s) => s.plan);
+  if (!premium) return null;
+  return {
+    name: (plan && planName(plan.id)) ?? 'Açık',
+    note: plan && planNote(plan, (at) => longDate(dayKey(new Date(at)))),
+  };
+}
 
 export const openPremium = () => router.push('/premium');
 

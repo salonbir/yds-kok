@@ -10,13 +10,14 @@ import {
   type GrammarCategory, type GrammarQuestion, type MyGrammar,
 } from '@/core/grammar';
 import { withQueue } from '@/core/progress';
+import type { MyPlan } from '@/core/plans';
 import type { ReminderTime } from '@/core/reminder';
 import { advance, allWords, isPlayable, slotOf, stepBack, type Session, type Slot, type Source, type TestKind } from '@/core/session';
 import { ApiError, syncOnce, type LocalData } from '@/core/sync';
 import type { Goal, Level, ProgressMap, Question, QueuedAnswer, Root } from '@/core/types';
 
 import { api, deleteAccount, fetchGrammar, fetchRoots, HAS_SERVER } from './api';
-import { SELLS } from './shop';
+import { SELLS, type Paid } from './shop';
 import { keys, read, remove, write } from './storage';
 import { getToken, setToken } from './token';
 
@@ -44,6 +45,8 @@ export type State = {
   reminder: ReminderTime | null | undefined;
   /** True while everything is open. */
   premium: boolean;
+  /** The running subscription as the store last described it. */
+  plan: MyPlan | null;
 };
 
 const rows: Rows = { keys, read, write, remove };
@@ -53,6 +56,7 @@ if (HAS_SERVER) queue = unpack(rows);
 else ({ progress: serverProgress, queue } = loadPacked(rows, serverProgress));
 /** Until when the store last said the subscription runs, so everything stays open without a connection. */
 const PREMIUM = 'premium-until';
+const PLAN = 'premium-plan';
 let state: State = load();
 
 function readSession(slot: Slot, roots: Root[]): Session | null {
@@ -79,6 +83,7 @@ function load(): State {
     level: read<Level>('level', 'A1'),
     reminder: read<ReminderTime | null | undefined>('reminder', undefined),
     premium: !SELLS || read<number>(PREMIUM, 0) > Date.now(),
+    plan: read<MyPlan | null>(PLAN, null),
   };
 }
 
@@ -120,11 +125,15 @@ export function setReminder(reminder: ReminderTime | null): void {
   set({ reminder });
 }
 
-export function setPremiumUntil(until: number | null): void {
-  if (until === null) remove(PREMIUM);
-  else write(PREMIUM, until);
-  const premium = !SELLS || (until ?? 0) > Date.now();
-  if (premium !== state.premium) set({ premium });
+export function setPaid(paid: Paid | null): void {
+  if (paid) {
+    write(PREMIUM, paid.until);
+    write(PLAN, paid.plan);
+  } else {
+    remove(PREMIUM);
+    remove(PLAN);
+  }
+  set({ premium: !SELLS || (paid?.until ?? 0) > Date.now(), plan: paid?.plan ?? null });
 }
 
 function progressChanged() {
@@ -319,7 +328,7 @@ export function deleteEverything(): Promise<void> {
     }
     await setToken(null);
     // The subscription belongs to the Apple account, not to what is deleted here.
-    keys('').filter((key) => key !== 'roots' && key !== 'grammar' && key !== PREMIUM).forEach(remove);
+    keys('').filter((key) => key !== 'roots' && key !== 'grammar' && key !== PREMIUM && key !== PLAN).forEach(remove);
     serverProgress = {};
     queue = [];
     set({ ...load(), roots: state.roots, grammar: state.grammar });

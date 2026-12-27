@@ -13,7 +13,7 @@ import { Button, Card, IconBadge, Screen, Section, STAGE, StageDots, Txt, type I
 import { examLabel, longDate } from '@/ui/goal';
 import { openMail } from '@/ui/mail';
 import { confirmDanger, notify } from '@/ui/notify';
-import { openPremium } from '@/ui/premium';
+import { openPremium, useMyPlan } from '@/ui/premium';
 import { clock } from '@/ui/reminder';
 import { BRAND, font, onDeep, useColors } from '@/ui/theme';
 import { WeekBars } from '@/ui/week';
@@ -36,7 +36,7 @@ export default function Profile() {
   const goal = useStore((s) => s.goal);
   const progress = useStore((s) => s.progress);
   const days = useStore((s) => s.days);
-  const premium = useStore((s) => s.premium);
+  const plan = useMyPlan();
   const reminder = useStore((s) => s.reminder);
   const level = useStore((s) => s.level);
   const waiting = useStore((s) => s.waiting);
@@ -105,7 +105,7 @@ export default function Profile() {
 
       <Section title="Ayarlar">
         <Card style={{ paddingVertical: 6 }}>
-          {SELLS ? <Row icon="star" title="Abonelik" value={premium ? 'Açık' : 'Ücretsiz sürüm'} onPress={openPremium} /> : null}
+          {SELLS ? <Row icon="star" title="Abonelik" value={plan?.name ?? 'Ücretsiz sürüm'} detail={plan?.note} onPress={openPremium} /> : null}
           <Row icon="notifications" title="Hatırlatma" value={reminder ? `Her gün ${clock(reminder)}` : 'Kapalı'} onPress={() => router.push('/reminder')} />
           <Row icon="speedometer" title="Seviye testi" value={level === 'A1' ? 'En baştan' : `${level} seviyesinden`} onPress={() => router.push('/placement')} />
         </Card>
@@ -140,12 +140,15 @@ export default function Profile() {
   );
 }
 
-function Row({ icon, title, value, onPress }: { icon: IconName; title: string; value?: string; onPress: () => void }) {
+function Row({ icon, title, value, detail, onPress }: { icon: IconName; title: string; value?: string; detail?: string | null; onPress: () => void }) {
   const color = useColors();
   return (
     <Pressable accessibilityRole="link" onPress={onPress} style={({ pressed }) => ({ minHeight: 60, flexDirection: 'row', alignItems: 'center', gap: 14, opacity: pressed ? 0.6 : 1 })}>
       <IconBadge name={icon} />
-      <Txt variant="strong" style={{ flex: 1 }}>{title}</Txt>
+      <View style={{ flex: 1, paddingVertical: 8 }}>
+        <Txt variant="strong">{title}</Txt>
+        {detail ? <Txt variant="small">{detail}</Txt> : null}
+      </View>
       {value ? <Txt variant="soft">{value}</Txt> : null}
       <Ionicons name="chevron-forward" size={18} color={color.soft} />
     </Pressable>

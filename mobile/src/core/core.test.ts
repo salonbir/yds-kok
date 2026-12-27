@@ -6,7 +6,7 @@ import { test } from 'node:test';
 import { FREE_ROOTS, isRootOpen, isTopicOpen, isWordOpen, openRoots } from './access.ts';
 import { ARCHIVE_FROM, loadPacked, QUEUE, unpack, type Rows } from './archive.ts';
 import { answerPlacement, placementQuestion, startPlacement } from './placement.ts';
-import { PLANS, shownPlans } from './plans.ts';
+import { currentPlan, planName, planNote, PLANS, shownPlans, type ActivePlan } from './plans.ts';
 import { planReminders, REMINDER_DAYS } from './reminder.ts';
 import { dayKey, daysUntil, streak, type Days } from './days.ts';
 import { applyAnswer, isOpenMistake, withQueue } from './progress.ts';
@@ -608,4 +608,33 @@ test('plans are shown in order with an honest saving', () => {
   assert.equal(shown[0].perMonth, null);
   assert.match(shown[1].perMonth!, /50,00/);
   assert.equal(shownPlans([plan(half, 299.99)])[0].saving, 0);
+});
+
+test('the plan follows every change made in the store', () => {
+  const now = Date.UTC(2027, 0, 10);
+  const day = 86_400_000;
+  const [month, half, year] = PLANS.map((item) => item.id);
+  const sub = (productId: string, days: number, willAutoRenew = true, pendingUpgradeProductId: string | null = null, isActive = true): ActivePlan =>
+    ({ productId, isActive, expirationDateIOS: now + days * day, renewalInfoIOS: { willAutoRenew, pendingUpgradeProductId } });
+  const seen = (...subscriptions: ActivePlan[]) => {
+    const found = currentPlan(subscriptions, now);
+    return found && [planName(found.plan.id), planNote(found.plan, (at) => `${(at - now) / day}. gün`), (found.until - now) / day];
+  };
+  assert.equal(seen(), null);
+  assert.deepEqual(seen(sub(month, 30)), ['Aylık', '30. gün tarihinde yenilenecek.', 30]);
+  // A longer plan starts at once, whatever order the store lists the two in.
+  const longer = ['Yıllık', '365. gün tarihinde yenilenecek.', 365];
+  assert.deepEqual(seen(sub(month, 20), sub(year, 365)), longer);
+  assert.deepEqual(seen(sub(year, 365), sub(month, 20)), longer);
+  // A shorter one waits for the end of the paid time.
+  assert.deepEqual(seen(sub(year, 200, true, month)), ['Yıllık', '200. gün tarihinde aylık plana geçecek.', 200]);
+  assert.deepEqual(seen(sub(half, 90, true, half)), ['6 aylık', '90. gün tarihinde yenilenecek.', 90]);
+  // Cancelled: open until the end of the paid time, even if a change was waiting.
+  assert.deepEqual(seen(sub(half, 90, false, month)), ['6 aylık', 'Yenilenmeyecek. 90. gün tarihine kadar açık.', 90]);
+  assert.deepEqual(seen({ productId: month, isActive: true, expirationDateIOS: now + 5 * day }), ['Aylık', '5. gün tarihine kadar açık.', 5]);
+  // Ended or refunded, and then bought again.
+  assert.equal(seen(sub(month, -1, false, null, false)), null);
+  assert.deepEqual(seen(sub(year, -1, false, null, false), sub(month, 30)), ['Aylık', '30. gün tarihinde yenilenecek.', 30]);
+  // Apple keeps it open while it retries a payment.
+  assert.deepEqual(seen(sub(month, -2)), ['Aylık', null, 1]);
 });

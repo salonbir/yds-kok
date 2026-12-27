@@ -4,14 +4,13 @@ import {
   type ProductSubscriptionIOS, type Purchase,
 } from 'expo-iap';
 
-import { PLANS, type StorePlan } from '@/core/plans';
+import { currentPlan, PLANS, type StorePlan } from '@/core/plans';
 
-import type { Bought } from './shop';
+import type { Bought, Paid } from './shop';
 
 export const SELLS: boolean = true;
 
 const IDS = PLANS.map((plan) => plan.id as string);
-const DAY = 86_400_000;
 const UNIT_DAYS = { day: 1, week: 7, month: 30, year: 365, unknown: 0 };
 
 let arrived: () => Promise<void> = async () => undefined;
@@ -79,12 +78,9 @@ export async function buy(id: string): Promise<Bought> {
   });
 }
 
-export async function paidUntil(): Promise<number | null> {
+export async function paid(): Promise<Paid | null> {
   await connect();
-  const active = (await getActiveSubscriptions(IDS)).filter((subscription) => subscription.isActive);
-  if (active.length === 0) return null;
-  // Active after its end date means a payment problem Apple is still solving; look again tomorrow.
-  return Math.max(Date.now() + DAY, ...active.map((subscription) => subscription.expirationDateIOS ?? 0));
+  return currentPlan(await getActiveSubscriptions(IDS), Date.now());
 }
 
 export async function restore(): Promise<void> {

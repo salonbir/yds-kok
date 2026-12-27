@@ -7,12 +7,12 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { allTopics } from '@/core/grammar';
 import { shownPlans, type ShownPlan } from '@/core/plans';
 import { allWords } from '@/core/session';
-import { refreshPremium, restorePremium } from '@/data/premium';
-import { buy, loadPlans, manage } from '@/data/shop';
+import { checkPremium, managePremium, refreshPremium, restorePremium } from '@/data/premium';
+import { buy, loadPlans } from '@/data/shop';
 import { useStore } from '@/data/store';
 import { Button, Card, RoundButton, Screen, Txt, type IconName } from '@/ui/components';
 import { notify } from '@/ui/notify';
-import { useFreePart } from '@/ui/premium';
+import { useFreePart, useMyPlan } from '@/ui/premium';
 import { BRAND, font, onDeep, useColors } from '@/ui/theme';
 
 const back = () => (router.canGoBack() ? router.back() : router.replace('/'));
@@ -41,9 +41,25 @@ export default function Premium() {
         </View>
       </View>
     )}>
-      {premium ? <Button kind="secondary" label="Aboneliğimi yönet" onPress={() => void manage().catch(() => notify('Açılamadı', 'Telefonunda Ayarlar, adın, Abonelikler yolunu izleyebilirsin.'))} /> : <Offer />}
+      {premium ? <Mine /> : <Offer />}
       <Links restoring={!premium} />
     </Screen>
+  );
+}
+
+function Mine() {
+  const plan = useMyPlan();
+  useEffect(checkPremium, []);
+  return (
+    <>
+      <Card style={{ gap: 4 }}>
+        <Txt variant="soft">Planın</Txt>
+        <Txt variant="heading">{plan?.name}</Txt>
+        {plan?.note ? <Txt>{plan.note}</Txt> : null}
+      </Card>
+      <Button kind="secondary" label="Planımı değiştir ya da iptal et" onPress={() => void managePremium().catch(() => notify('Açılamadı', 'Telefonunda Ayarlar, adın, Abonelikler yolunu izleyebilirsin.'))} />
+      <Txt variant="small" style={{ textAlign: 'center' }}>Daha uzun plana geçersen hemen başlar, eski planından kalan günlerin ücretini Apple iade eder. Daha kısa plana geçersen şimdiki dönemin bitince başlar.</Txt>
+    </>
   );
 }
 
