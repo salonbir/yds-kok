@@ -1,0 +1,638 @@
+{
+  "key": "equ",
+  "form": "equ",
+  "meaningTr": "eşit",
+  "origin": "Latince aequus: eşit, düz, adil",
+  "order": 52,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "frequent",
+      "reasonTr": "Latince frequens (sık, kalabalık) kelimesinden gelir."
+    },
+    {
+      "word": "sequel",
+      "reasonTr": "Latince sequi (izlemek) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "equal-adjective",
+      "lemma": "equal",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "equ",
+      "formationTr": "equ (eşit) + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "eşit"
+      ],
+      "examples": [
+        {
+          "en": "All citizens are equal before the law.",
+          "tr": "Bütün yurttaşlar yasa önünde eşittir."
+        },
+        {
+          "en": "Cut the cake into eight equal pieces.",
+          "tr": "Pastayı sekiz eşit parçaya böl."
+        }
+      ],
+      "questions": [
+        {
+          "key": "equal-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Men and women should receive ____ pay for the same work.",
+          "options": [
+            "vital",
+            "loyal",
+            "rural",
+            "equal",
+            "royal"
+          ],
+          "answer": "equal",
+          "explanationTr": "Aynı işe 'eşit' ücret verilmelidir."
+        },
+        {
+          "key": "equal-adjective-q2",
+          "type": "preposition",
+          "prompt": "One metre is equal ____ one hundred centimetres.",
+          "options": [
+            "by",
+            "at",
+            "from",
+            "of",
+            "to"
+          ],
+          "answer": "to",
+          "explanationTr": "'equal to something': bir şeye eşit. Bu sıfat to ile kullanılır."
+        },
+        {
+          "key": "equal-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The two teams are of ____ strength, so nobody can guess who will win.",
+          "options": [
+            "rival",
+            "loyal",
+            "legal",
+            "equal",
+            "royal"
+          ],
+          "answer": "equal",
+          "explanationTr": "Kazanan kestirilemiyorsa güçler 'eşit'tir."
+        }
+      ]
+    },
+    {
+      "key": "equally-adverb",
+      "lemma": "equally",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "equal-adjective",
+      "highlight": "equ",
+      "formationTr": "equal (eşit) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "eşit olarak",
+        "aynı derecede"
+      ],
+      "examples": [
+        {
+          "en": "They divided the money equally.",
+          "tr": "Parayı eşit olarak böldüler."
+        },
+        {
+          "en": "Both methods are equally effective.",
+          "tr": "İki yöntem de aynı derecede etkilidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "equally-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The land was divided ____ among his four children, and each received ten hectares.",
+          "options": [
+            "equally",
+            "really",
+            "locally",
+            "loyally",
+            "rarely"
+          ],
+          "answer": "equally",
+          "explanationTr": "Her çocuk on hektar aldıysa toprak 'eşit' bölünmüştür."
+        },
+        {
+          "key": "equally-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The two sisters are ____ talented; I cannot say who sings better.",
+          "options": [
+            "legally",
+            "rarely",
+            "hardly",
+            "equally",
+            "loyally"
+          ],
+          "answer": "equally",
+          "explanationTr": "Hangisinin iyi olduğu söylenemiyorsa 'aynı derecede' yeteneklidirler."
+        },
+        {
+          "key": "equally-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "A good teacher treats all students ____ and has no favourites.",
+          "options": [
+            "barely",
+            "hardly",
+            "rarely",
+            "nearly",
+            "equally"
+          ],
+          "answer": "equally",
+          "explanationTr": "Kayırma yoksa herkese 'eşit' davranılır."
+        }
+      ]
+    },
+    {
+      "key": "equality-noun",
+      "lemma": "equality",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "equal-adjective",
+      "highlight": "equ",
+      "formationTr": "equal (eşit) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "eşitlik"
+      ],
+      "examples": [
+        {
+          "en": "Women fought for equality.",
+          "tr": "Kadınlar eşitlik için savaştı."
+        },
+        {
+          "en": "The law promotes racial equality.",
+          "tr": "Yasa ırklar arası eşitliği destekler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "equality-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The movement demanded ____ between men and women in education and work.",
+          "options": [
+            "activity",
+            "equality",
+            "electricity",
+            "quantity",
+            "publicity"
+          ],
+          "answer": "equality",
+          "explanationTr": "Hareket kadın erkek 'eşitliği' istemiştir."
+        },
+        {
+          "key": "equality-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Everyone has the same rights in a society based on ____.",
+          "options": [
+            "captivity",
+            "quantity",
+            "equality",
+            "cruelty",
+            "anxiety"
+          ],
+          "answer": "equality",
+          "explanationTr": "Herkesin aynı hakka sahip olması 'eşitlik'tir."
+        },
+        {
+          "key": "equality-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Although the law promises ____, some groups are still treated unfairly.",
+          "options": [
+            "anxiety",
+            "activity",
+            "equality",
+            "cruelty",
+            "quantity"
+          ],
+          "answer": "equality",
+          "explanationTr": "Although karşıtlık kurar: yasa 'eşitlik' vaat eder, uygulama haksızdır."
+        }
+      ]
+    },
+    {
+      "key": "inequality-noun",
+      "lemma": "inequality",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "equality-noun",
+      "highlight": "equ",
+      "formationTr": "in- (değil) + equality (eşitlik)",
+      "literalTr": null,
+      "meaningsTr": [
+        "eşitsizlik"
+      ],
+      "examples": [
+        {
+          "en": "Inequality between rich and poor is growing.",
+          "tr": "Zengin ile yoksul arasındaki eşitsizlik büyüyor."
+        },
+        {
+          "en": "Education can reduce social inequality.",
+          "tr": "Eğitim toplumsal eşitsizliği azaltabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inequality-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The gap between rich and poor shows the ____ in the country.",
+          "options": [
+            "immunity",
+            "inability",
+            "identity",
+            "inequality",
+            "intensity"
+          ],
+          "answer": "inequality",
+          "explanationTr": "Zengin yoksul uçurumu 'eşitsizliği' gösterir."
+        },
+        {
+          "key": "inequality-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The tax was designed to reduce ____ by taking more from those who earn more.",
+          "options": [
+            "identity",
+            "immunity",
+            "inability",
+            "intensity",
+            "inequality"
+          ],
+          "answer": "inequality",
+          "explanationTr": "Çok kazanandan çok almak 'eşitsizliği' azaltır."
+        },
+        {
+          "key": "inequality-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Gender ____ is clear in this company: all the managers are men.",
+          "options": [
+            "inequality",
+            "immunity",
+            "inability",
+            "infinity",
+            "publicity"
+          ],
+          "answer": "inequality",
+          "explanationTr": "Bütün yöneticiler erkekse cinsiyet 'eşitsizliği' vardır."
+        }
+      ]
+    },
+    {
+      "key": "equation-noun",
+      "lemma": "equation",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "equ",
+      "formationTr": "equ (eşit) + -ation (isim yapar)",
+      "literalTr": "eşitleme",
+      "meaningsTr": [
+        "denklem"
+      ],
+      "examples": [
+        {
+          "en": "Solve the following equation.",
+          "tr": "Aşağıdaki denklemi çözün."
+        },
+        {
+          "en": "Einstein's equation changed physics.",
+          "tr": "Einstein'ın denklemi fiziği değiştirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "equation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The students had to solve a difficult ____ in the maths exam.",
+          "options": [
+            "education",
+            "location",
+            "vacation",
+            "equation",
+            "vocation"
+          ],
+          "answer": "equation",
+          "explanationTr": "Matematikte çözülen şey 'denklem'dir."
+        },
+        {
+          "key": "equation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "In the ____ \"x + 3 = 5\", the value of x is 2.",
+          "options": [
+            "occupation",
+            "election",
+            "education",
+            "equation",
+            "location"
+          ],
+          "answer": "equation",
+          "explanationTr": "x + 3 = 5 bir 'denklem'dir."
+        },
+        {
+          "key": "equation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Physicists use mathematical ____ to describe how objects move.",
+          "options": [
+            "equations",
+            "occasions",
+            "educations",
+            "vacations",
+            "elections"
+          ],
+          "answer": "equations",
+          "explanationTr": "Fizikçiler hareketi 'denklemlerle' anlatır."
+        }
+      ]
+    },
+    {
+      "key": "equate-verb",
+      "lemma": "equate",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "equ",
+      "formationTr": "equ (eşit) + -ate (fiil yapar)",
+      "literalTr": "eşit kılmak",
+      "meaningsTr": [
+        "eşit saymak, bir tutmak"
+      ],
+      "examples": [
+        {
+          "en": "Do not equate money with happiness.",
+          "tr": "Parayı mutlulukla bir tutma."
+        },
+        {
+          "en": "Some people equate silence with weakness.",
+          "tr": "Bazıları sessizliği zayıflıkla bir tutar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "equate-verb-q1",
+          "type": "preposition",
+          "prompt": "Many people equate success ____ wealth, but the two are not the same.",
+          "options": [
+            "by",
+            "of",
+            "with",
+            "at",
+            "from"
+          ],
+          "answer": "with",
+          "explanationTr": "'equate A with B': A'yı B ile bir tutmak. Bu fiil with ile kullanılır."
+        },
+        {
+          "key": "equate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "It is wrong to ____ a person's value with the amount of money they earn.",
+          "options": [
+            "elevate",
+            "educate",
+            "evacuate",
+            "evaporate",
+            "equate"
+          ],
+          "answer": "equate",
+          "explanationTr": "Değeri kazançla 'bir tutmak' yanlıştır."
+        },
+        {
+          "key": "equate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "In some cultures, being thin is ____ with being beautiful.",
+          "options": [
+            "educated",
+            "evacuated",
+            "elevated",
+            "equated",
+            "evaporated"
+          ],
+          "answer": "equated",
+          "explanationTr": "Bazı kültürlerde zayıflık güzellikle 'bir tutulur'."
+        }
+      ]
+    },
+    {
+      "key": "adequate-adjective",
+      "lemma": "adequate",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "equ",
+      "formationTr": "ad- (-e) + equ (eşit) + -ate (sıfat yapar)",
+      "literalTr": "ihtiyaca eşit",
+      "meaningsTr": [
+        "yeterli"
+      ],
+      "examples": [
+        {
+          "en": "The hospital does not have adequate equipment.",
+          "tr": "Hastanenin yeterli donanımı yok."
+        },
+        {
+          "en": "Their diet is adequate but boring.",
+          "tr": "Beslenmeleri yeterli ama sıkıcı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "adequate-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Without ____ sleep, the brain cannot work well.",
+          "options": [
+            "separate",
+            "accurate",
+            "adequate",
+            "delicate",
+            "private"
+          ],
+          "answer": "adequate",
+          "explanationTr": "Beyin 'yeterli' uyku olmadan iyi çalışmaz."
+        },
+        {
+          "key": "adequate-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The food was not ____ for so many people, and some went hungry.",
+          "options": [
+            "private",
+            "separate",
+            "desperate",
+            "accurate",
+            "adequate"
+          ],
+          "answer": "adequate",
+          "explanationTr": "Aç kalanlar varsa yemek 'yeterli' değildir."
+        },
+        {
+          "key": "adequate-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Climbers must take ____ clothing, as the weather can change suddenly.",
+          "options": [
+            "fortunate",
+            "accurate",
+            "desperate",
+            "intimate",
+            "adequate"
+          ],
+          "answer": "adequate",
+          "explanationTr": "Dağcının 'yeterli, uygun' giysisi olmalıdır."
+        }
+      ]
+    },
+    {
+      "key": "adequately-adverb",
+      "lemma": "adequately",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "adequate-adjective",
+      "highlight": "equ",
+      "formationTr": "adequate (yeterli) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yeterince"
+      ],
+      "examples": [
+        {
+          "en": "The workers were not adequately trained.",
+          "tr": "İşçiler yeterince eğitilmemişti."
+        },
+        {
+          "en": "She was adequately dressed for the cold.",
+          "tr": "Soğuğa karşı yeterince giyinmişti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "adequately-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The accident happened because the staff had not been ____ trained.",
+          "options": [
+            "adequately",
+            "ultimately",
+            "accidentally",
+            "desperately",
+            "fortunately"
+          ],
+          "answer": "adequately",
+          "explanationTr": "Kaza, çalışanlar 'yeterince' eğitilmediği için olmuştur."
+        },
+        {
+          "key": "adequately-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "Nurses complain that they are not ____ paid for such difficult work.",
+          "options": [
+            "intimately",
+            "desperately",
+            "adequately",
+            "ultimately",
+            "accidentally"
+          ],
+          "answer": "adequately",
+          "explanationTr": "Hemşireler 'yeterince' ücret almadıklarını söyler."
+        },
+        {
+          "key": "adequately-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "If the meat is not ____ cooked, it may make you ill.",
+          "options": [
+            "desperately",
+            "intimately",
+            "adequately",
+            "fortunately",
+            "ultimately"
+          ],
+          "answer": "adequately",
+          "explanationTr": "'Yeterince' pişmeyen et hasta edebilir."
+        }
+      ]
+    },
+    {
+      "key": "inadequate-adjective",
+      "lemma": "inadequate",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "adequate-adjective",
+      "highlight": "equ",
+      "formationTr": "in- (değil) + adequate (yeterli)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yetersiz"
+      ],
+      "examples": [
+        {
+          "en": "The heating system is inadequate for this house.",
+          "tr": "Isıtma sistemi bu ev için yetersiz."
+        },
+        {
+          "en": "He felt inadequate beside his clever brother.",
+          "tr": "Zeki kardeşinin yanında kendini yetersiz hissediyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inadequate-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The old bridge is ____ for the heavy traffic of today.",
+          "options": [
+            "intact",
+            "intimate",
+            "infinite",
+            "inaccurate",
+            "inadequate"
+          ],
+          "answer": "inadequate",
+          "explanationTr": "Eski köprü bugünkü trafik için 'yetersiz'dir."
+        },
+        {
+          "key": "inadequate-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Many children fall ill because of ____ food and dirty water.",
+          "options": [
+            "intimate",
+            "infinite",
+            "inaccurate",
+            "inadequate",
+            "intelligent"
+          ],
+          "answer": "inadequate",
+          "explanationTr": "Hastalığın nedeni 'yetersiz' besindir."
+        },
+        {
+          "key": "inadequate-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The report blamed the fire on ____ safety measures: there was not a single alarm.",
+          "options": [
+            "intelligent",
+            "intimate",
+            "inadequate",
+            "innocent",
+            "infinite"
+          ],
+          "answer": "inadequate",
+          "explanationTr": "Tek alarm yoksa önlemler 'yetersiz'dir."
+        }
+      ]
+    }
+  ]
+}

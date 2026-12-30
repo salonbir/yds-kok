@@ -1,0 +1,706 @@
+{
+  "key": "fus",
+  "form": "fus / fund",
+  "meaningTr": "dökmek, eritmek",
+  "origin": "Latince fundere (fus-): dökmek, eritip akıtmak",
+  "order": 57,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "fundamental",
+      "reasonTr": "Latince fundus (dip, temel) kelimesinden gelir."
+    },
+    {
+      "word": "refuge",
+      "reasonTr": "Latince fugere (kaçmak) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "confuse-verb",
+      "lemma": "confuse",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fus",
+      "formationTr": "con- (birlikte) + fus (dökmek) + -e",
+      "literalTr": "birbirine dökmek",
+      "meaningsTr": [
+        "kafasını karıştırmak",
+        "karıştırmak"
+      ],
+      "examples": [
+        {
+          "en": "The signs confused the drivers.",
+          "tr": "Tabelalar sürücülerin kafasını karıştırdı."
+        },
+        {
+          "en": "I always confuse the two brothers.",
+          "tr": "İki kardeşi hep karıştırırım."
+        }
+      ],
+      "questions": [
+        {
+          "key": "confuse-verb-q1",
+          "type": "preposition",
+          "prompt": "People often confuse butterflies ____ moths because they look alike.",
+          "options": [
+            "by",
+            "with",
+            "from",
+            "of",
+            "at"
+          ],
+          "answer": "with",
+          "explanationTr": "'confuse A with B': A'yı B ile karıştırmak. Bu fiil with ile kullanılır."
+        },
+        {
+          "key": "confuse-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Too much information will only ____ the students, so keep it simple.",
+          "options": [
+            "conduct",
+            "confirm",
+            "consult",
+            "confuse",
+            "confess"
+          ],
+          "answer": "confuse",
+          "explanationTr": "Fazla bilgi öğrencinin 'kafasını karıştırır'."
+        },
+        {
+          "key": "confuse-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The twins look so alike that even their teachers ____ them.",
+          "options": [
+            "confirm",
+            "confuse",
+            "conquer",
+            "confess",
+            "conduct"
+          ],
+          "answer": "confuse",
+          "explanationTr": "İkizleri öğretmenler bile 'karıştırır'."
+        }
+      ]
+    },
+    {
+      "key": "confused-adjective",
+      "lemma": "confused",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "confuse-verb",
+      "highlight": "fus",
+      "formationTr": "confuse (kafasını karıştırmak) + -ed (-mış)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kafası karışık, şaşkın"
+      ],
+      "examples": [
+        {
+          "en": "I am confused; can you explain it again?",
+          "tr": "Kafam karıştı, yeniden açıklar mısın?"
+        },
+        {
+          "en": "The old man looked confused.",
+          "tr": "Yaşlı adam şaşkın görünüyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "confused-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "I was completely ____ by his explanation and had to ask him to repeat it.",
+          "options": [
+            "concluded",
+            "conducted",
+            "confirmed",
+            "confined",
+            "confused"
+          ],
+          "answer": "confused",
+          "explanationTr": "Yeniden sorduğuna göre 'kafası karışmıştır'."
+        },
+        {
+          "key": "confused-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The patient was ____ after the accident and did not know what day it was.",
+          "options": [
+            "consumed",
+            "confirmed",
+            "confused",
+            "refused",
+            "composed"
+          ],
+          "answer": "confused",
+          "explanationTr": "Günü bilmeyen hasta 'şaşkın'dır."
+        },
+        {
+          "key": "confused-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Tourists often get ____ because two streets have the same name.",
+          "options": [
+            "refused",
+            "composed",
+            "conducted",
+            "confirmed",
+            "confused"
+          ],
+          "answer": "confused",
+          "explanationTr": "Aynı adlı iki sokak turistin 'kafasını karıştırır'."
+        }
+      ]
+    },
+    {
+      "key": "confusing-adjective",
+      "lemma": "confusing",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "confuse-verb",
+      "highlight": "fus",
+      "formationTr": "confuse (kafasını karıştırmak) + -ing (-ici)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kafa karıştırıcı"
+      ],
+      "examples": [
+        {
+          "en": "The map is very confusing.",
+          "tr": "Harita çok kafa karıştırıcı."
+        },
+        {
+          "en": "English spelling can be confusing.",
+          "tr": "İngilizce yazım kafa karıştırıcı olabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "confusing-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The instructions were so ____ that nobody could put the table together.",
+          "options": [
+            "refreshing",
+            "convincing",
+            "freezing",
+            "confusing",
+            "shrinking"
+          ],
+          "answer": "confusing",
+          "explanationTr": "Masa kurulamadıysa yönerge 'kafa karıştırıcı'dır."
+        },
+        {
+          "key": "confusing-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "It is ____ when two people in the same office have the same name.",
+          "options": [
+            "freezing",
+            "confusing",
+            "convincing",
+            "boiling",
+            "shrinking"
+          ],
+          "answer": "confusing",
+          "explanationTr": "İki kişinin adı aynıysa durum 'kafa karıştırıcı'dır."
+        },
+        {
+          "key": "confusing-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The film was ____ because it kept jumping from one time to another.",
+          "options": [
+            "freezing",
+            "convincing",
+            "melting",
+            "confusing",
+            "shrinking"
+          ],
+          "answer": "confusing",
+          "explanationTr": "Sürekli zaman değiştiren film 'kafa karıştırıcı'dır."
+        }
+      ]
+    },
+    {
+      "key": "confusion-noun",
+      "lemma": "confusion",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "confuse-verb",
+      "highlight": "fus",
+      "formationTr": "confuse (karıştırmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "karışıklık, kafa karışıklığı"
+      ],
+      "examples": [
+        {
+          "en": "There was some confusion about the time of the meeting.",
+          "tr": "Toplantı saati konusunda bir karışıklık oldu."
+        },
+        {
+          "en": "In the confusion, the thief escaped.",
+          "tr": "Kargaşada hırsız kaçtı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "confusion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "To avoid ____, please write your full name in capital letters.",
+          "options": [
+            "confusion",
+            "collection",
+            "conclusion",
+            "confession",
+            "connection"
+          ],
+          "answer": "confusion",
+          "explanationTr": "'to avoid confusion': karışıklığı önlemek için."
+        },
+        {
+          "key": "confusion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "There was complete ____ at the airport when all the screens stopped working.",
+          "options": [
+            "confession",
+            "conclusion",
+            "collection",
+            "confusion",
+            "collision"
+          ],
+          "answer": "confusion",
+          "explanationTr": "Ekranlar durunca havaalanında 'kargaşa' çıkmıştır."
+        },
+        {
+          "key": "confusion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The change in the exam date caused ____, and many students came on the wrong day.",
+          "options": [
+            "confusion",
+            "confession",
+            "collection",
+            "compassion",
+            "conclusion"
+          ],
+          "answer": "confusion",
+          "explanationTr": "Yanlış gün gelindiyse 'karışıklık' olmuştur."
+        }
+      ]
+    },
+    {
+      "key": "refuse-verb",
+      "lemma": "refuse",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fus",
+      "formationTr": "re- (geri) + fus (dökmek) + -e",
+      "literalTr": "geri dökmek",
+      "meaningsTr": [
+        "reddetmek"
+      ],
+      "examples": [
+        {
+          "en": "He refused to answer the question.",
+          "tr": "Soruyu yanıtlamayı reddetti."
+        },
+        {
+          "en": "They refused our offer.",
+          "tr": "Teklifimizi reddettiler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "refuse-verb-q1",
+          "type": "vocabulary",
+          "prompt": "She ____ to sign the contract because she did not agree with the conditions.",
+          "options": [
+            "reflected",
+            "refunded",
+            "refreshed",
+            "referred",
+            "refused"
+          ],
+          "answer": "refused",
+          "explanationTr": "Koşulları kabul etmeyen kişi imzalamayı 'reddeder'."
+        },
+        {
+          "key": "refuse-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The horse was afraid of the water and ____ to cross the river.",
+          "options": [
+            "refreshed",
+            "refunded",
+            "reflected",
+            "rehearsed",
+            "refused"
+          ],
+          "answer": "refused",
+          "explanationTr": "Sudan korkan at geçmeyi 'reddetmiştir'."
+        },
+        {
+          "key": "refuse-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The bank may ____ to lend you money if you have no regular income.",
+          "options": [
+            "reflect",
+            "refresh",
+            "refund",
+            "remind",
+            "refuse"
+          ],
+          "answer": "refuse",
+          "explanationTr": "Geliri olmayana banka kredi vermeyi 'reddedebilir'."
+        }
+      ]
+    },
+    {
+      "key": "refusal-noun",
+      "lemma": "refusal",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "refuse-verb",
+      "highlight": "fus",
+      "formationTr": "refuse (reddetmek) + -al (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ret, geri çevirme"
+      ],
+      "examples": [
+        {
+          "en": "His refusal to help surprised us.",
+          "tr": "Yardım etmeyi reddetmesi bizi şaşırttı."
+        },
+        {
+          "en": "She answered with a polite refusal.",
+          "tr": "Kibar bir retle karşılık verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "refusal-noun-q1",
+          "type": "vocabulary",
+          "prompt": "His ____ to apologise made her even angrier.",
+          "options": [
+            "revival",
+            "refusal",
+            "removal",
+            "rehearsal",
+            "referral"
+          ],
+          "answer": "refusal",
+          "explanationTr": "Özür dilemeyi 'reddetmesi' onu kızdırmıştır."
+        },
+        {
+          "key": "refusal-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The workers went on strike after the company's ____ to raise their pay.",
+          "options": [
+            "revival",
+            "arrival",
+            "rehearsal",
+            "removal",
+            "refusal"
+          ],
+          "answer": "refusal",
+          "explanationTr": "Zammın 'reddedilmesi' greve yol açmıştır."
+        },
+        {
+          "key": "refusal-noun-q3",
+          "type": "vocabulary",
+          "prompt": "I expected a yes, so her ____ came as a surprise.",
+          "options": [
+            "rehearsal",
+            "removal",
+            "refusal",
+            "referral",
+            "approval"
+          ],
+          "answer": "refusal",
+          "explanationTr": "Evet bekleyen kişiyi 'ret' şaşırtır."
+        }
+      ]
+    },
+    {
+      "key": "refund-noun",
+      "lemma": "refund",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fund",
+      "formationTr": "re- (geri) + fund (dökmek)",
+      "literalTr": "geri dökülen para",
+      "meaningsTr": [
+        "para iadesi"
+      ],
+      "examples": [
+        {
+          "en": "I took the shoes back and asked for a refund.",
+          "tr": "Ayakkabıları geri götürüp paramın iadesini istedim."
+        },
+        {
+          "en": "You will get a full refund if the concert is cancelled.",
+          "tr": "Konser iptal edilirse paranızın tamamı iade edilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "refund-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The radio did not work, so I took it back to the shop and got a ____.",
+          "options": [
+            "refugee",
+            "reform",
+            "refund",
+            "recipe",
+            "refuge"
+          ],
+          "answer": "refund",
+          "explanationTr": "Bozuk radyo geri verilince 'para iadesi' alınır."
+        },
+        {
+          "key": "refund-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Passengers can ask for a full ____ if their flight is cancelled.",
+          "options": [
+            "refugee",
+            "refund",
+            "refuge",
+            "recipe",
+            "reform"
+          ],
+          "answer": "refund",
+          "explanationTr": "Uçuş iptal olunca yolcu 'para iadesi' ister."
+        },
+        {
+          "key": "refund-noun-q3",
+          "type": "vocabulary",
+          "prompt": "No ____ will be given without a receipt.",
+          "options": [
+            "recipes",
+            "refuges",
+            "refunds",
+            "reforms",
+            "refugees"
+          ],
+          "answer": "refunds",
+          "explanationTr": "Fişsiz 'para iadesi' yapılmaz."
+        }
+      ]
+    },
+    {
+      "key": "diffuse-verb",
+      "lemma": "diffuse",
+      "pos": "verb",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "fus",
+      "formationTr": "dif- (ayrı, her yana) + fus (dökmek) + -e",
+      "literalTr": "her yana dökmek",
+      "meaningsTr": [
+        "yayılmak, yaymak, dağıtmak"
+      ],
+      "examples": [
+        {
+          "en": "The gas diffused through the room.",
+          "tr": "Gaz odaya yayıldı."
+        },
+        {
+          "en": "The curtains diffuse the strong light.",
+          "tr": "Perdeler güçlü ışığı dağıtır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "diffuse-verb-q1",
+          "type": "vocabulary",
+          "prompt": "When you open a bottle of perfume, the smell slowly ____ through the room.",
+          "options": [
+            "differs",
+            "digests",
+            "diffuses",
+            "disagrees",
+            "dismisses"
+          ],
+          "answer": "diffuses",
+          "explanationTr": "Koku odaya 'yayılır'. differ 'farklı olmak' demektir."
+        },
+        {
+          "key": "diffuse-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Oxygen ____ from the lungs into the blood.",
+          "options": [
+            "dines",
+            "differs",
+            "digs",
+            "disagrees",
+            "diffuses"
+          ],
+          "answer": "diffuses",
+          "explanationTr": "Oksijen akciğerden kana 'yayılarak' geçer."
+        },
+        {
+          "key": "diffuse-verb-q3",
+          "type": "vocabulary",
+          "prompt": "New ideas ____ more quickly in cities, where people meet more often.",
+          "options": [
+            "dine",
+            "dismiss",
+            "differ",
+            "diffuse",
+            "digest"
+          ],
+          "answer": "diffuse",
+          "explanationTr": "Yeni fikirler şehirde daha hızlı 'yayılır'."
+        }
+      ]
+    },
+    {
+      "key": "fusion-noun",
+      "lemma": "fusion",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "fus",
+      "formationTr": "fus (eritmek) + -ion (isim yapar)",
+      "literalTr": "birlikte eritme",
+      "meaningsTr": [
+        "birleşim, kaynaşma",
+        "(fizik) füzyon"
+      ],
+      "examples": [
+        {
+          "en": "The dish is a fusion of French and Asian cooking.",
+          "tr": "Yemek, Fransız ve Asya mutfağının bir birleşimidir."
+        },
+        {
+          "en": "Nuclear fusion takes place in the sun.",
+          "tr": "Güneşte nükleer füzyon gerçekleşir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "fusion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Her music is a ____ of jazz and traditional Turkish songs.",
+          "options": [
+            "fiction",
+            "fusion",
+            "function",
+            "fashion",
+            "friction"
+          ],
+          "answer": "fusion",
+          "explanationTr": "Caz ile halk şarkılarının 'birleşimi' söz konusudur."
+        },
+        {
+          "key": "fusion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The energy of the sun comes from nuclear ____, in which atoms join together.",
+          "options": [
+            "friction",
+            "fashion",
+            "function",
+            "fiction",
+            "fusion"
+          ],
+          "answer": "fusion",
+          "explanationTr": "Atomların birleşmesi 'füzyon'dur."
+        },
+        {
+          "key": "fusion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The building is a successful ____ of old and new styles.",
+          "options": [
+            "fashion",
+            "fusion",
+            "fraction",
+            "fiction",
+            "friction"
+          ],
+          "answer": "fusion",
+          "explanationTr": "Eski ile yeni üslubun 'birleşimi'dir."
+        }
+      ]
+    },
+    {
+      "key": "transfusion-noun",
+      "lemma": "transfusion",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fus",
+      "formationTr": "trans- (karşıya) + fus (dökmek) + -ion (isim yapar)",
+      "literalTr": "birinden ötekine dökme",
+      "meaningsTr": [
+        "(kan) nakil"
+      ],
+      "examples": [
+        {
+          "en": "The patient needed a blood transfusion.",
+          "tr": "Hastaya kan nakli gerekti."
+        },
+        {
+          "en": "Transfusions save many lives.",
+          "tr": "Kan nakli birçok hayat kurtarır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "transfusion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He had lost so much blood that he needed an immediate ____.",
+          "options": [
+            "transition",
+            "transfusion",
+            "translation",
+            "transmission",
+            "tradition"
+          ],
+          "answer": "transfusion",
+          "explanationTr": "Çok kan kaybedene 'kan nakli' yapılır."
+        },
+        {
+          "key": "transfusion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Before a blood ____, doctors must check the patient's blood group.",
+          "options": [
+            "transaction",
+            "transportation",
+            "transition",
+            "translation",
+            "transfusion"
+          ],
+          "answer": "transfusion",
+          "explanationTr": "Kan grubu 'nakilden' önce denetlenir."
+        },
+        {
+          "key": "transfusion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "People who give blood make thousands of ____ possible every year.",
+          "options": [
+            "transitions",
+            "translations",
+            "transfusions",
+            "transactions",
+            "traditions"
+          ],
+          "answer": "transfusions",
+          "explanationTr": "Kan bağışı 'kan naklini' olanaklı kılar."
+        }
+      ]
+    }
+  ]
+}

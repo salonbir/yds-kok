@@ -1,0 +1,776 @@
+{
+  "key": "lat",
+  "form": "lat",
+  "meaningTr": "taşımak",
+  "origin": "Latince latus (taşınmış): ferre (taşımak) fiilinin geçmiş zaman biçimi",
+  "order": 60,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "plate",
+      "reasonTr": "Yunanca platys (yassı) kelimesinden gelir."
+    },
+    {
+      "word": "chocolate",
+      "reasonTr": "Meksika'da konuşulan Nahuatl dilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "relate-verb",
+      "lemma": "relate",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "lat",
+      "formationTr": "re- (geri) + lat (taşınmış) + -e",
+      "literalTr": "bir şeye geri götürmek",
+      "meaningsTr": [
+        "ilişkilendirmek, ilgili olmak",
+        "anlatmak"
+      ],
+      "examples": [
+        {
+          "en": "The report relates bad health to poor housing.",
+          "tr": "Rapor kötü sağlığı kötü konutlarla ilişkilendiriyor."
+        },
+        {
+          "en": "He related the story of his escape.",
+          "tr": "Kaçış öyküsünü anlattı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relate-verb-q1",
+          "type": "preposition",
+          "prompt": "The second question relates ____ the first part of the text.",
+          "options": [
+            "by",
+            "to",
+            "at",
+            "for",
+            "of"
+          ],
+          "answer": "to",
+          "explanationTr": "'relate to something': bir şeyle ilgili olmak. Bu fiil to ile kullanılır."
+        },
+        {
+          "key": "relate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Scientists have ____ the disease to a lack of vitamin D.",
+          "options": [
+            "replied",
+            "related",
+            "released",
+            "relied",
+            "relaxed"
+          ],
+          "answer": "related",
+          "explanationTr": "Hastalık D vitamini eksikliğiyle 'ilişkilendirilmiştir'."
+        },
+        {
+          "key": "relate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The old sailor loved to ____ stories of his adventures at sea.",
+          "options": [
+            "relax",
+            "relate",
+            "relieve",
+            "rely",
+            "relapse"
+          ],
+          "answer": "relate",
+          "explanationTr": "Denizci öykülerini 'anlatmayı' sever."
+        }
+      ]
+    },
+    {
+      "key": "relation-noun",
+      "lemma": "relation",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "relate-verb",
+      "highlight": "lat",
+      "formationTr": "relate (ilişkilendirmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ilişki, bağ"
+      ],
+      "examples": [
+        {
+          "en": "There is a clear relation between diet and health.",
+          "tr": "Beslenme ile sağlık arasında açık bir ilişki var."
+        },
+        {
+          "en": "Relations between the two countries are good.",
+          "tr": "İki ülkenin ilişkileri iyidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Diplomatic ____ between the two countries were broken off after the attack.",
+          "options": [
+            "relatives",
+            "relations",
+            "religions",
+            "relaxations",
+            "relics"
+          ],
+          "answer": "relations",
+          "explanationTr": "'diplomatic relations': diplomatik ilişkiler."
+        },
+        {
+          "key": "relation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The study shows a close ____ between smoking and heart disease.",
+          "options": [
+            "revelation",
+            "religion",
+            "relic",
+            "relation",
+            "relaxation"
+          ],
+          "answer": "relation",
+          "explanationTr": "Sigara ile kalp hastalığı arasında 'ilişki' vardır."
+        },
+        {
+          "key": "relation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The cost of the meal bears no ____ to its quality, which is terrible.",
+          "options": [
+            "relaxation",
+            "rejection",
+            "relation",
+            "religion",
+            "relic"
+          ],
+          "answer": "relation",
+          "explanationTr": "'bear no relation to': hiç ilgisi olmamak."
+        }
+      ]
+    },
+    {
+      "key": "relationship-noun",
+      "lemma": "relationship",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "relation-noun",
+      "highlight": "lat",
+      "formationTr": "relation (ilişki) + -ship (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ilişki"
+      ],
+      "examples": [
+        {
+          "en": "She has a close relationship with her mother.",
+          "tr": "Annesiyle yakın bir ilişkisi var."
+        },
+        {
+          "en": "We studied the relationship between sleep and memory.",
+          "tr": "Uyku ile bellek arasındaki ilişkiyi inceledik."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relationship-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He has a good ____ with his neighbours, and they often help one another.",
+          "options": [
+            "membership",
+            "ownership",
+            "leadership",
+            "scholarship",
+            "relationship"
+          ],
+          "answer": "relationship",
+          "explanationTr": "Komşusuyla iyi 'ilişkisi' vardır."
+        },
+        {
+          "key": "relationship-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Trust is the basis of every healthy ____.",
+          "options": [
+            "ownership",
+            "relationship",
+            "championship",
+            "membership",
+            "scholarship"
+          ],
+          "answer": "relationship",
+          "explanationTr": "Sağlıklı 'ilişkinin' temeli güvendir."
+        },
+        {
+          "key": "relationship-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The book examines the ____ between language and culture.",
+          "options": [
+            "relationship",
+            "membership",
+            "leadership",
+            "scholarship",
+            "ownership"
+          ],
+          "answer": "relationship",
+          "explanationTr": "Dil ile kültür arasındaki 'ilişki' incelenir."
+        }
+      ]
+    },
+    {
+      "key": "relative-adjective",
+      "lemma": "relative",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "relate-verb",
+      "highlight": "lat",
+      "formationTr": "relate (ilişkilendirmek) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "göreceli, bağıl"
+      ],
+      "examples": [
+        {
+          "en": "They live in relative comfort.",
+          "tr": "Görece rahat yaşıyorlar."
+        },
+        {
+          "en": "Beauty is relative.",
+          "tr": "Güzellik görecelidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relative-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "After the noise of the city, we enjoyed the ____ quiet of the village.",
+          "options": [
+            "relative",
+            "reluctant",
+            "resistant",
+            "relevant",
+            "rebellious"
+          ],
+          "answer": "relative",
+          "explanationTr": "Şehirle karşılaştırınca köyün sessizliği 'görece' bir sessizliktir."
+        },
+        {
+          "key": "relative-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Wealth is ____: a man who is rich in this village would be poor in the capital.",
+          "options": [
+            "religious",
+            "relentless",
+            "resident",
+            "relative",
+            "reluctant"
+          ],
+          "answer": "relative",
+          "explanationTr": "Yere göre değişen zenginlik 'göreceli'dir."
+        },
+        {
+          "key": "relative-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The committee compared the ____ advantages of the two plans.",
+          "options": [
+            "relative",
+            "relaxed",
+            "relentless",
+            "reluctant",
+            "religious"
+          ],
+          "answer": "relative",
+          "explanationTr": "Karşılaştırılan üstünlükler 'göreceli'dir."
+        }
+      ]
+    },
+    {
+      "key": "relative-noun",
+      "lemma": "relative",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "relate-verb",
+      "highlight": "lat",
+      "formationTr": "relate (ilişkilendirmek) + -ive",
+      "literalTr": "ilişkili, bağlı kişi",
+      "meaningsTr": [
+        "akraba"
+      ],
+      "examples": [
+        {
+          "en": "Most of my relatives live in Izmir.",
+          "tr": "Akrabalarımın çoğu İzmir'de yaşıyor."
+        },
+        {
+          "en": "The wolf is a close relative of the dog.",
+          "tr": "Kurt, köpeğin yakın akrabasıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relative-noun-q1",
+          "type": "vocabulary",
+          "prompt": "All her friends and ____ came to the wedding, including her cousins from Canada.",
+          "options": [
+            "adjectives",
+            "objectives",
+            "relatives",
+            "detectives",
+            "natives"
+          ],
+          "answer": "relatives",
+          "explanationTr": "Kuzenler 'akraba'dır."
+        },
+        {
+          "key": "relative-noun-q2",
+          "type": "vocabulary",
+          "prompt": "He has no close ____ except an aunt who lives in Spain.",
+          "options": [
+            "detectives",
+            "objectives",
+            "natives",
+            "adjectives",
+            "relatives"
+          ],
+          "answer": "relatives",
+          "explanationTr": "Teyze ya da hala bir 'akraba'dır."
+        },
+        {
+          "key": "relative-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The lion is a ____ of the domestic cat.",
+          "options": [
+            "remedy",
+            "detective",
+            "captive",
+            "native",
+            "relative"
+          ],
+          "answer": "relative",
+          "explanationTr": "Aslan ev kedisinin 'akrabası'dır."
+        }
+      ]
+    },
+    {
+      "key": "relatively-adverb",
+      "lemma": "relatively",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "relative-adjective",
+      "highlight": "lat",
+      "formationTr": "relative (göreceli) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "nispeten, oldukça"
+      ],
+      "examples": [
+        {
+          "en": "The exam was relatively easy.",
+          "tr": "Sınav nispeten kolaydı."
+        },
+        {
+          "en": "This is a relatively new method.",
+          "tr": "Bu, oldukça yeni bir yöntem."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relatively-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "Compared with London, our city is ____ cheap.",
+          "options": [
+            "respectively",
+            "reluctantly",
+            "repeatedly",
+            "relatively",
+            "religiously"
+          ],
+          "answer": "relatively",
+          "explanationTr": "Londra'yla karşılaştırınca şehir 'nispeten' ucuzdur."
+        },
+        {
+          "key": "relatively-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The operation is ____ simple and takes only twenty minutes.",
+          "options": [
+            "repeatedly",
+            "religiously",
+            "respectively",
+            "reluctantly",
+            "relatively"
+          ],
+          "answer": "relatively",
+          "explanationTr": "Yirmi dakikalık ameliyat 'nispeten' basittir."
+        },
+        {
+          "key": "relatively-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "Heart attacks are ____ rare among people under thirty.",
+          "options": [
+            "relatively",
+            "respectfully",
+            "repeatedly",
+            "reluctantly",
+            "religiously"
+          ],
+          "answer": "relatively",
+          "explanationTr": "Otuz yaş altında kalp krizi 'nispeten' enderdir."
+        }
+      ]
+    },
+    {
+      "key": "translate-verb",
+      "lemma": "translate",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "lat",
+      "formationTr": "trans- (karşıya) + lat (taşınmış) + -e",
+      "literalTr": "karşıya taşımak",
+      "meaningsTr": [
+        "çevirmek, tercüme etmek"
+      ],
+      "examples": [
+        {
+          "en": "She translates novels from Russian into English.",
+          "tr": "Rusçadan İngilizceye roman çeviriyor."
+        },
+        {
+          "en": "Can you translate this sentence for me?",
+          "tr": "Bu cümleyi benim için çevirir misin?"
+        }
+      ],
+      "questions": [
+        {
+          "key": "translate-verb-q1",
+          "type": "preposition",
+          "prompt": "The poem has been translated ____ more than forty languages.",
+          "options": [
+            "into",
+            "at",
+            "of",
+            "for",
+            "by"
+          ],
+          "answer": "into",
+          "explanationTr": "'translate into a language': bir dile çevirmek. Bu fiil into ile kullanılır."
+        },
+        {
+          "key": "translate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "I do not speak Japanese, so a friend ____ the letter for me.",
+          "options": [
+            "transformed",
+            "transported",
+            "trembled",
+            "translated",
+            "transferred"
+          ],
+          "answer": "translated",
+          "explanationTr": "Japonca bilmeyen için mektup 'çevrilmiştir'."
+        },
+        {
+          "key": "translate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Jokes are difficult to ____, because they often depend on the sounds of words.",
+          "options": [
+            "transplant",
+            "translate",
+            "trespass",
+            "tremble",
+            "transport"
+          ],
+          "answer": "translate",
+          "explanationTr": "Ses oyununa dayanan fıkrayı 'çevirmek' zordur."
+        }
+      ]
+    },
+    {
+      "key": "translation-noun",
+      "lemma": "translation",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "translate-verb",
+      "highlight": "lat",
+      "formationTr": "translate (çevirmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "çeviri"
+      ],
+      "examples": [
+        {
+          "en": "I have only read the book in translation.",
+          "tr": "Kitabı yalnızca çevirisinden okudum."
+        },
+        {
+          "en": "The translation is full of mistakes.",
+          "tr": "Çeviri yanlışlarla dolu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "translation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The English ____ of the novel was published two years after the French original.",
+          "options": [
+            "transition",
+            "transfusion",
+            "transportation",
+            "transaction",
+            "translation"
+          ],
+          "answer": "translation",
+          "explanationTr": "Fransızca özgün metnin İngilizce 'çevirisi'dir."
+        },
+        {
+          "key": "translation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Computers can now produce a quick ____ of any text, though not always a good one.",
+          "options": [
+            "transfusion",
+            "translation",
+            "transaction",
+            "transition",
+            "transportation"
+          ],
+          "answer": "translation",
+          "explanationTr": "Bilgisayar metnin hızlı 'çevirisini' yapar."
+        },
+        {
+          "key": "translation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Something is always lost in ____, especially in poetry.",
+          "options": [
+            "translation",
+            "temptation",
+            "transaction",
+            "transportation",
+            "transfusion"
+          ],
+          "answer": "translation",
+          "explanationTr": "'lost in translation': çeviride yitip gitmek."
+        }
+      ]
+    },
+    {
+      "key": "correlate-verb",
+      "lemma": "correlate",
+      "pos": "verb",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "lat",
+      "formationTr": "cor- (birlikte) + relate (ilişkilendirmek)",
+      "literalTr": "karşılıklı ilişkili olmak",
+      "meaningsTr": [
+        "birbiriyle bağıntılı olmak"
+      ],
+      "examples": [
+        {
+          "en": "Income often correlates with education.",
+          "tr": "Gelir çoğu zaman eğitimle bağıntılıdır."
+        },
+        {
+          "en": "The two sets of figures do not correlate.",
+          "tr": "İki sayı kümesi birbiriyle bağıntılı değil."
+        }
+      ],
+      "questions": [
+        {
+          "key": "correlate-verb-q1",
+          "type": "preposition",
+          "prompt": "In many countries, poor health correlates ____ poverty.",
+          "options": [
+            "for",
+            "at",
+            "with",
+            "by",
+            "of"
+          ],
+          "answer": "with",
+          "explanationTr": "'correlate with something': bir şeyle bağıntılı olmak. Bu fiil with ile kullanılır."
+        },
+        {
+          "key": "correlate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The study found that stress and illness ____ strongly: when one rises, so does the other.",
+          "options": [
+            "correlate",
+            "celebrate",
+            "concentrate",
+            "compensate",
+            "cooperate"
+          ],
+          "answer": "correlate",
+          "explanationTr": "Biri artınca öteki de artıyorsa 'bağıntılıdırlar'."
+        },
+        {
+          "key": "correlate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "High sales of ice cream ____ with hot weather.",
+          "options": [
+            "communicate",
+            "congratulate",
+            "celebrate",
+            "cooperate",
+            "correlate"
+          ],
+          "answer": "correlate",
+          "explanationTr": "Dondurma satışı sıcakla 'bağıntılı'dır."
+        }
+      ]
+    },
+    {
+      "key": "correlation-noun",
+      "lemma": "correlation",
+      "pos": "noun",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "correlate-verb",
+      "highlight": "lat",
+      "formationTr": "correlate (bağıntılı olmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bağıntı, korelasyon"
+      ],
+      "examples": [
+        {
+          "en": "There is a strong correlation between smoking and cancer.",
+          "tr": "Sigara ile kanser arasında güçlü bir bağıntı var."
+        },
+        {
+          "en": "Correlation does not prove cause.",
+          "tr": "Bağıntı nedeni kanıtlamaz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "correlation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Researchers found a ____ between lack of sleep and poor memory.",
+          "options": [
+            "corporation",
+            "correlation",
+            "congratulation",
+            "consolation",
+            "corruption"
+          ],
+          "answer": "correlation",
+          "explanationTr": "Uykusuzlukla zayıf bellek arasında 'bağıntı' bulunmuştur."
+        },
+        {
+          "key": "correlation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "A high ____ between two things does not mean that one causes the other.",
+          "options": [
+            "conversation",
+            "corruption",
+            "correlation",
+            "corporation",
+            "consolation"
+          ],
+          "answer": "correlation",
+          "explanationTr": "'Bağıntı' neden sonuç demek değildir."
+        },
+        {
+          "key": "correlation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "There is no ____ between a person's height and intelligence.",
+          "options": [
+            "correlation",
+            "congratulation",
+            "correction",
+            "consolation",
+            "corporation"
+          ],
+          "answer": "correlation",
+          "explanationTr": "Boy ile zekâ arasında 'bağıntı' yoktur."
+        }
+      ]
+    },
+    {
+      "key": "legislation-noun",
+      "lemma": "legislation",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "lat",
+      "formationTr": "legis (yasa) + lat (taşınmış) + -ion (isim yapar)",
+      "literalTr": "yasa getirme",
+      "meaningsTr": [
+        "yasalar, mevzuat"
+      ],
+      "examples": [
+        {
+          "en": "New legislation protects the rights of workers.",
+          "tr": "Yeni yasalar işçilerin haklarını koruyor."
+        },
+        {
+          "en": "Parliament passed legislation on air pollution.",
+          "tr": "Meclis hava kirliliğiyle ilgili yasalar çıkardı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "legislation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Parliament has passed new ____ that bans smoking in public places.",
+          "options": [
+            "litigation",
+            "liquidation",
+            "location",
+            "liberation",
+            "legislation"
+          ],
+          "answer": "legislation",
+          "explanationTr": "Meclisin çıkardığı şey 'yasa'dır."
+        },
+        {
+          "key": "legislation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Under the new ____, companies must recycle their waste or pay a fine.",
+          "options": [
+            "elevation",
+            "isolation",
+            "location",
+            "liberation",
+            "legislation"
+          ],
+          "answer": "legislation",
+          "explanationTr": "Ceza öngören 'mevzuat'tır."
+        },
+        {
+          "key": "legislation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The government plans to introduce ____ to protect personal data on the internet.",
+          "options": [
+            "liberation",
+            "legislation",
+            "elevation",
+            "isolation",
+            "location"
+          ],
+          "answer": "legislation",
+          "explanationTr": "Kişisel veriyi korumak için 'yasa' çıkarılır."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "key": "viv",
+  "form": "viv / vit",
+  "meaningTr": "yaşamak, yaşam",
+  "origin": "Latince vivere: yaşamak; vita: yaşam",
+  "order": 55,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "invite",
+      "reasonTr": "Latince invitare (davet etmek) fiilinden gelir."
+    },
+    {
+      "word": "inevitable",
+      "reasonTr": "Latince evitare (kaçınmak) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "survive-verb",
+      "lemma": "survive",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "viv",
+      "formationTr": "sur- (ötesinde) + viv (yaşamak) + -e",
+      "literalTr": "ötesine dek yaşamak",
+      "meaningsTr": [
+        "hayatta kalmak",
+        "(kazadan) sağ kurtulmak"
+      ],
+      "examples": [
+        {
+          "en": "Only two people survived the crash.",
+          "tr": "Kazadan yalnızca iki kişi sağ kurtuldu."
+        },
+        {
+          "en": "Plants cannot survive without water.",
+          "tr": "Bitkiler susuz yaşayamaz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "survive-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Camels can ____ for weeks in the desert without drinking.",
+          "options": [
+            "survive",
+            "surrender",
+            "surround",
+            "supervise",
+            "surprise"
+          ],
+          "answer": "survive",
+          "explanationTr": "Deve çölde susuz 'hayatta kalabilir'."
+        },
+        {
+          "key": "survive-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Of the forty passengers on the boat, only ten ____ the storm.",
+          "options": [
+            "surrounded",
+            "supervised",
+            "survived",
+            "surveyed",
+            "surprised"
+          ],
+          "answer": "survived",
+          "explanationTr": "Fırtınadan on kişi 'sağ kurtulmuştur'."
+        },
+        {
+          "key": "survive-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Many small shops cannot ____ if a large supermarket opens nearby.",
+          "options": [
+            "survive",
+            "supervise",
+            "surround",
+            "survey",
+            "surprise"
+          ],
+          "answer": "survive",
+          "explanationTr": "Büyük market açılınca küçük dükkân 'ayakta kalamaz'."
+        }
+      ]
+    },
+    {
+      "key": "survival-noun",
+      "lemma": "survival",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "survive-verb",
+      "highlight": "viv",
+      "formationTr": "survive (hayatta kalmak) + -al (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "hayatta kalma"
+      ],
+      "examples": [
+        {
+          "en": "The doctors say his chances of survival are good.",
+          "tr": "Doktorlar hayatta kalma şansının yüksek olduğunu söylüyor."
+        },
+        {
+          "en": "The survival of the species is in danger.",
+          "tr": "Türün varlığını sürdürmesi tehlikede."
+        }
+      ],
+      "questions": [
+        {
+          "key": "survival-noun-q1",
+          "type": "vocabulary",
+          "prompt": "If cancer is found early, the chance of ____ is much higher.",
+          "options": [
+            "approval",
+            "surprise",
+            "survival",
+            "removal",
+            "arrival"
+          ],
+          "answer": "survival",
+          "explanationTr": "Erken tanı 'hayatta kalma' şansını artırır."
+        },
+        {
+          "key": "survival-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Hunting is a threat to the ____ of the tiger.",
+          "options": [
+            "surprise",
+            "approval",
+            "arrival",
+            "survival",
+            "refusal"
+          ],
+          "answer": "survival",
+          "explanationTr": "Avcılık kaplanın 'varlığını sürdürmesini' tehdit eder."
+        },
+        {
+          "key": "survival-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Water and shelter are necessary for human ____.",
+          "options": [
+            "refusal",
+            "survival",
+            "proposal",
+            "approval",
+            "arrival"
+          ],
+          "answer": "survival",
+          "explanationTr": "Su ve barınak 'hayatta kalmak' için gereklidir."
+        }
+      ]
+    },
+    {
+      "key": "survivor-noun",
+      "lemma": "survivor",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "survive-verb",
+      "highlight": "viv",
+      "formationTr": "survive (hayatta kalmak) + -or (yapan kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sağ kurtulan kişi"
+      ],
+      "examples": [
+        {
+          "en": "There were no survivors of the plane crash.",
+          "tr": "Uçak kazasından sağ kurtulan olmadı."
+        },
+        {
+          "en": "Rescuers are still looking for survivors.",
+          "tr": "Kurtarma ekipleri hâlâ sağ kalanları arıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "survivor-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Rescue teams pulled three ____ from the ruins two days after the earthquake.",
+          "options": [
+            "surnames",
+            "surpluses",
+            "surfaces",
+            "surveys",
+            "survivors"
+          ],
+          "answer": "survivors",
+          "explanationTr": "Yıkıntıdan 'sağ kurtulanlar' çıkarılır."
+        },
+        {
+          "key": "survivor-noun-q2",
+          "type": "vocabulary",
+          "prompt": "She was the only ____ of the crash; everyone else on board was killed.",
+          "options": [
+            "supplier",
+            "surgeon",
+            "survivor",
+            "supervisor",
+            "successor"
+          ],
+          "answer": "survivor",
+          "explanationTr": "Diğerleri öldüyse o tek 'sağ kurtulan'dır."
+        },
+        {
+          "key": "survivor-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The last ____ of the Titanic died in 2009 at the age of ninety-seven.",
+          "options": [
+            "surplus",
+            "supplier",
+            "survivor",
+            "successor",
+            "surface"
+          ],
+          "answer": "survivor",
+          "explanationTr": "Titanik'ten 'sağ kurtulan' son kişi 2009'da ölmüştür."
+        }
+      ]
+    },
+    {
+      "key": "revive-verb",
+      "lemma": "revive",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "viv",
+      "formationTr": "re- (yeniden) + viv (yaşamak) + -e",
+      "literalTr": "yeniden yaşatmak",
+      "meaningsTr": [
+        "canlandırmak, yeniden canlanmak",
+        "ayıltmak"
+      ],
+      "examples": [
+        {
+          "en": "Rain revived the dry plants.",
+          "tr": "Yağmur kuru bitkileri canlandırdı."
+        },
+        {
+          "en": "The government wants to revive the economy.",
+          "tr": "Hükümet ekonomiyi canlandırmak istiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "revive-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Doctors managed to ____ the man, whose heart had stopped for two minutes.",
+          "options": [
+            "review",
+            "revive",
+            "revolve",
+            "revise",
+            "reveal"
+          ],
+          "answer": "revive",
+          "explanationTr": "Kalbi duran adam 'yeniden hayata döndürülmüştür'. revise 'gözden geçirmek' demektir."
+        },
+        {
+          "key": "revive-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Lower taxes may help to ____ the weak economy.",
+          "options": [
+            "revenge",
+            "revolve",
+            "revise",
+            "review",
+            "revive"
+          ],
+          "answer": "revive",
+          "explanationTr": "Düşük vergi ekonomiyi 'canlandırabilir'."
+        },
+        {
+          "key": "revive-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The festival was started in order to ____ an old tradition that had almost disappeared.",
+          "options": [
+            "revolve",
+            "rewind",
+            "revenge",
+            "revolt",
+            "revive"
+          ],
+          "answer": "revive",
+          "explanationTr": "Kaybolan gelenek festivalle 'yeniden canlandırılır'."
+        }
+      ]
+    },
+    {
+      "key": "revival-noun",
+      "lemma": "revival",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "revive-verb",
+      "highlight": "viv",
+      "formationTr": "revive (canlandırmak) + -al (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yeniden canlanma"
+      ],
+      "examples": [
+        {
+          "en": "There has been a revival of interest in folk music.",
+          "tr": "Halk müziğine ilgi yeniden canlandı."
+        },
+        {
+          "en": "The country is enjoying an economic revival.",
+          "tr": "Ülke ekonomik bir canlanma yaşıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "revival-noun-q1",
+          "type": "vocabulary",
+          "prompt": "After years of decline, the old port is enjoying a ____, with new shops and cafes.",
+          "options": [
+            "revival",
+            "refusal",
+            "removal",
+            "rival",
+            "denial"
+          ],
+          "answer": "revival",
+          "explanationTr": "Gerileyişten sonra liman 'yeniden canlanmıştır'."
+        },
+        {
+          "key": "revival-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The film led to a ____ of interest in the forgotten painter.",
+          "options": [
+            "rival",
+            "removal",
+            "refusal",
+            "revival",
+            "denial"
+          ],
+          "answer": "revival",
+          "explanationTr": "Unutulan ressama ilgi 'yeniden canlanmıştır'."
+        },
+        {
+          "key": "revival-noun-q3",
+          "type": "vocabulary",
+          "prompt": "New factories brought about an economic ____ in the region.",
+          "options": [
+            "rival",
+            "revival",
+            "refusal",
+            "survivor",
+            "denial"
+          ],
+          "answer": "revival",
+          "explanationTr": "Fabrikalar ekonomik 'canlanma' getirir."
+        }
+      ]
+    },
+    {
+      "key": "vivid-adjective",
+      "lemma": "vivid",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "viv",
+      "formationTr": "viv (yaşamak) + -id (sıfat yapar)",
+      "literalTr": "yaşam dolu",
+      "meaningsTr": [
+        "canlı, parlak"
+      ],
+      "examples": [
+        {
+          "en": "I have vivid memories of my first day at school.",
+          "tr": "Okuldaki ilk günüme dair canlı anılarım var."
+        },
+        {
+          "en": "She was wearing a vivid red dress.",
+          "tr": "Parlak kırmızı bir elbise giymişti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "vivid-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "He gave such a ____ description of the battle that we could almost hear the guns.",
+          "options": [
+            "humid",
+            "rigid",
+            "liquid",
+            "vague",
+            "vivid"
+          ],
+          "answer": "vivid",
+          "explanationTr": "Silah seslerini duyuran anlatım 'canlı'dır. vague tersidir."
+        },
+        {
+          "key": "vivid-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Even at ninety, she still has ____ memories of her childhood.",
+          "options": [
+            "vivid",
+            "rigid",
+            "vacant",
+            "humid",
+            "liquid"
+          ],
+          "answer": "vivid",
+          "explanationTr": "Doksanında bile çocukluk anıları 'canlı'dır."
+        },
+        {
+          "key": "vivid-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The painter used ____ colours such as bright yellow and red.",
+          "options": [
+            "valid",
+            "vivid",
+            "stupid",
+            "rigid",
+            "humid"
+          ],
+          "answer": "vivid",
+          "explanationTr": "Parlak sarı ve kırmızı 'canlı' renklerdir."
+        }
+      ]
+    },
+    {
+      "key": "vividly-adverb",
+      "lemma": "vividly",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "vivid-adjective",
+      "highlight": "viv",
+      "formationTr": "vivid (canlı) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "canlı biçimde, açık seçik"
+      ],
+      "examples": [
+        {
+          "en": "I vividly remember the day we met.",
+          "tr": "Tanıştığımız günü çok net hatırlıyorum."
+        },
+        {
+          "en": "The book vividly describes life in the desert.",
+          "tr": "Kitap çöldeki yaşamı canlı biçimde anlatır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "vividly-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "I can still ____ remember the accident, as if it had happened yesterday.",
+          "options": [
+            "rapidly",
+            "vividly",
+            "validly",
+            "rigidly",
+            "vaguely"
+          ],
+          "answer": "vividly",
+          "explanationTr": "Dün olmuş gibi hatırlamak 'canlı biçimde' hatırlamaktır."
+        },
+        {
+          "key": "vividly-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The novel ____ describes the smells and sounds of the old market.",
+          "options": [
+            "violently",
+            "vaguely",
+            "rigidly",
+            "rapidly",
+            "vividly"
+          ],
+          "answer": "vividly",
+          "explanationTr": "Koku ve sesler 'canlı biçimde' anlatılmıştır."
+        },
+        {
+          "key": "vividly-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The walls of the room were ____ painted in red, orange and gold.",
+          "options": [
+            "vividly",
+            "vaguely",
+            "validly",
+            "violently",
+            "vitally"
+          ],
+          "answer": "vividly",
+          "explanationTr": "Kırmızı ve altın sarısı duvarlar 'canlı' renklerdedir."
+        }
+      ]
+    },
+    {
+      "key": "vital-adjective",
+      "lemma": "vital",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vit",
+      "formationTr": "vit (yaşam) + -al (sıfat yapar)",
+      "literalTr": "yaşamla ilgili",
+      "meaningsTr": [
+        "hayati, çok önemli"
+      ],
+      "examples": [
+        {
+          "en": "Sleep is vital for good health.",
+          "tr": "Uyku sağlık için hayati önem taşır."
+        },
+        {
+          "en": "The police found a vital clue.",
+          "tr": "Polis çok önemli bir ipucu buldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "vital-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The heart, the lungs and other ____ organs are protected by the ribs.",
+          "options": [
+            "vast",
+            "visual",
+            "vocal",
+            "rival",
+            "vital"
+          ],
+          "answer": "vital",
+          "explanationTr": "Kalp ve akciğer 'hayati' organlardır."
+        },
+        {
+          "key": "vital-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "It is ____ to call an ambulance immediately, because every second matters.",
+          "options": [
+            "visual",
+            "vital",
+            "vague",
+            "vocal",
+            "vain"
+          ],
+          "answer": "vital",
+          "explanationTr": "Her saniye önemliyse ambulans çağırmak 'hayati'dir."
+        },
+        {
+          "key": "vital-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Bees play a ____ role in farming, as they carry pollen from plant to plant.",
+          "options": [
+            "vocal",
+            "vertical",
+            "vital",
+            "trivial",
+            "vacant"
+          ],
+          "answer": "vital",
+          "explanationTr": "Arıların tarımdaki rolü 'hayati'dir. trivial 'önemsiz' demektir."
+        }
+      ]
+    },
+    {
+      "key": "vitality-noun",
+      "lemma": "vitality",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "vital-adjective",
+      "highlight": "vit",
+      "formationTr": "vital (yaşamsal) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "canlılık, dinçlik"
+      ],
+      "examples": [
+        {
+          "en": "She is full of energy and vitality.",
+          "tr": "Enerji ve canlılık dolu."
+        },
+        {
+          "en": "Young people bring vitality to the city.",
+          "tr": "Gençler şehre canlılık getirir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "vitality-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Even at eighty, he is full of ____ and swims every morning.",
+          "options": [
+            "velocity",
+            "vicinity",
+            "poverty",
+            "validity",
+            "vitality"
+          ],
+          "answer": "vitality",
+          "explanationTr": "Her sabah yüzen seksenlik kişi 'dinçlik' doludur."
+        },
+        {
+          "key": "vitality-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The new students brought fresh ____ to the quiet little town.",
+          "options": [
+            "vicinity",
+            "vanity",
+            "vitality",
+            "validity",
+            "velocity"
+          ],
+          "answer": "vitality",
+          "explanationTr": "Öğrenciler sessiz kasabaya 'canlılık' getirmiştir."
+        },
+        {
+          "key": "vitality-noun-q3",
+          "type": "vocabulary",
+          "prompt": "After months of illness, she slowly got her ____ back.",
+          "options": [
+            "velocity",
+            "vicinity",
+            "vitality",
+            "validity",
+            "visibility"
+          ],
+          "answer": "vitality",
+          "explanationTr": "Hastalıktan sonra 'dinçlik' geri gelir."
+        }
+      ]
+    }
+  ]
+}

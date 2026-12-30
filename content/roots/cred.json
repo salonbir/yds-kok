@@ -1,0 +1,433 @@
+{
+  "key": "cred",
+  "form": "cred",
+  "meaningTr": "inanmak, güvenmek",
+  "origin": "Latince credere: inanmak, güvenmek",
+  "order": 51,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "sacred",
+      "reasonTr": "Latince sacer (kutsal) kelimesinden gelir."
+    },
+    {
+      "word": "increase",
+      "reasonTr": "Latince crescere (büyümek) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "credit-noun",
+      "lemma": "credit",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cred",
+      "formationTr": "cred (güvenmek) + -it",
+      "literalTr": "güvenip verilen şey",
+      "meaningsTr": [
+        "kredi, veresiye",
+        "övgü, pay"
+      ],
+      "examples": [
+        {
+          "en": "They bought the car on credit.",
+          "tr": "Arabayı krediyle aldılar."
+        },
+        {
+          "en": "She deserves credit for her hard work.",
+          "tr": "Sıkı çalışması için övgüyü hak ediyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "credit-noun-q1",
+          "type": "vocabulary",
+          "prompt": "If you cannot pay in cash, you can buy the machine on ____.",
+          "options": [
+            "custom",
+            "credit",
+            "crisis",
+            "comfort",
+            "crime"
+          ],
+          "answer": "credit",
+          "explanationTr": "'on credit': krediyle, veresiye."
+        },
+        {
+          "key": "credit-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The team did all the work, but the manager took the ____.",
+          "options": [
+            "credit",
+            "creature",
+            "credibility",
+            "crowd",
+            "crisis"
+          ],
+          "answer": "credit",
+          "explanationTr": "'take the credit': övgüyü kendine almak."
+        },
+        {
+          "key": "credit-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The bank refused to give the company any more ____ because of its debts.",
+          "options": [
+            "concert",
+            "crisis",
+            "credit",
+            "culture",
+            "climate"
+          ],
+          "answer": "credit",
+          "explanationTr": "Borçlu şirkete banka 'kredi' vermez."
+        }
+      ]
+    },
+    {
+      "key": "credible-adjective",
+      "lemma": "credible",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "cred",
+      "formationTr": "cred (inanmak) + -ible (-ebilir)",
+      "literalTr": "inanılabilir",
+      "meaningsTr": [
+        "inandırıcı, güvenilir"
+      ],
+      "examples": [
+        {
+          "en": "The witness gave a credible account of the accident.",
+          "tr": "Tanık kazayı inandırıcı biçimde anlattı."
+        },
+        {
+          "en": "There is no credible evidence for this claim.",
+          "tr": "Bu savı destekleyen güvenilir bir kanıt yok."
+        }
+      ],
+      "questions": [
+        {
+          "key": "credible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "His excuse was not ____, and nobody believed a word of it.",
+          "options": [
+            "audible",
+            "visible",
+            "credible",
+            "flexible",
+            "edible"
+          ],
+          "answer": "credible",
+          "explanationTr": "Kimsenin inanmadığı bahane 'inandırıcı' değildir."
+        },
+        {
+          "key": "credible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The news comes from a ____ source, so I think it is true.",
+          "options": [
+            "credible",
+            "visible",
+            "horrible",
+            "flexible",
+            "terrible"
+          ],
+          "answer": "credible",
+          "explanationTr": "Doğru sanılan haber 'güvenilir' kaynaktandır."
+        },
+        {
+          "key": "credible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Without ____ evidence, the police cannot charge him with the crime.",
+          "options": [
+            "sensitive",
+            "incredible",
+            "edible",
+            "credible",
+            "flexible"
+          ],
+          "answer": "credible",
+          "explanationTr": "Suçlamak için 'güvenilir' kanıt gerekir. incredible 'inanılmaz' demektir."
+        }
+      ]
+    },
+    {
+      "key": "credibility-noun",
+      "lemma": "credibility",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "credible-adjective",
+      "highlight": "cred",
+      "formationTr": "credible (inandırıcı) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "güvenilirlik, inandırıcılık"
+      ],
+      "examples": [
+        {
+          "en": "The scandal damaged the minister's credibility.",
+          "tr": "Skandal bakanın güvenilirliğine zarar verdi."
+        },
+        {
+          "en": "The story lacks credibility.",
+          "tr": "Öykü inandırıcı değil."
+        }
+      ],
+      "questions": [
+        {
+          "key": "credibility-noun-q1",
+          "type": "vocabulary",
+          "prompt": "After it printed several false stories, the newspaper lost its ____.",
+          "options": [
+            "disability",
+            "electricity",
+            "flexibility",
+            "visibility",
+            "credibility"
+          ],
+          "answer": "credibility",
+          "explanationTr": "Yalan haber basan gazete 'güvenilirliğini' yitirir."
+        },
+        {
+          "key": "credibility-noun-q2",
+          "type": "vocabulary",
+          "prompt": "A politician who lies to the public soon loses all ____.",
+          "options": [
+            "disability",
+            "visibility",
+            "flexibility",
+            "credibility",
+            "humidity"
+          ],
+          "answer": "credibility",
+          "explanationTr": "Yalan söyleyen siyasetçinin 'güvenilirliği' kalmaz."
+        },
+        {
+          "key": "credibility-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The support of famous scientists gave the theory more ____.",
+          "options": [
+            "disability",
+            "humidity",
+            "hostility",
+            "credibility",
+            "electricity"
+          ],
+          "answer": "credibility",
+          "explanationTr": "Ünlü bilim insanları kurama 'inandırıcılık' katar."
+        }
+      ]
+    },
+    {
+      "key": "incredible-adjective",
+      "lemma": "incredible",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "credible-adjective",
+      "highlight": "cred",
+      "formationTr": "in- (değil) + credible (inanılır)",
+      "literalTr": null,
+      "meaningsTr": [
+        "inanılmaz"
+      ],
+      "examples": [
+        {
+          "en": "She told us an incredible story.",
+          "tr": "Bize inanılmaz bir öykü anlattı."
+        },
+        {
+          "en": "The view from the top is incredible.",
+          "tr": "Tepeden manzara inanılmaz güzel."
+        }
+      ],
+      "questions": [
+        {
+          "key": "incredible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "It is ____ that nobody was hurt when the whole building collapsed.",
+          "options": [
+            "incredible",
+            "invisible",
+            "inflexible",
+            "inaudible",
+            "edible"
+          ],
+          "answer": "incredible",
+          "explanationTr": "Bina çökünce kimsenin yaralanmaması 'inanılmaz'dır."
+        },
+        {
+          "key": "incredible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The runner finished the race in an ____ time and broke the world record.",
+          "options": [
+            "invisible",
+            "illegible",
+            "incredible",
+            "inaudible",
+            "inedible"
+          ],
+          "answer": "incredible",
+          "explanationTr": "Dünya rekoru kıran süre 'inanılmaz'dır."
+        },
+        {
+          "key": "incredible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "He has an ____ memory and can repeat a whole page after reading it once.",
+          "options": [
+            "indirect",
+            "invisible",
+            "inaudible",
+            "incredible",
+            "inedible"
+          ],
+          "answer": "incredible",
+          "explanationTr": "Bir okuyuşta ezberleyen bellek 'inanılmaz'dır."
+        }
+      ]
+    },
+    {
+      "key": "incredibly-adverb",
+      "lemma": "incredibly",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "incredible-adjective",
+      "highlight": "cred",
+      "formationTr": "incredible (inanılmaz) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "inanılmaz derecede",
+        "inanılmaz ama"
+      ],
+      "examples": [
+        {
+          "en": "The test was incredibly difficult.",
+          "tr": "Sınav inanılmaz derecede zordu."
+        },
+        {
+          "en": "Incredibly, no one noticed the mistake.",
+          "tr": "İnanılmaz ama hatayı kimse fark etmedi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "incredibly-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The desert is ____ hot in July; the temperature often passes fifty degrees.",
+          "options": [
+            "individually",
+            "indirectly",
+            "incorrectly",
+            "invisibly",
+            "incredibly"
+          ],
+          "answer": "incredibly",
+          "explanationTr": "Elli dereceyi geçen çöl 'inanılmaz derecede' sıcaktır."
+        },
+        {
+          "key": "incredibly-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "Light travels ____ fast: it goes round the earth seven times in a second.",
+          "options": [
+            "incorrectly",
+            "invisibly",
+            "indirectly",
+            "informally",
+            "incredibly"
+          ],
+          "answer": "incredibly",
+          "explanationTr": "Işığın hızı 'inanılmaz derecede' yüksektir."
+        },
+        {
+          "key": "incredibly-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "____, the baby survived a fall from the third floor.",
+          "options": [
+            "Incredibly",
+            "Incorrectly",
+            "Individually",
+            "Informally",
+            "Indirectly"
+          ],
+          "answer": "Incredibly",
+          "explanationTr": "Üçüncü kattan düşen bebeğin yaşaması 'inanılmaz'dır."
+        }
+      ]
+    },
+    {
+      "key": "discredit-verb",
+      "lemma": "discredit",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cred",
+      "formationTr": "dis- (ters) + credit (güven)",
+      "literalTr": "güvenini yok etmek",
+      "meaningsTr": [
+        "gözden düşürmek, güvenilirliğini sarsmak"
+      ],
+      "examples": [
+        {
+          "en": "They tried to discredit the witness.",
+          "tr": "Tanığın güvenilirliğini sarsmaya çalıştılar."
+        },
+        {
+          "en": "The theory has been discredited by new research.",
+          "tr": "Yeni araştırmalar kuramı çürüttü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "discredit-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The lawyer tried to ____ the witness by proving that she had lied before.",
+          "options": [
+            "disguise",
+            "discover",
+            "discredit",
+            "display",
+            "distribute"
+          ],
+          "answer": "discredit",
+          "explanationTr": "Önceki yalanı göstermek tanığın 'güvenilirliğini sarsmak'tır."
+        },
+        {
+          "key": "discredit-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The idea that the earth is flat was ____ centuries ago.",
+          "options": [
+            "disappointed",
+            "distributed",
+            "discredited",
+            "distracted",
+            "disturbed"
+          ],
+          "answer": "discredited",
+          "explanationTr": "Düz dünya düşüncesi yüzyıllar önce 'çürütülmüştür'."
+        },
+        {
+          "key": "discredit-verb-q3",
+          "type": "vocabulary",
+          "prompt": "His enemies spread false stories in order to ____ him before the election.",
+          "options": [
+            "distinguish",
+            "distribute",
+            "discredit",
+            "discuss",
+            "discover"
+          ],
+          "answer": "discredit",
+          "explanationTr": "Yalan öyküler adayı 'gözden düşürmek' içindir."
+        }
+      ]
+    }
+  ]
+}

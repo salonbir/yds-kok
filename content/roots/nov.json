@@ -1,0 +1,632 @@
+{
+  "key": "nov",
+  "form": "nov",
+  "meaningTr": "yeni",
+  "origin": "Latince novus: yeni",
+  "order": 56,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "November",
+      "reasonTr": "Latince novem (dokuz) kelimesinden gelir; eski Roma takviminin dokuzuncu ayıydı."
+    }
+  ],
+  "words": [
+    {
+      "key": "innovate-verb",
+      "lemma": "innovate",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "nov",
+      "formationTr": "in- (içine) + nov (yeni) + -ate (fiil yapar)",
+      "literalTr": "içine yenilik katmak",
+      "meaningsTr": [
+        "yenilik yapmak"
+      ],
+      "examples": [
+        {
+          "en": "Companies must innovate in order to grow.",
+          "tr": "Şirketler büyümek için yenilik yapmalıdır."
+        },
+        {
+          "en": "The best teams are not afraid to innovate.",
+          "tr": "En iyi ekipler yenilik yapmaktan korkmaz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "innovate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Firms that fail to ____ are soon beaten by rivals with newer products.",
+          "options": [
+            "innovate",
+            "irritate",
+            "inhabit",
+            "hesitate",
+            "immigrate"
+          ],
+          "answer": "innovate",
+          "explanationTr": "Yeni ürünlü rakiplere yenilen firma 'yenilik yapmayan' firmadır."
+        },
+        {
+          "key": "innovate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "To stay ahead of its rivals, a technology company must constantly ____.",
+          "options": [
+            "irritate",
+            "hesitate",
+            "immigrate",
+            "innovate",
+            "inhabit"
+          ],
+          "answer": "innovate",
+          "explanationTr": "Rakiplerin önünde kalmak için 'yenilik yapmak' gerekir."
+        },
+        {
+          "key": "innovate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The school gives teachers the freedom to ____ and try new methods.",
+          "options": [
+            "hesitate",
+            "irritate",
+            "innovate",
+            "immigrate",
+            "evaporate"
+          ],
+          "answer": "innovate",
+          "explanationTr": "Yeni yöntem denemek 'yenilik yapmak'tır."
+        }
+      ]
+    },
+    {
+      "key": "innovation-noun",
+      "lemma": "innovation",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "innovate-verb",
+      "highlight": "nov",
+      "formationTr": "innovate (yenilik yapmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yenilik, buluş"
+      ],
+      "examples": [
+        {
+          "en": "The electric car is an important innovation.",
+          "tr": "Elektrikli araba önemli bir yeniliktir."
+        },
+        {
+          "en": "The company is famous for innovation.",
+          "tr": "Şirket yenilikleriyle ünlüdür."
+        }
+      ],
+      "questions": [
+        {
+          "key": "innovation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The smartphone was an ____ that changed the way we live.",
+          "options": [
+            "innovation",
+            "irritation",
+            "invitation",
+            "inflation",
+            "infection"
+          ],
+          "answer": "innovation",
+          "explanationTr": "Yaşamı değiştiren akıllı telefon bir 'yenilik'tir."
+        },
+        {
+          "key": "innovation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Technological ____ has made it possible to work from anywhere in the world.",
+          "options": [
+            "irritation",
+            "isolation",
+            "innovation",
+            "imitation",
+            "immigration"
+          ],
+          "answer": "innovation",
+          "explanationTr": "Teknolojik 'yenilik' uzaktan çalışmayı sağlamıştır."
+        },
+        {
+          "key": "innovation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The prize is given each year for the most useful ____ in medicine.",
+          "options": [
+            "imitation",
+            "innovation",
+            "invitation",
+            "irritation",
+            "infection"
+          ],
+          "answer": "innovation",
+          "explanationTr": "Ödül tıptaki en yararlı 'yeniliğe' verilir."
+        }
+      ]
+    },
+    {
+      "key": "innovative-adjective",
+      "lemma": "innovative",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "innovate-verb",
+      "highlight": "nov",
+      "formationTr": "innovate (yenilik yapmak) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yenilikçi"
+      ],
+      "examples": [
+        {
+          "en": "She is known for her innovative designs.",
+          "tr": "Yenilikçi tasarımlarıyla tanınır."
+        },
+        {
+          "en": "We need innovative solutions.",
+          "tr": "Yenilikçi çözümlere ihtiyacımız var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "innovative-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The architect is famous for ____ buildings that look like nothing seen before.",
+          "options": [
+            "negative",
+            "innovative",
+            "talkative",
+            "imitative",
+            "sensitive"
+          ],
+          "answer": "innovative",
+          "explanationTr": "Daha önce görülmemiş yapılar 'yenilikçi'dir. imitative 'taklitçi' demektir."
+        },
+        {
+          "key": "innovative-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The company found an ____ way to turn sea water into drinking water.",
+          "options": [
+            "innovative",
+            "infective",
+            "offensive",
+            "imitative",
+            "aggressive"
+          ],
+          "answer": "innovative",
+          "explanationTr": "Deniz suyunu içilir kılan yol 'yenilikçi'dir."
+        },
+        {
+          "key": "innovative-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "____ teaching methods, such as learning through games, keep pupils interested.",
+          "options": [
+            "Imitative",
+            "Offensive",
+            "Talkative",
+            "Innovative",
+            "Negative"
+          ],
+          "answer": "Innovative",
+          "explanationTr": "Oyunla öğrenme 'yenilikçi' bir yöntemdir."
+        }
+      ]
+    },
+    {
+      "key": "renovate-verb",
+      "lemma": "renovate",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "nov",
+      "formationTr": "re- (yeniden) + nov (yeni) + -ate (fiil yapar)",
+      "literalTr": "yeniden yeni yapmak",
+      "meaningsTr": [
+        "yenilemek, onarmak"
+      ],
+      "examples": [
+        {
+          "en": "They renovated the old hotel.",
+          "tr": "Eski oteli yenilediler."
+        },
+        {
+          "en": "The flat was renovated last year.",
+          "tr": "Daire geçen yıl yenilendi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "renovate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "They bought an old farmhouse and spent two years ____ it.",
+          "options": [
+            "reminding",
+            "renovating",
+            "rewarding",
+            "reciting",
+            "rehearsing"
+          ],
+          "answer": "renovating",
+          "explanationTr": "Eski çiftlik evi iki yılda 'yenilenmiştir'."
+        },
+        {
+          "key": "renovate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The museum is closed because the building is being ____.",
+          "options": [
+            "refunded",
+            "rewarded",
+            "regretted",
+            "reminded",
+            "renovated"
+          ],
+          "answer": "renovated",
+          "explanationTr": "Müze 'yenilendiği' için kapalıdır."
+        },
+        {
+          "key": "renovate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The city plans to ____ the old theatre, which has not been repaired since 1950.",
+          "options": [
+            "regret",
+            "refund",
+            "remind",
+            "recite",
+            "renovate"
+          ],
+          "answer": "renovate",
+          "explanationTr": "1950'den beri onarılmayan tiyatro 'yenilenecektir'."
+        }
+      ]
+    },
+    {
+      "key": "renovation-noun",
+      "lemma": "renovation",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "renovate-verb",
+      "highlight": "nov",
+      "formationTr": "renovate (yenilemek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yenileme, tadilat"
+      ],
+      "examples": [
+        {
+          "en": "The hotel is closed for renovation.",
+          "tr": "Otel tadilat için kapalı."
+        },
+        {
+          "en": "The renovation of the palace cost millions.",
+          "tr": "Sarayın yenilenmesi milyonlara mal oldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "renovation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The library will be closed for ____ until the new roof is finished.",
+          "options": [
+            "reservation",
+            "revelation",
+            "reputation",
+            "relaxation",
+            "renovation"
+          ],
+          "answer": "renovation",
+          "explanationTr": "Çatı yapılırken kütüphane 'tadilat' için kapalıdır."
+        },
+        {
+          "key": "renovation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ of the old palace took ten years and employed hundreds of workers.",
+          "options": [
+            "reputation",
+            "relaxation",
+            "renovation",
+            "realisation",
+            "reservation"
+          ],
+          "answer": "renovation",
+          "explanationTr": "Eski sarayın 'yenilenmesi' on yıl sürmüştür."
+        },
+        {
+          "key": "renovation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The house needs complete ____: the walls are wet and the windows are broken.",
+          "options": [
+            "recreation",
+            "relaxation",
+            "reservation",
+            "reputation",
+            "renovation"
+          ],
+          "answer": "renovation",
+          "explanationTr": "Duvarı ıslak, penceresi kırık ev 'tadilat' ister."
+        }
+      ]
+    },
+    {
+      "key": "novel-adjective",
+      "lemma": "novel",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "nov",
+      "formationTr": "nov (yeni) + -el",
+      "literalTr": null,
+      "meaningsTr": [
+        "yeni, alışılmadık"
+      ],
+      "examples": [
+        {
+          "en": "She had a novel idea for saving water.",
+          "tr": "Su tasarrufu için alışılmadık bir fikri vardı."
+        },
+        {
+          "en": "This is a novel way of teaching history.",
+          "tr": "Bu, tarih öğretmenin yeni bir yolu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "novel-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "He suggested a ____ solution that nobody had thought of before.",
+          "options": [
+            "novel",
+            "nervous",
+            "naval",
+            "nuclear",
+            "nasal"
+          ],
+          "answer": "novel",
+          "explanationTr": "Kimsenin düşünmediği çözüm 'yeni, alışılmadık'tır."
+        },
+        {
+          "key": "novel-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The scientists developed a ____ method, quite different from all earlier ones.",
+          "options": [
+            "naval",
+            "native",
+            "nervous",
+            "novel",
+            "nasal"
+          ],
+          "answer": "novel",
+          "explanationTr": "Öncekilerden farklı yöntem 'yeni'dir."
+        },
+        {
+          "key": "novel-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Eating insects may be a ____ idea in Europe, but it is common in parts of Asia.",
+          "options": [
+            "naval",
+            "novel",
+            "nervous",
+            "nasal",
+            "native"
+          ],
+          "answer": "novel",
+          "explanationTr": "but karşıtlık kurar: Asya'da yaygın, Avrupa'da 'yeni' bir düşünce."
+        }
+      ]
+    },
+    {
+      "key": "novel-noun",
+      "lemma": "novel",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "nov",
+      "formationTr": "nov (yeni) + -el",
+      "literalTr": "yeni öykü",
+      "meaningsTr": [
+        "roman"
+      ],
+      "examples": [
+        {
+          "en": "She is writing her second novel.",
+          "tr": "İkinci romanını yazıyor."
+        },
+        {
+          "en": "The film is based on a novel.",
+          "tr": "Film bir romandan uyarlandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "novel-noun-q1",
+          "type": "vocabulary",
+          "prompt": "\"War and Peace\" is a long ____ by the Russian writer Tolstoy.",
+          "options": [
+            "novel",
+            "noun",
+            "novelist",
+            "navel",
+            "nerve"
+          ],
+          "answer": "novel",
+          "explanationTr": "Tolstoy'un 'Savaş ve Barış'ı bir 'roman'dır."
+        },
+        {
+          "key": "novel-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Her first ____ tells the story of three sisters during the war.",
+          "options": [
+            "novel",
+            "noise",
+            "nerve",
+            "nephew",
+            "novelist"
+          ],
+          "answer": "novel",
+          "explanationTr": "Üç kız kardeşin öyküsünü 'roman' anlatır."
+        },
+        {
+          "key": "novel-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Many popular ____ have been turned into films.",
+          "options": [
+            "nephews",
+            "neighbours",
+            "nerves",
+            "novelists",
+            "novels"
+          ],
+          "answer": "novels",
+          "explanationTr": "Filme uyarlanan şey 'roman'dır."
+        }
+      ]
+    },
+    {
+      "key": "novelty-noun",
+      "lemma": "novelty",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "novel-adjective",
+      "highlight": "nov",
+      "formationTr": "novel (yeni) + -ty (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yenilik, alışılmadıklık"
+      ],
+      "examples": [
+        {
+          "en": "The novelty of the game soon wore off.",
+          "tr": "Oyunun yeniliği çabuk geçti."
+        },
+        {
+          "en": "In 1900, cars were still a novelty.",
+          "tr": "1900'de arabalar hâlâ alışılmadık bir şeydi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "novelty-noun-q1",
+          "type": "vocabulary",
+          "prompt": "At first the children loved the toy, but the ____ soon wore off.",
+          "options": [
+            "loyalty",
+            "poverty",
+            "safety",
+            "novelty",
+            "royalty"
+          ],
+          "answer": "novelty",
+          "explanationTr": "'the novelty wears off': yeniliğin çekiciliği geçer."
+        },
+        {
+          "key": "novelty-noun-q2",
+          "type": "vocabulary",
+          "prompt": "In the 1950s, television was still a ____, and neighbours came to watch it together.",
+          "options": [
+            "novelty",
+            "poverty",
+            "loyalty",
+            "penalty",
+            "royalty"
+          ],
+          "answer": "novelty",
+          "explanationTr": "Komşuların izlemeye geldiği televizyon bir 'yenilik'ti."
+        },
+        {
+          "key": "novelty-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Snow is a ____ for people from hot countries, and many of them run outside to touch it.",
+          "options": [
+            "loyalty",
+            "novelty",
+            "royalty",
+            "penalty",
+            "casualty"
+          ],
+          "answer": "novelty",
+          "explanationTr": "Sıcak ülkeden gelen için kar 'alışılmadık bir şey'dir."
+        }
+      ]
+    },
+    {
+      "key": "novice-noun",
+      "lemma": "novice",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "nov",
+      "formationTr": "nov (yeni) + -ice (isim yapar)",
+      "literalTr": "yeni gelen",
+      "meaningsTr": [
+        "acemi, yeni başlayan"
+      ],
+      "examples": [
+        {
+          "en": "I am a complete novice at chess.",
+          "tr": "Satrançta tam bir acemiyim."
+        },
+        {
+          "en": "This slope is suitable for novices.",
+          "tr": "Bu pist acemiler için uygundur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "novice-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He had never skied before, so he joined the class for ____.",
+          "options": [
+            "needles",
+            "novices",
+            "notices",
+            "noises",
+            "novels"
+          ],
+          "answer": "novices",
+          "explanationTr": "Hiç kayak yapmamış kişi 'acemi'dir."
+        },
+        {
+          "key": "novice-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The computer is so simple that even a ____ can use it without help.",
+          "options": [
+            "noise",
+            "notice",
+            "nuisance",
+            "novelty",
+            "novice"
+          ],
+          "answer": "novice",
+          "explanationTr": "'Acemi' bile kullanabiliyorsa bilgisayar basittir."
+        },
+        {
+          "key": "novice-noun-q3",
+          "type": "vocabulary",
+          "prompt": "She was a ____ when she joined the team, but now she trains the others.",
+          "options": [
+            "novice",
+            "novelty",
+            "notice",
+            "needle",
+            "noise"
+          ],
+          "answer": "novice",
+          "explanationTr": "Şimdi başkalarını eğiten kişi başta 'acemi'ydi."
+        }
+      ]
+    }
+  ]
+}

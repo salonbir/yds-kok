@@ -456,7 +456,7 @@ test('the content inside the app is up to date and every recording is there', ()
   const index = readFileSync(new URL('mobile/src/content/recordings.ts', repo), 'utf8');
   const audio = [...inside.flatMap((r) => r.words).flatMap((w) => [w.audio, ...w.examples.map((e) => e.audio)]),
     ...allTopics(topics).flatMap((t) => t.cards).flatMap((c) => c.examples).map((e) => e.audio)];
-  assert.equal(audio.length, 717 + 1434 + 455);
+  assert.equal(audio.length, 810 + 1620 + 455);
   for (const path of audio) assert.ok(path && index.includes(`'${path}'`) && recordings.has(path.split('/').at(-1)!), `no recording: ${path}`);
 });
 
@@ -516,8 +516,8 @@ test('a higher start level puts easier words last, and every word is still taugh
       order.push(...words.map((word) => word.key));
       progress = { ...progress, ...seen(...words.map((word) => word.key)) };
     }
-    assert.equal(new Set(order).size, 717);
-    assert.equal(order.length, 717);
+    assert.equal(new Set(order).size, 810);
+    assert.equal(order.length, 810);
     const levelOf = new Map(roots.flatMap((root) => root.words).map((word) => [word.key, LEVELS.indexOf(word.level)]));
     const start = LEVELS.indexOf(level);
     const firstEasy = order.findIndex((key) => levelOf.get(key)! < start);

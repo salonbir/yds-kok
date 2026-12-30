@@ -1,0 +1,569 @@
+{
+  "key": "min",
+  "form": "min",
+  "meaningTr": "küçük, az",
+  "origin": "Latince minor / minus: daha küçük, daha az; minister: hizmet eden (küçük, alt konumdaki kişi)",
+  "order": 54,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "criminal",
+      "reasonTr": "Latince crimen (suç) kelimesinden gelir."
+    },
+    {
+      "word": "eliminate",
+      "reasonTr": "Latince limen (eşik) kelimesinden gelir; 'eşikten dışarı atmak' demektir."
+    }
+  ],
+  "words": [
+    {
+      "key": "minor-adjective",
+      "lemma": "minor",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "min",
+      "formationTr": "min (küçük) + -or (daha)",
+      "literalTr": "daha küçük",
+      "meaningsTr": [
+        "küçük, önemsiz"
+      ],
+      "examples": [
+        {
+          "en": "She escaped with minor injuries.",
+          "tr": "Hafif yaralarla kurtuldu."
+        },
+        {
+          "en": "We made a few minor changes.",
+          "tr": "Birkaç küçük değişiklik yaptık."
+        }
+      ],
+      "questions": [
+        {
+          "key": "minor-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "It was only a ____ accident, and both cars could drive away.",
+          "options": [
+            "minor",
+            "major",
+            "mental",
+            "moral",
+            "mature"
+          ],
+          "answer": "minor",
+          "explanationTr": "İki araba da gidebildiyse kaza 'küçük'tür. major tersidir."
+        },
+        {
+          "key": "minor-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The operation is quite ____, so you can go home on the same day.",
+          "options": [
+            "moral",
+            "minor",
+            "mutual",
+            "mental",
+            "major"
+          ],
+          "answer": "minor",
+          "explanationTr": "Aynı gün eve dönülen ameliyat 'küçük'tür."
+        },
+        {
+          "key": "minor-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Apart from a few ____ spelling mistakes, your essay is excellent.",
+          "options": [
+            "major",
+            "mature",
+            "minor",
+            "mutual",
+            "moral"
+          ],
+          "answer": "minor",
+          "explanationTr": "Yazı mükemmelse yanlışlar 'küçük, önemsiz'dir."
+        }
+      ]
+    },
+    {
+      "key": "minority-noun",
+      "lemma": "minority",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "minor-adjective",
+      "highlight": "min",
+      "formationTr": "minor (daha küçük) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "azınlık"
+      ],
+      "examples": [
+        {
+          "en": "Only a small minority voted against the plan.",
+          "tr": "Yalnızca küçük bir azınlık plana karşı oy verdi."
+        },
+        {
+          "en": "The law protects the rights of minorities.",
+          "tr": "Yasa azınlıkların haklarını korur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "minority-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Most people support the idea; only a small ____ is against it.",
+          "options": [
+            "morality",
+            "minority",
+            "majority",
+            "ministry",
+            "maturity"
+          ],
+          "answer": "minority",
+          "explanationTr": "Çoğunluk destekliyorsa karşı olanlar 'azınlık'tır."
+        },
+        {
+          "key": "minority-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The constitution protects the language and culture of ethnic ____.",
+          "options": [
+            "minorities",
+            "miseries",
+            "ministries",
+            "majorities",
+            "mysteries"
+          ],
+          "answer": "minorities",
+          "explanationTr": "'ethnic minority': etnik azınlık."
+        },
+        {
+          "key": "minority-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Women are still in the ____ among engineers: only one in five is a woman.",
+          "options": [
+            "ministry",
+            "mystery",
+            "maturity",
+            "minority",
+            "majority"
+          ],
+          "answer": "minority",
+          "explanationTr": "Beşte bir oran 'azınlık'tır."
+        }
+      ]
+    },
+    {
+      "key": "minimum-noun",
+      "lemma": "minimum",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "min",
+      "formationTr": "minim (en küçük) + -um",
+      "literalTr": "en küçük olan",
+      "meaningsTr": [
+        "en az miktar, asgari"
+      ],
+      "examples": [
+        {
+          "en": "You need a minimum of fifty points to pass.",
+          "tr": "Geçmek için en az elli puan gerekir."
+        },
+        {
+          "en": "Keep the noise to a minimum.",
+          "tr": "Gürültüyü en aza indirin."
+        }
+      ],
+      "questions": [
+        {
+          "key": "minimum-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Guests must stay for a ____ of two nights; one night is not allowed.",
+          "options": [
+            "minimum",
+            "maximum",
+            "museum",
+            "medium",
+            "moment"
+          ],
+          "answer": "minimum",
+          "explanationTr": "Bir geceye izin yoksa 'en az' iki gece kalınır."
+        },
+        {
+          "key": "minimum-noun-q2",
+          "type": "vocabulary",
+          "prompt": "To save money, we must keep our costs to a ____.",
+          "options": [
+            "monument",
+            "minimum",
+            "maximum",
+            "moment",
+            "medium"
+          ],
+          "answer": "minimum",
+          "explanationTr": "'keep to a minimum': en azda tutmak."
+        },
+        {
+          "key": "minimum-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Doctors recommend a ____ of thirty minutes of exercise a day; more is even better.",
+          "options": [
+            "maximum",
+            "million",
+            "minimum",
+            "moment",
+            "medium"
+          ],
+          "answer": "minimum",
+          "explanationTr": "Fazlası daha iyiyse otuz dakika 'en az' süredir."
+        }
+      ]
+    },
+    {
+      "key": "minimal-adjective",
+      "lemma": "minimal",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "minimum-noun",
+      "highlight": "min",
+      "formationTr": "minim (en küçük) + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "çok az, en az düzeyde"
+      ],
+      "examples": [
+        {
+          "en": "The storm caused minimal damage.",
+          "tr": "Fırtına çok az zarar verdi."
+        },
+        {
+          "en": "The work requires minimal effort.",
+          "tr": "İş çok az çaba gerektiriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "minimal-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The risk is ____: only one patient in a million has a bad reaction.",
+          "options": [
+            "musical",
+            "mental",
+            "marginalised",
+            "mutual",
+            "minimal"
+          ],
+          "answer": "minimal",
+          "explanationTr": "Milyonda bir olan risk 'çok az'dır."
+        },
+        {
+          "key": "minimal-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Thanks to the strong walls, the damage was ____, and the house could be used at once.",
+          "options": [
+            "musical",
+            "minimal",
+            "medical",
+            "mutual",
+            "massive"
+          ],
+          "answer": "minimal",
+          "explanationTr": "Ev hemen kullanılabildiyse zarar 'çok az'dır."
+        },
+        {
+          "key": "minimal-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The camera is easy to use and needs only ____ training.",
+          "options": [
+            "minimal",
+            "massive",
+            "mutual",
+            "criminal",
+            "musical"
+          ],
+          "answer": "minimal",
+          "explanationTr": "Kolay kullanılan aygıt 'çok az' eğitim ister."
+        }
+      ]
+    },
+    {
+      "key": "minimise-verb",
+      "lemma": "minimise",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "minimum-noun",
+      "highlight": "min",
+      "formationTr": "minim (en küçük) + -ise (fiil yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "en aza indirmek"
+      ],
+      "examples": [
+        {
+          "en": "We must minimise the risk of fire.",
+          "tr": "Yangın riskini en aza indirmeliyiz."
+        },
+        {
+          "en": "Good planning minimises waste.",
+          "tr": "İyi planlama israfı en aza indirir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "minimise-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Wash your hands often in order to ____ the risk of infection.",
+          "options": [
+            "modernise",
+            "memorise",
+            "recognise",
+            "minimise",
+            "organise"
+          ],
+          "answer": "minimise",
+          "explanationTr": "El yıkamak riski 'en aza indirir'."
+        },
+        {
+          "key": "minimise-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The windows were made small to ____ the loss of heat in winter.",
+          "options": [
+            "criticise",
+            "minimise",
+            "modernise",
+            "apologise",
+            "memorise"
+          ],
+          "answer": "minimise",
+          "explanationTr": "Küçük pencere ısı kaybını 'en aza indirir'."
+        },
+        {
+          "key": "minimise-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The company moved its factory out of town to ____ noise for local people.",
+          "options": [
+            "modernise",
+            "maximise",
+            "memorise",
+            "minimise",
+            "advertise"
+          ],
+          "answer": "minimise",
+          "explanationTr": "Fabrika gürültüyü 'en aza indirmek' için taşınmıştır."
+        }
+      ]
+    },
+    {
+      "key": "diminish-verb",
+      "lemma": "diminish",
+      "pos": "verb",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "min",
+      "formationTr": "di- (tamamen) + min (küçük) + -ish (fiil yapar)",
+      "literalTr": "küçültmek",
+      "meaningsTr": [
+        "azalmak, azaltmak"
+      ],
+      "examples": [
+        {
+          "en": "The pain will diminish with time.",
+          "tr": "Ağrı zamanla azalacak."
+        },
+        {
+          "en": "His influence has diminished in recent years.",
+          "tr": "Son yıllarda etkisi azaldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "diminish-verb-q1",
+          "type": "vocabulary",
+          "prompt": "As people grow older, their physical strength gradually ____.",
+          "options": [
+            "demolishes",
+            "diminishes",
+            "punishes",
+            "publishes",
+            "distinguishes"
+          ],
+          "answer": "diminishes",
+          "explanationTr": "Yaşlandıkça güç 'azalır'."
+        },
+        {
+          "key": "diminish-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The number of fish in the lake has ____ because of pollution.",
+          "options": [
+            "polished",
+            "distinguished",
+            "punished",
+            "diminished",
+            "published"
+          ],
+          "answer": "diminished",
+          "explanationTr": "Kirlilik balık sayısını 'azaltmıştır'."
+        },
+        {
+          "key": "diminish-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The noise slowly ____ as the train moved further away.",
+          "options": [
+            "distinguished",
+            "polished",
+            "demolished",
+            "punished",
+            "diminished"
+          ],
+          "answer": "diminished",
+          "explanationTr": "Tren uzaklaştıkça ses 'azalır'."
+        }
+      ]
+    },
+    {
+      "key": "administer-verb",
+      "lemma": "administer",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "min",
+      "formationTr": "ad- (-e) + minister (hizmet etmek)",
+      "literalTr": "hizmet sunmak",
+      "meaningsTr": [
+        "yönetmek",
+        "(ilaç, sınav) vermek, uygulamak"
+      ],
+      "examples": [
+        {
+          "en": "The fund is administered by a small team.",
+          "tr": "Fonu küçük bir ekip yönetiyor."
+        },
+        {
+          "en": "The nurse administered the drug.",
+          "tr": "Hemşire ilacı verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "administer-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Only a doctor or a nurse may ____ this drug to patients.",
+          "options": [
+            "adapt",
+            "administer",
+            "adjourn",
+            "adopt",
+            "admire"
+          ],
+          "answer": "administer",
+          "explanationTr": "İlacı hastaya yalnızca doktor ya da hemşire 'verir, uygular'."
+        },
+        {
+          "key": "administer-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The island was ____ by the British until its independence in 1968.",
+          "options": [
+            "adjourned",
+            "admitted",
+            "advised",
+            "administered",
+            "adapted"
+          ],
+          "answer": "administered",
+          "explanationTr": "Bağımsızlığa dek adayı İngilizler 'yönetmiştir'."
+        },
+        {
+          "key": "administer-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The test is ____ to all pupils at the age of eleven.",
+          "options": [
+            "administered",
+            "adopted",
+            "admired",
+            "adored",
+            "adjourned"
+          ],
+          "answer": "administered",
+          "explanationTr": "Sınav bütün öğrencilere 'uygulanır'."
+        }
+      ]
+    },
+    {
+      "key": "administration-noun",
+      "lemma": "administration",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "administer-verb",
+      "highlight": "min",
+      "formationTr": "ad- (-e) + minister (hizmet etmek) + -ation (isim yapar)",
+      "literalTr": "hizmet sunma",
+      "meaningsTr": [
+        "yönetim, idare"
+      ],
+      "examples": [
+        {
+          "en": "He works in hospital administration.",
+          "tr": "Hastane yönetiminde çalışıyor."
+        },
+        {
+          "en": "The new administration promised to cut taxes.",
+          "tr": "Yeni yönetim vergileri düşürme sözü verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "administration-noun-q1",
+          "type": "vocabulary",
+          "prompt": "She studied business ____ and now runs her own company.",
+          "options": [
+            "imagination",
+            "adaptation",
+            "admiration",
+            "administration",
+            "association"
+          ],
+          "answer": "administration",
+          "explanationTr": "'business administration': işletme (yönetimi)."
+        },
+        {
+          "key": "administration-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The university ____ decided to raise the fees next year.",
+          "options": [
+            "demonstration",
+            "admiration",
+            "imagination",
+            "adaptation",
+            "administration"
+          ],
+          "answer": "administration",
+          "explanationTr": "Harcı üniversite 'yönetimi' belirler. admiration 'hayranlık' demektir."
+        },
+        {
+          "key": "administration-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Teachers complain that they spend more time on ____ than on teaching.",
+          "options": [
+            "adaptation",
+            "admiration",
+            "administration",
+            "hesitation",
+            "adoration"
+          ],
+          "answer": "administration",
+          "explanationTr": "Öğretmenler 'idari işlere' çok zaman harcar."
+        }
+      ]
+    }
+  ]
+}

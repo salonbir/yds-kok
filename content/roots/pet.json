@@ -1,0 +1,776 @@
+{
+  "key": "pet",
+  "form": "pet / peat",
+  "meaningTr": "istemek, ardından koşmak",
+  "origin": "Latince petere: istemek, bir şeye yönelmek, ardından koşmak",
+  "order": 59,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "petal",
+      "reasonTr": "Yunanca petalon (yaprak) kelimesinden gelir."
+    },
+    {
+      "word": "carpet",
+      "reasonTr": "Latince carpere (yolmak, koparmak) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "compete-verb",
+      "lemma": "compete",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pet",
+      "formationTr": "com- (birlikte) + pet (ardından koşmak) + -e",
+      "literalTr": "aynı şeyin ardından koşmak",
+      "meaningsTr": [
+        "yarışmak, rekabet etmek"
+      ],
+      "examples": [
+        {
+          "en": "Ten teams will compete for the prize.",
+          "tr": "Ödül için on takım yarışacak."
+        },
+        {
+          "en": "Small shops cannot compete with supermarkets.",
+          "tr": "Küçük dükkânlar süpermarketlerle rekabet edemez."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compete-verb-q1",
+          "type": "preposition",
+          "prompt": "Local farmers cannot compete ____ cheap imported food.",
+          "options": [
+            "with",
+            "from",
+            "of",
+            "by",
+            "at"
+          ],
+          "answer": "with",
+          "explanationTr": "'compete with something': bir şeyle rekabet etmek. Bu fiil with ile kullanılır."
+        },
+        {
+          "key": "compete-verb-q2",
+          "type": "vocabulary",
+          "prompt": "More than two hundred athletes will ____ in the race.",
+          "options": [
+            "compare",
+            "compete",
+            "complete",
+            "compose",
+            "complain"
+          ],
+          "answer": "compete",
+          "explanationTr": "Sporcular yarışta 'yarışır'. complete 'tamamlamak' demektir."
+        },
+        {
+          "key": "compete-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The two brothers always ____ for their father's attention.",
+          "options": [
+            "composed",
+            "commanded",
+            "compared",
+            "completed",
+            "competed"
+          ],
+          "answer": "competed",
+          "explanationTr": "İki kardeş ilgi için 'yarışmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "competition-noun",
+      "lemma": "competition",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "compete-verb",
+      "highlight": "pet",
+      "formationTr": "compete (yarışmak) + -ition (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yarışma",
+        "rekabet"
+      ],
+      "examples": [
+        {
+          "en": "She won first prize in the competition.",
+          "tr": "Yarışmada birincilik ödülü kazandı."
+        },
+        {
+          "en": "There is strong competition between the two firms.",
+          "tr": "İki firma arasında güçlü bir rekabet var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "competition-noun-q1",
+          "type": "vocabulary",
+          "prompt": "____ between airlines has made tickets much cheaper.",
+          "options": [
+            "Competition",
+            "Completion",
+            "Compassion",
+            "Complication",
+            "Composition"
+          ],
+          "answer": "Competition",
+          "explanationTr": "Havayolları arasındaki 'rekabet' bileti ucuzlatır."
+        },
+        {
+          "key": "competition-noun-q2",
+          "type": "vocabulary",
+          "prompt": "He practised for months and won the piano ____.",
+          "options": [
+            "commission",
+            "competition",
+            "compulsion",
+            "completion",
+            "compassion"
+          ],
+          "answer": "competition",
+          "explanationTr": "Çalışıp kazanılan şey 'yarışma'dır."
+        },
+        {
+          "key": "competition-noun-q3",
+          "type": "vocabulary",
+          "prompt": "There is fierce ____ for places at the best universities.",
+          "options": [
+            "compassion",
+            "completion",
+            "compensation",
+            "competition",
+            "composition"
+          ],
+          "answer": "competition",
+          "explanationTr": "İyi üniversitelere girmek için sıkı 'rekabet' vardır."
+        }
+      ]
+    },
+    {
+      "key": "competitive-adjective",
+      "lemma": "competitive",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "compete-verb",
+      "highlight": "pet",
+      "formationTr": "compete (yarışmak) + -itive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "rekabetçi, çekişmeli",
+        "hırslı"
+      ],
+      "examples": [
+        {
+          "en": "Fashion is a highly competitive business.",
+          "tr": "Moda çok rekabetçi bir iştir."
+        },
+        {
+          "en": "My sister is very competitive and hates losing.",
+          "tr": "Kız kardeşim çok hırslıdır, kaybetmekten nefret eder."
+        }
+      ],
+      "questions": [
+        {
+          "key": "competitive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "It is a highly ____ market, with over fifty firms selling the same product.",
+          "options": [
+            "primitive",
+            "competitive",
+            "sensitive",
+            "protective",
+            "repetitive"
+          ],
+          "answer": "competitive",
+          "explanationTr": "Elli firmanın aynı malı sattığı pazar 'rekabetçi'dir."
+        },
+        {
+          "key": "competitive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "She is so ____ that she cannot even play cards for fun.",
+          "options": [
+            "competitive",
+            "passive",
+            "repetitive",
+            "comparative",
+            "primitive"
+          ],
+          "answer": "competitive",
+          "explanationTr": "Eğlencesine bile oynayamayan kişi 'hırslı'dır."
+        },
+        {
+          "key": "competitive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Getting into medical school is very ____: only one applicant in twenty succeeds.",
+          "options": [
+            "repetitive",
+            "primitive",
+            "comparative",
+            "protective",
+            "competitive"
+          ],
+          "answer": "competitive",
+          "explanationTr": "Yirmide bir şans 'çekişmeli' bir süreci gösterir."
+        }
+      ]
+    },
+    {
+      "key": "competitor-noun",
+      "lemma": "competitor",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "compete-verb",
+      "highlight": "pet",
+      "formationTr": "compete (yarışmak) + -itor (yapan kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "rakip, yarışmacı"
+      ],
+      "examples": [
+        {
+          "en": "Our main competitor has lowered its prices.",
+          "tr": "Başlıca rakibimiz fiyatlarını düşürdü."
+        },
+        {
+          "en": "Each competitor receives a number.",
+          "tr": "Her yarışmacıya bir numara verilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "competitor-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The company lowered its prices in order to sell more than its ____.",
+          "options": [
+            "companions",
+            "commuters",
+            "commanders",
+            "competitors",
+            "composers"
+          ],
+          "answer": "competitors",
+          "explanationTr": "Daha çok satmak istenen şirketler 'rakipler'dir."
+        },
+        {
+          "key": "competitor-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The youngest ____ in the race was only fourteen years old.",
+          "options": [
+            "composer",
+            "consumer",
+            "commuter",
+            "competitor",
+            "commander"
+          ],
+          "answer": "competitor",
+          "explanationTr": "Yarışa katılan kişi 'yarışmacı'dır."
+        },
+        {
+          "key": "competitor-noun-q3",
+          "type": "vocabulary",
+          "prompt": "If we do not improve our product, customers will go to our ____.",
+          "options": [
+            "commuters",
+            "commanders",
+            "competitors",
+            "companions",
+            "composers"
+          ],
+          "answer": "competitors",
+          "explanationTr": "Müşteri 'rakiplere' gider."
+        }
+      ]
+    },
+    {
+      "key": "competent-adjective",
+      "lemma": "competent",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pet",
+      "formationTr": "com- (birlikte) + pet (yönelmek) + -ent (sıfat yapar)",
+      "literalTr": "bir işe denk düşen",
+      "meaningsTr": [
+        "yeterli, işinin ehli"
+      ],
+      "examples": [
+        {
+          "en": "She is a competent teacher.",
+          "tr": "İşinin ehli bir öğretmendir."
+        },
+        {
+          "en": "He is not competent to judge this case.",
+          "tr": "Bu davaya bakmaya yetkin değil."
+        }
+      ],
+      "questions": [
+        {
+          "key": "competent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The mechanic is highly ____ and can repair almost any engine.",
+          "options": [
+            "convenient",
+            "constant",
+            "continent",
+            "competent",
+            "complete"
+          ],
+          "answer": "competent",
+          "explanationTr": "Her motoru onaran tamirci 'işinin ehli'dir."
+        },
+        {
+          "key": "competent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "After six months of training, she became a ____ pilot.",
+          "options": [
+            "competent",
+            "component",
+            "constant",
+            "complacent",
+            "convenient"
+          ],
+          "answer": "competent",
+          "explanationTr": "Eğitimden sonra 'yetkin' bir pilot olmuştur."
+        },
+        {
+          "key": "competent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "You need a ____ lawyer, because the case is very complicated.",
+          "options": [
+            "continent",
+            "convenient",
+            "competent",
+            "complacent",
+            "constant"
+          ],
+          "answer": "competent",
+          "explanationTr": "Karmaşık davaya 'işinin ehli' avukat gerekir."
+        }
+      ]
+    },
+    {
+      "key": "incompetent-adjective",
+      "lemma": "incompetent",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "competent-adjective",
+      "highlight": "pet",
+      "formationTr": "in- (değil) + competent (yetkin)",
+      "literalTr": null,
+      "meaningsTr": [
+        "beceriksiz, yetersiz"
+      ],
+      "examples": [
+        {
+          "en": "The incompetent manager lost millions.",
+          "tr": "Beceriksiz yönetici milyonlar kaybettirdi."
+        },
+        {
+          "en": "He was dismissed because he was incompetent.",
+          "tr": "Yetersiz olduğu için işten çıkarıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "incompetent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The surgeon was so ____ that he operated on the wrong knee.",
+          "options": [
+            "inconvenient",
+            "intelligent",
+            "incompetent",
+            "infrequent",
+            "independent"
+          ],
+          "answer": "incompetent",
+          "explanationTr": "Yanlış dizi ameliyat eden cerrah 'beceriksiz'dir."
+        },
+        {
+          "key": "incompetent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "____ management ruined the company, which had once been very successful.",
+          "options": [
+            "Infinite",
+            "Inedible",
+            "Incompetent",
+            "Infrequent",
+            "Innocent"
+          ],
+          "answer": "Incompetent",
+          "explanationTr": "Başarılı şirketi batıran yönetim 'beceriksiz'dir."
+        },
+        {
+          "key": "incompetent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The new secretary proved to be ____ and lost several important documents.",
+          "options": [
+            "incompetent",
+            "inedible",
+            "intelligent",
+            "infinite",
+            "infrequent"
+          ],
+          "answer": "incompetent",
+          "explanationTr": "Belgeleri yitiren sekreter 'yetersiz'dir."
+        }
+      ]
+    },
+    {
+      "key": "petition-noun",
+      "lemma": "petition",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "pet",
+      "formationTr": "pet (istemek) + -ition (isim yapar)",
+      "literalTr": "isteme",
+      "meaningsTr": [
+        "dilekçe, imza kampanyası"
+      ],
+      "examples": [
+        {
+          "en": "Thousands of people signed the petition.",
+          "tr": "Binlerce kişi dilekçeyi imzaladı."
+        },
+        {
+          "en": "They sent a petition to the mayor.",
+          "tr": "Belediye başkanına bir dilekçe gönderdiler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "petition-noun-q1",
+          "type": "vocabulary",
+          "prompt": "More than ten thousand people signed a ____ against the closure of the hospital.",
+          "options": [
+            "portion",
+            "passion",
+            "partition",
+            "petition",
+            "position"
+          ],
+          "answer": "petition",
+          "explanationTr": "Binlerce kişinin imzaladığı şey 'dilekçe'dir."
+        },
+        {
+          "key": "petition-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The villagers presented a ____ to the governor, asking for a new school.",
+          "options": [
+            "partition",
+            "petition",
+            "pension",
+            "position",
+            "portion"
+          ],
+          "answer": "petition",
+          "explanationTr": "Valiye okul isteyen 'dilekçe' sunulmuştur."
+        },
+        {
+          "key": "petition-noun-q3",
+          "type": "vocabulary",
+          "prompt": "If enough people sign the online ____, parliament must discuss the subject.",
+          "options": [
+            "pension",
+            "passion",
+            "portion",
+            "petition",
+            "position"
+          ],
+          "answer": "petition",
+          "explanationTr": "Yeterli imza toplanan 'dilekçe' mecliste görüşülür."
+        }
+      ]
+    },
+    {
+      "key": "appetite-noun",
+      "lemma": "appetite",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pet",
+      "formationTr": "ap- (-e doğru) + pet (istemek) + -ite",
+      "literalTr": "bir şeye istek duyma",
+      "meaningsTr": [
+        "iştah"
+      ],
+      "examples": [
+        {
+          "en": "The boy has a good appetite.",
+          "tr": "Çocuğun iştahı yerinde."
+        },
+        {
+          "en": "Fear took away her appetite.",
+          "tr": "Korku iştahını kaçırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "appetite-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He has lost his ____ since he became ill and eats almost nothing.",
+          "options": [
+            "aptitude",
+            "altitude",
+            "appliance",
+            "appetite",
+            "attitude"
+          ],
+          "answer": "appetite",
+          "explanationTr": "Neredeyse hiç yemeyen kişi 'iştahını' yitirmiştir."
+        },
+        {
+          "key": "appetite-noun-q2",
+          "type": "vocabulary",
+          "prompt": "A long walk in the fresh air will give you a good ____ for dinner.",
+          "options": [
+            "appetite",
+            "attitude",
+            "altitude",
+            "apartment",
+            "appliance"
+          ],
+          "answer": "appetite",
+          "explanationTr": "Yürüyüş akşam yemeği için 'iştah' açar."
+        },
+        {
+          "key": "appetite-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Do not eat sweets now, or you will spoil your ____.",
+          "options": [
+            "attitude",
+            "appetite",
+            "altitude",
+            "aptitude",
+            "apartment"
+          ],
+          "answer": "appetite",
+          "explanationTr": "'spoil your appetite': iştahını kaçırmak."
+        }
+      ]
+    },
+    {
+      "key": "repeat-verb",
+      "lemma": "repeat",
+      "pos": "verb",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "peat",
+      "formationTr": "re- (yeniden) + peat (yönelmek)",
+      "literalTr": "yeniden yönelmek",
+      "meaningsTr": [
+        "yinelemek, tekrarlamak"
+      ],
+      "examples": [
+        {
+          "en": "Could you repeat the question?",
+          "tr": "Soruyu tekrarlar mısınız?"
+        },
+        {
+          "en": "History often repeats itself.",
+          "tr": "Tarih çoğu zaman tekerrür eder."
+        }
+      ],
+      "questions": [
+        {
+          "key": "repeat-verb-q1",
+          "type": "vocabulary",
+          "prompt": "I did not hear you; could you please ____ what you said?",
+          "options": [
+            "retreat",
+            "repair",
+            "replace",
+            "repay",
+            "repeat"
+          ],
+          "answer": "repeat",
+          "explanationTr": "Duymayan kişi 'tekrarlamasını' ister."
+        },
+        {
+          "key": "repeat-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The scientists ____ the experiment several times and got the same result.",
+          "options": [
+            "retreated",
+            "repaired",
+            "repeated",
+            "repaid",
+            "replaced"
+          ],
+          "answer": "repeated",
+          "explanationTr": "Aynı sonuç için deney 'yinelenmiştir'."
+        },
+        {
+          "key": "repeat-verb-q3",
+          "type": "vocabulary",
+          "prompt": "If you do not learn from your mistakes, you will ____ them.",
+          "options": [
+            "repair",
+            "repeat",
+            "repay",
+            "retreat",
+            "replace"
+          ],
+          "answer": "repeat",
+          "explanationTr": "Ders alınmayan hata 'yinelenir'."
+        }
+      ]
+    },
+    {
+      "key": "repetition-noun",
+      "lemma": "repetition",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "repeat-verb",
+      "highlight": "pet",
+      "formationTr": "re- (yeniden) + pet (yönelmek) + -ition (isim yapar)",
+      "literalTr": "yeniden yönelme",
+      "meaningsTr": [
+        "yineleme, tekrar"
+      ],
+      "examples": [
+        {
+          "en": "Children learn through repetition.",
+          "tr": "Çocuklar tekrarla öğrenir."
+        },
+        {
+          "en": "We do not want a repetition of last year's mistakes.",
+          "tr": "Geçen yılki hataların yinelenmesini istemiyoruz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "repetition-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Learning new words requires ____, so study them again every few days.",
+          "options": [
+            "recognition",
+            "rejection",
+            "reception",
+            "repetition",
+            "reputation"
+          ],
+          "answer": "repetition",
+          "explanationTr": "Sözcükler 'tekrarla' öğrenilir. reputation 'ün' demektir."
+        },
+        {
+          "key": "repetition-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Your essay contains too much ____: you say the same thing three times.",
+          "options": [
+            "repetition",
+            "reaction",
+            "reputation",
+            "reception",
+            "recognition"
+          ],
+          "answer": "repetition",
+          "explanationTr": "Aynı şeyi üç kez söylemek 'tekrar'dır."
+        },
+        {
+          "key": "repetition-noun-q3",
+          "type": "vocabulary",
+          "prompt": "New safety rules were introduced to prevent a ____ of the accident.",
+          "options": [
+            "recognition",
+            "reputation",
+            "repetition",
+            "reservation",
+            "reception"
+          ],
+          "answer": "repetition",
+          "explanationTr": "Kurallar kazanın 'yinelenmesini' önlemek içindir."
+        }
+      ]
+    },
+    {
+      "key": "repetitive-adjective",
+      "lemma": "repetitive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "repeat-verb",
+      "highlight": "pet",
+      "formationTr": "re- (yeniden) + pet (yönelmek) + -itive (sıfat yapar)",
+      "literalTr": "yineleyen",
+      "meaningsTr": [
+        "tekrara dayanan, tekdüze"
+      ],
+      "examples": [
+        {
+          "en": "The work is boring and repetitive.",
+          "tr": "İş sıkıcı ve tekdüze."
+        },
+        {
+          "en": "Repetitive movements can damage your hands.",
+          "tr": "Tekrarlanan hareketler ellerine zarar verebilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "repetitive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Factory work can be very ____: you do the same movement a thousand times a day.",
+          "options": [
+            "decorative",
+            "competitive",
+            "repetitive",
+            "representative",
+            "inventive"
+          ],
+          "answer": "repetitive",
+          "explanationTr": "Bin kez aynı hareket 'tekdüze'dir."
+        },
+        {
+          "key": "repetitive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Robots are used for ____ tasks that people find boring.",
+          "options": [
+            "inventive",
+            "representative",
+            "repetitive",
+            "creative",
+            "competitive"
+          ],
+          "answer": "repetitive",
+          "explanationTr": "Sıkıcı işler 'tekrara dayanan' işlerdir."
+        },
+        {
+          "key": "repetitive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The song is ____: the same line is sung again and again.",
+          "options": [
+            "decorative",
+            "repetitive",
+            "inventive",
+            "competitive",
+            "representative"
+          ],
+          "answer": "repetitive",
+          "explanationTr": "Aynı dizenin söylendiği şarkı 'tekrara dayanır'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "key": "spond",
+  "form": "spond / spons",
+  "meaningTr": "söz vermek, karşılık vermek",
+  "origin": "Latince spondere (spons-): söz vermek; respondere: karşılık vermek",
+  "order": 53,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "spontaneous",
+      "reasonTr": "Latince sponte (kendi isteğiyle) kelimesinden gelir."
+    },
+    {
+      "word": "sponge",
+      "reasonTr": "Yunanca spongia (sünger) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "respond-verb",
+      "lemma": "respond",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spond",
+      "formationTr": "re- (geri) + spond (söz vermek)",
+      "literalTr": "sözle karşılık vermek",
+      "meaningsTr": [
+        "yanıt vermek",
+        "tepki göstermek"
+      ],
+      "examples": [
+        {
+          "en": "She did not respond to my letter.",
+          "tr": "Mektubuma yanıt vermedi."
+        },
+        {
+          "en": "The patient is responding well to the treatment.",
+          "tr": "Hasta tedaviye iyi yanıt veriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "respond-verb-q1",
+          "type": "preposition",
+          "prompt": "The company has not responded ____ our complaint yet.",
+          "options": [
+            "of",
+            "to",
+            "for",
+            "by",
+            "at"
+          ],
+          "answer": "to",
+          "explanationTr": "'respond to something': bir şeye yanıt vermek. Bu fiil to ile kullanılır."
+        },
+        {
+          "key": "respond-verb-q2",
+          "type": "vocabulary",
+          "prompt": "I sent him three messages, but he did not ____.",
+          "options": [
+            "respond",
+            "respect",
+            "resemble",
+            "rescue",
+            "restore"
+          ],
+          "answer": "respond",
+          "explanationTr": "Üç iletiye 'yanıt vermemiştir'."
+        },
+        {
+          "key": "respond-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Plants ____ to light by growing towards it.",
+          "options": [
+            "retire",
+            "respond",
+            "resemble",
+            "restore",
+            "rescue"
+          ],
+          "answer": "respond",
+          "explanationTr": "Bitkiler ışığa 'tepki gösterir'."
+        }
+      ]
+    },
+    {
+      "key": "response-noun",
+      "lemma": "response",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "respond-verb",
+      "highlight": "spons",
+      "formationTr": "re- (geri) + spons (söz verilmiş) + -e",
+      "literalTr": "verilen karşılık",
+      "meaningsTr": [
+        "yanıt",
+        "tepki"
+      ],
+      "examples": [
+        {
+          "en": "We are still waiting for a response.",
+          "tr": "Hâlâ bir yanıt bekliyoruz."
+        },
+        {
+          "en": "The law was changed in response to protests.",
+          "tr": "Yasa protestolara karşılık olarak değiştirildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "response-noun-q1",
+          "type": "vocabulary",
+          "prompt": "I knocked on the door several times, but there was no ____.",
+          "options": [
+            "resource",
+            "response",
+            "respect",
+            "reserve",
+            "rescue"
+          ],
+          "answer": "response",
+          "explanationTr": "Kapı çalınınca 'yanıt' gelmemiştir. resource 'kaynak' demektir."
+        },
+        {
+          "key": "response-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The government raised salaries in ____ to the demands of the workers.",
+          "options": [
+            "response",
+            "resort",
+            "result",
+            "reserve",
+            "rescue"
+          ],
+          "answer": "response",
+          "explanationTr": "'in response to': -e karşılık olarak."
+        },
+        {
+          "key": "response-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Her first ____ to the bad news was to cry.",
+          "options": [
+            "resource",
+            "response",
+            "rescue",
+            "respect",
+            "reserve"
+          ],
+          "answer": "response",
+          "explanationTr": "Kötü habere ilk 'tepkisi' ağlamaktır."
+        }
+      ]
+    },
+    {
+      "key": "responsive-adjective",
+      "lemma": "responsive",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "respond-verb",
+      "highlight": "spons",
+      "formationTr": "re- (geri) + spons (söz vermek) + -ive (sıfat yapar)",
+      "literalTr": "karşılık veren",
+      "meaningsTr": [
+        "çabuk tepki veren, duyarlı"
+      ],
+      "examples": [
+        {
+          "en": "Good companies are responsive to their customers.",
+          "tr": "İyi şirketler müşterilerine karşı duyarlıdır."
+        },
+        {
+          "en": "The new brakes are very responsive.",
+          "tr": "Yeni frenler çok çabuk tepki veriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "responsive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The patient was tired but ____, and he answered all the doctor's questions.",
+          "options": [
+            "expensive",
+            "repulsive",
+            "explosive",
+            "responsive",
+            "excessive"
+          ],
+          "answer": "responsive",
+          "explanationTr": "Soruları yanıtlayan hasta 'tepki veren' bir hastadır."
+        },
+        {
+          "key": "responsive-adjective-q2",
+          "type": "preposition",
+          "prompt": "A good government is responsive ____ the needs of its people.",
+          "options": [
+            "for",
+            "of",
+            "to",
+            "at",
+            "by"
+          ],
+          "answer": "to",
+          "explanationTr": "'responsive to something': bir şeye duyarlı. Bu sıfat to ile kullanılır."
+        },
+        {
+          "key": "responsive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The new keyboard is much more ____: letters appear the moment you touch a key.",
+          "options": [
+            "responsive",
+            "defensive",
+            "repulsive",
+            "offensive",
+            "excessive"
+          ],
+          "answer": "responsive",
+          "explanationTr": "Dokunur dokunmaz çalışan klavye 'çabuk tepki verir'."
+        }
+      ]
+    },
+    {
+      "key": "responsible-adjective",
+      "lemma": "responsible",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spons",
+      "formationTr": "re- (geri) + spons (söz vermek) + -ible (-ebilir)",
+      "literalTr": "karşılığını verebilen",
+      "meaningsTr": [
+        "sorumlu"
+      ],
+      "examples": [
+        {
+          "en": "Who is responsible for this mess?",
+          "tr": "Bu dağınıklıktan kim sorumlu?"
+        },
+        {
+          "en": "She is a responsible student.",
+          "tr": "Sorumluluk sahibi bir öğrencidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "responsible-adjective-q1",
+          "type": "preposition",
+          "prompt": "Parents are responsible ____ the safety of their children.",
+          "options": [
+            "by",
+            "for",
+            "at",
+            "from",
+            "of"
+          ],
+          "answer": "for",
+          "explanationTr": "'responsible for something': bir şeyden sorumlu. Bu sıfat for ile kullanılır."
+        },
+        {
+          "key": "responsible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The police have arrested the man ____ for the attack.",
+          "options": [
+            "reasonable",
+            "reversible",
+            "accessible",
+            "responsible",
+            "respectable"
+          ],
+          "answer": "responsible",
+          "explanationTr": "Saldırıdan 'sorumlu' kişi tutuklanmıştır."
+        },
+        {
+          "key": "responsible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "You can trust him with the keys, as he is very ____.",
+          "options": [
+            "forgetful",
+            "reversible",
+            "accessible",
+            "responsible",
+            "irritable"
+          ],
+          "answer": "responsible",
+          "explanationTr": "Anahtar 'sorumluluk sahibi' kişiye emanet edilir."
+        }
+      ]
+    },
+    {
+      "key": "responsibility-noun",
+      "lemma": "responsibility",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "responsible-adjective",
+      "highlight": "spons",
+      "formationTr": "responsible (sorumlu) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sorumluluk"
+      ],
+      "examples": [
+        {
+          "en": "Feeding the cat is your responsibility.",
+          "tr": "Kediyi beslemek senin sorumluluğun."
+        },
+        {
+          "en": "No one has accepted responsibility for the accident.",
+          "tr": "Kimse kazanın sorumluluğunu üstlenmedi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "responsibility-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The captain took full ____ for the defeat and apologised to the fans.",
+          "options": [
+            "responsibility",
+            "respectability",
+            "electricity",
+            "accessibility",
+            "possibility"
+          ],
+          "answer": "responsibility",
+          "explanationTr": "'take responsibility': sorumluluğu üstlenmek."
+        },
+        {
+          "key": "responsibility-noun-q2",
+          "type": "vocabulary",
+          "prompt": "It is the ____ of the employer to provide safe working conditions.",
+          "options": [
+            "responsibility",
+            "personality",
+            "nationality",
+            "sensitivity",
+            "possibility"
+          ],
+          "answer": "responsibility",
+          "explanationTr": "Güvenli ortam işverenin 'sorumluluğu'dur."
+        },
+        {
+          "key": "responsibility-noun-q3",
+          "type": "vocabulary",
+          "prompt": "With power comes ____; a leader must think about the effects of every decision.",
+          "options": [
+            "responsibility",
+            "hospitality",
+            "nationality",
+            "humidity",
+            "punctuality"
+          ],
+          "answer": "responsibility",
+          "explanationTr": "Her kararın sonucunu düşünmek 'sorumluluk'tur."
+        }
+      ]
+    },
+    {
+      "key": "irresponsible-adjective",
+      "lemma": "irresponsible",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "responsible-adjective",
+      "highlight": "spons",
+      "formationTr": "ir- (değil) + responsible (sorumlu)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sorumsuz"
+      ],
+      "examples": [
+        {
+          "en": "It is irresponsible to drive after drinking.",
+          "tr": "İçki içtikten sonra araba kullanmak sorumsuzluktur."
+        },
+        {
+          "en": "His irresponsible behaviour put us all in danger.",
+          "tr": "Sorumsuz davranışı hepimizi tehlikeye attı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "irresponsible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Leaving a small child alone near a swimming pool is highly ____.",
+          "options": [
+            "invisible",
+            "irresponsible",
+            "irresistible",
+            "inaccessible",
+            "irreversible"
+          ],
+          "answer": "irresponsible",
+          "explanationTr": "Çocuğu havuz kenarında yalnız bırakmak 'sorumsuzluk'tur."
+        },
+        {
+          "key": "irresponsible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "It was ____ of him to light a fire in the dry forest.",
+          "options": [
+            "invisible",
+            "inaudible",
+            "irreversible",
+            "irresponsible",
+            "irresistible"
+          ],
+          "answer": "irresponsible",
+          "explanationTr": "Kuru ormanda ateş yakmak 'sorumsuzluk'tur."
+        },
+        {
+          "key": "irresponsible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "____ drivers who use their phones at the wheel cause many accidents.",
+          "options": [
+            "Irresistible",
+            "Irreversible",
+            "Irresponsible",
+            "Inaccessible",
+            "Invisible"
+          ],
+          "answer": "Irresponsible",
+          "explanationTr": "Telefonla oynayan sürücü 'sorumsuz'dur."
+        }
+      ]
+    },
+    {
+      "key": "correspond-verb",
+      "lemma": "correspond",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spond",
+      "formationTr": "cor- (birlikte) + respond (karşılık vermek)",
+      "literalTr": "birbirine karşılık vermek",
+      "meaningsTr": [
+        "uymak, karşılık gelmek",
+        "yazışmak"
+      ],
+      "examples": [
+        {
+          "en": "The numbers on the map correspond to the list below.",
+          "tr": "Haritadaki numaralar aşağıdaki listeye karşılık gelir."
+        },
+        {
+          "en": "They corresponded for years before they met.",
+          "tr": "Tanışmadan önce yıllarca yazıştılar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "correspond-verb-q1",
+          "type": "preposition",
+          "prompt": "The description does not correspond ____ the facts.",
+          "options": [
+            "to",
+            "at",
+            "by",
+            "for",
+            "of"
+          ],
+          "answer": "to",
+          "explanationTr": "'correspond to something': bir şeye uymak. Bu anlamda to ile kullanılır."
+        },
+        {
+          "key": "correspond-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Each colour on the chart ____ to a different country.",
+          "options": [
+            "corrupts",
+            "collapses",
+            "corresponds",
+            "competes",
+            "corrects"
+          ],
+          "answer": "corresponds",
+          "explanationTr": "Her renk bir ülkeye 'karşılık gelir'."
+        },
+        {
+          "key": "correspond-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The two scientists ____ by letter for twenty years and shared their ideas.",
+          "options": [
+            "competed",
+            "corrupted",
+            "corresponded",
+            "collapsed",
+            "corrected"
+          ],
+          "answer": "corresponded",
+          "explanationTr": "Mektupla düşünce paylaşmak 'yazışmak'tır."
+        }
+      ]
+    },
+    {
+      "key": "correspondence-noun",
+      "lemma": "correspondence",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "correspond-verb",
+      "highlight": "spond",
+      "formationTr": "correspond (yazışmak) + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yazışma, mektuplar",
+        "uygunluk"
+      ],
+      "examples": [
+        {
+          "en": "The museum has the correspondence of the two poets.",
+          "tr": "Müzede iki şairin yazışmaları var."
+        },
+        {
+          "en": "There is little correspondence between his words and his actions.",
+          "tr": "Sözleri ile davranışları pek uyuşmuyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "correspondence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The writer's private ____, more than three hundred letters, was sold at auction.",
+          "options": [
+            "correspondence",
+            "consequence",
+            "competence",
+            "confidence",
+            "conference"
+          ],
+          "answer": "correspondence",
+          "explanationTr": "Üç yüz mektup yazarın 'yazışması'dır."
+        },
+        {
+          "key": "correspondence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Please send all ____ to our new address from next Monday.",
+          "options": [
+            "conscience",
+            "competence",
+            "correspondence",
+            "consequence",
+            "confidence"
+          ],
+          "answer": "correspondence",
+          "explanationTr": "Yeni adrese gönderilen şey 'yazışma, mektup'tur."
+        },
+        {
+          "key": "correspondence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "After years of friendly ____, the two finally met in Paris.",
+          "options": [
+            "competence",
+            "consequence",
+            "correspondence",
+            "conscience",
+            "coincidence"
+          ],
+          "answer": "correspondence",
+          "explanationTr": "Yüz yüze gelmeden önce 'yazışma' vardır."
+        }
+      ]
+    },
+    {
+      "key": "correspondent-noun",
+      "lemma": "correspondent",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "correspond-verb",
+      "highlight": "spond",
+      "formationTr": "correspond (yazışmak) + -ent (yapan kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "muhabir"
+      ],
+      "examples": [
+        {
+          "en": "She is the paper's Moscow correspondent.",
+          "tr": "Gazetenin Moskova muhabiridir."
+        },
+        {
+          "en": "Our war correspondent sent this report.",
+          "tr": "Bu haberi savaş muhabirimiz gönderdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "correspondent-noun-q1",
+          "type": "vocabulary",
+          "prompt": "As a foreign ____, he has sent news from more than thirty countries.",
+          "options": [
+            "opponent",
+            "component",
+            "contestant",
+            "consumer",
+            "correspondent"
+          ],
+          "answer": "correspondent",
+          "explanationTr": "Otuz ülkeden haber gönderen kişi 'muhabir'dir."
+        },
+        {
+          "key": "correspondent-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The newspaper sent its war ____ to the front to report on the fighting.",
+          "options": [
+            "continent",
+            "correspondent",
+            "ingredient",
+            "component",
+            "opponent"
+          ],
+          "answer": "correspondent",
+          "explanationTr": "Cepheden haber yapan 'savaş muhabiri'dir."
+        },
+        {
+          "key": "correspondent-noun-q3",
+          "type": "vocabulary",
+          "prompt": "According to our ____ in Tokyo, the earthquake lasted for almost a minute.",
+          "options": [
+            "ingredient",
+            "correspondent",
+            "continent",
+            "component",
+            "opponent"
+          ],
+          "answer": "correspondent",
+          "explanationTr": "Tokyo'dan bilgi veren kişi 'muhabir'dir."
+        }
+      ]
+    },
+    {
+      "key": "sponsor-noun",
+      "lemma": "sponsor",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spons",
+      "formationTr": "spons (söz vermek) + -or (yapan kişi)",
+      "literalTr": "söz veren kişi",
+      "meaningsTr": [
+        "sponsor, destekleyen kişi ya da kuruluş"
+      ],
+      "examples": [
+        {
+          "en": "The bank is the main sponsor of the festival.",
+          "tr": "Banka festivalin ana sponsorudur."
+        },
+        {
+          "en": "The club is looking for a new sponsor.",
+          "tr": "Kulüp yeni bir sponsor arıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sponsor-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The football club receives two million euros a year from its main ____.",
+          "options": [
+            "splash",
+            "spoon",
+            "sponge",
+            "sponsor",
+            "spokesman"
+          ],
+          "answer": "sponsor",
+          "explanationTr": "Kulübe para veren kuruluş 'sponsor'dur."
+        },
+        {
+          "key": "sponsor-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Without a ____ to pay for his travel, the young runner cannot take part in the race.",
+          "options": [
+            "spokesman",
+            "sponsor",
+            "sponge",
+            "spoon",
+            "splash"
+          ],
+          "answer": "sponsor",
+          "explanationTr": "Yol parasını ödeyecek kişi 'sponsor'dur."
+        },
+        {
+          "key": "sponsor-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The names of the ____ who paid for the concert are printed on the poster.",
+          "options": [
+            "sponges",
+            "spoons",
+            "splashes",
+            "spices",
+            "sponsors"
+          ],
+          "answer": "sponsors",
+          "explanationTr": "Konserin parasını ödeyenler 'sponsorlar'dır."
+        }
+      ]
+    }
+  ]
+}

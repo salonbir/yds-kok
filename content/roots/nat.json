@@ -1,0 +1,709 @@
+{
+  "key": "nat",
+  "form": "nat",
+  "meaningTr": "doğmak",
+  "origin": "Latince nasci (nat-): doğmak",
+  "order": 58,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "donate",
+      "reasonTr": "Latince donum (armağan) kelimesinden gelir."
+    },
+    {
+      "word": "fortunate",
+      "reasonTr": "Latince fortuna (talih) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "nature-noun",
+      "lemma": "nature",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "nat",
+      "formationTr": "nat (doğmak) + -ure (isim yapar)",
+      "literalTr": "doğuş, doğuştan gelen",
+      "meaningsTr": [
+        "doğa",
+        "yapı, mizaç"
+      ],
+      "examples": [
+        {
+          "en": "We must protect nature.",
+          "tr": "Doğayı korumalıyız."
+        },
+        {
+          "en": "It is not in her nature to complain.",
+          "tr": "Yakınmak onun yapısında yok."
+        }
+      ],
+      "questions": [
+        {
+          "key": "nature-noun-q1",
+          "type": "vocabulary",
+          "prompt": "They left the city because they wanted to live close to ____.",
+          "options": [
+            "nation",
+            "navy",
+            "notion",
+            "nursery",
+            "nature"
+          ],
+          "answer": "nature",
+          "explanationTr": "Şehirden ayrılanlar 'doğaya' yakın yaşamak ister."
+        },
+        {
+          "key": "nature-noun-q2",
+          "type": "vocabulary",
+          "prompt": "It is human ____ to be afraid of the unknown.",
+          "options": [
+            "nature",
+            "neighbour",
+            "navy",
+            "notion",
+            "nation"
+          ],
+          "answer": "nature",
+          "explanationTr": "'human nature': insan doğası."
+        },
+        {
+          "key": "nature-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The doctors do not yet understand the exact ____ of the disease.",
+          "options": [
+            "necklace",
+            "navy",
+            "nature",
+            "nation",
+            "neighbour"
+          ],
+          "answer": "nature",
+          "explanationTr": "Hastalığın 'yapısı' tam bilinmiyor."
+        }
+      ]
+    },
+    {
+      "key": "natural-adjective",
+      "lemma": "natural",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "nature-noun",
+      "highlight": "nat",
+      "formationTr": "nature (doğa) + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "doğal"
+      ],
+      "examples": [
+        {
+          "en": "Turkey is rich in natural beauty.",
+          "tr": "Türkiye doğal güzellik bakımından zengindir."
+        },
+        {
+          "en": "It is natural to feel nervous before an exam.",
+          "tr": "Sınavdan önce gergin olmak doğaldır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "natural-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Earthquakes and floods are ____ disasters.",
+          "options": [
+            "mutual",
+            "nasal",
+            "neutral",
+            "natural",
+            "rational"
+          ],
+          "answer": "natural",
+          "explanationTr": "Deprem ve sel 'doğal' afettir. neutral 'tarafsız' demektir."
+        },
+        {
+          "key": "natural-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The cream contains only ____ ingredients such as honey and olive oil.",
+          "options": [
+            "nervous",
+            "natural",
+            "rational",
+            "neutral",
+            "cultural"
+          ],
+          "answer": "natural",
+          "explanationTr": "Bal ve zeytinyağı 'doğal' maddelerdir."
+        },
+        {
+          "key": "natural-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "It is quite ____ for a child to miss his mother on the first day of school.",
+          "options": [
+            "national",
+            "natural",
+            "rural",
+            "neutral",
+            "mutual"
+          ],
+          "answer": "natural",
+          "explanationTr": "İlk gün annesini özlemek 'doğal'dır."
+        }
+      ]
+    },
+    {
+      "key": "naturally-adverb",
+      "lemma": "naturally",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "natural-adjective",
+      "highlight": "nat",
+      "formationTr": "natural (doğal) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "doğal olarak",
+        "elbette"
+      ],
+      "examples": [
+        {
+          "en": "Her hair is naturally curly.",
+          "tr": "Saçı doğuştan kıvırcık."
+        },
+        {
+          "en": "Naturally, we were happy to win.",
+          "tr": "Elbette kazandığımıza sevindik."
+        }
+      ],
+      "questions": [
+        {
+          "key": "naturally-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The lake was not made by people; it was formed ____.",
+          "options": [
+            "naturally",
+            "nervously",
+            "neutrally",
+            "nationally",
+            "narrowly"
+          ],
+          "answer": "naturally",
+          "explanationTr": "İnsan yapmadıysa göl 'doğal olarak' oluşmuştur."
+        },
+        {
+          "key": "naturally-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "She lost her job, and ____ she was very upset.",
+          "options": [
+            "nationally",
+            "neutrally",
+            "naturally",
+            "neatly",
+            "narrowly"
+          ],
+          "answer": "naturally",
+          "explanationTr": "İşini yitiren kişinin üzülmesi 'elbette' doğaldır."
+        },
+        {
+          "key": "naturally-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "This sugar is found ____ in fruit and is not added in the factory.",
+          "options": [
+            "neatly",
+            "narrowly",
+            "naturally",
+            "nervously",
+            "nationally"
+          ],
+          "answer": "naturally",
+          "explanationTr": "Fabrikada eklenmediyse şeker 'doğal olarak' bulunur."
+        }
+      ]
+    },
+    {
+      "key": "supernatural-adjective",
+      "lemma": "supernatural",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "natural-adjective",
+      "highlight": "nat",
+      "formationTr": "super- (üstünde) + natural (doğal)",
+      "literalTr": null,
+      "meaningsTr": [
+        "doğaüstü"
+      ],
+      "examples": [
+        {
+          "en": "Do you believe in supernatural powers?",
+          "tr": "Doğaüstü güçlere inanır mısın?"
+        },
+        {
+          "en": "The film is full of supernatural events.",
+          "tr": "Film doğaüstü olaylarla dolu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "supernatural-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Ghosts and other ____ beings appear in many folk stories.",
+          "options": [
+            "international",
+            "superficial",
+            "agricultural",
+            "professional",
+            "supernatural"
+          ],
+          "answer": "supernatural",
+          "explanationTr": "Hayaletler 'doğaüstü' varlıklardır."
+        },
+        {
+          "key": "supernatural-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "In the past, people thought that lightning had ____ causes, such as the anger of the gods.",
+          "options": [
+            "superficial",
+            "international",
+            "professional",
+            "agricultural",
+            "supernatural"
+          ],
+          "answer": "supernatural",
+          "explanationTr": "Tanrıların öfkesi 'doğaüstü' bir nedendir."
+        },
+        {
+          "key": "supernatural-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The hero of the story has ____ powers and can stop time.",
+          "options": [
+            "agricultural",
+            "structural",
+            "supernatural",
+            "international",
+            "superficial"
+          ],
+          "answer": "supernatural",
+          "explanationTr": "Zamanı durdurmak 'doğaüstü' bir güçtür."
+        }
+      ]
+    },
+    {
+      "key": "native-adjective",
+      "lemma": "native",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "nat",
+      "formationTr": "nat (doğmak) + -ive (sıfat yapar)",
+      "literalTr": "doğulan yerle ilgili",
+      "meaningsTr": [
+        "ana (dil), doğduğu (yer)",
+        "yerli"
+      ],
+      "examples": [
+        {
+          "en": "Her native language is Arabic.",
+          "tr": "Ana dili Arapçadır."
+        },
+        {
+          "en": "He returned to his native village.",
+          "tr": "Doğduğu köye döndü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "native-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Although she lives in Berlin, her ____ language is Turkish.",
+          "options": [
+            "naive",
+            "negative",
+            "naval",
+            "narrow",
+            "native"
+          ],
+          "answer": "native",
+          "explanationTr": "'native language': ana dil."
+        },
+        {
+          "key": "native-adjective-q2",
+          "type": "preposition",
+          "prompt": "This plant is native ____ South Africa but now grows all over the world.",
+          "options": [
+            "at",
+            "with",
+            "to",
+            "by",
+            "of"
+          ],
+          "answer": "to",
+          "explanationTr": "'native to somewhere': bir yere özgü. Bu sıfat to ile kullanılır."
+        },
+        {
+          "key": "native-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "After thirty years abroad, he went back to his ____ country.",
+          "options": [
+            "native",
+            "negative",
+            "narrow",
+            "nuclear",
+            "naive"
+          ],
+          "answer": "native",
+          "explanationTr": "Yurt dışından 'doğduğu' ülkeye dönmüştür."
+        }
+      ]
+    },
+    {
+      "key": "nation-noun",
+      "lemma": "nation",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "nat",
+      "formationTr": "nat (doğmak) + -ion (isim yapar)",
+      "literalTr": "aynı soydan doğanlar",
+      "meaningsTr": [
+        "ulus, millet, ülke"
+      ],
+      "examples": [
+        {
+          "en": "The president spoke to the nation.",
+          "tr": "Cumhurbaşkanı ulusa seslendi."
+        },
+        {
+          "en": "Many nations signed the agreement.",
+          "tr": "Birçok ülke anlaşmayı imzaladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "nation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The leaders of twenty ____ met to discuss climate change.",
+          "options": [
+            "nerves",
+            "notices",
+            "nations",
+            "natures",
+            "notions"
+          ],
+          "answer": "nations",
+          "explanationTr": "Liderler 'ülkelerin' lideridir. notion 'kavram' demektir."
+        },
+        {
+          "key": "nation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The whole ____ watched the final match on television.",
+          "options": [
+            "nerve",
+            "necklace",
+            "nature",
+            "notion",
+            "nation"
+          ],
+          "answer": "nation",
+          "explanationTr": "Maçı bütün 'ulus' izlemiştir."
+        },
+        {
+          "key": "nation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "After the war, the ____ was divided into two separate states.",
+          "options": [
+            "notice",
+            "nature",
+            "nation",
+            "nerve",
+            "notion"
+          ],
+          "answer": "nation",
+          "explanationTr": "İki devlete bölünen şey 'ulus'tur."
+        }
+      ]
+    },
+    {
+      "key": "national-adjective",
+      "lemma": "national",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "nation-noun",
+      "highlight": "nat",
+      "formationTr": "nation (ulus) + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ulusal, millî"
+      ],
+      "examples": [
+        {
+          "en": "The national flag is red and white.",
+          "tr": "Ulusal bayrak kırmızı beyazdır."
+        },
+        {
+          "en": "She plays for the national team.",
+          "tr": "Millî takımda oynuyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "national-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The match between the two ____ teams of France and Italy was watched by millions.",
+          "options": [
+            "notional",
+            "rational",
+            "national",
+            "natural",
+            "neutral"
+          ],
+          "answer": "national",
+          "explanationTr": "Fransa ve İtalya 'ulusal' takımlardır."
+        },
+        {
+          "key": "national-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The day of independence is a ____ holiday, and all schools are closed.",
+          "options": [
+            "rational",
+            "naval",
+            "national",
+            "natural",
+            "neutral"
+          ],
+          "answer": "national",
+          "explanationTr": "Bağımsızlık günü 'ulusal' bayramdır."
+        },
+        {
+          "key": "national-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The story appeared first in a local paper and then in the ____ press.",
+          "options": [
+            "natural",
+            "national",
+            "rational",
+            "nuclear",
+            "mutual"
+          ],
+          "answer": "national",
+          "explanationTr": "Yerel gazeteden sonra 'ulusal' basın gelir."
+        }
+      ]
+    },
+    {
+      "key": "nationality-noun",
+      "lemma": "nationality",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "national-adjective",
+      "highlight": "nat",
+      "formationTr": "national (ulusal) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "uyruk, vatandaşlık"
+      ],
+      "examples": [
+        {
+          "en": "What is your nationality?",
+          "tr": "Uyruğunuz nedir?"
+        },
+        {
+          "en": "She has dual nationality.",
+          "tr": "Çifte vatandaşlığı var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "nationality-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Please write your name, date of birth and ____ on the form.",
+          "options": [
+            "personality",
+            "hospitality",
+            "nationality",
+            "rationality",
+            "possibility"
+          ],
+          "answer": "nationality",
+          "explanationTr": "Forma yazılan bilgi 'uyruk'tur."
+        },
+        {
+          "key": "nationality-noun-q2",
+          "type": "vocabulary",
+          "prompt": "After living in Canada for five years, he was given Canadian ____.",
+          "options": [
+            "hospitality",
+            "reality",
+            "locality",
+            "nationality",
+            "personality"
+          ],
+          "answer": "nationality",
+          "explanationTr": "Beş yıl sonra Kanada 'vatandaşlığı' alınmıştır."
+        },
+        {
+          "key": "nationality-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The students in the class are of fifteen different ____.",
+          "options": [
+            "possibilities",
+            "realities",
+            "localities",
+            "fatalities",
+            "nationalities"
+          ],
+          "answer": "nationalities",
+          "explanationTr": "Sınıfta on beş ayrı 'uyruktan' öğrenci vardır."
+        }
+      ]
+    },
+    {
+      "key": "international-adjective",
+      "lemma": "international",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "national-adjective",
+      "highlight": "nat",
+      "formationTr": "inter- (arasında) + national (ulusal)",
+      "literalTr": null,
+      "meaningsTr": [
+        "uluslararası"
+      ],
+      "examples": [
+        {
+          "en": "English is an international language.",
+          "tr": "İngilizce uluslararası bir dildir."
+        },
+        {
+          "en": "The city has an international airport.",
+          "tr": "Şehrin uluslararası bir havaalanı var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "international-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The disease has spread to forty countries and requires ____ cooperation.",
+          "options": [
+            "internal",
+            "intestinal",
+            "international",
+            "interior",
+            "intentional"
+          ],
+          "answer": "international",
+          "explanationTr": "Kırk ülkeye yayılan hastalık 'uluslararası' iş birliği ister. internal 'iç' demektir."
+        },
+        {
+          "key": "international-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Scientists from all over the world attended the ____ conference.",
+          "options": [
+            "intentional",
+            "international",
+            "internal",
+            "intestinal",
+            "interior"
+          ],
+          "answer": "international",
+          "explanationTr": "Bütün dünyadan katılım 'uluslararası' toplantıdır."
+        },
+        {
+          "key": "international-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "____ trade allows countries to buy goods that they cannot produce themselves.",
+          "options": [
+            "Intentional",
+            "Internal",
+            "International",
+            "Intellectual",
+            "Initial"
+          ],
+          "answer": "International",
+          "explanationTr": "Ülkeler arasındaki ticaret 'uluslararası'dır."
+        }
+      ]
+    },
+    {
+      "key": "innate-adjective",
+      "lemma": "innate",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "nat",
+      "formationTr": "in- (içinde) + nat (doğmak) + -e",
+      "literalTr": "içinde doğmuş",
+      "meaningsTr": [
+        "doğuştan gelen"
+      ],
+      "examples": [
+        {
+          "en": "She has an innate talent for music.",
+          "tr": "Müziğe doğuştan yeteneği var."
+        },
+        {
+          "en": "The fear of falling is innate.",
+          "tr": "Düşme korkusu doğuştandır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "innate-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Babies are not taught to suck; the ability is ____.",
+          "options": [
+            "inanimate",
+            "private",
+            "inaccurate",
+            "intimate",
+            "innate"
+          ],
+          "answer": "innate",
+          "explanationTr": "Öğretilmeyen beceri 'doğuştan'dır."
+        },
+        {
+          "key": "innate-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "He never studied art but has an ____ sense of colour.",
+          "options": [
+            "inaccurate",
+            "intimate",
+            "inadequate",
+            "inanimate",
+            "innate"
+          ],
+          "answer": "innate",
+          "explanationTr": "Eğitim almadan sahip olunan duygu 'doğuştan gelen'dir."
+        },
+        {
+          "key": "innate-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Is intelligence ____, or is it formed by our environment?",
+          "options": [
+            "intact",
+            "intimate",
+            "innate",
+            "inanimate",
+            "inaccurate"
+          ],
+          "answer": "innate",
+          "explanationTr": "Çevrenin karşıtı 'doğuştan gelen'dir."
+        }
+      ]
+    }
+  ]
+}
