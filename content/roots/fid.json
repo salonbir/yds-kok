@@ -1,0 +1,429 @@
+{
+  "key": "fid",
+  "form": "fid",
+  "meaningTr": "güvenmek, inanmak",
+  "origin": "Latince fidere: güvenmek; fides: güven, inanç",
+  "order": 62,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "confine",
+      "reasonTr": "Başı confide'a benzer ama Latince finis (sınır) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "confident-adjective",
+      "lemma": "confident",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fid",
+      "formationTr": "con- (tamamen) + fid (güvenmek) + -ent (sıfat yapar)",
+      "literalTr": "tümüyle güvenen",
+      "meaningsTr": [
+        "kendinden emin",
+        "emin"
+      ],
+      "examples": [
+        {
+          "en": "She is a confident speaker.",
+          "tr": "Kendinden emin bir konuşmacıdır."
+        },
+        {
+          "en": "We are confident that we will win.",
+          "tr": "Kazanacağımızdan eminiz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "confident-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "After months of practice, he felt ____ that he would pass the exam.",
+          "options": [
+            "competent",
+            "confident",
+            "consistent",
+            "convenient",
+            "constant"
+          ],
+          "answer": "confident",
+          "explanationTr": "Aylarca çalışan kişi geçeceğinden 'emin'dir."
+        },
+        {
+          "key": "confident-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "A good teacher helps shy children to become more ____.",
+          "options": [
+            "absent",
+            "constant",
+            "convenient",
+            "frequent",
+            "confident"
+          ],
+          "answer": "confident",
+          "explanationTr": "Çekingen çocuk 'kendinden emin' olmayı öğrenir."
+        },
+        {
+          "key": "confident-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The minister is ____ that the economy will improve before the end of the year.",
+          "options": [
+            "competent",
+            "constant",
+            "convenient",
+            "consistent",
+            "confident"
+          ],
+          "answer": "confident",
+          "explanationTr": "Bakan ekonominin düzeleceğinden 'emin'dir."
+        }
+      ]
+    },
+    {
+      "key": "confidence-noun",
+      "lemma": "confidence",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "confident-adjective",
+      "highlight": "fid",
+      "formationTr": "confident (emin) + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "güven, özgüven"
+      ],
+      "examples": [
+        {
+          "en": "He lacks confidence in himself.",
+          "tr": "Kendine güveni yok."
+        },
+        {
+          "en": "The public has lost confidence in the government.",
+          "tr": "Halk hükümete güvenini yitirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "confidence-noun-q1",
+          "type": "preposition",
+          "prompt": "I have complete confidence ____ your ability to do the job.",
+          "options": [
+            "for",
+            "at",
+            "in",
+            "with",
+            "of"
+          ],
+          "answer": "in",
+          "explanationTr": "'confidence in something': bir şeye güven. Bu isim in ile kullanılır."
+        },
+        {
+          "key": "confidence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Winning the first match gave the young team a lot of ____.",
+          "options": [
+            "conference",
+            "confidence",
+            "convenience",
+            "conscience",
+            "consequence"
+          ],
+          "answer": "confidence",
+          "explanationTr": "İlk galibiyet takıma 'özgüven' verir. conference 'konferans' demektir."
+        },
+        {
+          "key": "confidence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Failing the exam twice destroyed her ____, and she did not want to try again.",
+          "options": [
+            "confidence",
+            "convenience",
+            "consequence",
+            "conference",
+            "correspondence"
+          ],
+          "answer": "confidence",
+          "explanationTr": "İki başarısızlık 'özgüveni' yıkmıştır."
+        }
+      ]
+    },
+    {
+      "key": "confidently-adverb",
+      "lemma": "confidently",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "confident-adjective",
+      "highlight": "fid",
+      "formationTr": "confident (kendinden emin) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kendinden emin biçimde, güvenle"
+      ],
+      "examples": [
+        {
+          "en": "She answered the questions confidently.",
+          "tr": "Soruları kendinden emin biçimde yanıtladı."
+        },
+        {
+          "en": "He walked confidently onto the stage.",
+          "tr": "Sahneye kendinden emin adımlarla çıktı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "confidently-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "He spoke so ____ that nobody guessed it was his first speech.",
+          "options": [
+            "confidently",
+            "constantly",
+            "nervously",
+            "conveniently",
+            "consequently"
+          ],
+          "answer": "confidently",
+          "explanationTr": "İlk konuşması olduğu anlaşılmadıysa 'kendinden emin' konuşmuştur."
+        },
+        {
+          "key": "confidently-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "Although she was afraid, she smiled and walked ____ into the room.",
+          "options": [
+            "comparatively",
+            "consequently",
+            "conveniently",
+            "conditionally",
+            "confidently"
+          ],
+          "answer": "confidently",
+          "explanationTr": "Although karşıtlık kurar: korksa da 'kendinden emin' yürümüştür."
+        },
+        {
+          "key": "confidently-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "With enough practice, you will be able to drive ____ even in heavy traffic.",
+          "options": [
+            "conditionally",
+            "conversely",
+            "conveniently",
+            "confidently",
+            "consequently"
+          ],
+          "answer": "confidently",
+          "explanationTr": "Alıştırma yapan kişi 'güvenle' araba kullanır."
+        }
+      ]
+    },
+    {
+      "key": "confide-verb",
+      "lemma": "confide",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "fid",
+      "formationTr": "con- (tamamen) + fid (güvenmek) + -e",
+      "literalTr": "tümüyle güvenmek",
+      "meaningsTr": [
+        "(sırrını) açmak, içini dökmek"
+      ],
+      "examples": [
+        {
+          "en": "She confided her secret to her sister.",
+          "tr": "Sırrını kız kardeşine açtı."
+        },
+        {
+          "en": "He has no one to confide in.",
+          "tr": "İçini dökecek kimsesi yok."
+        }
+      ],
+      "questions": [
+        {
+          "key": "confide-verb-q1",
+          "type": "preposition",
+          "prompt": "Teenagers often confide ____ their friends rather than their parents.",
+          "options": [
+            "in",
+            "at",
+            "of",
+            "for",
+            "from"
+          ],
+          "answer": "in",
+          "explanationTr": "'confide in somebody': birine sırrını açmak. Bu fiil in ile kullanılır."
+        },
+        {
+          "key": "confide-verb-q2",
+          "type": "vocabulary",
+          "prompt": "She ____ to me that she was afraid of losing her job.",
+          "options": [
+            "confided",
+            "confined",
+            "confused",
+            "confronted",
+            "conformed"
+          ],
+          "answer": "confided",
+          "explanationTr": "Korkusunu söylemek 'içini dökmek'tir. confine 'sınırlamak' demektir."
+        },
+        {
+          "key": "confide-verb-q3",
+          "type": "vocabulary",
+          "prompt": "He finally ____ his secret to an old friend whom he trusted.",
+          "options": [
+            "confronted",
+            "consumed",
+            "conformed",
+            "confined",
+            "confided"
+          ],
+          "answer": "confided",
+          "explanationTr": "Güvenilen dosta sır 'açılır'."
+        }
+      ]
+    },
+    {
+      "key": "confidential-adjective",
+      "lemma": "confidential",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "confide-verb",
+      "highlight": "fid",
+      "formationTr": "confident (güvenilen) + -ial (sıfat yapar)",
+      "literalTr": "güvenilen kişiye özel",
+      "meaningsTr": [
+        "gizli"
+      ],
+      "examples": [
+        {
+          "en": "This information is strictly confidential.",
+          "tr": "Bu bilgi kesinlikle gizlidir."
+        },
+        {
+          "en": "Doctors keep their patients' records confidential.",
+          "tr": "Doktorlar hastalarının kayıtlarını gizli tutar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "confidential-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The report is ____, so you must not show it to anyone outside the company.",
+          "options": [
+            "continental",
+            "residential",
+            "confidential",
+            "influential",
+            "commercial"
+          ],
+          "answer": "confidential",
+          "explanationTr": "Kimseye gösterilmeyecek rapor 'gizli'dir."
+        },
+        {
+          "key": "confidential-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "What you tell your lawyer is ____ and cannot be shared without your permission.",
+          "options": [
+            "residential",
+            "potential",
+            "continental",
+            "commercial",
+            "confidential"
+          ],
+          "answer": "confidential",
+          "explanationTr": "İzinsiz paylaşılamayan bilgi 'gizli'dir."
+        },
+        {
+          "key": "confidential-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "He lost his job because he had sold ____ information to a rival firm.",
+          "options": [
+            "continental",
+            "torrential",
+            "confidential",
+            "presidential",
+            "residential"
+          ],
+          "answer": "confidential",
+          "explanationTr": "Rakibe satılan bilgi 'gizli' bilgidir."
+        }
+      ]
+    },
+    {
+      "key": "fidelity-noun",
+      "lemma": "fidelity",
+      "pos": "noun",
+      "level": "C2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "fid",
+      "formationTr": "fid (güven, inanç) + -elity (isim yapar)",
+      "literalTr": "güvenilir olma",
+      "meaningsTr": [
+        "sadakat, bağlılık",
+        "aslına uygunluk"
+      ],
+      "examples": [
+        {
+          "en": "They promised fidelity to each other.",
+          "tr": "Birbirlerine sadakat sözü verdiler."
+        },
+        {
+          "en": "The film shows great fidelity to the book.",
+          "tr": "Film kitaba büyük ölçüde sadık."
+        }
+      ],
+      "questions": [
+        {
+          "key": "fidelity-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Dogs are known for their ____ to their owners.",
+          "options": [
+            "fidelity",
+            "facility",
+            "fertility",
+            "futility",
+            "hostility"
+          ],
+          "answer": "fidelity",
+          "explanationTr": "Köpekler sahibine 'sadakatiyle' bilinir."
+        },
+        {
+          "key": "fidelity-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The knight promised ____ to the king and never broke his word.",
+          "options": [
+            "fertility",
+            "facility",
+            "humidity",
+            "futility",
+            "fidelity"
+          ],
+          "answer": "fidelity",
+          "explanationTr": "Şövalye krala 'sadakat' sözü vermiştir."
+        },
+        {
+          "key": "fidelity-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Critics praised the translation for its ____ to the original text.",
+          "options": [
+            "facility",
+            "fertility",
+            "fidelity",
+            "futility",
+            "hostility"
+          ],
+          "answer": "fidelity",
+          "explanationTr": "Özgün metne 'aslına uygunluğu' övülmüştür."
+        }
+      ]
+    }
+  ]
+}

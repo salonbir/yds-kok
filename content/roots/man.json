@@ -1,0 +1,569 @@
+{
+  "key": "man",
+  "form": "man",
+  "meaningTr": "el",
+  "origin": "Latince manus: el",
+  "order": 69,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "human",
+      "reasonTr": "Latince humanus (insanla ilgili) kelimesinden gelir."
+    },
+    {
+      "word": "permanent",
+      "reasonTr": "Latince manere (kalmak) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "manage-verb",
+      "lemma": "manage",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "man",
+      "formationTr": "man (el) + -age",
+      "literalTr": "elinde tutmak, elle yönetmek",
+      "meaningsTr": [
+        "yönetmek",
+        "başarmak, becermek"
+      ],
+      "examples": [
+        {
+          "en": "She manages a large hotel.",
+          "tr": "Büyük bir oteli yönetiyor."
+        },
+        {
+          "en": "He managed to open the door.",
+          "tr": "Kapıyı açmayı başardı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "manage-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Despite the heavy snow, we ____ to reach the village before dark.",
+          "options": [
+            "married",
+            "matched",
+            "damaged",
+            "managed",
+            "mentioned"
+          ],
+          "answer": "managed",
+          "explanationTr": "'manage to do something': bir şeyi başarmak."
+        },
+        {
+          "key": "manage-verb-q2",
+          "type": "vocabulary",
+          "prompt": "He ____ a team of twenty people and is responsible for their work.",
+          "options": [
+            "matches",
+            "manages",
+            "marries",
+            "mentions",
+            "damages"
+          ],
+          "answer": "manages",
+          "explanationTr": "Yirmi kişiden sorumlu olan onları 'yönetir'."
+        },
+        {
+          "key": "manage-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The box was heavy, but she ____ to carry it upstairs by herself.",
+          "options": [
+            "marched",
+            "damaged",
+            "mentioned",
+            "managed",
+            "measured"
+          ],
+          "answer": "managed",
+          "explanationTr": "Ağır kutuyu taşımayı 'başarmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "management-noun",
+      "lemma": "management",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "manage-verb",
+      "highlight": "man",
+      "formationTr": "manage (yönetmek) + -ment (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yönetim"
+      ],
+      "examples": [
+        {
+          "en": "The company failed because of bad management.",
+          "tr": "Şirket kötü yönetim yüzünden battı."
+        },
+        {
+          "en": "The hotel is under new management.",
+          "tr": "Otelin yönetimi değişti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "management-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The factory lost money for years because of poor ____.",
+          "options": [
+            "management",
+            "movement",
+            "monument",
+            "amusement",
+            "pavement"
+          ],
+          "answer": "management",
+          "explanationTr": "Kötü 'yönetim' fabrikaya zarar ettirir."
+        },
+        {
+          "key": "management-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Good time ____ helps students to finish their work without stress.",
+          "options": [
+            "basement",
+            "amusement",
+            "movement",
+            "management",
+            "monument"
+          ],
+          "answer": "management",
+          "explanationTr": "'time management': zaman yönetimi."
+        },
+        {
+          "key": "management-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The workers asked the ____ for higher wages.",
+          "options": [
+            "movement",
+            "measurement",
+            "agreement",
+            "monument",
+            "management"
+          ],
+          "answer": "management",
+          "explanationTr": "Ücret artışı 'yönetimden' istenir."
+        }
+      ]
+    },
+    {
+      "key": "manual-adjective",
+      "lemma": "manual",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "man",
+      "formationTr": "manu (el) + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "elle yapılan, el ile ilgili"
+      ],
+      "examples": [
+        {
+          "en": "He has a manual job in a factory.",
+          "tr": "Fabrikada bedenen çalışıyor."
+        },
+        {
+          "en": "The car has manual gears.",
+          "tr": "Arabanın vitesi manuel."
+        }
+      ],
+      "questions": [
+        {
+          "key": "manual-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Machines now do much of the ____ work that people used to do by hand.",
+          "options": [
+            "mental",
+            "musical",
+            "manual",
+            "mutual",
+            "annual"
+          ],
+          "answer": "manual",
+          "explanationTr": "Elle yapılan iş 'manual' iştir. mental 'zihinsel' demektir."
+        },
+        {
+          "key": "manual-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Digging and carrying bricks are examples of ____ labour.",
+          "options": [
+            "mutual",
+            "mental",
+            "manual",
+            "musical",
+            "annual"
+          ],
+          "answer": "manual",
+          "explanationTr": "'manual labour': beden işi, el emeği."
+        },
+        {
+          "key": "manual-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "If the automatic system fails, the pilot can switch to ____ control.",
+          "options": [
+            "manual",
+            "mutual",
+            "moral",
+            "musical",
+            "annual"
+          ],
+          "answer": "manual",
+          "explanationTr": "Otomatik olmayan denetim 'elle' denetimdir."
+        }
+      ]
+    },
+    {
+      "key": "manual-noun",
+      "lemma": "manual",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "man",
+      "formationTr": "manu (el) + -al",
+      "literalTr": "elde tutulan kitap",
+      "meaningsTr": [
+        "kullanım kılavuzu"
+      ],
+      "examples": [
+        {
+          "en": "Read the manual before you use the machine.",
+          "tr": "Makineyi kullanmadan önce kılavuzu oku."
+        },
+        {
+          "en": "The manual is written in five languages.",
+          "tr": "Kılavuz beş dilde yazılmış."
+        }
+      ],
+      "questions": [
+        {
+          "key": "manual-noun-q1",
+          "type": "vocabulary",
+          "prompt": "If you do not know how to use the camera, look in the ____.",
+          "options": [
+            "mirror",
+            "manual",
+            "manor",
+            "mural",
+            "mineral"
+          ],
+          "answer": "manual",
+          "explanationTr": "Nasıl kullanılacağı 'kılavuzda' yazar."
+        },
+        {
+          "key": "manual-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The washing machine comes with a ____ that explains every button.",
+          "options": [
+            "manor",
+            "mineral",
+            "medal",
+            "mural",
+            "manual"
+          ],
+          "answer": "manual",
+          "explanationTr": "Her düğmeyi açıklayan kitap 'kılavuz'dur."
+        },
+        {
+          "key": "manual-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The training ____ for new pilots is more than 500 pages long.",
+          "options": [
+            "medal",
+            "manual",
+            "mural",
+            "mirror",
+            "mineral"
+          ],
+          "answer": "manual",
+          "explanationTr": "Beş yüz sayfalık eğitim 'kılavuzu'dur."
+        }
+      ]
+    },
+    {
+      "key": "manufacture-verb",
+      "lemma": "manufacture",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "man",
+      "formationTr": "manu (el) + fact (yapmak) + -ure",
+      "literalTr": "elle yapmak",
+      "meaningsTr": [
+        "(fabrikada) üretmek"
+      ],
+      "examples": [
+        {
+          "en": "The company manufactures car parts.",
+          "tr": "Şirket araba parçaları üretiyor."
+        },
+        {
+          "en": "These shoes were manufactured in Italy.",
+          "tr": "Bu ayakkabılar İtalya'da üretildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "manufacture-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The factory ____ two thousand bicycles a week and sells them abroad.",
+          "options": [
+            "manufactures",
+            "marries",
+            "memorises",
+            "manipulates",
+            "mentions"
+          ],
+          "answer": "manufactures",
+          "explanationTr": "Fabrika bisiklet 'üretir'."
+        },
+        {
+          "key": "manufacture-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Most of these toys are ____ in China.",
+          "options": [
+            "memorised",
+            "manufactured",
+            "measured",
+            "manipulated",
+            "motivated"
+          ],
+          "answer": "manufactured",
+          "explanationTr": "Oyuncaklar Çin'de 'üretilir'."
+        },
+        {
+          "key": "manufacture-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The company stopped ____ cameras because people now use their phones.",
+          "options": [
+            "manufacturing",
+            "motivating",
+            "mentioning",
+            "memorising",
+            "manipulating"
+          ],
+          "answer": "manufacturing",
+          "explanationTr": "Kimse almayınca kamera 'üretimi' durmuştur."
+        }
+      ]
+    },
+    {
+      "key": "manufacturer-noun",
+      "lemma": "manufacturer",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "manufacture-verb",
+      "highlight": "man",
+      "formationTr": "manufacture (üretmek) + -er (yapan kişi ya da kuruluş)",
+      "literalTr": null,
+      "meaningsTr": [
+        "üretici firma"
+      ],
+      "examples": [
+        {
+          "en": "If it breaks, send it back to the manufacturer.",
+          "tr": "Bozulursa üretici firmaya geri gönderin."
+        },
+        {
+          "en": "Germany is home to many car manufacturers.",
+          "tr": "Almanya'da birçok araba üreticisi var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "manufacturer-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ promised to replace all the cars that had faulty brakes.",
+          "options": [
+            "manufacturer",
+            "mathematician",
+            "messenger",
+            "musician",
+            "magician"
+          ],
+          "answer": "manufacturer",
+          "explanationTr": "Freni bozuk arabaları 'üretici firma' değiştirir."
+        },
+        {
+          "key": "manufacturer-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The world's largest ____ of mobile phones sold 300 million of them last year.",
+          "options": [
+            "messenger",
+            "manufacturer",
+            "magician",
+            "mathematician",
+            "musician"
+          ],
+          "answer": "manufacturer",
+          "explanationTr": "Telefonu üreten kuruluş 'üretici firma'dır."
+        },
+        {
+          "key": "manufacturer-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Follow the ____'s instructions when you put the shelves together.",
+          "options": [
+            "musician",
+            "messenger",
+            "magician",
+            "manufacturer",
+            "mathematician"
+          ],
+          "answer": "manufacturer",
+          "explanationTr": "Yönerge 'üretici firmanın'dır."
+        }
+      ]
+    },
+    {
+      "key": "manipulate-verb",
+      "lemma": "manipulate",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "man",
+      "formationTr": "mani (el) + pul (doldurmak) + -ate (fiil yapar)",
+      "literalTr": "avuçta tutup oynatmak",
+      "meaningsTr": [
+        "(kurnazca) yönlendirmek",
+        "ustaca kullanmak"
+      ],
+      "examples": [
+        {
+          "en": "He manipulates people to get what he wants.",
+          "tr": "İstediğini almak için insanları yönlendirir."
+        },
+        {
+          "en": "The surgeon manipulates tiny instruments.",
+          "tr": "Cerrah küçücük aletleri ustaca kullanır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "manipulate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Politicians sometimes use fear to ____ public opinion.",
+          "options": [
+            "manipulate",
+            "multiply",
+            "migrate",
+            "manufacture",
+            "memorise"
+          ],
+          "answer": "manipulate",
+          "explanationTr": "Korkuyla kamuoyu 'yönlendirilir'."
+        },
+        {
+          "key": "manipulate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "She felt that she had been ____ into signing the contract.",
+          "options": [
+            "multiplied",
+            "migrated",
+            "manufactured",
+            "manipulated",
+            "memorised"
+          ],
+          "answer": "manipulated",
+          "explanationTr": "İstemeden imzalayan kişi 'yönlendirildiğini' düşünür."
+        },
+        {
+          "key": "manipulate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The company was accused of ____ the figures in order to hide its losses.",
+          "options": [
+            "migrating",
+            "mentioning",
+            "memorising",
+            "motivating",
+            "manipulating"
+          ],
+          "answer": "manipulating",
+          "explanationTr": "Zararı gizlemek için rakamlarla 'oynanmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "manipulation-noun",
+      "lemma": "manipulation",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "manipulate-verb",
+      "highlight": "man",
+      "formationTr": "manipulate (yönlendirmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yönlendirme, hileyle oynama"
+      ],
+      "examples": [
+        {
+          "en": "The article describes the manipulation of voters.",
+          "tr": "Yazı seçmenlerin yönlendirilmesini anlatıyor."
+        },
+        {
+          "en": "Data manipulation is a serious crime.",
+          "tr": "Verilerle oynamak ciddi bir suçtur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "manipulation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The bank was fined for the ____ of interest rates in its own favour.",
+          "options": [
+            "motivation",
+            "manipulation",
+            "meditation",
+            "moderation",
+            "migration"
+          ],
+          "answer": "manipulation",
+          "explanationTr": "Faizle kendi yararına 'oynayan' banka ceza almıştır."
+        },
+        {
+          "key": "manipulation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The documentary shows how the ____ of photographs can change public opinion.",
+          "options": [
+            "moderation",
+            "manipulation",
+            "motivation",
+            "migration",
+            "meditation"
+          ],
+          "answer": "manipulation",
+          "explanationTr": "Fotoğraflarla 'oynanması' kamuoyunu değiştirebilir."
+        },
+        {
+          "key": "manipulation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He never asks directly for anything but gets it through clever ____.",
+          "options": [
+            "manipulation",
+            "multiplication",
+            "migration",
+            "meditation",
+            "mutation"
+          ],
+          "answer": "manipulation",
+          "explanationTr": "Doğrudan istemeden almak 'yönlendirme'yle olur."
+        }
+      ]
+    }
+  ]
+}

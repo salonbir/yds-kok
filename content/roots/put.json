@@ -1,0 +1,495 @@
+{
+  "key": "put",
+  "form": "put",
+  "meaningTr": "düşünmek, hesaplamak",
+  "origin": "Latince putare: düşünmek, hesaplamak, saymak",
+  "order": 66,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "put",
+      "reasonTr": "Eski İngilizceden gelir; 'koymak' anlamlı bu fiilin Latince putare ile ilgisi yoktur."
+    }
+  ],
+  "words": [
+    {
+      "key": "compute-verb",
+      "lemma": "compute",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "put",
+      "formationTr": "com- (birlikte) + put (hesaplamak) + -e",
+      "literalTr": "birlikte hesaplamak",
+      "meaningsTr": [
+        "hesaplamak"
+      ],
+      "examples": [
+        {
+          "en": "The program computes the average.",
+          "tr": "Program ortalamayı hesaplar."
+        },
+        {
+          "en": "It took days to compute the results.",
+          "tr": "Sonuçları hesaplamak günler aldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compute-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The machine can ____ in one second what would take a person a whole year.",
+          "options": [
+            "compute",
+            "compete",
+            "commute",
+            "console",
+            "compel"
+          ],
+          "answer": "compute",
+          "explanationTr": "Makine bir saniyede 'hesaplar'. commute 'işe gidip gelmek' demektir."
+        },
+        {
+          "key": "compute-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Scientists used satellite data to ____ the exact distance to the moon.",
+          "options": [
+            "commute",
+            "compile",
+            "compute",
+            "compel",
+            "compete"
+          ],
+          "answer": "compute",
+          "explanationTr": "Aya uzaklık 'hesaplanır'."
+        },
+        {
+          "key": "compute-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The tax you must pay is ____ from your yearly income.",
+          "options": [
+            "commuted",
+            "composed",
+            "competed",
+            "computed",
+            "compelled"
+          ],
+          "answer": "computed",
+          "explanationTr": "Ödenecek vergi gelirden 'hesaplanır'."
+        }
+      ]
+    },
+    {
+      "key": "computer-noun",
+      "lemma": "computer",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "compute-verb",
+      "highlight": "put",
+      "formationTr": "compute (hesaplamak) + -er (yapan şey)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bilgisayar"
+      ],
+      "examples": [
+        {
+          "en": "My computer is very slow.",
+          "tr": "Bilgisayarım çok yavaş."
+        },
+        {
+          "en": "The first computers filled a whole room.",
+          "tr": "İlk bilgisayarlar koca bir odayı dolduruyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "computer-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The files were lost when the ____ suddenly stopped working.",
+          "options": [
+            "commuter",
+            "competitor",
+            "computer",
+            "consumer",
+            "composer"
+          ],
+          "answer": "computer",
+          "explanationTr": "Dosyalar 'bilgisayar' bozulunca yitirilmiştir."
+        },
+        {
+          "key": "computer-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Almost every office worker uses a ____ to write letters and store information.",
+          "options": [
+            "composer",
+            "computer",
+            "container",
+            "customer",
+            "commuter"
+          ],
+          "answer": "computer",
+          "explanationTr": "Mektup yazıp bilgi saklamaya 'bilgisayar' yarar."
+        },
+        {
+          "key": "computer-noun-q3",
+          "type": "vocabulary",
+          "prompt": "____ can do millions of calculations in a second.",
+          "options": [
+            "Containers",
+            "Costumes",
+            "Composers",
+            "Commuters",
+            "Computers"
+          ],
+          "answer": "Computers",
+          "explanationTr": "Saniyede milyonlarca işlemi 'bilgisayar' yapar."
+        }
+      ]
+    },
+    {
+      "key": "reputation-noun",
+      "lemma": "reputation",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "put",
+      "formationTr": "re- (yeniden) + put (düşünmek) + -ation (isim yapar)",
+      "literalTr": "tekrar tekrar düşünülen şey",
+      "meaningsTr": [
+        "ün, itibar"
+      ],
+      "examples": [
+        {
+          "en": "The restaurant has a good reputation.",
+          "tr": "Lokantanın iyi bir ünü var."
+        },
+        {
+          "en": "The scandal ruined his reputation.",
+          "tr": "Skandal itibarını mahvetti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reputation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The university has an excellent ____, and students come from all over the world.",
+          "options": [
+            "reputation",
+            "regulation",
+            "relaxation",
+            "revolution",
+            "repetition"
+          ],
+          "answer": "reputation",
+          "explanationTr": "Dünyanın her yerinden öğrenci çeken üniversitenin 'ünü' iyidir. repetition 'yineleme' demektir."
+        },
+        {
+          "key": "reputation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "One bad review can damage a hotel's ____.",
+          "options": [
+            "relaxation",
+            "reputation",
+            "revolution",
+            "recreation",
+            "repetition"
+          ],
+          "answer": "reputation",
+          "explanationTr": "Kötü yorum otelin 'itibarını' zedeler."
+        },
+        {
+          "key": "reputation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "She has a ____ for being strict but fair.",
+          "options": [
+            "reservation",
+            "repetition",
+            "reputation",
+            "regulation",
+            "revolution"
+          ],
+          "answer": "reputation",
+          "explanationTr": "'have a reputation for': -ile tanınmak."
+        }
+      ]
+    },
+    {
+      "key": "reputable-adjective",
+      "lemma": "reputable",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "reputation-noun",
+      "highlight": "put",
+      "formationTr": "re- (yeniden) + put (düşünmek) + -able (-ebilir)",
+      "literalTr": "iyi düşünülebilir",
+      "meaningsTr": [
+        "saygın, güvenilir"
+      ],
+      "examples": [
+        {
+          "en": "Buy it from a reputable shop.",
+          "tr": "Onu güvenilir bir dükkândan al."
+        },
+        {
+          "en": "He works for a reputable law firm.",
+          "tr": "Saygın bir hukuk bürosunda çalışıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "reputable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Always buy medicine from a ____ company, not from an unknown website.",
+          "options": [
+            "reputable",
+            "regrettable",
+            "portable",
+            "predictable",
+            "vulnerable"
+          ],
+          "answer": "reputable",
+          "explanationTr": "Bilinmeyen sitenin karşıtı 'saygın, güvenilir' şirkettir."
+        },
+        {
+          "key": "reputable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The article comes from a ____ journal that checks every fact.",
+          "options": [
+            "washable",
+            "vulnerable",
+            "portable",
+            "regrettable",
+            "reputable"
+          ],
+          "answer": "reputable",
+          "explanationTr": "Her bilgiyi denetleyen dergi 'saygın'dır."
+        },
+        {
+          "key": "reputable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "If you want your watch repaired properly, take it to a ____ jeweller.",
+          "options": [
+            "regrettable",
+            "predictable",
+            "reputable",
+            "removable",
+            "portable"
+          ],
+          "answer": "reputable",
+          "explanationTr": "Saat 'güvenilir' ustaya götürülür."
+        }
+      ]
+    },
+    {
+      "key": "dispute-noun",
+      "lemma": "dispute",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "put",
+      "formationTr": "dis- (ayrı) + put (düşünmek) + -e",
+      "literalTr": "ayrı düşünme",
+      "meaningsTr": [
+        "anlaşmazlık, tartışma"
+      ],
+      "examples": [
+        {
+          "en": "The dispute over land lasted ten years.",
+          "tr": "Arazi anlaşmazlığı on yıl sürdü."
+        },
+        {
+          "en": "The two countries settled their dispute.",
+          "tr": "İki ülke anlaşmazlıklarını çözdü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "dispute-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The two neighbours have a long-running ____ over the border between their gardens.",
+          "options": [
+            "dispute",
+            "discount",
+            "disease",
+            "disguise",
+            "display"
+          ],
+          "answer": "dispute",
+          "explanationTr": "Bahçe sınırı üzerine 'anlaşmazlık' vardır."
+        },
+        {
+          "key": "dispute-noun-q2",
+          "type": "vocabulary",
+          "prompt": "A judge was asked to settle the ____ between the workers and the factory owner.",
+          "options": [
+            "discount",
+            "dismissal",
+            "disguise",
+            "dispute",
+            "display"
+          ],
+          "answer": "dispute",
+          "explanationTr": "Hâkim 'anlaşmazlığı' çözer."
+        },
+        {
+          "key": "dispute-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The pay ____ ended when both sides accepted a rise of five per cent.",
+          "options": [
+            "display",
+            "dispute",
+            "disease",
+            "distance",
+            "disguise"
+          ],
+          "answer": "dispute",
+          "explanationTr": "İki taraf uzlaşınca ücret 'anlaşmazlığı' bitmiştir."
+        }
+      ]
+    },
+    {
+      "key": "dispute-verb",
+      "lemma": "dispute",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "dispute-noun",
+      "highlight": "put",
+      "formationTr": "dis- (ayrı) + put (düşünmek) + -e",
+      "literalTr": "ayrı düşünmek",
+      "meaningsTr": [
+        "karşı çıkmak, doğruluğunu tartışmak"
+      ],
+      "examples": [
+        {
+          "en": "Nobody disputes that he is talented.",
+          "tr": "Kimse onun yetenekli olduğuna karşı çıkmıyor."
+        },
+        {
+          "en": "The company disputes the claim.",
+          "tr": "Şirket iddiaya itiraz ediyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "dispute-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Few scientists would ____ the fact that the climate is changing.",
+          "options": [
+            "dispute",
+            "display",
+            "dissolve",
+            "distribute",
+            "dismay"
+          ],
+          "answer": "dispute",
+          "explanationTr": "Az bilim insanı bu gerçeğe 'karşı çıkar'."
+        },
+        {
+          "key": "dispute-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The driver ____ the fine, saying that he had not been in the city that day.",
+          "options": [
+            "disguised",
+            "displayed",
+            "distributed",
+            "disputed",
+            "dissolved"
+          ],
+          "answer": "disputed",
+          "explanationTr": "Şehirde olmadığını söyleyen sürücü cezaya 'itiraz etmiştir'."
+        },
+        {
+          "key": "dispute-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The result of the election was ____ by the losing party, which demanded a new count.",
+          "options": [
+            "distributed",
+            "dismayed",
+            "disputed",
+            "displayed",
+            "disguised"
+          ],
+          "answer": "disputed",
+          "explanationTr": "Yeniden sayım isteyen parti sonuca 'itiraz etmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "deputy-noun",
+      "lemma": "deputy",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "put",
+      "formationTr": "de- (tamamen) + put (saymak, atamak) + -y",
+      "literalTr": "yerine sayılan kişi",
+      "meaningsTr": [
+        "yardımcı, vekil"
+      ],
+      "examples": [
+        {
+          "en": "The manager is away, so speak to her deputy.",
+          "tr": "Müdür yok, yardımcısıyla konuşun."
+        },
+        {
+          "en": "He was the deputy leader of the party.",
+          "tr": "Partinin genel başkan yardımcısıydı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "deputy-noun-q1",
+          "type": "vocabulary",
+          "prompt": "While the director is on holiday, his ____ will run the company.",
+          "options": [
+            "density",
+            "deputy",
+            "dynasty",
+            "diary",
+            "duty"
+          ],
+          "answer": "deputy",
+          "explanationTr": "Müdür tatildeyken şirketi 'yardımcısı' yönetir."
+        },
+        {
+          "key": "deputy-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ head teacher took over when the head teacher fell ill.",
+          "options": [
+            "dirty",
+            "densely",
+            "dusty",
+            "deputy",
+            "deadly"
+          ],
+          "answer": "deputy",
+          "explanationTr": "Müdür hastalanınca 'yardımcısı' görevi devralır."
+        },
+        {
+          "key": "deputy-noun-q3",
+          "type": "vocabulary",
+          "prompt": "She worked as ____ to the minister for five years before she became minister herself.",
+          "options": [
+            "density",
+            "duty",
+            "deputy",
+            "dynasty",
+            "diary"
+          ],
+          "answer": "deputy",
+          "explanationTr": "Bakan olmadan önce bakan 'yardımcısı'ydı."
+        }
+      ]
+    }
+  ]
+}

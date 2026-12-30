@@ -1,0 +1,499 @@
+{
+  "key": "clar",
+  "form": "clar / clear",
+  "meaningTr": "açık, parlak",
+  "origin": "Latince clarus: açık, parlak, belli",
+  "order": 68,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "nuclear",
+      "reasonTr": "İçinde 'clear' geçer ama Latince nucleus (çekirdek) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "clear-adjective",
+      "lemma": "clear",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "clear",
+      "formationTr": "clear (açık, belli)",
+      "literalTr": null,
+      "meaningsTr": [
+        "açık, net",
+        "berrak"
+      ],
+      "examples": [
+        {
+          "en": "The instructions are clear.",
+          "tr": "Yönergeler açık."
+        },
+        {
+          "en": "The water is so clear that you can see the bottom.",
+          "tr": "Su o kadar berrak ki dibini görebilirsin."
+        }
+      ],
+      "questions": [
+        {
+          "key": "clear-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "His explanation was so ____ that everyone understood it at once.",
+          "options": [
+            "cruel",
+            "close",
+            "clumsy",
+            "cloudy",
+            "clear"
+          ],
+          "answer": "clear",
+          "explanationTr": "Herkesin hemen anladığı açıklama 'açık'tır."
+        },
+        {
+          "key": "clear-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "On a ____ night, you can see thousands of stars from here.",
+          "options": [
+            "cloudy",
+            "clever",
+            "close",
+            "cruel",
+            "clear"
+          ],
+          "answer": "clear",
+          "explanationTr": "Yıldızlar 'açık' gecede görülür. cloudy tersidir."
+        },
+        {
+          "key": "clear-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "It is ____ from his face that he has heard the bad news.",
+          "options": [
+            "clumsy",
+            "cruel",
+            "clever",
+            "careful",
+            "clear"
+          ],
+          "answer": "clear",
+          "explanationTr": "Yüzünden 'belli' oluyor."
+        }
+      ]
+    },
+    {
+      "key": "clearly-adverb",
+      "lemma": "clearly",
+      "pos": "adverb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "clear-adjective",
+      "highlight": "clear",
+      "formationTr": "clear (açık) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "açıkça, net biçimde"
+      ],
+      "examples": [
+        {
+          "en": "Speak slowly and clearly.",
+          "tr": "Yavaş ve anlaşılır konuş."
+        },
+        {
+          "en": "She was clearly tired.",
+          "tr": "Belli ki yorgundu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "clearly-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "Please write your address ____, so that the postman can read it.",
+          "options": [
+            "closely",
+            "coldly",
+            "cleverly",
+            "clearly",
+            "cruelly"
+          ],
+          "answer": "clearly",
+          "explanationTr": "Okunabilsin diye adres 'net' yazılır."
+        },
+        {
+          "key": "clearly-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The sky was dark, but we could see the lights of the ship ____.",
+          "options": [
+            "clearly",
+            "closely",
+            "cleverly",
+            "costly",
+            "cruelly"
+          ],
+          "answer": "clearly",
+          "explanationTr": "Işıklar karanlıkta 'net biçimde' görülür."
+        },
+        {
+          "key": "clearly-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The sign ____ says that parking is not allowed here.",
+          "options": [
+            "cleverly",
+            "cruelly",
+            "clearly",
+            "coldly",
+            "closely"
+          ],
+          "answer": "clearly",
+          "explanationTr": "Tabela yasağı 'açıkça' söyler."
+        }
+      ]
+    },
+    {
+      "key": "unclear-adjective",
+      "lemma": "unclear",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "clear-adjective",
+      "highlight": "clear",
+      "formationTr": "un- (değil) + clear (açık)",
+      "literalTr": null,
+      "meaningsTr": [
+        "belirsiz, anlaşılmaz"
+      ],
+      "examples": [
+        {
+          "en": "The cause of the fire is still unclear.",
+          "tr": "Yangının nedeni hâlâ belirsiz."
+        },
+        {
+          "en": "The instructions were unclear.",
+          "tr": "Yönergeler anlaşılır değildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "unclear-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "It is still ____ how the fire started, and the police are investigating.",
+          "options": [
+            "unfair",
+            "unable",
+            "unclear",
+            "unkind",
+            "unhappy"
+          ],
+          "answer": "unclear",
+          "explanationTr": "Araştırma sürüyorsa neden 'belirsiz'dir."
+        },
+        {
+          "key": "unclear-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The meaning of the last sentence is ____, so I asked the writer to explain it.",
+          "options": [
+            "unkind",
+            "unable",
+            "unpaid",
+            "unfair",
+            "unclear"
+          ],
+          "answer": "unclear",
+          "explanationTr": "Açıklama istenen cümle 'anlaşılmaz'dır."
+        },
+        {
+          "key": "unclear-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "It is ____ whether the meeting will take place; we are waiting for an e-mail.",
+          "options": [
+            "unclear",
+            "unkind",
+            "unable",
+            "unhappy",
+            "unpaid"
+          ],
+          "answer": "unclear",
+          "explanationTr": "E-posta bekleniyorsa toplantı 'belirsiz'dir."
+        }
+      ]
+    },
+    {
+      "key": "clarify-verb",
+      "lemma": "clarify",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "clear-adjective",
+      "highlight": "clar",
+      "formationTr": "clar (açık) + -ify (fiil yapar)",
+      "literalTr": "açık kılmak",
+      "meaningsTr": [
+        "açıklığa kavuşturmak"
+      ],
+      "examples": [
+        {
+          "en": "Could you clarify that point?",
+          "tr": "Şu noktayı açar mısınız?"
+        },
+        {
+          "en": "The new law clarifies the rights of tenants.",
+          "tr": "Yeni yasa kiracıların haklarını açıklığa kavuşturuyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "clarify-verb-q1",
+          "type": "vocabulary",
+          "prompt": "I did not understand your last point; could you ____ it, please?",
+          "options": [
+            "clarify",
+            "terrify",
+            "classify",
+            "purify",
+            "horrify"
+          ],
+          "answer": "clarify",
+          "explanationTr": "Anlaşılmayan noktanın 'açıklığa kavuşması' istenir. classify 'sınıflandırmak' demektir."
+        },
+        {
+          "key": "clarify-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The minister held a press conference to ____ his confusing remarks.",
+          "options": [
+            "horrify",
+            "classify",
+            "clarify",
+            "terrify",
+            "purify"
+          ],
+          "answer": "clarify",
+          "explanationTr": "Kafa karıştıran sözler 'açıklığa kavuşturulur'."
+        },
+        {
+          "key": "clarify-verb-q3",
+          "type": "vocabulary",
+          "prompt": "A few examples would help to ____ the rule, which many students find difficult.",
+          "options": [
+            "classify",
+            "horrify",
+            "clarify",
+            "terrify",
+            "purify"
+          ],
+          "answer": "clarify",
+          "explanationTr": "Örnekler kuralı 'açık kılar'."
+        }
+      ]
+    },
+    {
+      "key": "clarity-noun",
+      "lemma": "clarity",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "clear-adjective",
+      "highlight": "clar",
+      "formationTr": "clar (açık) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "açıklık, netlik"
+      ],
+      "examples": [
+        {
+          "en": "The book is famous for the clarity of its style.",
+          "tr": "Kitap üslubunun açıklığıyla ünlüdür."
+        },
+        {
+          "en": "The clarity of the picture is amazing.",
+          "tr": "Görüntünün netliği şaşırtıcı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "clarity-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The teacher explained the problem with such ____ that even the weakest pupils understood.",
+          "options": [
+            "charity",
+            "captivity",
+            "clarity",
+            "cruelty",
+            "curiosity"
+          ],
+          "answer": "clarity",
+          "explanationTr": "En zayıf öğrencinin anlaması anlatımdaki 'açıklığı' gösterir. charity 'hayır kurumu' demektir."
+        },
+        {
+          "key": "clarity-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The new law lacks ____, and even lawyers disagree about what it means.",
+          "options": [
+            "clarity",
+            "captivity",
+            "cruelty",
+            "capacity",
+            "charity"
+          ],
+          "answer": "clarity",
+          "explanationTr": "Avukatların anlaşamadığı yasa 'açıklıktan' yoksundur."
+        },
+        {
+          "key": "clarity-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Divers love the island because of the ____ of its water.",
+          "options": [
+            "cruelty",
+            "charity",
+            "curiosity",
+            "captivity",
+            "clarity"
+          ],
+          "answer": "clarity",
+          "explanationTr": "Dalgıçlar suyun 'berraklığını' sever."
+        }
+      ]
+    },
+    {
+      "key": "declare-verb",
+      "lemma": "declare",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "clar",
+      "formationTr": "de- (tamamen) + clar (açık) + -e",
+      "literalTr": "açıkça bildirmek",
+      "meaningsTr": [
+        "ilan etmek, bildirmek"
+      ],
+      "examples": [
+        {
+          "en": "The two countries declared war in 1914.",
+          "tr": "İki ülke 1914'te savaş ilan etti."
+        },
+        {
+          "en": "Do you have anything to declare?",
+          "tr": "Gümrüğe bildireceğiniz bir şey var mı?"
+        }
+      ],
+      "questions": [
+        {
+          "key": "declare-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The government ____ a state of emergency after the earthquake.",
+          "options": [
+            "decreased",
+            "decorated",
+            "declared",
+            "decayed",
+            "dedicated"
+          ],
+          "answer": "declared",
+          "explanationTr": "Olağanüstü hâl 'ilan edilir'. decline 'geri çevirmek' demektir."
+        },
+        {
+          "key": "declare-verb-q2",
+          "type": "vocabulary",
+          "prompt": "In 1776, the American colonies ____ their independence from Britain.",
+          "options": [
+            "declared",
+            "decreased",
+            "deserved",
+            "decorated",
+            "dedicated"
+          ],
+          "answer": "declared",
+          "explanationTr": "Sömürgeler bağımsızlık 'ilan etmiştir'."
+        },
+        {
+          "key": "declare-verb-q3",
+          "type": "vocabulary",
+          "prompt": "You must ____ all the money you earn to the tax office.",
+          "options": [
+            "declare",
+            "decay",
+            "decline",
+            "decrease",
+            "decorate"
+          ],
+          "answer": "declare",
+          "explanationTr": "Kazanç vergi dairesine 'bildirilir'."
+        }
+      ]
+    },
+    {
+      "key": "declaration-noun",
+      "lemma": "declaration",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "declare-verb",
+      "highlight": "clar",
+      "formationTr": "declare (ilan etmek) + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bildiri, ilan",
+        "beyan"
+      ],
+      "examples": [
+        {
+          "en": "The leaders signed a joint declaration.",
+          "tr": "Liderler ortak bir bildiri imzaladı."
+        },
+        {
+          "en": "Fill in a customs declaration.",
+          "tr": "Gümrük beyannamesi doldurun."
+        }
+      ],
+      "questions": [
+        {
+          "key": "declaration-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of war was read on the radio by the prime minister.",
+          "options": [
+            "destination",
+            "declaration",
+            "description",
+            "decoration",
+            "dedication"
+          ],
+          "answer": "declaration",
+          "explanationTr": "Radyoda savaş 'ilanı' okunmuştur."
+        },
+        {
+          "key": "declaration-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The Universal ____ of Human Rights was signed in 1948.",
+          "options": [
+            "Declaration",
+            "Destination",
+            "Decoration",
+            "Definition",
+            "Deduction"
+          ],
+          "answer": "Declaration",
+          "explanationTr": "'Universal Declaration of Human Rights': İnsan Hakları Evrensel Beyannamesi."
+        },
+        {
+          "key": "declaration-noun-q3",
+          "type": "vocabulary",
+          "prompt": "At the airport, travellers must sign a customs ____ if they carry expensive goods.",
+          "options": [
+            "declaration",
+            "dedication",
+            "donation",
+            "destination",
+            "decoration"
+          ],
+          "answer": "declaration",
+          "explanationTr": "'customs declaration': gümrük beyannamesi."
+        }
+      ]
+    }
+  ]
+}

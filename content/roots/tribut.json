@@ -1,0 +1,499 @@
+{
+  "key": "tribut",
+  "form": "tribut",
+  "meaningTr": "vermek, pay etmek",
+  "origin": "Latince tribuere (tribut-): vermek, pay etmek",
+  "order": 61,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "diatribe",
+      "reasonTr": "Yunanca diatribe kelimesinden gelir; 'sert, uzun eleştiri' demektir."
+    }
+  ],
+  "words": [
+    {
+      "key": "contribute-verb",
+      "lemma": "contribute",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tribut",
+      "formationTr": "con- (birlikte) + tribut (vermek) + -e",
+      "literalTr": "birlikte vermek",
+      "meaningsTr": [
+        "katkıda bulunmak",
+        "yol açmak"
+      ],
+      "examples": [
+        {
+          "en": "Everyone contributed ten pounds to the present.",
+          "tr": "Hediyeye herkes on sterlin katkıda bulundu."
+        },
+        {
+          "en": "Smoking contributes to heart disease.",
+          "tr": "Sigara kalp hastalığına yol açan etkenlerdendir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "contribute-verb-q1",
+          "type": "preposition",
+          "prompt": "Car fumes contribute ____ air pollution in big cities.",
+          "options": [
+            "with",
+            "from",
+            "to",
+            "at",
+            "of"
+          ],
+          "answer": "to",
+          "explanationTr": "'contribute to something': bir şeye katkıda bulunmak, yol açmak. Bu fiil to ile kullanılır."
+        },
+        {
+          "key": "contribute-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Each member of the group ____ an idea, and together they solved the problem.",
+          "options": [
+            "controlled",
+            "continued",
+            "contradicted",
+            "constituted",
+            "contributed"
+          ],
+          "answer": "contributed",
+          "explanationTr": "Herkes fikir vererek 'katkıda bulunmuştur'. constitute 'oluşturmak' demektir."
+        },
+        {
+          "key": "contribute-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Many famous writers have ____ articles to this magazine.",
+          "options": [
+            "contradicted",
+            "contracted",
+            "contributed",
+            "constituted",
+            "concluded"
+          ],
+          "answer": "contributed",
+          "explanationTr": "Yazarlar dergiye yazıyla 'katkıda bulunmuştur'."
+        }
+      ]
+    },
+    {
+      "key": "contribution-noun",
+      "lemma": "contribution",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "contribute-verb",
+      "highlight": "tribut",
+      "formationTr": "contribute (katkıda bulunmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "katkı",
+        "bağış"
+      ],
+      "examples": [
+        {
+          "en": "She made an important contribution to science.",
+          "tr": "Bilime önemli bir katkıda bulundu."
+        },
+        {
+          "en": "The museum depends on contributions from visitors.",
+          "tr": "Müze ziyaretçilerin bağışlarına bağlıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "contribution-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Einstein made a great ____ to modern physics.",
+          "options": [
+            "conversation",
+            "constitution",
+            "contradiction",
+            "contribution",
+            "concentration"
+          ],
+          "answer": "contribution",
+          "explanationTr": "'make a contribution to': -e katkıda bulunmak."
+        },
+        {
+          "key": "contribution-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The charity is asking for ____ to help the victims of the flood.",
+          "options": [
+            "contributions",
+            "conclusions",
+            "constitutions",
+            "contradictions",
+            "conversations"
+          ],
+          "answer": "contributions",
+          "explanationTr": "Mağdurlar için istenen 'bağış, katkı'dır."
+        },
+        {
+          "key": "contribution-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Every worker's ____ to the project was important, however small.",
+          "options": [
+            "constitution",
+            "contradiction",
+            "contraction",
+            "contribution",
+            "concentration"
+          ],
+          "answer": "contribution",
+          "explanationTr": "Projeye her çalışanın 'katkısı' önemlidir."
+        }
+      ]
+    },
+    {
+      "key": "contributor-noun",
+      "lemma": "contributor",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "contribute-verb",
+      "highlight": "tribut",
+      "formationTr": "contribute (katkıda bulunmak) + -or (yapan kişi ya da şey)",
+      "literalTr": null,
+      "meaningsTr": [
+        "katkıda bulunan",
+        "etken"
+      ],
+      "examples": [
+        {
+          "en": "Cars are a major contributor to air pollution.",
+          "tr": "Arabalar hava kirliliğinin başlıca etkenlerindendir."
+        },
+        {
+          "en": "He is a regular contributor to the magazine.",
+          "tr": "Derginin düzenli yazarlarındandır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "contributor-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Lack of exercise is a major ____ to weight problems.",
+          "options": [
+            "container",
+            "contributor",
+            "contractor",
+            "controller",
+            "conductor"
+          ],
+          "answer": "contributor",
+          "explanationTr": "Hareketsizlik kilo sorununun bir 'etkeni'dir."
+        },
+        {
+          "key": "contributor-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The names of all the ____ who gave money are written on the wall.",
+          "options": [
+            "computers",
+            "corridors",
+            "contributors",
+            "contracts",
+            "containers"
+          ],
+          "answer": "contributors",
+          "explanationTr": "Para verenler 'katkıda bulunanlar'dır."
+        },
+        {
+          "key": "contributor-noun-q3",
+          "type": "vocabulary",
+          "prompt": "She is a regular ____ to the newspaper and writes an article every week.",
+          "options": [
+            "container",
+            "conductor",
+            "contributor",
+            "contractor",
+            "corridor"
+          ],
+          "answer": "contributor",
+          "explanationTr": "Gazeteye her hafta yazan kişi 'katkıda bulunan' yazardır."
+        }
+      ]
+    },
+    {
+      "key": "distribute-verb",
+      "lemma": "distribute",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tribut",
+      "formationTr": "dis- (ayrı ayrı) + tribut (vermek) + -e",
+      "literalTr": "ayrı ayrı vermek",
+      "meaningsTr": [
+        "dağıtmak"
+      ],
+      "examples": [
+        {
+          "en": "Volunteers distributed food to the refugees.",
+          "tr": "Gönüllüler mültecilere yiyecek dağıttı."
+        },
+        {
+          "en": "The money was distributed equally.",
+          "tr": "Para eşit olarak dağıtıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "distribute-verb-q1",
+          "type": "vocabulary",
+          "prompt": "After the earthquake, soldiers ____ blankets and food among the survivors.",
+          "options": [
+            "dissolved",
+            "disturbed",
+            "discovered",
+            "distinguished",
+            "distributed"
+          ],
+          "answer": "distributed",
+          "explanationTr": "Askerler yardım 'dağıtmıştır'. disturb 'rahatsız etmek' demektir."
+        },
+        {
+          "key": "distribute-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The teacher asked me to ____ the exam papers to the class.",
+          "options": [
+            "distinguish",
+            "distribute",
+            "dismiss",
+            "dissolve",
+            "disturb"
+          ],
+          "answer": "distribute",
+          "explanationTr": "Sınav kâğıdı sınıfa 'dağıtılır'."
+        },
+        {
+          "key": "distribute-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The free newspaper is ____ at railway stations every morning.",
+          "options": [
+            "dissolved",
+            "discouraged",
+            "distinguished",
+            "distributed",
+            "disturbed"
+          ],
+          "answer": "distributed",
+          "explanationTr": "Ücretsiz gazete istasyonlarda 'dağıtılır'."
+        }
+      ]
+    },
+    {
+      "key": "distribution-noun",
+      "lemma": "distribution",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "distribute-verb",
+      "highlight": "tribut",
+      "formationTr": "distribute (dağıtmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "dağıtım",
+        "dağılım"
+      ],
+      "examples": [
+        {
+          "en": "The army helped with the distribution of food.",
+          "tr": "Ordu yiyecek dağıtımına yardım etti."
+        },
+        {
+          "en": "The map shows the distribution of population.",
+          "tr": "Harita nüfusun dağılımını gösterir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "distribution-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The unequal ____ of wealth means that a few families own most of the land.",
+          "options": [
+            "distribution",
+            "distinction",
+            "disruption",
+            "destruction",
+            "description"
+          ],
+          "answer": "distribution",
+          "explanationTr": "Servetin eşitsiz 'dağılımı' söz konusudur."
+        },
+        {
+          "key": "distribution-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Volunteers organised the ____ of clean water to the villages.",
+          "options": [
+            "discussion",
+            "distinction",
+            "disruption",
+            "distribution",
+            "description"
+          ],
+          "answer": "distribution",
+          "explanationTr": "Köylere su 'dağıtımı' yapılmıştır."
+        },
+        {
+          "key": "distribution-noun-q3",
+          "type": "vocabulary",
+          "prompt": "This map shows the ____ of rainfall across the country.",
+          "options": [
+            "instruction",
+            "destruction",
+            "distribution",
+            "distinction",
+            "discussion"
+          ],
+          "answer": "distribution",
+          "explanationTr": "Harita yağışın ülkedeki 'dağılımını' gösterir."
+        }
+      ]
+    },
+    {
+      "key": "attribute-verb",
+      "lemma": "attribute",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tribut",
+      "formationTr": "at- (-e doğru) + tribut (vermek) + -e",
+      "literalTr": "bir şeye vermek",
+      "meaningsTr": [
+        "(nedenini) -e bağlamak, atfetmek"
+      ],
+      "examples": [
+        {
+          "en": "She attributes her success to hard work.",
+          "tr": "Başarısını sıkı çalışmaya bağlıyor."
+        },
+        {
+          "en": "The painting is attributed to Rembrandt.",
+          "tr": "Tablo Rembrandt'a atfediliyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "attribute-verb-q1",
+          "type": "preposition",
+          "prompt": "Doctors attributed his illness ____ stress and lack of sleep.",
+          "options": [
+            "to",
+            "for",
+            "with",
+            "at",
+            "of"
+          ],
+          "answer": "to",
+          "explanationTr": "'attribute A to B': A'yı B'ye bağlamak. Bu fiil to ile kullanılır."
+        },
+        {
+          "key": "attribute-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The rise in temperature is largely ____ to human activity.",
+          "options": [
+            "attended",
+            "attacked",
+            "attracted",
+            "attempted",
+            "attributed"
+          ],
+          "answer": "attributed",
+          "explanationTr": "Sıcaklık artışı insan etkinliğine 'bağlanır'."
+        },
+        {
+          "key": "attribute-verb-q3",
+          "type": "vocabulary",
+          "prompt": "This play is usually ____ to Shakespeare, although nobody is certain who wrote it.",
+          "options": [
+            "attempted",
+            "attached",
+            "attended",
+            "attributed",
+            "attracted"
+          ],
+          "answer": "attributed",
+          "explanationTr": "Yazarı kesin bilinmeyen oyun Shakespeare'e 'atfedilir'."
+        }
+      ]
+    },
+    {
+      "key": "tribute-noun",
+      "lemma": "tribute",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "tribut",
+      "formationTr": "tribut (vermek) + -e",
+      "literalTr": "verilen şey",
+      "meaningsTr": [
+        "saygı göstergesi, övgü"
+      ],
+      "examples": [
+        {
+          "en": "The concert was a tribute to the dead singer.",
+          "tr": "Konser, ölen şarkıcıya bir saygı göstergesiydi."
+        },
+        {
+          "en": "The minister paid tribute to the firefighters.",
+          "tr": "Bakan itfaiyecileri saygıyla andı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "tribute-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Thousands of people came to pay ____ to the president who had died.",
+          "options": [
+            "tribe",
+            "traffic",
+            "trouble",
+            "trial",
+            "tribute"
+          ],
+          "answer": "tribute",
+          "explanationTr": "'pay tribute to': saygıyla anmak."
+        },
+        {
+          "key": "tribute-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The statue was built as a ____ to the soldiers who lost their lives.",
+          "options": [
+            "tribute",
+            "trial",
+            "trouble",
+            "tragedy",
+            "tribe"
+          ],
+          "answer": "tribute",
+          "explanationTr": "Heykel ölen askerlere bir 'saygı göstergesi'dir."
+        },
+        {
+          "key": "tribute-noun-q3",
+          "type": "vocabulary",
+          "prompt": "In his speech, he paid ____ to his teachers, who had always believed in him.",
+          "options": [
+            "tribute",
+            "tribe",
+            "trouble",
+            "trial",
+            "trade"
+          ],
+          "answer": "tribute",
+          "explanationTr": "Konuşmada öğretmenler 'saygıyla anılmıştır'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "key": "mem",
+  "form": "mem",
+  "meaningTr": "anmak, hatırlamak",
+  "origin": "Latince memor: hatırlayan; memoria: bellek",
+  "order": 64,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "member",
+      "reasonTr": "Latince membrum (organ, uzuv) kelimesinden gelir; 'bir bütünün parçası' demektir."
+    }
+  ],
+  "words": [
+    {
+      "key": "memory-noun",
+      "lemma": "memory",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mem",
+      "formationTr": "memor (hatırlayan) + -y (isim yapar)",
+      "literalTr": "hatırlama",
+      "meaningsTr": [
+        "bellek, hafıza",
+        "anı"
+      ],
+      "examples": [
+        {
+          "en": "My grandmother has an excellent memory.",
+          "tr": "Büyükannemin belleği çok iyi."
+        },
+        {
+          "en": "I have happy memories of that summer.",
+          "tr": "O yaza dair mutlu anılarım var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "memory-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He has such a good ____ that he never forgets a name.",
+          "options": [
+            "ministry",
+            "memory",
+            "merchant",
+            "mystery",
+            "misery"
+          ],
+          "answer": "memory",
+          "explanationTr": "Hiç ad unutmayan kişinin 'belleği' iyidir."
+        },
+        {
+          "key": "memory-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The old photographs brought back ____ of her childhood.",
+          "options": [
+            "melodies",
+            "merchants",
+            "mysteries",
+            "memories",
+            "ministries"
+          ],
+          "answer": "memories",
+          "explanationTr": "Eski fotoğraflar 'anıları' canlandırır."
+        },
+        {
+          "key": "memory-noun-q3",
+          "type": "vocabulary",
+          "prompt": "After the accident, he lost his ____ and did not recognise his own wife.",
+          "options": [
+            "mystery",
+            "memory",
+            "ministry",
+            "military",
+            "melody"
+          ],
+          "answer": "memory",
+          "explanationTr": "Eşini tanımayan kişi 'belleğini' yitirmiştir."
+        }
+      ]
+    },
+    {
+      "key": "memorise-verb",
+      "lemma": "memorise",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "memory-noun",
+      "highlight": "mem",
+      "formationTr": "memory (bellek) + -ise (fiil yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ezberlemek"
+      ],
+      "examples": [
+        {
+          "en": "I memorised the poem in an hour.",
+          "tr": "Şiiri bir saatte ezberledim."
+        },
+        {
+          "en": "Do not just memorise the rules; try to understand them.",
+          "tr": "Kuralları yalnızca ezberleme, anlamaya çalış."
+        }
+      ],
+      "questions": [
+        {
+          "key": "memorise-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The actor had only two days to ____ his lines.",
+          "options": [
+            "memorise",
+            "modernise",
+            "minimise",
+            "mechanise",
+            "mobilise"
+          ],
+          "answer": "memorise",
+          "explanationTr": "Oyuncu repliklerini 'ezberler'."
+        },
+        {
+          "key": "memorise-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Never write down your password; ____ it instead.",
+          "options": [
+            "memorise",
+            "mechanise",
+            "minimise",
+            "modernise",
+            "apologise"
+          ],
+          "answer": "memorise",
+          "explanationTr": "Yazılmayan şifre 'ezberlenir'."
+        },
+        {
+          "key": "memorise-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Students who only ____ facts often forget them soon after the exam.",
+          "options": [
+            "mobilise",
+            "modernise",
+            "minimise",
+            "memorise",
+            "mechanise"
+          ],
+          "answer": "memorise",
+          "explanationTr": "'Ezberlenen' bilgi çabuk unutulur."
+        }
+      ]
+    },
+    {
+      "key": "memorable-adjective",
+      "lemma": "memorable",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "memory-noun",
+      "highlight": "mem",
+      "formationTr": "memor (hatırlayan) + -able (-ebilir)",
+      "literalTr": "hatırlanabilir",
+      "meaningsTr": [
+        "unutulmaz, akılda kalan"
+      ],
+      "examples": [
+        {
+          "en": "It was a memorable evening.",
+          "tr": "Unutulmaz bir akşamdı."
+        },
+        {
+          "en": "The song has a memorable tune.",
+          "tr": "Şarkının akılda kalan bir ezgisi var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "memorable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Meeting the president was one of the most ____ days of my life.",
+          "options": [
+            "washable",
+            "movable",
+            "memorable",
+            "measurable",
+            "portable"
+          ],
+          "answer": "memorable",
+          "explanationTr": "Cumhurbaşkanıyla tanışılan gün 'unutulmaz'dır."
+        },
+        {
+          "key": "memorable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "A good slogan is short and ____, so people remember it easily.",
+          "options": [
+            "movable",
+            "miserable",
+            "measurable",
+            "memorable",
+            "forgettable"
+          ],
+          "answer": "memorable",
+          "explanationTr": "Kolay hatırlanan slogan 'akılda kalıcı'dır."
+        },
+        {
+          "key": "memorable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The film is ____ mainly for its music, which people still sing today.",
+          "options": [
+            "manageable",
+            "measurable",
+            "movable",
+            "memorable",
+            "portable"
+          ],
+          "answer": "memorable",
+          "explanationTr": "Bugün hâlâ söylenen müzik filmi 'unutulmaz' kılar."
+        }
+      ]
+    },
+    {
+      "key": "memorial-noun",
+      "lemma": "memorial",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "memory-noun",
+      "highlight": "mem",
+      "formationTr": "memor (hatırlayan) + -ial (isim yapar)",
+      "literalTr": "hatırlatan şey",
+      "meaningsTr": [
+        "anıt"
+      ],
+      "examples": [
+        {
+          "en": "They built a memorial to the victims.",
+          "tr": "Kurbanlar için bir anıt yaptılar."
+        },
+        {
+          "en": "The names are written on the war memorial.",
+          "tr": "Adlar savaş anıtında yazılı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "memorial-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The names of the dead soldiers are carved on the ____ in the town square.",
+          "options": [
+            "medical",
+            "melody",
+            "manual",
+            "memorial",
+            "mineral"
+          ],
+          "answer": "memorial",
+          "explanationTr": "Ölen askerlerin adları 'anıta' kazınır."
+        },
+        {
+          "key": "memorial-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Every year, people lay flowers at the ____ to the victims of the earthquake.",
+          "options": [
+            "memorandum",
+            "memorial",
+            "material",
+            "mineral",
+            "manual"
+          ],
+          "answer": "memorial",
+          "explanationTr": "Çiçek deprem 'anıtına' bırakılır."
+        },
+        {
+          "key": "memorial-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The bridge was named after him as a ____ to his work.",
+          "options": [
+            "memorial",
+            "meal",
+            "manual",
+            "material",
+            "mineral"
+          ],
+          "answer": "memorial",
+          "explanationTr": "Köprü onun çalışmalarını 'anmak' için adını taşır."
+        }
+      ]
+    },
+    {
+      "key": "remember-verb",
+      "lemma": "remember",
+      "pos": "verb",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mem",
+      "formationTr": "re- (yeniden) + mem (anmak) + -ber",
+      "literalTr": "yeniden akla getirmek",
+      "meaningsTr": [
+        "hatırlamak",
+        "unutmamak"
+      ],
+      "examples": [
+        {
+          "en": "I cannot remember her name.",
+          "tr": "Adını hatırlayamıyorum."
+        },
+        {
+          "en": "Remember to lock the door.",
+          "tr": "Kapıyı kilitlemeyi unutma."
+        }
+      ],
+      "questions": [
+        {
+          "key": "remember-verb-q1",
+          "type": "vocabulary",
+          "prompt": "I know his face, but I cannot ____ where I met him.",
+          "options": [
+            "remain",
+            "remember",
+            "repair",
+            "remind",
+            "remove"
+          ],
+          "answer": "remember",
+          "explanationTr": "Nerede tanıştığını 'hatırlayamıyor'. remind 'hatırlatmak' demektir."
+        },
+        {
+          "key": "remember-verb-q2",
+          "type": "vocabulary",
+          "prompt": "____ to take your passport, or you will not be able to travel.",
+          "options": [
+            "Regret",
+            "Remain",
+            "Remember",
+            "Remove",
+            "Remind"
+          ],
+          "answer": "Remember",
+          "explanationTr": "'remember to do something': yapmayı unutmamak."
+        },
+        {
+          "key": "remember-verb-q3",
+          "type": "vocabulary",
+          "prompt": "She still ____ the day the war ended, although she was only four.",
+          "options": [
+            "removes",
+            "remains",
+            "repairs",
+            "remembers",
+            "reminds"
+          ],
+          "answer": "remembers",
+          "explanationTr": "Dört yaşında olsa da o günü 'hatırlıyor'."
+        }
+      ]
+    },
+    {
+      "key": "commemorate-verb",
+      "lemma": "commemorate",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "mem",
+      "formationTr": "com- (birlikte) + memor (hatırlamak) + -ate (fiil yapar)",
+      "literalTr": "birlikte hatırlamak",
+      "meaningsTr": [
+        "(törenle) anmak"
+      ],
+      "examples": [
+        {
+          "en": "The ceremony commemorates the end of the war.",
+          "tr": "Tören savaşın bitişini anar."
+        },
+        {
+          "en": "A stamp was printed to commemorate his birth.",
+          "tr": "Doğumunu anmak için bir pul basıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "commemorate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "A statue was built to ____ the 100th anniversary of the republic.",
+          "options": [
+            "compensate",
+            "commemorate",
+            "concentrate",
+            "complicate",
+            "communicate"
+          ],
+          "answer": "commemorate",
+          "explanationTr": "Cumhuriyetin yüzüncü yılı heykelle 'anılır'."
+        },
+        {
+          "key": "commemorate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Every year on this day, the city ____ those who died in the fire.",
+          "options": [
+            "complicates",
+            "communicates",
+            "commemorates",
+            "compensates",
+            "concentrates"
+          ],
+          "answer": "commemorates",
+          "explanationTr": "Yangında ölenler her yıl 'anılır'."
+        },
+        {
+          "key": "commemorate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The museum was opened to ____ the life of the great scientist.",
+          "options": [
+            "commemorate",
+            "communicate",
+            "complicate",
+            "commence",
+            "compensate"
+          ],
+          "answer": "commemorate",
+          "explanationTr": "Büyük bilim insanının yaşamı müzeyle 'anılır'."
+        }
+      ]
+    }
+  ]
+}

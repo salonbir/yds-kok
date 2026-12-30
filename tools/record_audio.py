@@ -33,7 +33,7 @@ STRESS = {
     "adjective|abstract": "ˈæbstɹækt", "noun|abstract": "ˈæbstɹækt",
     "noun|advocate": "ˈædvəkət",
     "verb|multiply": "mˈʌltɪplˌaɪ", "adjective|homogeneous": "hˌoʊmədʒˈiːniəs", "noun|generosity": "dʒˌɛnɚɹˈɑːsᵻɾi",
-    "noun|refund": "ɹˈiːfʌnd",
+    "noun|refund": "ɹˈiːfʌnd", "verb|attribute": "ɐtɹˈɪbjuːt", "verb|distribute": "dᵻstɹˈɪbjuːt",
 }
 
 # The same problem inside sentences: what the model reads -> what it should read.
@@ -66,6 +66,8 @@ IN_SENTENCE = {
     "The population of the island is homogeneous.": ("həmˈoʊdʒniəs", "hˌoʊmədʒˈiːniəs"),
     "Mix the ingredients until they form a homogeneous mass.": ("həmˈoʊdʒniəs", "hˌoʊmədʒˈiːniəs"),
     "You will get a full refund if the concert is cancelled.": ("ɹᵻfˈʌnd", "ɹˈiːfʌnd"),
+    "Volunteers distributed food to the refugees.": ("dˈɪstɹɪbjˌuːɾᵻd", "dᵻstɹˈɪbjuːɾᵻd"),
+    "The money was distributed equally.": ("dˈɪstɹɪbjˌuːɾᵻd", "dᵻstɹˈɪbjuːɾᵻd"),
     "We were touched by their generosity.": ("ˈɔsᵻɾi", "ˈɑːsᵻɾi"),
     "The library was built thanks to the generosity of one man.": ("ˈɔsᵻɾi", "ˈɑːsᵻɾi"),
 }

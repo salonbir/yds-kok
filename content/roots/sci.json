@@ -1,0 +1,571 @@
+{
+  "key": "sci",
+  "form": "sci",
+  "meaningTr": "bilmek",
+  "origin": "Latince scire: bilmek; scientia: bilgi",
+  "order": 70,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "discipline",
+      "reasonTr": "Latince discere (öğrenmek) fiilinden gelir."
+    },
+    {
+      "word": "scissors",
+      "reasonTr": "Latince cisorium (kesici alet) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "science-noun",
+      "lemma": "science",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sci",
+      "formationTr": "sci (bilmek) + -ence (isim yapar)",
+      "literalTr": "bilme",
+      "meaningsTr": [
+        "bilim"
+      ],
+      "examples": [
+        {
+          "en": "Science has changed our lives.",
+          "tr": "Bilim hayatımızı değiştirdi."
+        },
+        {
+          "en": "Biology is the science of living things.",
+          "tr": "Biyoloji canlıların bilimidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "science-noun-q1",
+          "type": "vocabulary",
+          "prompt": "____ tries to explain how the natural world works by means of experiments.",
+          "options": [
+            "Sentence",
+            "Science",
+            "Violence",
+            "Silence",
+            "Sequence"
+          ],
+          "answer": "Science",
+          "explanationTr": "Doğayı deneyle açıklayan 'bilim'dir. silence 'sessizlik' demektir."
+        },
+        {
+          "key": "science-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Modern ____ has found cures for many diseases that used to kill thousands.",
+          "options": [
+            "substance",
+            "sentence",
+            "silence",
+            "sequence",
+            "science"
+          ],
+          "answer": "science",
+          "explanationTr": "Hastalıklara çareyi 'bilim' bulmuştur."
+        },
+        {
+          "key": "science-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Physics and chemistry were her favourite ____ at school.",
+          "options": [
+            "sequences",
+            "sciences",
+            "sentences",
+            "substances",
+            "silences"
+          ],
+          "answer": "sciences",
+          "explanationTr": "Fizik ve kimya birer 'bilim'dir."
+        }
+      ]
+    },
+    {
+      "key": "scientist-noun",
+      "lemma": "scientist",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "science-noun",
+      "highlight": "sci",
+      "formationTr": "scient (bilen) + -ist (yapan kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bilim insanı"
+      ],
+      "examples": [
+        {
+          "en": "Scientists have discovered a new planet.",
+          "tr": "Bilim insanları yeni bir gezegen keşfetti."
+        },
+        {
+          "en": "Marie Curie was a great scientist.",
+          "tr": "Marie Curie büyük bir bilim insanıydı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "scientist-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A team of ____ is working in the laboratory to develop a vaccine.",
+          "options": [
+            "sergeants",
+            "socialists",
+            "specimens",
+            "sentences",
+            "scientists"
+          ],
+          "answer": "scientists",
+          "explanationTr": "Aşıyı 'bilim insanları' geliştirir."
+        },
+        {
+          "key": "scientist-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Newton was a famous English ____ who explained how gravity works.",
+          "options": [
+            "soloist",
+            "sergeant",
+            "scientist",
+            "socialist",
+            "specimen"
+          ],
+          "answer": "scientist",
+          "explanationTr": "Yerçekimini açıklayan Newton bir 'bilim insanı'dır."
+        },
+        {
+          "key": "scientist-noun-q3",
+          "type": "vocabulary",
+          "prompt": "____ have measured the temperature of the ice at the South Pole for fifty years.",
+          "options": [
+            "Socialists",
+            "Specimens",
+            "Sergeants",
+            "Soloists",
+            "Scientists"
+          ],
+          "answer": "Scientists",
+          "explanationTr": "Buzun sıcaklığını 'bilim insanları' ölçer."
+        }
+      ]
+    },
+    {
+      "key": "scientific-adjective",
+      "lemma": "scientific",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "science-noun",
+      "highlight": "sci",
+      "formationTr": "scient (bilen) + -ific (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bilimsel"
+      ],
+      "examples": [
+        {
+          "en": "There is no scientific evidence for this belief.",
+          "tr": "Bu inancı destekleyen bilimsel bir kanıt yok."
+        },
+        {
+          "en": "The museum has a collection of scientific instruments.",
+          "tr": "Müzede bilimsel aletlerden oluşan bir koleksiyon var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "scientific-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "____ research has shown that lack of sleep harms the memory.",
+          "options": [
+            "Athletic",
+            "Horrific",
+            "Scientific",
+            "Pacific",
+            "Romantic"
+          ],
+          "answer": "Scientific",
+          "explanationTr": "Belleğe zararı 'bilimsel' araştırma göstermiştir."
+        },
+        {
+          "key": "scientific-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The discovery of DNA was one of the greatest ____ achievements of the century.",
+          "options": [
+            "scientific",
+            "pacific",
+            "romantic",
+            "horrific",
+            "athletic"
+          ],
+          "answer": "scientific",
+          "explanationTr": "DNA'nın bulunması 'bilimsel' bir başarıdır."
+        },
+        {
+          "key": "scientific-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The claim that the stars control our lives has no ____ basis.",
+          "options": [
+            "terrific",
+            "scientific",
+            "horrific",
+            "artistic",
+            "pacific"
+          ],
+          "answer": "scientific",
+          "explanationTr": "Yıldızların yaşamı yönettiği savı 'bilimsel' temelden yoksundur."
+        }
+      ]
+    },
+    {
+      "key": "conscious-adjective",
+      "lemma": "conscious",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sci",
+      "formationTr": "con- (birlikte) + sci (bilmek) + -ous (sıfat yapar)",
+      "literalTr": "bilerek olan",
+      "meaningsTr": [
+        "bilincinde, farkında",
+        "bilinçli"
+      ],
+      "examples": [
+        {
+          "en": "He was conscious of being watched.",
+          "tr": "İzlendiğinin farkındaydı."
+        },
+        {
+          "en": "The patient is conscious and can speak.",
+          "tr": "Hastanın bilinci yerinde ve konuşabiliyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conscious-adjective-q1",
+          "type": "preposition",
+          "prompt": "Smokers are fully conscious ____ the risks but find it hard to stop.",
+          "options": [
+            "for",
+            "at",
+            "with",
+            "of",
+            "to"
+          ],
+          "answer": "of",
+          "explanationTr": "'conscious of something': bir şeyin farkında. Bu sıfat of ile kullanılır."
+        },
+        {
+          "key": "conscious-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The driver was still ____ after the accident and told the police what had happened.",
+          "options": [
+            "conscious",
+            "contagious",
+            "continuous",
+            "spacious",
+            "delicious"
+          ],
+          "answer": "conscious",
+          "explanationTr": "Polise anlatabildiyse 'bilinci yerinde'dir. cautious 'dikkatli' demektir."
+        },
+        {
+          "key": "conscious-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "She made a ____ decision to spend less time on her phone.",
+          "options": [
+            "contagious",
+            "continuous",
+            "conscious",
+            "delicious",
+            "spacious"
+          ],
+          "answer": "conscious",
+          "explanationTr": "Bile isteye verilen karar 'bilinçli'dir."
+        }
+      ]
+    },
+    {
+      "key": "unconscious-adjective",
+      "lemma": "unconscious",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "conscious-adjective",
+      "highlight": "sci",
+      "formationTr": "un- (değil) + conscious (bilinçli)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bilinçsiz, baygın",
+        "farkında olmayan"
+      ],
+      "examples": [
+        {
+          "en": "The blow knocked him unconscious.",
+          "tr": "Darbe onu bayılttı."
+        },
+        {
+          "en": "She lay unconscious for two days.",
+          "tr": "İki gün baygın yattı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "unconscious-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "He hit his head, fell to the ground and was ____ for several minutes.",
+          "options": [
+            "unanimous",
+            "unconscious",
+            "unpopular",
+            "uncommon",
+            "unfortunate"
+          ],
+          "answer": "unconscious",
+          "explanationTr": "Başını vurup yere düşen kişi 'baygın'dır."
+        },
+        {
+          "key": "unconscious-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ man could not tell the doctors his name.",
+          "options": [
+            "unanimous",
+            "uncommon",
+            "unconscious",
+            "unlimited",
+            "unfinished"
+          ],
+          "answer": "unconscious",
+          "explanationTr": "Adını söyleyemeyen adam 'baygın'dır."
+        },
+        {
+          "key": "unconscious-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Passengers may become ____ if there is not enough oxygen in the plane.",
+          "options": [
+            "unanimous",
+            "unlimited",
+            "uncommon",
+            "unconscious",
+            "unofficial"
+          ],
+          "answer": "unconscious",
+          "explanationTr": "Oksijen azalınca yolcu 'bayılabilir'."
+        }
+      ]
+    },
+    {
+      "key": "consciousness-noun",
+      "lemma": "consciousness",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "conscious-adjective",
+      "highlight": "sci",
+      "formationTr": "conscious (bilinçli) + -ness (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bilinç"
+      ],
+      "examples": [
+        {
+          "en": "She lost consciousness for a few seconds.",
+          "tr": "Birkaç saniye bilincini yitirdi."
+        },
+        {
+          "en": "Public consciousness of the problem is growing.",
+          "tr": "Halkın bu sorunla ilgili bilinci artıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consciousness-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He lost ____ after the blow and woke up in hospital.",
+          "options": [
+            "clumsiness",
+            "consciousness",
+            "carelessness",
+            "cleverness",
+            "coldness"
+          ],
+          "answer": "consciousness",
+          "explanationTr": "'lose consciousness': bilincini yitirmek, bayılmak."
+        },
+        {
+          "key": "consciousness-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Scientists still do not know exactly how the brain produces ____.",
+          "options": [
+            "cleverness",
+            "loneliness",
+            "carelessness",
+            "coldness",
+            "consciousness"
+          ],
+          "answer": "consciousness",
+          "explanationTr": "Beynin ürettiği 'bilinç' tam açıklanamamıştır."
+        },
+        {
+          "key": "consciousness-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The patient regained ____ three hours after the operation and asked for water.",
+          "options": [
+            "coldness",
+            "consciousness",
+            "carelessness",
+            "cleverness",
+            "clumsiness"
+          ],
+          "answer": "consciousness",
+          "explanationTr": "'regain consciousness': kendine gelmek."
+        }
+      ]
+    },
+    {
+      "key": "conscience-noun",
+      "lemma": "conscience",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sci",
+      "formationTr": "con- (birlikte) + sci (bilmek) + -ence (isim yapar)",
+      "literalTr": "kendi içinde bilme",
+      "meaningsTr": [
+        "vicdan"
+      ],
+      "examples": [
+        {
+          "en": "I have a clear conscience.",
+          "tr": "Vicdanım rahat."
+        },
+        {
+          "en": "His conscience did not let him sleep.",
+          "tr": "Vicdanı onu uyutmadı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conscience-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He returned the stolen money because he had a guilty ____.",
+          "options": [
+            "conscience",
+            "confidence",
+            "convenience",
+            "conference",
+            "consequence"
+          ],
+          "answer": "conscience",
+          "explanationTr": "Çalınanı geri verdiren 'vicdan'dır."
+        },
+        {
+          "key": "conscience-noun-q2",
+          "type": "vocabulary",
+          "prompt": "I told the truth, so my ____ is clear.",
+          "options": [
+            "conscience",
+            "convenience",
+            "consequence",
+            "competence",
+            "conference"
+          ],
+          "answer": "conscience",
+          "explanationTr": "Doğruyu söyleyenin 'vicdanı' rahattır."
+        },
+        {
+          "key": "conscience-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A person without a ____ feels no guilt after hurting others.",
+          "options": [
+            "convenience",
+            "conscience",
+            "consequence",
+            "conference",
+            "competition"
+          ],
+          "answer": "conscience",
+          "explanationTr": "Suçluluk duymayan kişide 'vicdan' yoktur."
+        }
+      ]
+    },
+    {
+      "key": "conscientious-adjective",
+      "lemma": "conscientious",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "conscience-noun",
+      "highlight": "sci",
+      "formationTr": "conscience (vicdan) + -tious (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "vicdanlı, işini özenle yapan"
+      ],
+      "examples": [
+        {
+          "en": "She is a conscientious student who always does her homework.",
+          "tr": "Ödevini hep yapan, özenli bir öğrencidir."
+        },
+        {
+          "en": "He is conscientious about his work.",
+          "tr": "İşini titizlikle yapar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conscientious-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "A ____ worker checks everything twice and never leaves a job unfinished.",
+          "options": [
+            "conscientious",
+            "nutritious",
+            "contagious",
+            "spacious",
+            "continuous"
+          ],
+          "answer": "conscientious",
+          "explanationTr": "Her şeyi iki kez denetleyen çalışan 'özenli'dir. contagious 'bulaşıcı' demektir."
+        },
+        {
+          "key": "conscientious-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "He was so ____ that he stayed late every evening to finish his reports.",
+          "options": [
+            "continuous",
+            "spacious",
+            "conscientious",
+            "nutritious",
+            "contagious"
+          ],
+          "answer": "conscientious",
+          "explanationTr": "Raporunu bitirmek için kalan kişi 'işine özenli'dir."
+        },
+        {
+          "key": "conscientious-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The nurse was praised for her ____ care of the patients.",
+          "options": [
+            "contagious",
+            "suspicious",
+            "superstitious",
+            "conscientious",
+            "ambiguous"
+          ],
+          "answer": "conscientious",
+          "explanationTr": "Övülen hemşire hastalarına 'özenle' bakmıştır."
+        }
+      ]
+    }
+  ]
+}

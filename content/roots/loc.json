@@ -1,0 +1,433 @@
+{
+  "key": "loc",
+  "form": "loc",
+  "meaningTr": "yer",
+  "origin": "Latince locus: yer",
+  "order": 63,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "lock",
+      "reasonTr": "Eski İngilizcedeki 'kapatmak' anlamlı bir kelimeden gelir."
+    },
+    {
+      "word": "clock",
+      "reasonTr": "Latince clocca (çan) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "local-adjective",
+      "lemma": "local",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "loc",
+      "formationTr": "loc (yer) + -al (sıfat yapar)",
+      "literalTr": "bir yere ait",
+      "meaningsTr": [
+        "yerel, o yöreye ait"
+      ],
+      "examples": [
+        {
+          "en": "Try the local food.",
+          "tr": "Yerel yemekleri dene."
+        },
+        {
+          "en": "She works at the local school.",
+          "tr": "Semtteki okulda çalışıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "local-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The restaurant buys its vegetables from ____ farmers who live nearby.",
+          "options": [
+            "verbal",
+            "legal",
+            "vocal",
+            "local",
+            "royal"
+          ],
+          "answer": "local",
+          "explanationTr": "Yakında yaşayan çiftçi 'yerel' çiftçidir."
+        },
+        {
+          "key": "local-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "____ people know the mountain paths better than any map.",
+          "options": [
+            "Verbal",
+            "Vocal",
+            "Royal",
+            "Legal",
+            "Local"
+          ],
+          "answer": "Local",
+          "explanationTr": "Dağ yollarını 'yöre' halkı iyi bilir."
+        },
+        {
+          "key": "local-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The story appeared only in the ____ newspaper and not in the national press.",
+          "options": [
+            "local",
+            "vocal",
+            "verbal",
+            "royal",
+            "global"
+          ],
+          "answer": "local",
+          "explanationTr": "Ulusal olmayan gazete 'yerel' gazetedir."
+        }
+      ]
+    },
+    {
+      "key": "locate-verb",
+      "lemma": "locate",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "loc",
+      "formationTr": "loc (yer) + -ate (fiil yapar)",
+      "literalTr": "yerini belirlemek",
+      "meaningsTr": [
+        "yerini bulmak",
+        "(edilgen) bulunmak, yer almak"
+      ],
+      "examples": [
+        {
+          "en": "Police are trying to locate the missing boy.",
+          "tr": "Polis kayıp çocuğun yerini bulmaya çalışıyor."
+        },
+        {
+          "en": "The hotel is located near the beach.",
+          "tr": "Otel plajın yakınında yer alır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "locate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The factory is ____ ten kilometres outside the city.",
+          "options": [
+            "lifted",
+            "dedicated",
+            "loaded",
+            "limited",
+            "located"
+          ],
+          "answer": "located",
+          "explanationTr": "Fabrika şehrin dışında 'yer alır'."
+        },
+        {
+          "key": "locate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Rescue teams used dogs to ____ people under the ruins.",
+          "options": [
+            "donate",
+            "irritate",
+            "dictate",
+            "imitate",
+            "locate"
+          ],
+          "answer": "locate",
+          "explanationTr": "Köpekler yıkıntı altındakilerin 'yerini bulur'."
+        },
+        {
+          "key": "locate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Engineers finally ____ the fault in a cable under the sea.",
+          "options": [
+            "located",
+            "rotated",
+            "imitated",
+            "dictated",
+            "donated"
+          ],
+          "answer": "located",
+          "explanationTr": "Mühendisler arızanın 'yerini bulmuştur'."
+        }
+      ]
+    },
+    {
+      "key": "location-noun",
+      "lemma": "location",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "locate-verb",
+      "highlight": "loc",
+      "formationTr": "locate (yerini belirlemek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yer, konum"
+      ],
+      "examples": [
+        {
+          "en": "The house is in a quiet location.",
+          "tr": "Ev sessiz bir yerde."
+        },
+        {
+          "en": "The map shows the exact location of the treasure.",
+          "tr": "Harita hazinenin tam yerini gösteriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "location-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The hotel's central ____ makes it easy to walk to all the museums.",
+          "options": [
+            "location",
+            "education",
+            "occupation",
+            "vocation",
+            "dedication"
+          ],
+          "answer": "location",
+          "explanationTr": "Merkezî 'konum' müzelere yürümeyi kolaylaştırır."
+        },
+        {
+          "key": "location-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The exact ____ of the ancient city was unknown until 1870.",
+          "options": [
+            "education",
+            "location",
+            "vocation",
+            "vacation",
+            "donation"
+          ],
+          "answer": "location",
+          "explanationTr": "Eski şehrin tam 'yeri' bilinmiyordu."
+        },
+        {
+          "key": "location-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The film was shot in several different ____ in Spain.",
+          "options": [
+            "rotations",
+            "educations",
+            "vocations",
+            "donations",
+            "locations"
+          ],
+          "answer": "locations",
+          "explanationTr": "Film İspanya'da farklı 'yerlerde' çekilmiştir."
+        }
+      ]
+    },
+    {
+      "key": "allocate-verb",
+      "lemma": "allocate",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "loc",
+      "formationTr": "al- (-e) + loc (yer) + -ate (fiil yapar)",
+      "literalTr": "bir yere koymak",
+      "meaningsTr": [
+        "ayırmak, tahsis etmek"
+      ],
+      "examples": [
+        {
+          "en": "The government allocated more money to schools.",
+          "tr": "Hükümet okullara daha çok para ayırdı."
+        },
+        {
+          "en": "Each student is allocated a room.",
+          "tr": "Her öğrenciye bir oda verilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "allocate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The council has ____ two million pounds for the repair of old bridges.",
+          "options": [
+            "articulated",
+            "associated",
+            "alleviated",
+            "allocated",
+            "abbreviated"
+          ],
+          "answer": "allocated",
+          "explanationTr": "Köprü onarımına para 'ayrılmıştır'."
+        },
+        {
+          "key": "allocate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "We must ____ enough time for questions at the end of the lesson.",
+          "options": [
+            "abbreviate",
+            "alleviate",
+            "allocate",
+            "associate",
+            "articulate"
+          ],
+          "answer": "allocate",
+          "explanationTr": "Sorular için zaman 'ayrılır'."
+        },
+        {
+          "key": "allocate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Tasks were ____ to the members of the team according to their skills.",
+          "options": [
+            "appreciated",
+            "anticipated",
+            "alleviated",
+            "allocated",
+            "accumulated"
+          ],
+          "answer": "allocated",
+          "explanationTr": "Görevler becerilere göre 'verilmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "allocation-noun",
+      "lemma": "allocation",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "allocate-verb",
+      "highlight": "loc",
+      "formationTr": "allocate (tahsis etmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ayırma, tahsis",
+        "ayrılan pay"
+      ],
+      "examples": [
+        {
+          "en": "The allocation of resources is a political decision.",
+          "tr": "Kaynakların tahsisi siyasi bir karardır."
+        },
+        {
+          "en": "The school has spent its yearly allocation.",
+          "tr": "Okul yıllık ödeneğini harcadı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "allocation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A special committee decides on the ____ of money to the different departments.",
+          "options": [
+            "abbreviation",
+            "articulation",
+            "appreciation",
+            "association",
+            "allocation"
+          ],
+          "answer": "allocation",
+          "explanationTr": "Paranın bölümlere 'ayrılmasına' kurul karar verir."
+        },
+        {
+          "key": "allocation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The fair ____ of water between the two countries was discussed at the meeting.",
+          "options": [
+            "imagination",
+            "articulation",
+            "association",
+            "appreciation",
+            "allocation"
+          ],
+          "answer": "allocation",
+          "explanationTr": "Suyun iki ülkeye adil 'paylaştırılması' görüşülmüştür."
+        },
+        {
+          "key": "allocation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "This year's ____ for health is higher than last year's, so new nurses can be hired.",
+          "options": [
+            "articulation",
+            "allegation",
+            "allocation",
+            "animation",
+            "association"
+          ],
+          "answer": "allocation",
+          "explanationTr": "Sağlığa 'ayrılan pay' artmıştır."
+        }
+      ]
+    },
+    {
+      "key": "relocate-verb",
+      "lemma": "relocate",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "locate-verb",
+      "highlight": "loc",
+      "formationTr": "re- (yeniden) + locate (yerini belirlemek)",
+      "literalTr": null,
+      "meaningsTr": [
+        "taşınmak, başka yere taşımak"
+      ],
+      "examples": [
+        {
+          "en": "The company relocated to Ankara.",
+          "tr": "Şirket Ankara'ya taşındı."
+        },
+        {
+          "en": "The villagers were relocated before the dam was built.",
+          "tr": "Baraj yapılmadan önce köylüler başka yere taşındı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relocate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The firm plans to ____ to a smaller town, where rents are lower.",
+          "options": [
+            "rotate",
+            "regulate",
+            "relocate",
+            "relate",
+            "renovate"
+          ],
+          "answer": "relocate",
+          "explanationTr": "Kirası düşük yere 'taşınmak' istenir."
+        },
+        {
+          "key": "relocate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Hundreds of families were ____ because their houses stood in the path of the new motorway.",
+          "options": [
+            "recited",
+            "regulated",
+            "rotated",
+            "renovated",
+            "relocated"
+          ],
+          "answer": "relocated",
+          "explanationTr": "Evleri yolun üzerinde kalan aileler 'taşınmıştır'."
+        },
+        {
+          "key": "relocate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "When her husband found a job abroad, the whole family had to ____.",
+          "options": [
+            "rotate",
+            "relocate",
+            "recite",
+            "retaliate",
+            "regulate"
+          ],
+          "answer": "relocate",
+          "explanationTr": "Yurt dışında iş bulununca aile 'taşınır'."
+        }
+      ]
+    }
+  ]
+}

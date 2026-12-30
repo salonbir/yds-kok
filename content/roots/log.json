@@ -1,0 +1,704 @@
+{
+  "key": "log",
+  "form": "log",
+  "meaningTr": "söz, akıl, bilim",
+  "origin": "Yunanca logos: söz, akıl, bilim",
+  "order": 67,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "log",
+      "reasonTr": "'Kütük' anlamındaki log Yunanca logos'tan gelmez; kökeni tam bilinmiyor."
+    },
+    {
+      "word": "slogan",
+      "reasonTr": "İskoç Galcesindeki 'savaş çığlığı' sözünden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "logic-noun",
+      "lemma": "logic",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "log",
+      "formationTr": "log (akıl) + -ic",
+      "literalTr": "akla uygunluk",
+      "meaningsTr": [
+        "mantık"
+      ],
+      "examples": [
+        {
+          "en": "I do not understand the logic of his argument.",
+          "tr": "Savının mantığını anlamıyorum."
+        },
+        {
+          "en": "Computers work by logic.",
+          "tr": "Bilgisayarlar mantıkla çalışır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "logic-noun-q1",
+          "type": "vocabulary",
+          "prompt": "There is no ____ in buying a second car when you never use the first.",
+          "options": [
+            "logic",
+            "music",
+            "topic",
+            "traffic",
+            "fabric"
+          ],
+          "answer": "logic",
+          "explanationTr": "İlkini kullanmazken ikinciyi almanın 'mantığı' yoktur."
+        },
+        {
+          "key": "logic-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Chess teaches children to use ____ to solve problems.",
+          "options": [
+            "fabric",
+            "logic",
+            "magic",
+            "panic",
+            "traffic"
+          ],
+          "answer": "logic",
+          "explanationTr": "Satranç sorun çözmede 'mantığı' öğretir."
+        },
+        {
+          "key": "logic-noun-q3",
+          "type": "vocabulary",
+          "prompt": "I followed the ____ of her argument, but I did not agree with the conclusion.",
+          "options": [
+            "clinic",
+            "fabric",
+            "traffic",
+            "logic",
+            "picnic"
+          ],
+          "answer": "logic",
+          "explanationTr": "Savın 'mantığı' izlenir."
+        }
+      ]
+    },
+    {
+      "key": "logical-adjective",
+      "lemma": "logical",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "logic-noun",
+      "highlight": "log",
+      "formationTr": "logic (mantık) + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "mantıklı"
+      ],
+      "examples": [
+        {
+          "en": "It was the logical choice.",
+          "tr": "Mantıklı seçim buydu."
+        },
+        {
+          "en": "There must be a logical explanation.",
+          "tr": "Mantıklı bir açıklaması olmalı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "logical-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "If the lights are off and the car is gone, the ____ conclusion is that they are out.",
+          "options": [
+            "tropical",
+            "local",
+            "medical",
+            "logical",
+            "musical"
+          ],
+          "answer": "logical",
+          "explanationTr": "Kanıttan çıkan sonuç 'mantıklı' sonuçtur."
+        },
+        {
+          "key": "logical-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Put your ideas in a ____ order, so that the reader can follow them.",
+          "options": [
+            "musical",
+            "tropical",
+            "vertical",
+            "medical",
+            "logical"
+          ],
+          "answer": "logical",
+          "explanationTr": "Okurun izleyebildiği sıra 'mantıklı' sıradır."
+        },
+        {
+          "key": "logical-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "There must be a ____ reason for the strange noise; I do not believe in ghosts.",
+          "options": [
+            "musical",
+            "local",
+            "tropical",
+            "magical",
+            "logical"
+          ],
+          "answer": "logical",
+          "explanationTr": "Hayalete inanmayan kişi 'mantıklı' neden arar."
+        }
+      ]
+    },
+    {
+      "key": "illogical-adjective",
+      "lemma": "illogical",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "logical-adjective",
+      "highlight": "log",
+      "formationTr": "il- (değil) + logical (mantıklı)",
+      "literalTr": null,
+      "meaningsTr": [
+        "mantıksız"
+      ],
+      "examples": [
+        {
+          "en": "His fear of cats is illogical.",
+          "tr": "Kedi korkusu mantıksız."
+        },
+        {
+          "en": "It is illogical to blame the weather.",
+          "tr": "Suçu havaya atmak mantıksız."
+        }
+      ],
+      "questions": [
+        {
+          "key": "illogical-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "It is ____ to say that you hate a food that you have never tasted.",
+          "options": [
+            "illiterate",
+            "invisible",
+            "illogical",
+            "identical",
+            "ideal"
+          ],
+          "answer": "illogical",
+          "explanationTr": "Tatmadan sevmemek 'mantıksız'dır."
+        },
+        {
+          "key": "illogical-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "His argument was ____: the second sentence contradicted the first.",
+          "options": [
+            "illiterate",
+            "invisible",
+            "identical",
+            "imperial",
+            "illogical"
+          ],
+          "answer": "illogical",
+          "explanationTr": "Kendisiyle çelişen sav 'mantıksız'dır."
+        },
+        {
+          "key": "illogical-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Many people have an ____ fear of flying, although it is safer than driving.",
+          "options": [
+            "imperial",
+            "illiterate",
+            "identical",
+            "illogical",
+            "imported"
+          ],
+          "answer": "illogical",
+          "explanationTr": "Daha güvenli olandan korkmak 'mantıksız'dır."
+        }
+      ]
+    },
+    {
+      "key": "analogy-noun",
+      "lemma": "analogy",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "log",
+      "formationTr": "ana- (-e göre) + log (söz, akıl) + -y (isim yapar)",
+      "literalTr": "orana göre düşünme",
+      "meaningsTr": [
+        "benzetme, benzerlik"
+      ],
+      "examples": [
+        {
+          "en": "He drew an analogy between the brain and a computer.",
+          "tr": "Beyin ile bilgisayar arasında benzerlik kurdu."
+        },
+        {
+          "en": "The analogy helped me to understand the problem.",
+          "tr": "Benzetme sorunu anlamama yardım etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "analogy-noun-q1",
+          "type": "vocabulary",
+          "prompt": "To explain electricity, the teacher used the ____ of water flowing through a pipe.",
+          "options": [
+            "academy",
+            "anxiety",
+            "agency",
+            "analogy",
+            "allergy"
+          ],
+          "answer": "analogy",
+          "explanationTr": "Boruda akan su bir 'benzetme'dir. allergy 'alerji' demektir."
+        },
+        {
+          "key": "analogy-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The writer draws an ____ between a city and a living body.",
+          "options": [
+            "academy",
+            "analogy",
+            "artery",
+            "allergy",
+            "agency"
+          ],
+          "answer": "analogy",
+          "explanationTr": "'draw an analogy between': arasında benzerlik kurmak."
+        },
+        {
+          "key": "analogy-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ between the heart and a pump helps students to understand how blood moves.",
+          "options": [
+            "ability",
+            "anxiety",
+            "academy",
+            "analogy",
+            "allergy"
+          ],
+          "answer": "analogy",
+          "explanationTr": "Kalbi pompaya benzetmek bir 'benzetme'dir."
+        }
+      ]
+    },
+    {
+      "key": "dialogue-noun",
+      "lemma": "dialogue",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "log",
+      "formationTr": "dia- (arasından, karşılıklı) + log (söz) + -ue",
+      "literalTr": "karşılıklı söz",
+      "meaningsTr": [
+        "diyalog, karşılıklı konuşma"
+      ],
+      "examples": [
+        {
+          "en": "The film has very little dialogue.",
+          "tr": "Filmde çok az diyalog var."
+        },
+        {
+          "en": "We need more dialogue between the two sides.",
+          "tr": "İki taraf arasında daha çok diyalog gerekiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "dialogue-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The two governments have stopped fighting and begun a ____ about peace.",
+          "options": [
+            "diameter",
+            "dialogue",
+            "diary",
+            "disease",
+            "diagram"
+          ],
+          "answer": "dialogue",
+          "explanationTr": "Barış üzerine 'karşılıklı konuşma' başlamıştır."
+        },
+        {
+          "key": "dialogue-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The play contains a long ____ between a father and his son.",
+          "options": [
+            "diagnosis",
+            "dictionary",
+            "diameter",
+            "diagram",
+            "dialogue"
+          ],
+          "answer": "dialogue",
+          "explanationTr": "Baba ile oğul arasında geçen konuşma 'diyalog'dur."
+        },
+        {
+          "key": "dialogue-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Only open ____ between the two religions can end the hatred.",
+          "options": [
+            "dialogue",
+            "diameter",
+            "disease",
+            "diagnosis",
+            "discount"
+          ],
+          "answer": "dialogue",
+          "explanationTr": "Nefreti açık 'diyalog' bitirebilir."
+        }
+      ]
+    },
+    {
+      "key": "ideology-noun",
+      "lemma": "ideology",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "log",
+      "formationTr": "ideo- (düşünce) + log (bilim, söz) + -y (isim yapar)",
+      "literalTr": "düşünceler bütünü",
+      "meaningsTr": [
+        "ideoloji"
+      ],
+      "examples": [
+        {
+          "en": "The two parties have different ideologies.",
+          "tr": "İki partinin ideolojileri farklı."
+        },
+        {
+          "en": "He left the party because he no longer believed in its ideology.",
+          "tr": "Artık ideolojisine inanmadığı için partiden ayrıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "ideology-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The party's political ____ is based on the idea that the state should own all industry.",
+          "options": [
+            "illness",
+            "immunity",
+            "ideology",
+            "imagery",
+            "industry"
+          ],
+          "answer": "ideology",
+          "explanationTr": "Partinin düşünceler bütünü 'ideoloji'dir."
+        },
+        {
+          "key": "ideology-noun-q2",
+          "type": "vocabulary",
+          "prompt": "During the Cold War, two opposing ____, capitalism and communism, divided the world.",
+          "options": [
+            "injuries",
+            "islands",
+            "illnesses",
+            "ideologies",
+            "insects"
+          ],
+          "answer": "ideologies",
+          "explanationTr": "Kapitalizm ve komünizm birer 'ideoloji'dir."
+        },
+        {
+          "key": "ideology-noun-q3",
+          "type": "vocabulary",
+          "prompt": "People of different political ____ worked together to rebuild the country after the war.",
+          "options": [
+            "industries",
+            "injuries",
+            "illnesses",
+            "islands",
+            "ideologies"
+          ],
+          "answer": "ideologies",
+          "explanationTr": "Farklı siyasi 'ideolojiden' insanlar birlikte çalışmıştır."
+        }
+      ]
+    },
+    {
+      "key": "apology-noun",
+      "lemma": "apology",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "log",
+      "formationTr": "apo- (uzağa) + log (söz) + -y (isim yapar)",
+      "literalTr": "kendini savunma sözü",
+      "meaningsTr": [
+        "özür"
+      ],
+      "examples": [
+        {
+          "en": "Please accept my apologies.",
+          "tr": "Lütfen özrümü kabul edin."
+        },
+        {
+          "en": "She owes me an apology.",
+          "tr": "Bana bir özür borçlu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "apology-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The newspaper printed an ____ for the false story about the actor.",
+          "options": [
+            "apology",
+            "allergy",
+            "agency",
+            "academy",
+            "artery"
+          ],
+          "answer": "apology",
+          "explanationTr": "Yalan haber için gazete 'özür' yayımlar."
+        },
+        {
+          "key": "apology-noun-q2",
+          "type": "vocabulary",
+          "prompt": "He sent her flowers and a letter of ____ for his rude behaviour.",
+          "options": [
+            "apology",
+            "agency",
+            "anatomy",
+            "allergy",
+            "academy"
+          ],
+          "answer": "apology",
+          "explanationTr": "Kaba davranış için 'özür' mektubu yazılır."
+        },
+        {
+          "key": "apology-noun-q3",
+          "type": "vocabulary",
+          "prompt": "I made a mistake, and I owe you an ____.",
+          "options": [
+            "allergy",
+            "artery",
+            "agency",
+            "academy",
+            "apology"
+          ],
+          "answer": "apology",
+          "explanationTr": "Hata yapan kişi 'özür' borçludur."
+        }
+      ]
+    },
+    {
+      "key": "apologise-verb",
+      "lemma": "apologise",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "apology-noun",
+      "highlight": "log",
+      "formationTr": "apology (özür) + -ise (fiil yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "özür dilemek"
+      ],
+      "examples": [
+        {
+          "en": "He apologised for being late.",
+          "tr": "Geç kaldığı için özür diledi."
+        },
+        {
+          "en": "You should apologise to your sister.",
+          "tr": "Kız kardeşinden özür dilemelisin."
+        }
+      ],
+      "questions": [
+        {
+          "key": "apologise-verb-q1",
+          "type": "preposition",
+          "prompt": "The airline apologised to the passengers ____ the long delay.",
+          "options": [
+            "for",
+            "at",
+            "by",
+            "of",
+            "with"
+          ],
+          "answer": "for",
+          "explanationTr": "'apologise for something': bir şey için özür dilemek."
+        },
+        {
+          "key": "apologise-verb-q2",
+          "type": "vocabulary",
+          "prompt": "She refused to ____, because she did not think that she had done anything wrong.",
+          "options": [
+            "apologise",
+            "analyse",
+            "organise",
+            "memorise",
+            "advertise"
+          ],
+          "answer": "apologise",
+          "explanationTr": "Suçlu olmadığını düşünen 'özür dilememiştir'."
+        },
+        {
+          "key": "apologise-verb-q3",
+          "type": "vocabulary",
+          "prompt": "If you have hurt his feelings, you should ____ at once.",
+          "options": [
+            "apologise",
+            "analyse",
+            "modernise",
+            "organise",
+            "advertise"
+          ],
+          "answer": "apologise",
+          "explanationTr": "Kırılan kişiden 'özür dilenir'."
+        }
+      ]
+    },
+    {
+      "key": "psychology-noun",
+      "lemma": "psychology",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "log",
+      "formationTr": "psycho- (ruh, zihin) + log (bilim) + -y (isim yapar)",
+      "literalTr": "ruh bilimi",
+      "meaningsTr": [
+        "psikoloji"
+      ],
+      "examples": [
+        {
+          "en": "She is studying psychology at university.",
+          "tr": "Üniversitede psikoloji okuyor."
+        },
+        {
+          "en": "The book explains the psychology of advertising.",
+          "tr": "Kitap reklamcılığın psikolojisini açıklıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "psychology-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He studied ____ because he wanted to understand how the human mind works.",
+          "options": [
+            "astronomy",
+            "psychology",
+            "biography",
+            "geology",
+            "geography"
+          ],
+          "answer": "psychology",
+          "explanationTr": "İnsan zihnini 'psikoloji' inceler."
+        },
+        {
+          "key": "psychology-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Child ____ helps teachers to understand why pupils behave as they do.",
+          "options": [
+            "geology",
+            "psychology",
+            "astronomy",
+            "geometry",
+            "geography"
+          ],
+          "answer": "psychology",
+          "explanationTr": "Çocukların davranışını çocuk 'psikolojisi' açıklar."
+        },
+        {
+          "key": "psychology-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Advertisers use ____ to make people want things that they do not need.",
+          "options": [
+            "geology",
+            "archaeology",
+            "psychology",
+            "geometry",
+            "astronomy"
+          ],
+          "answer": "psychology",
+          "explanationTr": "Reklamcılar insan 'psikolojisinden' yararlanır."
+        }
+      ]
+    },
+    {
+      "key": "psychological-adjective",
+      "lemma": "psychological",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "psychology-noun",
+      "highlight": "log",
+      "formationTr": "psychology (psikoloji) + -ical (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "psikolojik"
+      ],
+      "examples": [
+        {
+          "en": "The war left deep psychological wounds.",
+          "tr": "Savaş derin psikolojik yaralar bıraktı."
+        },
+        {
+          "en": "His illness is psychological, not physical.",
+          "tr": "Hastalığı bedensel değil, psikolojik."
+        }
+      ],
+      "questions": [
+        {
+          "key": "psychological-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The doctors found nothing wrong with his body and decided that the problem was ____.",
+          "options": [
+            "psychological",
+            "mechanical",
+            "agricultural",
+            "geographical",
+            "chronological"
+          ],
+          "answer": "psychological",
+          "explanationTr": "Bedende sorun yoksa neden 'psikolojik'tir."
+        },
+        {
+          "key": "psychological-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Soldiers often need ____ support after what they have seen in war.",
+          "options": [
+            "psychological",
+            "grammatical",
+            "chronological",
+            "mechanical",
+            "geographical"
+          ],
+          "answer": "psychological",
+          "explanationTr": "Savaş sonrası 'psikolojik' destek gerekir."
+        },
+        {
+          "key": "psychological-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Losing a job can have serious ____ effects, such as depression.",
+          "options": [
+            "psychological",
+            "chronological",
+            "biographical",
+            "grammatical",
+            "geographical"
+          ],
+          "answer": "psychological",
+          "explanationTr": "Depresyon 'psikolojik' bir etkidir."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "key": "tect",
+  "form": "tect",
+  "meaningTr": "örtmek",
+  "origin": "Latince tegere (tect-): örtmek",
+  "order": 65,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "architect",
+      "reasonTr": "Yunanca arkhitekton (baş usta, baş yapıcı) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "protect-verb",
+      "lemma": "protect",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tect",
+      "formationTr": "pro- (önde) + tect (örtmek)",
+      "literalTr": "önünü örtmek",
+      "meaningsTr": [
+        "korumak"
+      ],
+      "examples": [
+        {
+          "en": "Sunglasses protect your eyes.",
+          "tr": "Güneş gözlüğü gözlerini korur."
+        },
+        {
+          "en": "We must protect the environment.",
+          "tr": "Çevreyi korumalıyız."
+        }
+      ],
+      "questions": [
+        {
+          "key": "protect-verb-q1",
+          "type": "preposition",
+          "prompt": "This cream protects your skin ____ the sun.",
+          "options": [
+            "for",
+            "by",
+            "from",
+            "at",
+            "of"
+          ],
+          "answer": "from",
+          "explanationTr": "'protect from something': bir şeyden korumak. Bu fiil from ile kullanılır."
+        },
+        {
+          "key": "protect-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Mothers will do anything to ____ their children from danger.",
+          "options": [
+            "produce",
+            "promote",
+            "protest",
+            "protect",
+            "project"
+          ],
+          "answer": "protect",
+          "explanationTr": "Anneler çocuklarını tehlikeden 'korur'."
+        },
+        {
+          "key": "protect-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The law was passed to ____ rare birds, whose numbers were falling fast.",
+          "options": [
+            "project",
+            "propose",
+            "provoke",
+            "protest",
+            "protect"
+          ],
+          "answer": "protect",
+          "explanationTr": "Yasa ender kuşları 'korumak' içindir."
+        }
+      ]
+    },
+    {
+      "key": "protection-noun",
+      "lemma": "protection",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "protect-verb",
+      "highlight": "tect",
+      "formationTr": "protect (korumak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "koruma, korunma"
+      ],
+      "examples": [
+        {
+          "en": "The tent gave little protection from the rain.",
+          "tr": "Çadır yağmurdan pek korumadı."
+        },
+        {
+          "en": "The witness asked for police protection.",
+          "tr": "Tanık polis koruması istedi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "protection-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A helmet gives good ____ against head injuries.",
+          "options": [
+            "production",
+            "promotion",
+            "projection",
+            "perfection",
+            "protection"
+          ],
+          "answer": "protection",
+          "explanationTr": "Kask yaralanmaya karşı 'koruma' sağlar."
+        },
+        {
+          "key": "protection-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The witness was so afraid that she asked for police ____.",
+          "options": [
+            "protection",
+            "promotion",
+            "projection",
+            "perfection",
+            "production"
+          ],
+          "answer": "protection",
+          "explanationTr": "Korkan tanık polis 'koruması' ister."
+        },
+        {
+          "key": "protection-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Environmental ____ should be more important than quick profits.",
+          "options": [
+            "projection",
+            "promotion",
+            "prescription",
+            "protection",
+            "perfection"
+          ],
+          "answer": "protection",
+          "explanationTr": "'environmental protection': çevre koruma."
+        }
+      ]
+    },
+    {
+      "key": "protective-adjective",
+      "lemma": "protective",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "protect-verb",
+      "highlight": "tect",
+      "formationTr": "protect (korumak) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "koruyucu"
+      ],
+      "examples": [
+        {
+          "en": "Workers must wear protective clothing.",
+          "tr": "İşçiler koruyucu giysi giymelidir."
+        },
+        {
+          "en": "He is very protective of his little sister.",
+          "tr": "Küçük kız kardeşini çok korur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "protective-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Firefighters wear special ____ clothing that does not burn.",
+          "options": [
+            "prospective",
+            "productive",
+            "protective",
+            "primitive",
+            "progressive"
+          ],
+          "answer": "protective",
+          "explanationTr": "Yanmayan giysi 'koruyucu'dur."
+        },
+        {
+          "key": "protective-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The metal is covered with a ____ layer of paint that stops it from rusting.",
+          "options": [
+            "prospective",
+            "competitive",
+            "progressive",
+            "productive",
+            "protective"
+          ],
+          "answer": "protective",
+          "explanationTr": "Paslanmayı önleyen katman 'koruyucu'dur."
+        },
+        {
+          "key": "protective-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Bears can be dangerous because they are very ____ of their young.",
+          "options": [
+            "primitive",
+            "protective",
+            "provocative",
+            "prospective",
+            "productive"
+          ],
+          "answer": "protective",
+          "explanationTr": "Yavrusunu 'koruyan' ayı tehlikelidir."
+        }
+      ]
+    },
+    {
+      "key": "detect-verb",
+      "lemma": "detect",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "tect",
+      "formationTr": "de- (-den, uzağa) + tect (örtmek)",
+      "literalTr": "örtüsünü kaldırmak",
+      "meaningsTr": [
+        "saptamak, fark etmek"
+      ],
+      "examples": [
+        {
+          "en": "The test can detect cancer early.",
+          "tr": "Test kanseri erken saptayabilir."
+        },
+        {
+          "en": "I detected anger in his voice.",
+          "tr": "Sesinde öfke fark ettim."
+        }
+      ],
+      "questions": [
+        {
+          "key": "detect-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Dogs can ____ smells that humans do not notice at all.",
+          "options": [
+            "defend",
+            "detect",
+            "deflect",
+            "defect",
+            "delete"
+          ],
+          "answer": "detect",
+          "explanationTr": "İnsanın fark etmediği kokuyu köpek 'algılar'."
+        },
+        {
+          "key": "detect-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The new machine can ____ even very small amounts of poison in water.",
+          "options": [
+            "defend",
+            "defect",
+            "detect",
+            "deserve",
+            "depend"
+          ],
+          "answer": "detect",
+          "explanationTr": "Aygıt suda çok az zehri bile 'saptar'."
+        },
+        {
+          "key": "detect-verb-q3",
+          "type": "vocabulary",
+          "prompt": "If the disease is ____ early, it can be cured completely.",
+          "options": [
+            "deserved",
+            "defended",
+            "detected",
+            "deleted",
+            "delivered"
+          ],
+          "answer": "detected",
+          "explanationTr": "Erken 'saptanan' hastalık iyileşebilir."
+        }
+      ]
+    },
+    {
+      "key": "detection-noun",
+      "lemma": "detection",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "detect-verb",
+      "highlight": "tect",
+      "formationTr": "detect (saptamak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "saptama, tespit"
+      ],
+      "examples": [
+        {
+          "en": "Early detection of the disease saves lives.",
+          "tr": "Hastalığın erken tespiti hayat kurtarır."
+        },
+        {
+          "en": "The thief escaped detection for years.",
+          "tr": "Hırsız yıllarca yakalanmadı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "detection-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Early ____ of cancer greatly increases the chance of recovery.",
+          "options": [
+            "digestion",
+            "deception",
+            "detection",
+            "direction",
+            "destruction"
+          ],
+          "answer": "detection",
+          "explanationTr": "Kanserin erken 'saptanması' iyileşme şansını artırır."
+        },
+        {
+          "key": "detection-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The plane flew very low in order to avoid ____ by radar.",
+          "options": [
+            "decoration",
+            "deception",
+            "detection",
+            "direction",
+            "digestion"
+          ],
+          "answer": "detection",
+          "explanationTr": "Alçak uçan uçak radarla 'saptanmaktan' kaçınır."
+        },
+        {
+          "key": "detection-noun-q3",
+          "type": "vocabulary",
+          "prompt": "New software has made the ____ of false banknotes much easier.",
+          "options": [
+            "dictation",
+            "detection",
+            "digestion",
+            "direction",
+            "devotion"
+          ],
+          "answer": "detection",
+          "explanationTr": "Yazılım sahte paranın 'saptanmasını' kolaylaştırır."
+        }
+      ]
+    },
+    {
+      "key": "detective-noun",
+      "lemma": "detective",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "detect-verb",
+      "highlight": "tect",
+      "formationTr": "detect (saptamak) + -ive (isim yapar)",
+      "literalTr": "gizliyi açığa çıkaran",
+      "meaningsTr": [
+        "dedektif"
+      ],
+      "examples": [
+        {
+          "en": "The detective questioned the neighbours.",
+          "tr": "Dedektif komşuları sorguladı."
+        },
+        {
+          "en": "She loves reading detective stories.",
+          "tr": "Polisiye öyküler okumayı çok sever."
+        }
+      ],
+      "questions": [
+        {
+          "key": "detective-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ examined the room carefully for clues to the murder.",
+          "options": [
+            "detention",
+            "destination",
+            "defective",
+            "detergent",
+            "detective"
+          ],
+          "answer": "detective",
+          "explanationTr": "Cinayette ipucu arayan kişi 'dedektif'tir."
+        },
+        {
+          "key": "detective-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Sherlock Holmes is probably the most famous ____ in literature.",
+          "options": [
+            "descendant",
+            "detective",
+            "dentist",
+            "dictator",
+            "defendant"
+          ],
+          "answer": "detective",
+          "explanationTr": "Sherlock Holmes bir 'dedektif'tir."
+        },
+        {
+          "key": "detective-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The family hired a private ____ to find their missing son.",
+          "options": [
+            "defendant",
+            "descendant",
+            "detective",
+            "dictator",
+            "dentist"
+          ],
+          "answer": "detective",
+          "explanationTr": "'private detective': özel dedektif."
+        }
+      ]
+    },
+    {
+      "key": "detector-noun",
+      "lemma": "detector",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "detect-verb",
+      "highlight": "tect",
+      "formationTr": "detect (saptamak) + -or (yapan kişi ya da şey)",
+      "literalTr": null,
+      "meaningsTr": [
+        "algılayıcı, dedektör"
+      ],
+      "examples": [
+        {
+          "en": "Every house should have a smoke detector.",
+          "tr": "Her evde duman dedektörü olmalı."
+        },
+        {
+          "en": "The metal detector at the airport rang.",
+          "tr": "Havaalanındaki metal dedektörü çaldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "detector-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The smoke ____ woke the family, and they got out before the fire spread.",
+          "options": [
+            "doctor",
+            "distributor",
+            "conductor",
+            "detector",
+            "director"
+          ],
+          "answer": "detector",
+          "explanationTr": "Duman 'dedektörü' aileyi uyarmıştır."
+        },
+        {
+          "key": "detector-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Passengers must walk through a metal ____ before they board the plane.",
+          "options": [
+            "director",
+            "detector",
+            "contractor",
+            "collector",
+            "creditor"
+          ],
+          "answer": "detector",
+          "explanationTr": "Yolcu metal 'dedektöründen' geçer."
+        },
+        {
+          "key": "detector-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He found the old coins in a field with the help of a metal ____.",
+          "options": [
+            "creditor",
+            "detector",
+            "director",
+            "editor",
+            "sector"
+          ],
+          "answer": "detector",
+          "explanationTr": "Gömülü para metal 'dedektörüyle' bulunur."
+        }
+      ]
+    }
+  ]
+}
