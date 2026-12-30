@@ -1,0 +1,917 @@
+{
+  "key": "plic",
+  "form": "plic / ply",
+  "meaningTr": "katlamak, sarmak",
+  "origin": "Latince plicare (plicat-, plicit-): katlamak, bükmek",
+  "order": 47,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "supply",
+      "reasonTr": "Sonu 'ply' ile biter ama Latince plere (doldurmak) fiilinden gelir."
+    },
+    {
+      "word": "public",
+      "reasonTr": "Latince populus (halk) kelimesiyle akrabadır."
+    }
+  ],
+  "words": [
+    {
+      "key": "apply-verb",
+      "lemma": "apply",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ply",
+      "formationTr": "ap- (-e doğru) + ply (katlamak)",
+      "literalTr": "bir şeyin üzerine katlamak, değdirmek",
+      "meaningsTr": [
+        "başvurmak",
+        "uygulamak",
+        "geçerli olmak"
+      ],
+      "examples": [
+        {
+          "en": "She applied for a job at the bank.",
+          "tr": "Bankada bir işe başvurdu."
+        },
+        {
+          "en": "The rules apply to everyone.",
+          "tr": "Kurallar herkes için geçerlidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "apply-verb-q1",
+          "type": "preposition",
+          "prompt": "More than a hundred people applied ____ the job.",
+          "options": [
+            "of",
+            "for",
+            "by",
+            "with",
+            "at"
+          ],
+          "answer": "for",
+          "explanationTr": "'apply for something': bir şeye başvurmak. Bu anlamda for ile kullanılır."
+        },
+        {
+          "key": "apply-verb-q2",
+          "type": "vocabulary",
+          "prompt": "If you want to study here, you must ____ before the end of June.",
+          "options": [
+            "applaud",
+            "approve",
+            "apply",
+            "appoint",
+            "adopt"
+          ],
+          "answer": "apply",
+          "explanationTr": "Okumak isteyen haziran bitmeden 'başvurmalıdır'."
+        },
+        {
+          "key": "apply-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The new tax does not ____ to people who earn less than this amount.",
+          "options": [
+            "appoint",
+            "approve",
+            "apply",
+            "applaud",
+            "adopt"
+          ],
+          "answer": "apply",
+          "explanationTr": "Vergi az kazananlar için 'geçerli değildir'."
+        }
+      ]
+    },
+    {
+      "key": "application-noun",
+      "lemma": "application",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "apply-verb",
+      "highlight": "plic",
+      "formationTr": "ap- (-e doğru) + plic (katlamak) + -ation (isim yapar)",
+      "literalTr": "bir şeye yönelme, değdirme",
+      "meaningsTr": [
+        "başvuru",
+        "uygulama"
+      ],
+      "examples": [
+        {
+          "en": "We received two hundred applications for the job.",
+          "tr": "İş için iki yüz başvuru aldık."
+        },
+        {
+          "en": "The discovery has many applications in medicine.",
+          "tr": "Buluşun tıpta birçok uygulaması var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "application-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Her ____ for a visa was refused because she had not sent all the documents.",
+          "options": [
+            "appreciation",
+            "application",
+            "apology",
+            "association",
+            "appearance"
+          ],
+          "answer": "application",
+          "explanationTr": "Belgesi eksik vize 'başvurusu' reddedilir."
+        },
+        {
+          "key": "application-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Please fill in the ____ form and send it with a photograph.",
+          "options": [
+            "application",
+            "explanation",
+            "appreciation",
+            "imitation",
+            "appearance"
+          ],
+          "answer": "application",
+          "explanationTr": "'application form': başvuru formu."
+        },
+        {
+          "key": "application-noun-q3",
+          "type": "vocabulary",
+          "prompt": "This theory has many practical ____ in engineering.",
+          "options": [
+            "associations",
+            "apologies",
+            "appearances",
+            "appointments",
+            "applications"
+          ],
+          "answer": "applications",
+          "explanationTr": "Kuramın mühendislikte 'uygulamaları' vardır."
+        }
+      ]
+    },
+    {
+      "key": "applicant-noun",
+      "lemma": "applicant",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "apply-verb",
+      "highlight": "plic",
+      "formationTr": "ap- (-e doğru) + plic (katlamak) + -ant (yapan kişi)",
+      "literalTr": "başvuran",
+      "meaningsTr": [
+        "başvuran, aday"
+      ],
+      "examples": [
+        {
+          "en": "Each applicant must take a test.",
+          "tr": "Her aday bir sınava girmelidir."
+        },
+        {
+          "en": "There were fifty applicants for the post.",
+          "tr": "Görev için elli aday vardı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "applicant-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The company interviewed ten ____ but gave the job to none of them.",
+          "options": [
+            "ancestors",
+            "applicants",
+            "assistants",
+            "appliances",
+            "accidents"
+          ],
+          "answer": "applicants",
+          "explanationTr": "İş için görüşülen kişiler 'aday'dır. appliance 'ev aleti' demektir."
+        },
+        {
+          "key": "applicant-noun-q2",
+          "type": "vocabulary",
+          "prompt": "____ for the scholarship must be under twenty-five.",
+          "options": [
+            "Accidents",
+            "Appliances",
+            "Ancestors",
+            "Arguments",
+            "Applicants"
+          ],
+          "answer": "Applicants",
+          "explanationTr": "Bursa 'başvuranlar' yirmi beş yaşından küçük olmalıdır."
+        },
+        {
+          "key": "applicant-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The successful ____ will start work in September.",
+          "options": [
+            "appliance",
+            "accident",
+            "ancestor",
+            "applicant",
+            "argument"
+          ],
+          "answer": "applicant",
+          "explanationTr": "Seçilen 'aday' eylülde işe başlar."
+        }
+      ]
+    },
+    {
+      "key": "applicable-adjective",
+      "lemma": "applicable",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "apply-verb",
+      "highlight": "plic",
+      "formationTr": "ap- (-e doğru) + plic (katlamak) + -able (-ebilir)",
+      "literalTr": "uygulanabilir",
+      "meaningsTr": [
+        "geçerli, uygulanabilir"
+      ],
+      "examples": [
+        {
+          "en": "This rule is not applicable to children.",
+          "tr": "Bu kural çocuklar için geçerli değildir."
+        },
+        {
+          "en": "Leave the box empty if it is not applicable.",
+          "tr": "Sizin için geçerli değilse kutuyu boş bırakın."
+        }
+      ],
+      "questions": [
+        {
+          "key": "applicable-adjective-q1",
+          "type": "preposition",
+          "prompt": "The new law is applicable ____ all companies with more than fifty workers.",
+          "options": [
+            "at",
+            "by",
+            "to",
+            "of",
+            "with"
+          ],
+          "answer": "to",
+          "explanationTr": "'applicable to something': bir şey için geçerli. Bu sıfat to ile kullanılır."
+        },
+        {
+          "key": "applicable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The discount is only ____ to students, so you will have to pay the full price.",
+          "options": [
+            "breakable",
+            "adjustable",
+            "applicable",
+            "adaptable",
+            "avoidable"
+          ],
+          "answer": "applicable",
+          "explanationTr": "Tam fiyat ödeyecekse indirim yalnızca öğrenciler için 'geçerli'dir."
+        },
+        {
+          "key": "applicable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The results of tests on mice are not always ____ to humans.",
+          "options": [
+            "applicable",
+            "adjustable",
+            "agreeable",
+            "breakable",
+            "avoidable"
+          ],
+          "answer": "applicable",
+          "explanationTr": "Farelerde çıkan sonuç insana her zaman 'uygulanamaz'."
+        }
+      ]
+    },
+    {
+      "key": "imply-verb",
+      "lemma": "imply",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ply",
+      "formationTr": "im- (içine) + ply (katlamak)",
+      "literalTr": "sözün içine katlamak",
+      "meaningsTr": [
+        "ima etmek, dolaylı anlatmak"
+      ],
+      "examples": [
+        {
+          "en": "Are you implying that I am a liar?",
+          "tr": "Yalancı olduğumu mu ima ediyorsun?"
+        },
+        {
+          "en": "The results imply that the drug is safe.",
+          "tr": "Sonuçlar ilacın güvenli olduğuna işaret ediyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "imply-verb-q1",
+          "type": "vocabulary",
+          "prompt": "He did not say it directly, but he ____ that he was looking for another job.",
+          "options": [
+            "imported",
+            "implied",
+            "imposed",
+            "improved",
+            "imitated"
+          ],
+          "answer": "implied",
+          "explanationTr": "Doğrudan söylemediyse 'ima etmiştir'."
+        },
+        {
+          "key": "imply-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Her silence seemed to ____ that she did not agree with us.",
+          "options": [
+            "improve",
+            "imitate",
+            "imply",
+            "import",
+            "impose"
+          ],
+          "answer": "imply",
+          "explanationTr": "Sessizlik katılmadığını 'ima eder'."
+        },
+        {
+          "key": "imply-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The title of the article ____ that the disease can be cured, but this is not true.",
+          "options": [
+            "implies",
+            "imports",
+            "improves",
+            "imitates",
+            "imposes"
+          ],
+          "answer": "implies",
+          "explanationTr": "Başlık hastalığın iyileştiğini 'ima ediyor'."
+        }
+      ]
+    },
+    {
+      "key": "implication-noun",
+      "lemma": "implication",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "imply-verb",
+      "highlight": "plic",
+      "formationTr": "im- (içine) + plic (katlamak) + -ation (isim yapar)",
+      "literalTr": "içine katlanmış anlam",
+      "meaningsTr": [
+        "(çoğul) olası sonuç, etki",
+        "ima"
+      ],
+      "examples": [
+        {
+          "en": "The decision has serious implications for the economy.",
+          "tr": "Kararın ekonomi için ciddi sonuçları var."
+        },
+        {
+          "en": "I did not like the implication that I was lazy.",
+          "tr": "Tembel olduğum imasından hoşlanmadım."
+        }
+      ],
+      "questions": [
+        {
+          "key": "implication-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The discovery has important ____ for the treatment of cancer.",
+          "options": [
+            "importations",
+            "invitations",
+            "imaginations",
+            "implications",
+            "imitations"
+          ],
+          "answer": "implications",
+          "explanationTr": "Buluşun kanser tedavisi için önemli 'sonuçları' vardır."
+        },
+        {
+          "key": "implication-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Before you sign, think carefully about the legal ____ of the agreement.",
+          "options": [
+            "implications",
+            "illustrations",
+            "imitations",
+            "irritations",
+            "invitations"
+          ],
+          "answer": "implications",
+          "explanationTr": "İmzadan önce hukuki 'sonuçları' düşünülür."
+        },
+        {
+          "key": "implication-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He said that the work was \"unusually good\", with the ____ that it was usually bad.",
+          "options": [
+            "irritation",
+            "imagination",
+            "invitation",
+            "implication",
+            "imitation"
+          ],
+          "answer": "implication",
+          "explanationTr": "Söylenmeden anlatılan şey 'ima'dır."
+        }
+      ]
+    },
+    {
+      "key": "implicit-adjective",
+      "lemma": "implicit",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "imply-verb",
+      "highlight": "plic",
+      "formationTr": "im- (içine) + plic (katlamak) + -it",
+      "literalTr": "içine katlanmış",
+      "meaningsTr": [
+        "üstü kapalı, örtük"
+      ],
+      "examples": [
+        {
+          "en": "There was an implicit threat in his words.",
+          "tr": "Sözlerinde üstü kapalı bir tehdit vardı."
+        },
+        {
+          "en": "Her criticism was implicit rather than direct.",
+          "tr": "Eleştirisi doğrudan değil, üstü kapalıydı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "implicit-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Although he never mentioned money, there was an ____ request for payment in his letter.",
+          "options": [
+            "immune",
+            "implicit",
+            "illiterate",
+            "identical",
+            "impatient"
+          ],
+          "answer": "implicit",
+          "explanationTr": "Paradan söz etmeden istemek 'üstü kapalı' istemektir."
+        },
+        {
+          "key": "implicit-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The message of the film is ____, so viewers have to work it out for themselves.",
+          "options": [
+            "impatient",
+            "implicit",
+            "obvious",
+            "identical",
+            "immune"
+          ],
+          "answer": "implicit",
+          "explanationTr": "İzleyici kendi çıkarıyorsa ileti 'örtük'tür. obvious tersidir."
+        },
+        {
+          "key": "implicit-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Nobody wrote the rule down, but there was an ____ agreement not to talk about politics.",
+          "options": [
+            "impatient",
+            "illiterate",
+            "incapable",
+            "implicit",
+            "immune"
+          ],
+          "answer": "implicit",
+          "explanationTr": "Yazılmamış anlaşma 'örtük' bir anlaşmadır."
+        }
+      ]
+    },
+    {
+      "key": "explicit-adjective",
+      "lemma": "explicit",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "plic",
+      "formationTr": "ex- (dışarı) + plic (katlamak) + -it",
+      "literalTr": "katı açılmış",
+      "meaningsTr": [
+        "açık, net"
+      ],
+      "examples": [
+        {
+          "en": "She gave us explicit instructions.",
+          "tr": "Bize açık yönergeler verdi."
+        },
+        {
+          "en": "The contract is explicit on this point.",
+          "tr": "Sözleşme bu konuda açıktır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "explicit-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The doctor gave ____ instructions, so there was no doubt about how to take the medicine.",
+          "options": [
+            "exotic",
+            "extinct",
+            "explicit",
+            "exhausted",
+            "external"
+          ],
+          "answer": "explicit",
+          "explanationTr": "Kuşku bırakmayan yönerge 'açık'tır."
+        },
+        {
+          "key": "explicit-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The law is ____: nobody under eighteen may buy alcohol.",
+          "options": [
+            "extinct",
+            "explicit",
+            "exhausted",
+            "excited",
+            "exotic"
+          ],
+          "answer": "explicit",
+          "explanationTr": "Anlamı net olan yasa 'açık'tır."
+        },
+        {
+          "key": "explicit-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The warning on the bottle is quite ____; it says \"Do not drink\" in large red letters.",
+          "options": [
+            "experienced",
+            "external",
+            "explicit",
+            "exotic",
+            "extinct"
+          ],
+          "answer": "explicit",
+          "explanationTr": "Büyük harflerle yazılmış uyarı 'açık'tır."
+        }
+      ]
+    },
+    {
+      "key": "explicitly-adverb",
+      "lemma": "explicitly",
+      "pos": "adverb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "explicit-adjective",
+      "highlight": "plic",
+      "formationTr": "explicit (açık) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "açıkça"
+      ],
+      "examples": [
+        {
+          "en": "He explicitly told us not to touch anything.",
+          "tr": "Hiçbir şeye dokunmamamızı açıkça söyledi."
+        },
+        {
+          "en": "The contract explicitly forbids smoking.",
+          "tr": "Sözleşme sigara içmeyi açıkça yasaklıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "explicitly-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The rules ____ state that dogs are not allowed, so you cannot say you did not know.",
+          "options": [
+            "expensively",
+            "exceedingly",
+            "excitedly",
+            "explicitly",
+            "externally"
+          ],
+          "answer": "explicitly",
+          "explanationTr": "Bilmiyordum denemeyecekse kural 'açıkça' yazılmıştır."
+        },
+        {
+          "key": "explicitly-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "She never said it ____, but we all understood that she was unhappy.",
+          "options": [
+            "expensively",
+            "exceedingly",
+            "externally",
+            "explicitly",
+            "excitedly"
+          ],
+          "answer": "explicitly",
+          "explanationTr": "Söylemeden anlaşıldıysa 'açıkça' dile getirmemiştir."
+        },
+        {
+          "key": "explicitly-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The teacher ____ told the students that phones were forbidden during the exam.",
+          "options": [
+            "exactly",
+            "externally",
+            "extremely",
+            "explicitly",
+            "expensively"
+          ],
+          "answer": "explicitly",
+          "explanationTr": "Yasağı 'açıkça' söylemiştir."
+        }
+      ]
+    },
+    {
+      "key": "complicated-adjective",
+      "lemma": "complicated",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "plic",
+      "formationTr": "com- (birlikte) + plic (katlamak) + -ated (sıfat yapar)",
+      "literalTr": "birbirine dolanmış",
+      "meaningsTr": [
+        "karmaşık"
+      ],
+      "examples": [
+        {
+          "en": "The instructions are too complicated.",
+          "tr": "Yönergeler fazla karmaşık."
+        },
+        {
+          "en": "It is a complicated story.",
+          "tr": "Karmaşık bir öykü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "complicated-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The rules of the game are so ____ that nobody understands them.",
+          "options": [
+            "complicated",
+            "educated",
+            "dedicated",
+            "simple",
+            "compensated"
+          ],
+          "answer": "complicated",
+          "explanationTr": "Kimsenin anlamadığı kurallar 'karmaşık'tır."
+        },
+        {
+          "key": "complicated-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The operation is long and ____, and only a few surgeons can perform it.",
+          "options": [
+            "simple",
+            "complicated",
+            "dedicated",
+            "isolated",
+            "educated"
+          ],
+          "answer": "complicated",
+          "explanationTr": "Az cerrahın yapabildiği ameliyat 'karmaşık'tır."
+        },
+        {
+          "key": "complicated-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Family relationships in the novel are ____, so I drew a chart to follow them.",
+          "options": [
+            "crowded",
+            "educated",
+            "dedicated",
+            "complicated",
+            "located"
+          ],
+          "answer": "complicated",
+          "explanationTr": "Çizelge gerekiyorsa ilişkiler 'karmaşık'tır."
+        }
+      ]
+    },
+    {
+      "key": "complicate-verb",
+      "lemma": "complicate",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "plic",
+      "formationTr": "com- (birlikte) + plic (katlamak) + -ate (fiil yapar)",
+      "literalTr": "birbirine dolamak",
+      "meaningsTr": [
+        "karmaşıklaştırmak, zorlaştırmak"
+      ],
+      "examples": [
+        {
+          "en": "Do not complicate things.",
+          "tr": "İşleri karıştırma."
+        },
+        {
+          "en": "Bad weather complicated the rescue.",
+          "tr": "Kötü hava kurtarmayı zorlaştırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "complicate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The strong wind ____ the work of the firefighters.",
+          "options": [
+            "compensated",
+            "complicated",
+            "completed",
+            "congratulated",
+            "communicated"
+          ],
+          "answer": "complicated",
+          "explanationTr": "Güçlü rüzgâr işi 'zorlaştırmıştır'."
+        },
+        {
+          "key": "complicate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Let us keep the plan simple; more rules would only ____ it.",
+          "options": [
+            "concentrate",
+            "complicate",
+            "congratulate",
+            "communicate",
+            "compensate"
+          ],
+          "answer": "complicate",
+          "explanationTr": "Fazla kural planı 'karmaşıklaştırır'."
+        },
+        {
+          "key": "complicate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The fact that the witnesses spoke different languages ____ the investigation.",
+          "options": [
+            "completed",
+            "complicated",
+            "compensated",
+            "congratulated",
+            "communicated"
+          ],
+          "answer": "complicated",
+          "explanationTr": "Ayrı diller soruşturmayı 'zorlaştırmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "complication-noun",
+      "lemma": "complication",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "complicate-verb",
+      "highlight": "plic",
+      "formationTr": "complicate (karmaşıklaştırmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "(tıp) komplikasyon",
+        "sorun, güçlük"
+      ],
+      "examples": [
+        {
+          "en": "There were no complications after the operation.",
+          "tr": "Ameliyattan sonra komplikasyon olmadı."
+        },
+        {
+          "en": "The new rules added another complication.",
+          "tr": "Yeni kurallar bir güçlük daha ekledi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "complication-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He died of ____ after what should have been a simple operation.",
+          "options": [
+            "competitions",
+            "complications",
+            "comparisons",
+            "compositions",
+            "compliments"
+          ],
+          "answer": "complications",
+          "explanationTr": "Basit ameliyattan sonra 'komplikasyonlar' ölüme yol açmıştır."
+        },
+        {
+          "key": "complication-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Diabetes can lead to serious ____, such as blindness and kidney disease.",
+          "options": [
+            "compositions",
+            "complications",
+            "compliments",
+            "communications",
+            "competitions"
+          ],
+          "answer": "complications",
+          "explanationTr": "Körlük, şeker hastalığının 'komplikasyonu'dur."
+        },
+        {
+          "key": "complication-noun-q3",
+          "type": "vocabulary",
+          "prompt": "We finished the journey without any further ____, although it had started badly.",
+          "options": [
+            "compositions",
+            "comparisons",
+            "complications",
+            "compliments",
+            "competitions"
+          ],
+          "answer": "complications",
+          "explanationTr": "Kötü başlasa da yolculuk başka 'sorun' çıkmadan bitmiştir."
+        }
+      ]
+    },
+    {
+      "key": "multiply-verb",
+      "lemma": "multiply",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ply",
+      "formationTr": "multi- (çok) + ply (katlamak)",
+      "literalTr": "çok kez katlamak",
+      "meaningsTr": [
+        "çoğalmak",
+        "çarpmak"
+      ],
+      "examples": [
+        {
+          "en": "Bacteria multiply quickly in warm food.",
+          "tr": "Bakteriler ılık yiyecekte hızla çoğalır."
+        },
+        {
+          "en": "Multiply six by seven.",
+          "tr": "Altıyı yediyle çarp."
+        }
+      ],
+      "questions": [
+        {
+          "key": "multiply-verb-q1",
+          "type": "vocabulary",
+          "prompt": "In warm, wet conditions, bacteria ____ very quickly.",
+          "options": [
+            "mutter",
+            "magnify",
+            "multiply",
+            "modify",
+            "mumble"
+          ],
+          "answer": "multiply",
+          "explanationTr": "Bakteri sıcak ve nemli ortamda hızla 'çoğalır'."
+        },
+        {
+          "key": "multiply-verb-q2",
+          "type": "preposition",
+          "prompt": "If you multiply five ____ three, you get fifteen.",
+          "options": [
+            "with",
+            "at",
+            "for",
+            "of",
+            "by"
+          ],
+          "answer": "by",
+          "explanationTr": "'multiply by': ile çarpmak. Bu fiil by ile kullanılır."
+        },
+        {
+          "key": "multiply-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Rabbits ____ so fast that they soon became a problem for Australian farmers.",
+          "options": [
+            "multiplied",
+            "modified",
+            "muttered",
+            "murmured",
+            "magnified"
+          ],
+          "answer": "multiplied",
+          "explanationTr": "Hızla 'çoğalan' tavşanlar sorun olmuştur."
+        }
+      ]
+    }
+  ]
+}

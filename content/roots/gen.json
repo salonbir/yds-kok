@@ -1,0 +1,774 @@
+{
+  "key": "gen",
+  "form": "gen",
+  "meaningTr": "doğurmak, tür, soy",
+  "origin": "Latince genus (soy, tür) ve gignere (doğurmak); Yunanca genos (soy)",
+  "order": 43,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "agenda",
+      "reasonTr": "Latince agere (yapmak) fiilinden gelir; 'yapılacak şeyler' demektir."
+    },
+    {
+      "word": "urgent",
+      "reasonTr": "Latince urgere (sıkıştırmak, zorlamak) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "generate-verb",
+      "lemma": "generate",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "gen",
+      "formationTr": "gener (doğurmak) + -ate (fiil yapar)",
+      "literalTr": "doğurmak",
+      "meaningsTr": [
+        "üretmek, meydana getirmek"
+      ],
+      "examples": [
+        {
+          "en": "Wind turbines generate electricity.",
+          "tr": "Rüzgâr türbinleri elektrik üretir."
+        },
+        {
+          "en": "Tourism generates many jobs.",
+          "tr": "Turizm birçok iş alanı yaratır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "generate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The new power station will ____ enough electricity for a million homes.",
+          "options": [
+            "imitate",
+            "celebrate",
+            "graduate",
+            "hesitate",
+            "generate"
+          ],
+          "answer": "generate",
+          "explanationTr": "Santral elektrik 'üretir'."
+        },
+        {
+          "key": "generate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The project is expected to ____ thousands of jobs in the region.",
+          "options": [
+            "irritate",
+            "generate",
+            "tolerate",
+            "imitate",
+            "graduate"
+          ],
+          "answer": "generate",
+          "explanationTr": "Proje binlerce iş 'yaratacaktır'."
+        },
+        {
+          "key": "generate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Solar panels ____ power even on cloudy days, though less than in full sun.",
+          "options": [
+            "generate",
+            "participate",
+            "graduate",
+            "celebrate",
+            "hesitate"
+          ],
+          "answer": "generate",
+          "explanationTr": "Güneş panelleri bulutlu günde de enerji 'üretir'."
+        }
+      ]
+    },
+    {
+      "key": "generation-noun",
+      "lemma": "generation",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "generate-verb",
+      "highlight": "gen",
+      "formationTr": "generate (üretmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kuşak, nesil",
+        "üretme"
+      ],
+      "examples": [
+        {
+          "en": "The house has belonged to the family for three generations.",
+          "tr": "Ev üç kuşaktır aileye ait."
+        },
+        {
+          "en": "Coal is still used in the generation of electricity.",
+          "tr": "Kömür elektrik üretiminde hâlâ kullanılıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "generation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "These stories have been passed down from one ____ to the next.",
+          "options": [
+            "generation",
+            "graduation",
+            "imagination",
+            "operation",
+            "institution"
+          ],
+          "answer": "generation",
+          "explanationTr": "Öyküler 'kuşaktan' kuşağa aktarılır."
+        },
+        {
+          "key": "generation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The younger ____ is more used to technology than their parents are.",
+          "options": [
+            "operation",
+            "organisation",
+            "graduation",
+            "generation",
+            "celebration"
+          ],
+          "answer": "generation",
+          "explanationTr": "Anne babalarla karşılaştırılan 'genç kuşak'tır."
+        },
+        {
+          "key": "generation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "We must protect nature for the sake of future ____.",
+          "options": [
+            "generations",
+            "celebrations",
+            "operations",
+            "decorations",
+            "graduations"
+          ],
+          "answer": "generations",
+          "explanationTr": "'future generations': gelecek kuşaklar."
+        }
+      ]
+    },
+    {
+      "key": "regenerate-verb",
+      "lemma": "regenerate",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "generate-verb",
+      "highlight": "gen",
+      "formationTr": "re- (yeniden) + generate (üretmek)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yenilenmek, yenilemek"
+      ],
+      "examples": [
+        {
+          "en": "Some lizards can regenerate their tails.",
+          "tr": "Bazı kertenkeleler kuyruklarını yenileyebilir."
+        },
+        {
+          "en": "Forests need decades to regenerate.",
+          "tr": "Ormanların yenilenmesi onlarca yıl alır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "regenerate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "If a starfish loses an arm, it can ____ a new one within a year.",
+          "options": [
+            "reconsider",
+            "regenerate",
+            "reproach",
+            "recognise",
+            "recommend"
+          ],
+          "answer": "regenerate",
+          "explanationTr": "Denizyıldızı kopan kolunu 'yeniden oluşturur'."
+        },
+        {
+          "key": "regenerate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "After the fire, it took fifty years for the forest to ____.",
+          "options": [
+            "represent",
+            "regenerate",
+            "recognise",
+            "register",
+            "recommend"
+          ],
+          "answer": "regenerate",
+          "explanationTr": "Yangından sonra orman elli yılda 'yenilenmiştir'."
+        },
+        {
+          "key": "regenerate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The liver is unusual because it can ____ itself even after a large part is removed.",
+          "options": [
+            "regenerate",
+            "register",
+            "reconsider",
+            "recommend",
+            "represent"
+          ],
+          "answer": "regenerate",
+          "explanationTr": "Karaciğer büyük parçası alınsa da kendini 'yeniler'."
+        }
+      ]
+    },
+    {
+      "key": "gene-noun",
+      "lemma": "gene",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "gen",
+      "formationTr": "gen (soy, doğurmak) + -e",
+      "literalTr": "soydan geçen",
+      "meaningsTr": [
+        "gen"
+      ],
+      "examples": [
+        {
+          "en": "Eye colour is determined by genes.",
+          "tr": "Göz rengini genler belirler."
+        },
+        {
+          "en": "Scientists have found the gene that causes the disease.",
+          "tr": "Bilim insanları hastalığa yol açan geni buldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "gene-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Children receive half of their ____ from each parent.",
+          "options": [
+            "germs",
+            "gems",
+            "genes",
+            "guns",
+            "gates"
+          ],
+          "answer": "genes",
+          "explanationTr": "Çocuk 'genlerinin' yarısını her ebeveynden alır. germ 'mikrop' demektir."
+        },
+        {
+          "key": "gene-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Researchers have discovered a ____ that increases the risk of heart disease in some families.",
+          "options": [
+            "gate",
+            "gym",
+            "gem",
+            "game",
+            "gene"
+          ],
+          "answer": "gene",
+          "explanationTr": "Ailede geçen riski artıran şey 'gen'dir."
+        },
+        {
+          "key": "gene-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Identical twins have exactly the same ____.",
+          "options": [
+            "genes",
+            "games",
+            "gems",
+            "guests",
+            "germs"
+          ],
+          "answer": "genes",
+          "explanationTr": "Tek yumurta ikizlerinin 'genleri' aynıdır."
+        }
+      ]
+    },
+    {
+      "key": "genetic-adjective",
+      "lemma": "genetic",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "gene-noun",
+      "highlight": "gen",
+      "formationTr": "gene (gen) + -tic (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "genetik, kalıtsal"
+      ],
+      "examples": [
+        {
+          "en": "The disease is genetic.",
+          "tr": "Hastalık kalıtsaldır."
+        },
+        {
+          "en": "Genetic tests can show who is at risk.",
+          "tr": "Genetik testler kimin risk altında olduğunu gösterebilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "genetic-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The illness is ____, so it passes from parents to children.",
+          "options": [
+            "generous",
+            "genetic",
+            "romantic",
+            "gigantic",
+            "plastic"
+          ],
+          "answer": "genetic",
+          "explanationTr": "Ebeveynden çocuğa geçen hastalık 'kalıtsal'dır."
+        },
+        {
+          "key": "genetic-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "____ engineering makes it possible to grow plants that insects do not eat.",
+          "options": [
+            "Romantic",
+            "Genetic",
+            "Generous",
+            "Domestic",
+            "Gigantic"
+          ],
+          "answer": "Genetic",
+          "explanationTr": "'genetic engineering': genetik mühendisliği."
+        },
+        {
+          "key": "genetic-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Tests showed small ____ differences between the two groups of birds.",
+          "options": [
+            "energetic",
+            "generous",
+            "romantic",
+            "sympathetic",
+            "genetic"
+          ],
+          "answer": "genetic",
+          "explanationTr": "İki kuş grubu arasındaki farklar 'genetik'tir."
+        }
+      ]
+    },
+    {
+      "key": "genuine-adjective",
+      "lemma": "genuine",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "gen",
+      "formationTr": "genu (doğmak, soy) + -ine (sıfat yapar)",
+      "literalTr": "özünden doğmuş",
+      "meaningsTr": [
+        "gerçek, hakiki",
+        "içten"
+      ],
+      "examples": [
+        {
+          "en": "The painting is genuine, not a copy.",
+          "tr": "Tablo kopya değil, gerçek."
+        },
+        {
+          "en": "She showed genuine interest in my work.",
+          "tr": "Çalışmama içten bir ilgi gösterdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "genuine-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Experts proved that the signature was ____ and not a copy.",
+          "options": [
+            "gentle",
+            "general",
+            "genuine",
+            "generous",
+            "gradual"
+          ],
+          "answer": "genuine",
+          "explanationTr": "Kopya değilse imza 'gerçek'tir."
+        },
+        {
+          "key": "genuine-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "He made a ____ effort to help us, even though he was very tired.",
+          "options": [
+            "gradual",
+            "genetic",
+            "guilty",
+            "genuine",
+            "global"
+          ],
+          "answer": "genuine",
+          "explanationTr": "Yorgunken yardım eden kişinin çabası 'içten'dir."
+        },
+        {
+          "key": "genuine-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The bag is made of ____ leather, which explains its high price.",
+          "options": [
+            "genuine",
+            "general",
+            "genetic",
+            "gradual",
+            "generous"
+          ],
+          "answer": "genuine",
+          "explanationTr": "Fiyatı yüksek çanta 'hakiki' deridendir."
+        }
+      ]
+    },
+    {
+      "key": "ingenious-adjective",
+      "lemma": "ingenious",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "gen",
+      "formationTr": "in- (içinde) + gen (doğmak) + -ious (sıfat yapar)",
+      "literalTr": "doğuştan yetenekli",
+      "meaningsTr": [
+        "ustaca, dâhiyane"
+      ],
+      "examples": [
+        {
+          "en": "It was an ingenious solution to a difficult problem.",
+          "tr": "Zor bir soruna dâhiyane bir çözümdü."
+        },
+        {
+          "en": "She invented an ingenious machine for peeling fruit.",
+          "tr": "Meyve soymak için ustaca bir makine icat etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "ingenious-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The prisoners escaped by means of an ____ plan that nobody had thought of before.",
+          "options": [
+            "ingenious",
+            "anxious",
+            "envious",
+            "infectious",
+            "indigenous"
+          ],
+          "answer": "ingenious",
+          "explanationTr": "Kimsenin aklına gelmeyen plan 'dâhiyane'dir. indigenous 'yerli' demektir."
+        },
+        {
+          "key": "ingenious-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The boy built an ____ device that turns waste plastic into fuel.",
+          "options": [
+            "envious",
+            "indigenous",
+            "anxious",
+            "infectious",
+            "ingenious"
+          ],
+          "answer": "ingenious",
+          "explanationTr": "Atığı yakıta çeviren aygıt 'ustaca'dır."
+        },
+        {
+          "key": "ingenious-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Leonardo da Vinci drew many ____ machines, including a kind of helicopter.",
+          "options": [
+            "infectious",
+            "ingenious",
+            "nervous",
+            "religious",
+            "indigenous"
+          ],
+          "answer": "ingenious",
+          "explanationTr": "Çağının ötesindeki makineler 'dâhiyane'dir."
+        }
+      ]
+    },
+    {
+      "key": "indigenous-adjective",
+      "lemma": "indigenous",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "gen",
+      "formationTr": "indi- (içeride) + gen (doğmak) + -ous (sıfat yapar)",
+      "literalTr": "orada doğmuş",
+      "meaningsTr": [
+        "yerli, bir yere özgü"
+      ],
+      "examples": [
+        {
+          "en": "The indigenous people of the island speak their own language.",
+          "tr": "Adanın yerli halkı kendi dilini konuşur."
+        },
+        {
+          "en": "Kangaroos are indigenous to Australia.",
+          "tr": "Kangurular Avustralya'ya özgüdür."
+        }
+      ],
+      "questions": [
+        {
+          "key": "indigenous-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The Maori are the ____ people of New Zealand, who lived there before the Europeans arrived.",
+          "options": [
+            "infectious",
+            "indigenous",
+            "industrious",
+            "ambiguous",
+            "ingenious"
+          ],
+          "answer": "indigenous",
+          "explanationTr": "Avrupalılardan önce orada yaşayan halk 'yerli' halktır."
+        },
+        {
+          "key": "indigenous-adjective-q2",
+          "type": "preposition",
+          "prompt": "The potato is indigenous ____ South America and was later brought to Europe.",
+          "options": [
+            "of",
+            "with",
+            "to",
+            "on",
+            "at"
+          ],
+          "answer": "to",
+          "explanationTr": "'indigenous to somewhere': bir yere özgü. Bu sıfat to ile kullanılır."
+        },
+        {
+          "key": "indigenous-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Rabbits are not ____ to Australia; they were brought there by settlers.",
+          "options": [
+            "infectious",
+            "dangerous",
+            "ingenious",
+            "industrious",
+            "indigenous"
+          ],
+          "answer": "indigenous",
+          "explanationTr": "Sonradan getirilen tavşan oranın 'yerlisi' değildir."
+        }
+      ]
+    },
+    {
+      "key": "generous-adjective",
+      "lemma": "generous",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "gen",
+      "formationTr": "gener (soy) + -ous (sıfat yapar)",
+      "literalTr": "soylu, soyluya yakışan",
+      "meaningsTr": [
+        "cömert"
+      ],
+      "examples": [
+        {
+          "en": "He is generous with his money.",
+          "tr": "Parası konusunda cömerttir."
+        },
+        {
+          "en": "Thank you for your generous gift.",
+          "tr": "Cömert hediyeniz için teşekkürler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "generous-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "It was very ____ of her to pay for everybody's dinner.",
+          "options": [
+            "gradual",
+            "general",
+            "generous",
+            "genuine",
+            "dangerous"
+          ],
+          "answer": "generous",
+          "explanationTr": "Herkesin yemeğini ödemek 'cömertlik'tir."
+        },
+        {
+          "key": "generous-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Thanks to a ____ donation of one million dollars, the hospital can build a new wing.",
+          "options": [
+            "nervous",
+            "jealous",
+            "gradual",
+            "generous",
+            "dangerous"
+          ],
+          "answer": "generous",
+          "explanationTr": "Bir milyon dolarlık bağış 'cömert' bir bağıştır."
+        },
+        {
+          "key": "generous-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "My uncle is a ____ man who always gives money to people in need.",
+          "options": [
+            "selfish",
+            "gradual",
+            "generous",
+            "jealous",
+            "nervous"
+          ],
+          "answer": "generous",
+          "explanationTr": "Yoksullara para veren kişi 'cömert'tir."
+        }
+      ]
+    },
+    {
+      "key": "generosity-noun",
+      "lemma": "generosity",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "generous-adjective",
+      "highlight": "gen",
+      "formationTr": "generous (cömert) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "cömertlik"
+      ],
+      "examples": [
+        {
+          "en": "We were touched by their generosity.",
+          "tr": "Cömertlikleri bizi duygulandırdı."
+        },
+        {
+          "en": "The library was built thanks to the generosity of one man.",
+          "tr": "Kütüphane tek bir kişinin cömertliği sayesinde yapıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "generosity-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The orphanage survives on the ____ of people who give money every month.",
+          "options": [
+            "curiosity",
+            "jealousy",
+            "generosity",
+            "hostility",
+            "gravity"
+          ],
+          "answer": "generosity",
+          "explanationTr": "Yetimhane bağış yapanların 'cömertliğiyle' ayakta durur."
+        },
+        {
+          "key": "generosity-noun-q2",
+          "type": "vocabulary",
+          "prompt": "I will never forget the ____ of the strangers who shared their food with me.",
+          "options": [
+            "curiosity",
+            "cruelty",
+            "generosity",
+            "hostility",
+            "anxiety"
+          ],
+          "answer": "generosity",
+          "explanationTr": "Yiyeceğini paylaşmak 'cömertlik'tir."
+        },
+        {
+          "key": "generosity-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Despite being poor, the villagers are known for their ____ towards guests.",
+          "options": [
+            "gravity",
+            "scarcity",
+            "density",
+            "poverty",
+            "generosity"
+          ],
+          "answer": "generosity",
+          "explanationTr": "despite karşıtlık kurar: yoksul ama 'cömert' köylüler."
+        }
+      ]
+    },
+    {
+      "key": "homogeneous-adjective",
+      "lemma": "homogeneous",
+      "pos": "adjective",
+      "level": "C2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "gen",
+      "formationTr": "homo- (aynı) + gen (tür, soy) + -eous (sıfat yapar)",
+      "literalTr": "aynı türden",
+      "meaningsTr": [
+        "türdeş, homojen"
+      ],
+      "examples": [
+        {
+          "en": "The population of the island is homogeneous.",
+          "tr": "Adanın nüfusu türdeştir."
+        },
+        {
+          "en": "Mix the ingredients until they form a homogeneous mass.",
+          "tr": "Malzemeyi homojen bir kütle oluşana dek karıştırın."
+        }
+      ],
+      "questions": [
+        {
+          "key": "homogeneous-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The class was ____: all the students were of the same age and background.",
+          "options": [
+            "homogeneous",
+            "various",
+            "mysterious",
+            "spontaneous",
+            "simultaneous"
+          ],
+          "answer": "homogeneous",
+          "explanationTr": "Hepsi aynı yaş ve geçmişten olan sınıf 'türdeş'tir."
+        },
+        {
+          "key": "homogeneous-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Unlike London, where people come from all over the world, the village is quite ____.",
+          "options": [
+            "spontaneous",
+            "simultaneous",
+            "homogeneous",
+            "various",
+            "courageous"
+          ],
+          "answer": "homogeneous",
+          "explanationTr": "Unlike karşıtlık kurar: Londra karışık, köy 'türdeş'tir."
+        },
+        {
+          "key": "homogeneous-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Shake the paint well so that the mixture is ____ and has the same colour throughout.",
+          "options": [
+            "spontaneous",
+            "simultaneous",
+            "envious",
+            "homogeneous",
+            "courageous"
+          ],
+          "answer": "homogeneous",
+          "explanationTr": "Her yanı aynı renk olan karışım 'homojen'dir."
+        }
+      ]
+    }
+  ]
+}

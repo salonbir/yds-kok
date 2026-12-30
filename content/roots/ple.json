@@ -1,0 +1,915 @@
+{
+  "key": "ple",
+  "form": "ple / plet / ply",
+  "meaningTr": "doldurmak",
+  "origin": "Latince plere (plet-): doldurmak; plenus: dolu",
+  "order": 46,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "multiply",
+      "reasonTr": "Sonu 'ply' ile biter ama Latince plicare (katlamak) fiilinden gelir."
+    },
+    {
+      "word": "people",
+      "reasonTr": "Latince populus (halk) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "complete-adjective",
+      "lemma": "complete",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "plet",
+      "formationTr": "com- (tamamen) + plet (doldurmak) + -e",
+      "literalTr": "tümüyle dolmuş",
+      "meaningsTr": [
+        "tam, eksiksiz",
+        "tamamlanmış"
+      ],
+      "examples": [
+        {
+          "en": "I bought the complete works of Shakespeare.",
+          "tr": "Shakespeare'in bütün eserlerini satın aldım."
+        },
+        {
+          "en": "The new bridge is almost complete.",
+          "tr": "Yeni köprü neredeyse tamamlandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "complete-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The museum has a ____ set of the coins; not a single one is missing.",
+          "options": [
+            "competitive",
+            "compact",
+            "complex",
+            "concrete",
+            "complete"
+          ],
+          "answer": "complete",
+          "explanationTr": "Tek parça bile eksik değilse takım 'eksiksiz'dir."
+        },
+        {
+          "key": "complete-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The tunnel will be ____ by the end of the year, and trains will then start to run.",
+          "options": [
+            "concrete",
+            "complex",
+            "competent",
+            "compulsive",
+            "complete"
+          ],
+          "answer": "complete",
+          "explanationTr": "Trenler çalışacaksa tünel 'tamamlanmış' olacaktır."
+        },
+        {
+          "key": "complete-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The news came as a ____ surprise to everyone; nobody had expected it.",
+          "options": [
+            "concrete",
+            "complete",
+            "compact",
+            "competent",
+            "complex"
+          ],
+          "answer": "complete",
+          "explanationTr": "'a complete surprise': tam bir sürpriz."
+        }
+      ]
+    },
+    {
+      "key": "complete-verb",
+      "lemma": "complete",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "complete-adjective",
+      "highlight": "plet",
+      "formationTr": "com- (tamamen) + plet (doldurmak) + -e",
+      "literalTr": "tümüyle doldurmak",
+      "meaningsTr": [
+        "tamamlamak",
+        "(form) doldurmak"
+      ],
+      "examples": [
+        {
+          "en": "He completed the project in a month.",
+          "tr": "Projeyi bir ayda tamamladı."
+        },
+        {
+          "en": "Please complete this form in black ink.",
+          "tr": "Lütfen bu formu siyah kalemle doldurun."
+        }
+      ],
+      "questions": [
+        {
+          "key": "complete-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The workers ____ the building two months earlier than planned.",
+          "options": [
+            "compared",
+            "complained",
+            "commuted",
+            "competed",
+            "completed"
+          ],
+          "answer": "completed",
+          "explanationTr": "Bina erken 'tamamlanmıştır'. compete 'yarışmak' demektir."
+        },
+        {
+          "key": "complete-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Applicants must ____ the form and return it before Friday.",
+          "options": [
+            "compose",
+            "complain",
+            "complete",
+            "compete",
+            "compare"
+          ],
+          "answer": "complete",
+          "explanationTr": "Form 'doldurulup' geri verilir."
+        },
+        {
+          "key": "complete-verb-q3",
+          "type": "vocabulary",
+          "prompt": "She needs two more courses to ____ her degree.",
+          "options": [
+            "complain",
+            "compare",
+            "commit",
+            "complete",
+            "compete"
+          ],
+          "answer": "complete",
+          "explanationTr": "İki ders kaldıysa öğrenimini 'tamamlayacaktır'."
+        }
+      ]
+    },
+    {
+      "key": "completely-adverb",
+      "lemma": "completely",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "complete-adjective",
+      "highlight": "plet",
+      "formationTr": "complete (tam) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tamamen"
+      ],
+      "examples": [
+        {
+          "en": "I completely forgot your birthday.",
+          "tr": "Doğum gününü tamamen unuttum."
+        },
+        {
+          "en": "The two sisters are completely different.",
+          "tr": "İki kız kardeş tamamen farklı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "completely-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The village was ____ destroyed by the earthquake; not one house was left standing.",
+          "options": [
+            "compactly",
+            "competitively",
+            "completely",
+            "commonly",
+            "comfortably"
+          ],
+          "answer": "completely",
+          "explanationTr": "Tek ev kalmadıysa köy 'tamamen' yıkılmıştır."
+        },
+        {
+          "key": "completely-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "He has ____ recovered from his illness and is back at work.",
+          "options": [
+            "completely",
+            "commercially",
+            "compactly",
+            "competitively",
+            "commonly"
+          ],
+          "answer": "completely",
+          "explanationTr": "İşe döndüğüne göre 'tamamen' iyileşmiştir."
+        },
+        {
+          "key": "completely-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "I agree with you ____; there is nothing that I would change.",
+          "options": [
+            "commonly",
+            "completely",
+            "competitively",
+            "comparatively",
+            "commercially"
+          ],
+          "answer": "completely",
+          "explanationTr": "Hiçbir şeyi değiştirmeyecekse 'tamamen' katılıyor."
+        }
+      ]
+    },
+    {
+      "key": "completion-noun",
+      "lemma": "completion",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "complete-verb",
+      "highlight": "plet",
+      "formationTr": "complete (tamamlamak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tamamlama, bitirme"
+      ],
+      "examples": [
+        {
+          "en": "The building is close to completion.",
+          "tr": "Bina tamamlanmak üzere."
+        },
+        {
+          "en": "You will receive a certificate on completion of the course.",
+          "tr": "Kursu bitirince sertifika alacaksınız."
+        }
+      ],
+      "questions": [
+        {
+          "key": "completion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Students receive a certificate on successful ____ of the course.",
+          "options": [
+            "compassion",
+            "complication",
+            "composition",
+            "completion",
+            "competition"
+          ],
+          "answer": "completion",
+          "explanationTr": "Kurs 'tamamlanınca' sertifika verilir. competition 'yarışma' demektir."
+        },
+        {
+          "key": "completion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The date for the ____ of the new airport is still uncertain, as work has stopped.",
+          "options": [
+            "completion",
+            "competition",
+            "comparison",
+            "compassion",
+            "composition"
+          ],
+          "answer": "completion",
+          "explanationTr": "Havaalanının 'tamamlanma' tarihi belirsizdir."
+        },
+        {
+          "key": "completion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The stadium is nearing ____, and the first match will be played there in May.",
+          "options": [
+            "completion",
+            "compulsion",
+            "competition",
+            "compassion",
+            "comparison"
+          ],
+          "answer": "completion",
+          "explanationTr": "'near completion': tamamlanmak üzere olmak."
+        }
+      ]
+    },
+    {
+      "key": "incomplete-adjective",
+      "lemma": "incomplete",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "complete-adjective",
+      "highlight": "plet",
+      "formationTr": "in- (değil) + complete (tam)",
+      "literalTr": null,
+      "meaningsTr": [
+        "eksik, tamamlanmamış"
+      ],
+      "examples": [
+        {
+          "en": "Your form is incomplete.",
+          "tr": "Formunuz eksik."
+        },
+        {
+          "en": "The writer died and left the novel incomplete.",
+          "tr": "Yazar öldü ve romanı yarım kaldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "incomplete-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The application was returned because it was ____: two pages were missing.",
+          "options": [
+            "incomplete",
+            "incredible",
+            "innocent",
+            "independent",
+            "indirect"
+          ],
+          "answer": "incomplete",
+          "explanationTr": "İki sayfası olmayan başvuru 'eksik'tir."
+        },
+        {
+          "key": "incomplete-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Our knowledge of the disease is still ____, and more research is needed.",
+          "options": [
+            "innocent",
+            "intelligent",
+            "infinite",
+            "incomplete",
+            "indifferent"
+          ],
+          "answer": "incomplete",
+          "explanationTr": "Araştırma gerekiyorsa bilgi 'eksik'tir."
+        },
+        {
+          "key": "incomplete-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The painter died suddenly, so his last picture remained ____.",
+          "options": [
+            "indirect",
+            "incomplete",
+            "impatient",
+            "intelligent",
+            "innocent"
+          ],
+          "answer": "incomplete",
+          "explanationTr": "Ressam ölünce tablo 'tamamlanmamış' kalmıştır."
+        }
+      ]
+    },
+    {
+      "key": "deplete-verb",
+      "lemma": "deplete",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "plet",
+      "formationTr": "de- (ters yönde) + plet (doldurmak) + -e",
+      "literalTr": "boşaltmak",
+      "meaningsTr": [
+        "tüketmek, azaltmak"
+      ],
+      "examples": [
+        {
+          "en": "We are depleting the world's oil reserves.",
+          "tr": "Dünyanın petrol rezervlerini tüketiyoruz."
+        },
+        {
+          "en": "The long war depleted the country's resources.",
+          "tr": "Uzun savaş ülkenin kaynaklarını tüketti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "deplete-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Overfishing has ____ the stocks of cod, and few fish are left.",
+          "options": [
+            "depleted",
+            "deleted",
+            "delivered",
+            "defended",
+            "detected"
+          ],
+          "answer": "depleted",
+          "explanationTr": "Az balık kaldıysa stok 'tüketilmiştir'. delete 'silmek' demektir."
+        },
+        {
+          "key": "deplete-verb-q2",
+          "type": "vocabulary",
+          "prompt": "If we continue to ____ our water supplies, there will be nothing left for our children.",
+          "options": [
+            "delight",
+            "describe",
+            "deplete",
+            "depict",
+            "defend"
+          ],
+          "answer": "deplete",
+          "explanationTr": "Çocuklara bir şey kalmayacaksa su 'tüketiliyor'dur."
+        },
+        {
+          "key": "deplete-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Growing the same crop every year ____ the soil of its minerals.",
+          "options": [
+            "delivers",
+            "depletes",
+            "deceives",
+            "defends",
+            "deletes"
+          ],
+          "answer": "depletes",
+          "explanationTr": "Hep aynı ürünü ekmek topraktaki mineralleri 'tüketir'."
+        }
+      ]
+    },
+    {
+      "key": "depletion-noun",
+      "lemma": "depletion",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "deplete-verb",
+      "highlight": "plet",
+      "formationTr": "deplete (tüketmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tükenme, azalma"
+      ],
+      "examples": [
+        {
+          "en": "The depletion of the ozone layer is a serious problem.",
+          "tr": "Ozon tabakasının incelmesi ciddi bir sorundur."
+        },
+        {
+          "en": "Overfishing causes the depletion of fish stocks.",
+          "tr": "Aşırı avlanma balık stoklarının tükenmesine yol açar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "depletion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of natural resources forces us to look for new sources of energy.",
+          "options": [
+            "definition",
+            "devotion",
+            "description",
+            "depletion",
+            "deletion"
+          ],
+          "answer": "depletion",
+          "explanationTr": "Kaynakların 'tükenmesi' yeni enerji aratır."
+        },
+        {
+          "key": "depletion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Certain gases cause the ____ of the ozone layer, which protects us from the sun.",
+          "options": [
+            "description",
+            "definition",
+            "decoration",
+            "depletion",
+            "devotion"
+          ],
+          "answer": "depletion",
+          "explanationTr": "'ozone depletion': ozon tabakasının incelmesi."
+        },
+        {
+          "key": "depletion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Farmers are worried about the ____ of underground water in this dry region.",
+          "options": [
+            "definition",
+            "delegation",
+            "depletion",
+            "devotion",
+            "deletion"
+          ],
+          "answer": "depletion",
+          "explanationTr": "Kurak bölgede yeraltı suyunun 'tükenmesi' kaygı verir."
+        }
+      ]
+    },
+    {
+      "key": "supplement-noun",
+      "lemma": "supplement",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ple",
+      "formationTr": "sup- (alttan) + ple (doldurmak) + -ment (isim yapar)",
+      "literalTr": "eksiği dolduran",
+      "meaningsTr": [
+        "ek, takviye"
+      ],
+      "examples": [
+        {
+          "en": "He takes a vitamin supplement every morning.",
+          "tr": "Her sabah vitamin takviyesi alıyor."
+        },
+        {
+          "en": "The newspaper has a travel supplement on Sundays.",
+          "tr": "Gazetenin pazar günleri gezi eki var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "supplement-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Vegetarians are sometimes advised to take an iron ____ with their meals.",
+          "options": [
+            "supplement",
+            "sentiment",
+            "shipment",
+            "settlement",
+            "statement"
+          ],
+          "answer": "supplement",
+          "explanationTr": "Vejetaryene demir 'takviyesi' önerilir."
+        },
+        {
+          "key": "supplement-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The Sunday paper comes with a colour ____ about sport.",
+          "options": [
+            "treatment",
+            "settlement",
+            "shipment",
+            "supplement",
+            "sentiment"
+          ],
+          "answer": "supplement",
+          "explanationTr": "Pazar gazetesinin spor 'eki' vardır."
+        },
+        {
+          "key": "supplement-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Vitamin ____ cannot replace fresh fruit and vegetables.",
+          "options": [
+            "statements",
+            "shipments",
+            "sentiments",
+            "settlements",
+            "supplements"
+          ],
+          "answer": "supplements",
+          "explanationTr": "'vitamin supplement': vitamin takviyesi."
+        }
+      ]
+    },
+    {
+      "key": "implement-verb",
+      "lemma": "implement",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ple",
+      "formationTr": "im- (içine) + ple (doldurmak) + -ment",
+      "literalTr": "içini doldurmak, yerine getirmek",
+      "meaningsTr": [
+        "uygulamak, hayata geçirmek"
+      ],
+      "examples": [
+        {
+          "en": "The government will implement the plan next year.",
+          "tr": "Hükümet planı gelecek yıl uygulayacak."
+        },
+        {
+          "en": "The new rules have not been implemented yet.",
+          "tr": "Yeni kurallar henüz uygulanmadı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "implement-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The law was passed in May but will not be ____ until January.",
+          "options": [
+            "impressed",
+            "imported",
+            "implemented",
+            "imprisoned",
+            "implied"
+          ],
+          "answer": "implemented",
+          "explanationTr": "Mayısta geçen yasa ocakta 'uygulanacaktır'."
+        },
+        {
+          "key": "implement-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The school does not have enough money to ____ all the changes that were suggested.",
+          "options": [
+            "imprison",
+            "imply",
+            "imitate",
+            "impress",
+            "implement"
+          ],
+          "answer": "implement",
+          "explanationTr": "Önerilen değişiklikler parasızlıktan 'uygulanamıyor'."
+        },
+        {
+          "key": "implement-verb-q3",
+          "type": "vocabulary",
+          "prompt": "It is easy to make plans but much harder to ____ them.",
+          "options": [
+            "imprison",
+            "import",
+            "inhabit",
+            "implement",
+            "impress"
+          ],
+          "answer": "implement",
+          "explanationTr": "Plan yapmak kolay, 'uygulamak' zordur."
+        }
+      ]
+    },
+    {
+      "key": "implementation-noun",
+      "lemma": "implementation",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "implement-verb",
+      "highlight": "ple",
+      "formationTr": "implement (uygulamak) + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "uygulama, hayata geçirme"
+      ],
+      "examples": [
+        {
+          "en": "The implementation of the plan will be expensive.",
+          "tr": "Planın uygulanması pahalıya mal olacak."
+        },
+        {
+          "en": "Lack of staff delayed the implementation of the law.",
+          "tr": "Personel eksikliği yasanın uygulanmasını geciktirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "implementation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of the new system took a year, as all the staff had to be trained.",
+          "options": [
+            "implication",
+            "importation",
+            "imagination",
+            "imitation",
+            "implementation"
+          ],
+          "answer": "implementation",
+          "explanationTr": "Yeni düzenin 'uygulanması' bir yıl sürmüştür."
+        },
+        {
+          "key": "implementation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Everyone agrees with the policy, but its ____ is slow because of a lack of money.",
+          "options": [
+            "imagination",
+            "invitation",
+            "imitation",
+            "implementation",
+            "importation"
+          ],
+          "answer": "implementation",
+          "explanationTr": "Para azlığı politikanın 'uygulanmasını' yavaşlatır."
+        },
+        {
+          "key": "implementation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A special team will be responsible for the ____ of the safety rules.",
+          "options": [
+            "imagination",
+            "importation",
+            "imitation",
+            "implementation",
+            "invitation"
+          ],
+          "answer": "implementation",
+          "explanationTr": "Kuralların 'uygulanmasından' bir ekip sorumludur."
+        }
+      ]
+    },
+    {
+      "key": "supply-verb",
+      "lemma": "supply",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ply",
+      "formationTr": "sup- (alttan) + ply (doldurmak)",
+      "literalTr": "eksiği doldurmak",
+      "meaningsTr": [
+        "sağlamak, tedarik etmek"
+      ],
+      "examples": [
+        {
+          "en": "The river supplies the city with water.",
+          "tr": "Nehir şehre su sağlar."
+        },
+        {
+          "en": "They supply food to schools.",
+          "tr": "Okullara yiyecek tedarik ediyorlar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "supply-verb-q1",
+          "type": "preposition",
+          "prompt": "The company supplies hospitals ____ medical equipment.",
+          "options": [
+            "at",
+            "on",
+            "with",
+            "for",
+            "by"
+          ],
+          "answer": "with",
+          "explanationTr": "'supply somebody with something': birine bir şey sağlamak. Bu yapıda with kullanılır."
+        },
+        {
+          "key": "supply-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Local farms ____ the hotel with fresh vegetables every morning.",
+          "options": [
+            "suspect",
+            "suppose",
+            "suspend",
+            "suffer",
+            "supply"
+          ],
+          "answer": "supply",
+          "explanationTr": "Çiftlikler otele sebze 'sağlar'."
+        },
+        {
+          "key": "supply-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The lake ____ drinking water to over a million people.",
+          "options": [
+            "suffers",
+            "surprises",
+            "supplies",
+            "surrounds",
+            "supposes"
+          ],
+          "answer": "supplies",
+          "explanationTr": "Göl bir milyon kişiye su 'sağlar'."
+        }
+      ]
+    },
+    {
+      "key": "supply-noun",
+      "lemma": "supply",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "supply-verb",
+      "highlight": "ply",
+      "formationTr": "sup- (alttan) + ply (doldurmak)",
+      "literalTr": "eksiği dolduran",
+      "meaningsTr": [
+        "arz, kaynak, stok",
+        "(çoğul) malzeme"
+      ],
+      "examples": [
+        {
+          "en": "The town's water supply is safe.",
+          "tr": "Kasabanın su kaynağı güvenli."
+        },
+        {
+          "en": "Prices fall when supply is greater than demand.",
+          "tr": "Arz talepten fazla olunca fiyatlar düşer."
+        }
+      ],
+      "questions": [
+        {
+          "key": "supply-noun-q1",
+          "type": "vocabulary",
+          "prompt": "When the ____ of a product falls but demand stays the same, its price rises.",
+          "options": [
+            "supply",
+            "surface",
+            "survey",
+            "suburb",
+            "supper"
+          ],
+          "answer": "supply",
+          "explanationTr": "'supply and demand': arz ve talep."
+        },
+        {
+          "key": "supply-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Medical ____ such as bandages and drugs were sent to the disaster area.",
+          "options": [
+            "suppers",
+            "surfaces",
+            "supplies",
+            "surveys",
+            "suburbs"
+          ],
+          "answer": "supplies",
+          "explanationTr": "Sargı bezi ve ilaç tıbbi 'malzeme'dir."
+        },
+        {
+          "key": "supply-noun-q3",
+          "type": "vocabulary",
+          "prompt": "An accident at the power station cut off the electricity ____ to the whole city.",
+          "options": [
+            "survey",
+            "supper",
+            "surface",
+            "suburb",
+            "supply"
+          ],
+          "answer": "supply",
+          "explanationTr": "'electricity supply': elektrik sağlanması, elektrik."
+        }
+      ]
+    },
+    {
+      "key": "plenty-noun",
+      "lemma": "plenty",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "ple",
+      "formationTr": "plen (dolu) + -ty (isim yapar)",
+      "literalTr": "doluluk",
+      "meaningsTr": [
+        "bolluk",
+        "bol miktar"
+      ],
+      "examples": [
+        {
+          "en": "There is plenty of time before the train leaves.",
+          "tr": "Trenin kalkmasına bol bol zaman var."
+        },
+        {
+          "en": "Eat plenty of vegetables.",
+          "tr": "Bol sebze ye."
+        }
+      ],
+      "questions": [
+        {
+          "key": "plenty-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Do not hurry; we have ____ of time.",
+          "options": [
+            "plenty",
+            "party",
+            "pity",
+            "purity",
+            "property"
+          ],
+          "answer": "plenty",
+          "explanationTr": "'plenty of': bol, çok."
+        },
+        {
+          "key": "plenty-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Plants need sunlight and ____ of water to grow well.",
+          "options": [
+            "property",
+            "penalty",
+            "pity",
+            "plenty",
+            "poverty"
+          ],
+          "answer": "plenty",
+          "explanationTr": "Bitkiler 'bol' su ister."
+        },
+        {
+          "key": "plenty-noun-q3",
+          "type": "vocabulary",
+          "prompt": "There are ____ of cheap hotels in the area, so you will easily find a room.",
+          "options": [
+            "plenty",
+            "penalty",
+            "poverty",
+            "parties",
+            "pity"
+          ],
+          "answer": "plenty",
+          "explanationTr": "Kolayca oda bulunacaksa otel 'bol'dur."
+        }
+      ]
+    }
+  ]
+}

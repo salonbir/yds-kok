@@ -1,0 +1,843 @@
+{
+  "key": "jus",
+  "form": "jus / jur / jud",
+  "meaningTr": "hak, hukuk",
+  "origin": "Latince ius (iur-): hak, hukuk; iudex: hâkim, 'hukuku söyleyen'",
+  "order": 50,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "adjust",
+      "reasonTr": "Latince iuxta (yanında) kelimesinden gelir; 'yanına getirmek' demektir."
+    },
+    {
+      "word": "journey",
+      "reasonTr": "Latince diurnus (günlük) kelimesinden gelir; ilk anlamı 'bir günlük yol'dur."
+    }
+  ],
+  "words": [
+    {
+      "key": "justice-noun",
+      "lemma": "justice",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "jus",
+      "formationTr": "jus (hak) + -tice (isim yapar)",
+      "literalTr": "hakka uygunluk",
+      "meaningsTr": [
+        "adalet"
+      ],
+      "examples": [
+        {
+          "en": "The victims are demanding justice.",
+          "tr": "Mağdurlar adalet istiyor."
+        },
+        {
+          "en": "Everyone has a right to justice.",
+          "tr": "Herkesin adalet hakkı vardır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "justice-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The family wants ____, and will not rest until the killer is in prison.",
+          "options": [
+            "notice",
+            "service",
+            "juice",
+            "jealousy",
+            "justice"
+          ],
+          "answer": "justice",
+          "explanationTr": "Katilin hapse girmesini isteyen aile 'adalet' arar."
+        },
+        {
+          "key": "justice-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The criminals were finally brought to ____ and received long sentences.",
+          "options": [
+            "notice",
+            "justice",
+            "surface",
+            "office",
+            "practice"
+          ],
+          "answer": "justice",
+          "explanationTr": "'bring somebody to justice': adalet önüne çıkarmak."
+        },
+        {
+          "key": "justice-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A society without ____ cannot live in peace.",
+          "options": [
+            "justice",
+            "malice",
+            "ice",
+            "injustice",
+            "prejudice"
+          ],
+          "answer": "justice",
+          "explanationTr": "'Adaletin' olmadığı toplum barış içinde yaşayamaz."
+        }
+      ]
+    },
+    {
+      "key": "injustice-noun",
+      "lemma": "injustice",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "justice-noun",
+      "highlight": "jus",
+      "formationTr": "in- (değil) + justice (adalet)",
+      "literalTr": null,
+      "meaningsTr": [
+        "adaletsizlik, haksızlık"
+      ],
+      "examples": [
+        {
+          "en": "She spent her life fighting against injustice.",
+          "tr": "Hayatını adaletsizlikle savaşarak geçirdi."
+        },
+        {
+          "en": "Sending an innocent man to prison is a terrible injustice.",
+          "tr": "Suçsuz birini hapse atmak korkunç bir haksızlıktır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "injustice-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He protested against the ____ of a system in which only the rich could vote.",
+          "options": [
+            "injustice",
+            "instance",
+            "insurance",
+            "innocence",
+            "inference"
+          ],
+          "answer": "injustice",
+          "explanationTr": "Yalnızca zenginlerin oy verdiği düzen 'adaletsiz'dir."
+        },
+        {
+          "key": "injustice-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Paying women less than men for the same work is a clear ____.",
+          "options": [
+            "invoice",
+            "injustice",
+            "insurance",
+            "innocence",
+            "inference"
+          ],
+          "answer": "injustice",
+          "explanationTr": "Aynı işe az ücret 'haksızlık'tır."
+        },
+        {
+          "key": "injustice-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The novel describes the social ____ that black people faced at that time.",
+          "options": [
+            "injustice",
+            "innocence",
+            "independence",
+            "intelligence",
+            "insurance"
+          ],
+          "answer": "injustice",
+          "explanationTr": "Roman siyahların uğradığı toplumsal 'adaletsizliği' anlatır."
+        }
+      ]
+    },
+    {
+      "key": "justify-verb",
+      "lemma": "justify",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "jus",
+      "formationTr": "jus (hak) + -t- + -ify (fiil yapar)",
+      "literalTr": "haklı kılmak",
+      "meaningsTr": [
+        "haklı çıkarmak, gerekçe göstermek"
+      ],
+      "examples": [
+        {
+          "en": "Nothing can justify violence.",
+          "tr": "Hiçbir şey şiddeti haklı çıkaramaz."
+        },
+        {
+          "en": "How do you justify spending so much money?",
+          "tr": "Bu kadar para harcamana nasıl gerekçe gösterirsin?"
+        }
+      ],
+      "questions": [
+        {
+          "key": "justify-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The minister tried to ____ the tax rise by saying that schools needed more money.",
+          "options": [
+            "terrify",
+            "justify",
+            "satisfy",
+            "qualify",
+            "identify"
+          ],
+          "answer": "justify",
+          "explanationTr": "Vergi artışına 'gerekçe göstermeye' çalışmıştır."
+        },
+        {
+          "key": "justify-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The benefits of the drug ____ the high cost of developing it.",
+          "options": [
+            "modify",
+            "identify",
+            "terrify",
+            "notify",
+            "justify"
+          ],
+          "answer": "justify",
+          "explanationTr": "Yararı yüksek maliyeti 'haklı çıkarır'."
+        },
+        {
+          "key": "justify-verb-q3",
+          "type": "vocabulary",
+          "prompt": "No excuse can ____ hitting a child.",
+          "options": [
+            "simplify",
+            "qualify",
+            "identify",
+            "satisfy",
+            "justify"
+          ],
+          "answer": "justify",
+          "explanationTr": "Çocuğa vurmayı hiçbir bahane 'haklı çıkarmaz'."
+        }
+      ]
+    },
+    {
+      "key": "justification-noun",
+      "lemma": "justification",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "justify-verb",
+      "highlight": "jus",
+      "formationTr": "justify (haklı çıkarmak) + -ication (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "haklı neden, gerekçe"
+      ],
+      "examples": [
+        {
+          "en": "There is no justification for such cruelty.",
+          "tr": "Böyle bir zalimliğin haklı bir nedeni olamaz."
+        },
+        {
+          "en": "He left without any justification.",
+          "tr": "Hiçbir gerekçe göstermeden gitti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "justification-noun-q1",
+          "type": "preposition",
+          "prompt": "There can be no justification ____ the killing of civilians.",
+          "options": [
+            "on",
+            "with",
+            "of",
+            "at",
+            "for"
+          ],
+          "answer": "for",
+          "explanationTr": "'justification for something': bir şeyin haklı nedeni. Bu isim for ile kullanılır."
+        },
+        {
+          "key": "justification-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The company dismissed him without any ____, so he took it to court.",
+          "options": [
+            "identification",
+            "justification",
+            "classification",
+            "modification",
+            "qualification"
+          ],
+          "answer": "justification",
+          "explanationTr": "'Gerekçe' gösterilmeden atılan işçi dava açar."
+        },
+        {
+          "key": "justification-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The only ____ for such a high price is that the chair was made by hand.",
+          "options": [
+            "classification",
+            "modification",
+            "justification",
+            "identification",
+            "notification"
+          ],
+          "answer": "justification",
+          "explanationTr": "El yapımı olması yüksek fiyatın 'haklı nedeni'dir."
+        }
+      ]
+    },
+    {
+      "key": "unjustified-adjective",
+      "lemma": "unjustified",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "justify-verb",
+      "highlight": "jus",
+      "formationTr": "un- (değil) + justified (haklı çıkarılmış)",
+      "literalTr": null,
+      "meaningsTr": [
+        "haksız, yersiz"
+      ],
+      "examples": [
+        {
+          "en": "Her fears were unjustified.",
+          "tr": "Korkuları yersizdi."
+        },
+        {
+          "en": "Such criticism is completely unjustified.",
+          "tr": "Böyle bir eleştiri tamamen haksız."
+        }
+      ],
+      "questions": [
+        {
+          "key": "unjustified-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The test showed that he was healthy, so his fears had been ____.",
+          "options": [
+            "unqualified",
+            "unfinished",
+            "unemployed",
+            "unidentified",
+            "unjustified"
+          ],
+          "answer": "unjustified",
+          "explanationTr": "Sağlıklı çıktıysa korkusu 'yersiz'dir."
+        },
+        {
+          "key": "unjustified-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The workers say that the pay cut is ____, since the firm made a large profit.",
+          "options": [
+            "unemployed",
+            "uninvited",
+            "unidentified",
+            "unjustified",
+            "uninhabited"
+          ],
+          "answer": "unjustified",
+          "explanationTr": "Kâr eden firmanın ücret kesmesi 'haksız'dır."
+        },
+        {
+          "key": "unjustified-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Prices rose by thirty per cent, an ____ increase that angered customers.",
+          "options": [
+            "unidentified",
+            "uneducated",
+            "unjustified",
+            "unemployed",
+            "uninhabited"
+          ],
+          "answer": "unjustified",
+          "explanationTr": "Müşteriyi kızdıran artış 'haksız' bulunmuştur."
+        }
+      ]
+    },
+    {
+      "key": "judge-verb",
+      "lemma": "judge",
+      "pos": "verb",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "jud",
+      "formationTr": "jud (hukuku söylemek) + -ge",
+      "literalTr": "hüküm söylemek",
+      "meaningsTr": [
+        "yargılamak, değerlendirmek"
+      ],
+      "examples": [
+        {
+          "en": "Do not judge people by their clothes.",
+          "tr": "İnsanları giysilerine göre yargılama."
+        },
+        {
+          "en": "It is difficult to judge the distance in the dark.",
+          "tr": "Karanlıkta mesafeyi kestirmek zordur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "judge-verb-q1",
+          "type": "vocabulary",
+          "prompt": "You should not ____ a book by its cover.",
+          "options": [
+            "joke",
+            "jump",
+            "junk",
+            "judge",
+            "join"
+          ],
+          "answer": "judge",
+          "explanationTr": "Kitap kapağına göre 'yargılanmaz'."
+        },
+        {
+          "key": "judge-verb-q2",
+          "type": "vocabulary",
+          "prompt": "It is too early to ____ whether the plan has been a success.",
+          "options": [
+            "juggle",
+            "judge",
+            "joke",
+            "jump",
+            "join"
+          ],
+          "answer": "judge",
+          "explanationTr": "Planın başarısını 'değerlendirmek' için erkendir."
+        },
+        {
+          "key": "judge-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The paintings will be ____ by three famous artists, who will choose the winner.",
+          "options": [
+            "joined",
+            "judged",
+            "joked",
+            "juggled",
+            "jumped"
+          ],
+          "answer": "judged",
+          "explanationTr": "Kazananı seçenler tabloları 'değerlendirir'."
+        }
+      ]
+    },
+    {
+      "key": "judgement-noun",
+      "lemma": "judgement",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "judge-verb",
+      "highlight": "jud",
+      "formationTr": "judge (yargılamak) + -ment (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yargı, karar",
+        "muhakeme"
+      ],
+      "examples": [
+        {
+          "en": "Alcohol affects your judgement.",
+          "tr": "Alkol muhakemeni etkiler."
+        },
+        {
+          "en": "The court will give its judgement on Friday.",
+          "tr": "Mahkeme kararını cuma günü verecek."
+        }
+      ],
+      "questions": [
+        {
+          "key": "judgement-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Tiredness can affect a pilot's ____ and lead to accidents.",
+          "options": [
+            "instrument",
+            "garment",
+            "judgement",
+            "judiciary",
+            "document"
+          ],
+          "answer": "judgement",
+          "explanationTr": "Yorgunluk pilotun 'muhakemesini' bozar."
+        },
+        {
+          "key": "judgement-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Do not make a ____ until you have heard both sides of the story.",
+          "options": [
+            "basement",
+            "judgement",
+            "pavement",
+            "garment",
+            "document"
+          ],
+          "answer": "judgement",
+          "explanationTr": "İki tarafı dinlemeden 'yargıya' varılmaz."
+        },
+        {
+          "key": "judgement-noun-q3",
+          "type": "vocabulary",
+          "prompt": "I trust her ____, as she has made good decisions in the past.",
+          "options": [
+            "basement",
+            "treatment",
+            "garment",
+            "judgement",
+            "equipment"
+          ],
+          "answer": "judgement",
+          "explanationTr": "Doğru kararlar veren kişinin 'muhakemesine' güvenilir."
+        }
+      ]
+    },
+    {
+      "key": "judicial-adjective",
+      "lemma": "judicial",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "judge-verb",
+      "highlight": "jud",
+      "formationTr": "jud (hukuku söylemek) + -icial (sıfat yapar)",
+      "literalTr": "hâkimle ilgili",
+      "meaningsTr": [
+        "yargısal, adli"
+      ],
+      "examples": [
+        {
+          "en": "The country needs an independent judicial system.",
+          "tr": "Ülkenin bağımsız bir yargı sistemine ihtiyacı var."
+        },
+        {
+          "en": "A judicial inquiry was opened after the accident.",
+          "tr": "Kazadan sonra adli soruşturma açıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "judicial-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Courts and judges are part of the ____ system.",
+          "options": [
+            "racial",
+            "facial",
+            "artificial",
+            "judicial",
+            "commercial"
+          ],
+          "answer": "judicial",
+          "explanationTr": "Mahkeme ve hâkimler 'yargı' sisteminin parçasıdır."
+        },
+        {
+          "key": "judicial-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The country's ____ reform will make trials faster and fairer.",
+          "options": [
+            "artificial",
+            "racial",
+            "judicial",
+            "superficial",
+            "facial"
+          ],
+          "answer": "judicial",
+          "explanationTr": "Duruşmaları hızlandıran reform 'yargı' reformudur."
+        },
+        {
+          "key": "judicial-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "In a democracy, ____ decisions must not be influenced by the government.",
+          "options": [
+            "superficial",
+            "artificial",
+            "racial",
+            "facial",
+            "judicial"
+          ],
+          "answer": "judicial",
+          "explanationTr": "Hükümetin etkilememesi gereken kararlar 'yargı' kararlarıdır."
+        }
+      ]
+    },
+    {
+      "key": "prejudice-noun",
+      "lemma": "prejudice",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "jud",
+      "formationTr": "pre- (önceden) + jud (hüküm) + -ice (isim yapar)",
+      "literalTr": "önceden verilmiş hüküm",
+      "meaningsTr": [
+        "önyargı"
+      ],
+      "examples": [
+        {
+          "en": "Prejudice is often based on ignorance.",
+          "tr": "Önyargı çoğu zaman bilgisizliğe dayanır."
+        },
+        {
+          "en": "They fought against racial prejudice.",
+          "tr": "Irksal önyargıya karşı savaştılar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "prejudice-noun-q1",
+          "type": "preposition",
+          "prompt": "Many immigrants still face prejudice ____ them when they look for work.",
+          "options": [
+            "among",
+            "against",
+            "into",
+            "off",
+            "between"
+          ],
+          "answer": "against",
+          "explanationTr": "'prejudice against somebody': birine karşı önyargı."
+        },
+        {
+          "key": "prejudice-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Travelling to other countries is a good way to overcome ____.",
+          "options": [
+            "presence",
+            "preference",
+            "precision",
+            "prejudice",
+            "practice"
+          ],
+          "answer": "prejudice",
+          "explanationTr": "Başka ülkeleri görmek 'önyargıyı' yıkar."
+        },
+        {
+          "key": "prejudice-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He disliked the new neighbours out of pure ____, without even having met them.",
+          "options": [
+            "precision",
+            "presence",
+            "provision",
+            "practice",
+            "prejudice"
+          ],
+          "answer": "prejudice",
+          "explanationTr": "Tanımadan sevmemek 'önyargı'dır."
+        }
+      ]
+    },
+    {
+      "key": "jury-noun",
+      "lemma": "jury",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "jur",
+      "formationTr": "jur (hukuk, yemin) + -y",
+      "literalTr": "yemin etmiş kişiler",
+      "meaningsTr": [
+        "jüri"
+      ],
+      "examples": [
+        {
+          "en": "The jury found him guilty.",
+          "tr": "Jüri onu suçlu buldu."
+        },
+        {
+          "en": "She was chosen to serve on a jury.",
+          "tr": "Jüride görev yapmak üzere seçildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "jury-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ listened to the evidence for two weeks before finding the man guilty.",
+          "options": [
+            "jar",
+            "jungle",
+            "journey",
+            "jury",
+            "jewel"
+          ],
+          "answer": "jury",
+          "explanationTr": "Kanıtları dinleyip suçlu bulan 'jüri'dir."
+        },
+        {
+          "key": "jury-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The twelve members of the ____ could not agree, so there will be a new trial.",
+          "options": [
+            "jungle",
+            "journal",
+            "jewel",
+            "jury",
+            "journey"
+          ],
+          "answer": "jury",
+          "explanationTr": "On iki üyeli kurul 'jüri'dir."
+        },
+        {
+          "key": "jury-noun-q3",
+          "type": "vocabulary",
+          "prompt": "An international ____ of film critics will choose the best film.",
+          "options": [
+            "journal",
+            "jury",
+            "jungle",
+            "journey",
+            "jewel"
+          ],
+          "answer": "jury",
+          "explanationTr": "En iyi filmi 'jüri' seçer."
+        }
+      ]
+    },
+    {
+      "key": "injure-verb",
+      "lemma": "injure",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "jur",
+      "formationTr": "in- (değil) + jur (hak) + -e",
+      "literalTr": "hakkına zarar vermek",
+      "meaningsTr": [
+        "yaralamak, incitmek"
+      ],
+      "examples": [
+        {
+          "en": "Three people were injured in the crash.",
+          "tr": "Kazada üç kişi yaralandı."
+        },
+        {
+          "en": "He injured his knee while playing football.",
+          "tr": "Futbol oynarken dizini sakatladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "injure-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Nobody was killed in the explosion, but twelve people were badly ____.",
+          "options": [
+            "invited",
+            "inspired",
+            "injured",
+            "injected",
+            "insured"
+          ],
+          "answer": "injured",
+          "explanationTr": "Ölen yok ama on iki kişi 'yaralanmıştır'. insure 'sigortalamak' demektir."
+        },
+        {
+          "key": "injure-verb-q2",
+          "type": "vocabulary",
+          "prompt": "She ____ her back when she tried to lift a heavy box.",
+          "options": [
+            "insured",
+            "injected",
+            "injured",
+            "inspired",
+            "inquired"
+          ],
+          "answer": "injured",
+          "explanationTr": "Ağır kutu kaldırırken sırtını 'incitmiştir'."
+        },
+        {
+          "key": "injure-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Wear a helmet, or you may ____ your head if you fall.",
+          "options": [
+            "inquire",
+            "insure",
+            "injure",
+            "inform",
+            "inspire"
+          ],
+          "answer": "injure",
+          "explanationTr": "Kask takmayan düşünce başını 'yaralayabilir'."
+        }
+      ]
+    },
+    {
+      "key": "injury-noun",
+      "lemma": "injury",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "injure-verb",
+      "highlight": "jur",
+      "formationTr": "injure (yaralamak) + -y (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yaralanma, yara, sakatlık"
+      ],
+      "examples": [
+        {
+          "en": "He missed the match because of a knee injury.",
+          "tr": "Diz sakatlığı yüzünden maçı kaçırdı."
+        },
+        {
+          "en": "She escaped without serious injury.",
+          "tr": "Ciddi bir yara almadan kurtuldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "injury-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The player cannot take part in the final because of a leg ____.",
+          "options": [
+            "jury",
+            "insult",
+            "inquiry",
+            "industry",
+            "injury"
+          ],
+          "answer": "injury",
+          "explanationTr": "Oyuncu bacak 'sakatlığı' yüzünden oynayamıyor."
+        },
+        {
+          "key": "injury-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The driver was taken to hospital with serious head ____.",
+          "options": [
+            "inquiries",
+            "industries",
+            "injuries",
+            "juries",
+            "insects"
+          ],
+          "answer": "injuries",
+          "explanationTr": "Hastaneye kaldırılan sürücünün başında 'yaralar' vardır."
+        },
+        {
+          "key": "injury-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Seat belts reduce the risk of serious ____ in an accident.",
+          "options": [
+            "industry",
+            "luxury",
+            "ivory",
+            "inquiry",
+            "injury"
+          ],
+          "answer": "injury",
+          "explanationTr": "Emniyet kemeri 'yaralanma' riskini azaltır."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "key": "volv",
+  "form": "volv / volu",
+  "meaningTr": "dönmek, yuvarlanmak",
+  "origin": "Latince volvere (volut-): döndürmek, yuvarlamak",
+  "order": 49,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "volunteer",
+      "reasonTr": "Latince voluntas (istek, irade) kelimesinden gelir."
+    },
+    {
+      "word": "volcano",
+      "reasonTr": "Latince Vulcanus (Roma'nın ateş tanrısı) adından gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "involve-verb",
+      "lemma": "involve",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "volv",
+      "formationTr": "in- (içine) + volv (yuvarlamak) + -e",
+      "literalTr": "içine sarmak",
+      "meaningsTr": [
+        "içermek, gerektirmek",
+        "dahil etmek"
+      ],
+      "examples": [
+        {
+          "en": "The job involves a lot of travelling.",
+          "tr": "İş çok seyahat etmeyi gerektiriyor."
+        },
+        {
+          "en": "Do not involve me in your quarrel.",
+          "tr": "Beni kavganıza karıştırmayın."
+        }
+      ],
+      "questions": [
+        {
+          "key": "involve-verb-q1",
+          "type": "vocabulary",
+          "prompt": "His job as a guide ____ meeting people from all over the world.",
+          "options": [
+            "invents",
+            "involves",
+            "invades",
+            "informs",
+            "invites"
+          ],
+          "answer": "involves",
+          "explanationTr": "Rehberlik insanlarla tanışmayı 'gerektirir, içerir'."
+        },
+        {
+          "key": "involve-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Four cars were ____ in the accident, but nobody was hurt.",
+          "options": [
+            "invaded",
+            "inherited",
+            "invited",
+            "involved",
+            "invented"
+          ],
+          "answer": "involved",
+          "explanationTr": "'be involved in an accident': kazaya karışmak."
+        },
+        {
+          "key": "involve-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Any operation ____ some risk, however small.",
+          "options": [
+            "inhabits",
+            "invades",
+            "inherits",
+            "involves",
+            "invents"
+          ],
+          "answer": "involves",
+          "explanationTr": "Her ameliyat biraz risk 'içerir'."
+        }
+      ]
+    },
+    {
+      "key": "involvement-noun",
+      "lemma": "involvement",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "involve-verb",
+      "highlight": "volv",
+      "formationTr": "involve (dahil etmek) + -ment (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "katılım, dahil olma"
+      ],
+      "examples": [
+        {
+          "en": "He denied any involvement in the crime.",
+          "tr": "Suça karıştığını reddetti."
+        },
+        {
+          "en": "The school encourages the involvement of parents.",
+          "tr": "Okul ebeveynlerin katılımını destekler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "involvement-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The politician denied any ____ in the scandal.",
+          "options": [
+            "instrument",
+            "involvement",
+            "investment",
+            "improvement",
+            "employment"
+          ],
+          "answer": "involvement",
+          "explanationTr": "Skandala 'karıştığını' reddetmiştir. investment 'yatırım' demektir."
+        },
+        {
+          "key": "involvement-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Children do better at school when there is strong parental ____.",
+          "options": [
+            "involvement",
+            "instrument",
+            "document",
+            "equipment",
+            "employment"
+          ],
+          "answer": "involvement",
+          "explanationTr": "Ailenin 'katılımı' başarıyı artırır."
+        },
+        {
+          "key": "involvement-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The army's ____ in politics ended with the elections of 1983.",
+          "options": [
+            "involvement",
+            "improvement",
+            "instrument",
+            "equipment",
+            "amazement"
+          ],
+          "answer": "involvement",
+          "explanationTr": "Ordunun siyasete 'karışması' sona ermiştir."
+        }
+      ]
+    },
+    {
+      "key": "evolve-verb",
+      "lemma": "evolve",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "volv",
+      "formationTr": "e- (dışarı) + volv (yuvarlamak) + -e",
+      "literalTr": "açılıp yuvarlanmak",
+      "meaningsTr": [
+        "evrimleşmek",
+        "zamanla gelişmek"
+      ],
+      "examples": [
+        {
+          "en": "Birds evolved from dinosaurs.",
+          "tr": "Kuşlar dinozorlardan evrimleşti."
+        },
+        {
+          "en": "The company has evolved over the years.",
+          "tr": "Şirket yıllar içinde gelişti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "evolve-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Scientists believe that whales ____ from animals that once lived on land.",
+          "options": [
+            "evolved",
+            "erupted",
+            "evoked",
+            "escorted",
+            "elected"
+          ],
+          "answer": "evolved",
+          "explanationTr": "Balinalar kara hayvanlarından 'evrimleşmiştir'."
+        },
+        {
+          "key": "evolve-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Languages are not fixed; they ____ constantly as people use them.",
+          "options": [
+            "evaluate",
+            "evoke",
+            "evolve",
+            "erupt",
+            "elect"
+          ],
+          "answer": "evolve",
+          "explanationTr": "Sabit olmayan diller sürekli 'gelişir'."
+        },
+        {
+          "key": "evolve-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The small market has ____ into one of the largest shopping centres in the city.",
+          "options": [
+            "evoked",
+            "evaluated",
+            "evolved",
+            "elected",
+            "evacuated"
+          ],
+          "answer": "evolved",
+          "explanationTr": "Küçük pazar alışveriş merkezine 'dönüşmüştür'."
+        }
+      ]
+    },
+    {
+      "key": "evolution-noun",
+      "lemma": "evolution",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "evolve-verb",
+      "highlight": "volu",
+      "formationTr": "e- (dışarı) + volu (yuvarlamak) + -tion (isim yapar)",
+      "literalTr": "açılıp gelişme",
+      "meaningsTr": [
+        "evrim",
+        "gelişim"
+      ],
+      "examples": [
+        {
+          "en": "Darwin wrote about the evolution of species.",
+          "tr": "Darwin türlerin evrimi üzerine yazdı."
+        },
+        {
+          "en": "The book describes the evolution of the computer.",
+          "tr": "Kitap bilgisayarın gelişimini anlatır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "evolution-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Darwin's theory of ____ explains how species change over time.",
+          "options": [
+            "emotion",
+            "election",
+            "revolution",
+            "education",
+            "evolution"
+          ],
+          "answer": "evolution",
+          "explanationTr": "Türlerin zamanla değişimi 'evrim'dir. revolution 'devrim' demektir."
+        },
+        {
+          "key": "evolution-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Fossils provide evidence for the ____ of life on earth over millions of years.",
+          "options": [
+            "evacuation",
+            "evaluation",
+            "evolution",
+            "election",
+            "education"
+          ],
+          "answer": "evolution",
+          "explanationTr": "Fosiller yaşamın 'evrimine' kanıttır."
+        },
+        {
+          "key": "evolution-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The exhibition shows the ____ of the bicycle from 1817 to the present day.",
+          "options": [
+            "evolution",
+            "emotion",
+            "education",
+            "election",
+            "evacuation"
+          ],
+          "answer": "evolution",
+          "explanationTr": "Sergi bisikletin 'gelişimini' gösterir."
+        }
+      ]
+    },
+    {
+      "key": "evolutionary-adjective",
+      "lemma": "evolutionary",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "evolution-noun",
+      "highlight": "volu",
+      "formationTr": "evolution (evrim) + -ary (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "evrimsel"
+      ],
+      "examples": [
+        {
+          "en": "Humans and apes share an evolutionary history.",
+          "tr": "İnsanlar ve kuyruksuz maymunlar ortak bir evrimsel geçmişe sahiptir."
+        },
+        {
+          "en": "Large eyes give the animal an evolutionary advantage.",
+          "tr": "Büyük gözler hayvana evrimsel bir üstünlük sağlar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "evolutionary-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The long neck of the giraffe is an ____ advantage, since it can reach high leaves.",
+          "options": [
+            "evolutionary",
+            "imaginary",
+            "honorary",
+            "elementary",
+            "ordinary"
+          ],
+          "answer": "evolutionary",
+          "explanationTr": "Türe üstünlük sağlayan özellik 'evrimsel'dir."
+        },
+        {
+          "key": "evolutionary-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "____ biologists study how species have changed over millions of years.",
+          "options": [
+            "Sanitary",
+            "Culinary",
+            "Monetary",
+            "Budgetary",
+            "Evolutionary"
+          ],
+          "answer": "Evolutionary",
+          "explanationTr": "Türlerin değişimini inceleyenler 'evrimsel' biyologlardır."
+        },
+        {
+          "key": "evolutionary-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "From an ____ point of view, fear is useful because it keeps animals alive.",
+          "options": [
+            "elementary",
+            "ordinary",
+            "evolutionary",
+            "honorary",
+            "imaginary"
+          ],
+          "answer": "evolutionary",
+          "explanationTr": "Korkunun hayatta tutması 'evrimsel' bakış açısıdır."
+        }
+      ]
+    },
+    {
+      "key": "revolve-verb",
+      "lemma": "revolve",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "volv",
+      "formationTr": "re- (geri, yeniden) + volv (dönmek) + -e",
+      "literalTr": "dönüp durmak",
+      "meaningsTr": [
+        "(çevresinde) dönmek"
+      ],
+      "examples": [
+        {
+          "en": "The moon revolves around the earth.",
+          "tr": "Ay dünyanın çevresinde döner."
+        },
+        {
+          "en": "Her life revolves around her children.",
+          "tr": "Hayatı çocuklarının çevresinde dönüyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "revolve-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The planets ____ around the sun.",
+          "options": [
+            "receive",
+            "revolve",
+            "remove",
+            "reserve",
+            "resolve"
+          ],
+          "answer": "revolve",
+          "explanationTr": "Gezegenler güneşin çevresinde 'döner'. resolve 'çözmek' demektir."
+        },
+        {
+          "key": "revolve-verb-q2",
+          "type": "preposition",
+          "prompt": "The whole story revolves ____ a stolen diamond.",
+          "options": [
+            "around",
+            "through",
+            "among",
+            "against",
+            "beneath"
+          ],
+          "answer": "around",
+          "explanationTr": "'revolve around something': bir şeyin çevresinde dönmek."
+        },
+        {
+          "key": "revolve-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The restaurant at the top of the tower slowly ____, so you can see the whole city.",
+          "options": [
+            "resolves",
+            "reveals",
+            "receives",
+            "reserves",
+            "revolves"
+          ],
+          "answer": "revolves",
+          "explanationTr": "Bütün şehir görülüyorsa lokanta yavaşça 'döner'."
+        }
+      ]
+    },
+    {
+      "key": "revolution-noun",
+      "lemma": "revolution",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "revolve-verb",
+      "highlight": "volu",
+      "formationTr": "re- (geri, yeniden) + volu (dönmek) + -tion (isim yapar)",
+      "literalTr": "baştan sona dönme",
+      "meaningsTr": [
+        "devrim",
+        "(çevresinde) dönüş"
+      ],
+      "examples": [
+        {
+          "en": "The French Revolution began in 1789.",
+          "tr": "Fransız Devrimi 1789'da başladı."
+        },
+        {
+          "en": "The internet caused a revolution in communication.",
+          "tr": "İnternet iletişimde bir devrim yarattı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "revolution-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The king lost his throne in the ____ of 1789.",
+          "options": [
+            "revolution",
+            "resolution",
+            "reputation",
+            "evolution",
+            "revision"
+          ],
+          "answer": "revolution",
+          "explanationTr": "Kralı tahttan indiren olay 'devrim'dir."
+        },
+        {
+          "key": "revolution-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The invention of the steam engine started the Industrial ____.",
+          "options": [
+            "Evolution",
+            "Resolution",
+            "Reflection",
+            "Revolution",
+            "Reputation"
+          ],
+          "answer": "Revolution",
+          "explanationTr": "'Industrial Revolution': Sanayi Devrimi."
+        },
+        {
+          "key": "revolution-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The earth makes one ____ around the sun every year.",
+          "options": [
+            "reputation",
+            "reflection",
+            "revolution",
+            "resolution",
+            "evaluation"
+          ],
+          "answer": "revolution",
+          "explanationTr": "Dünyanın güneş çevresindeki 'dönüşü' bir yıl sürer."
+        }
+      ]
+    },
+    {
+      "key": "revolutionary-adjective",
+      "lemma": "revolutionary",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "revolution-noun",
+      "highlight": "volu",
+      "formationTr": "revolution (devrim) + -ary (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "devrimci",
+        "çığır açan"
+      ],
+      "examples": [
+        {
+          "en": "It was a revolutionary idea at the time.",
+          "tr": "O dönem için çığır açan bir düşünceydi."
+        },
+        {
+          "en": "The revolutionary leader was put in prison.",
+          "tr": "Devrimci lider hapse atıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "revolutionary-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "This ____ treatment has completely changed the lives of people with the disease.",
+          "options": [
+            "revolutionary",
+            "imaginary",
+            "honorary",
+            "ordinary",
+            "elementary"
+          ],
+          "answer": "revolutionary",
+          "explanationTr": "Hayatları tümden değiştiren tedavi 'çığır açan' bir tedavidir."
+        },
+        {
+          "key": "revolutionary-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The telephone was a ____ invention that changed the way people communicate.",
+          "options": [
+            "customary",
+            "temporary",
+            "monetary",
+            "sedentary",
+            "revolutionary"
+          ],
+          "answer": "revolutionary",
+          "explanationTr": "İletişimi değiştiren buluş 'çığır açan' bir buluştur."
+        },
+        {
+          "key": "revolutionary-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "____ soldiers attacked the palace and forced the king to leave the country.",
+          "options": [
+            "Sedentary",
+            "Customary",
+            "Imaginary",
+            "Revolutionary",
+            "Elementary"
+          ],
+          "answer": "Revolutionary",
+          "explanationTr": "Kralı kovan askerler 'devrimci' askerlerdir."
+        }
+      ]
+    },
+    {
+      "key": "volume-noun",
+      "lemma": "volume",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "volu",
+      "formationTr": "volu (yuvarlamak) + -me",
+      "literalTr": "rulo (eski kitaplar rulo hâlindeydi)",
+      "meaningsTr": [
+        "hacim, miktar",
+        "cilt",
+        "ses düzeyi"
+      ],
+      "examples": [
+        {
+          "en": "The volume of traffic has increased.",
+          "tr": "Trafik miktarı arttı."
+        },
+        {
+          "en": "Please turn down the volume.",
+          "tr": "Lütfen sesi kıs."
+        }
+      ],
+      "questions": [
+        {
+          "key": "volume-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of trade between the two countries has doubled since 2010.",
+          "options": [
+            "volume",
+            "virtue",
+            "vacuum",
+            "vision",
+            "venue"
+          ],
+          "answer": "volume",
+          "explanationTr": "İki ülke arasındaki ticaret 'hacmi' artmıştır."
+        },
+        {
+          "key": "volume-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Turn down the ____ of the radio; the baby is sleeping.",
+          "options": [
+            "vacuum",
+            "vehicle",
+            "volume",
+            "voyage",
+            "velvet"
+          ],
+          "answer": "volume",
+          "explanationTr": "Bebek uyuyorsa radyonun 'sesi' kısılır."
+        },
+        {
+          "key": "volume-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The encyclopaedia was published in twenty ____.",
+          "options": [
+            "voyages",
+            "victims",
+            "volumes",
+            "vehicles",
+            "vacuums"
+          ],
+          "answer": "volumes",
+          "explanationTr": "Ansiklopedi yirmi 'cilt' olarak basılmıştır."
+        }
+      ]
+    }
+  ]
+}

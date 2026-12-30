@@ -32,6 +32,7 @@ STRESS = {
     "verb|transport": "tɹænspˈɔːɹt", "verb|export": "ɛkspˈɔːɹt", "verb|graduate": "ɡɹˈædʒuːˌeɪt", "verb|interrupt": "ˌɪntɚɹˈʌpt",
     "adjective|abstract": "ˈæbstɹækt", "noun|abstract": "ˈæbstɹækt",
     "noun|advocate": "ˈædvəkət",
+    "verb|multiply": "mˈʌltɪplˌaɪ", "adjective|homogeneous": "hˌoʊmədʒˈiːniəs", "noun|generosity": "dʒˌɛnɚɹˈɑːsᵻɾi",
 }
 
 # The same problem inside sentences: what the model reads -> what it should read.
@@ -59,6 +60,12 @@ IN_SENTENCE = {
     "She is a strong advocate of women's rights.": ("ˈædvəkˌeɪt", "ˈædvəkət"),
     "Advocates of the plan say it will create jobs.": ("ˈædvəkˌeɪts", "ˈædvəkəts"),
     "The club's finances are in bad shape.": ("faɪnˈænsᵻz", "fˈaɪnænsᵻz"),
+    "Bacteria multiply quickly in warm food.": ("mˌʌltɪplˈaɪ", "mˈʌltɪplˌaɪ"),
+    "Multiply six by seven.": ("mˌʌltɪplˈaɪ", "mˈʌltɪplˌaɪ"),
+    "The population of the island is homogeneous.": ("həmˈoʊdʒniəs", "hˌoʊmədʒˈiːniəs"),
+    "Mix the ingredients until they form a homogeneous mass.": ("həmˈoʊdʒniəs", "hˌoʊmədʒˈiːniəs"),
+    "We were touched by their generosity.": ("ˈɔsᵻɾi", "ˈɑːsᵻɾi"),
+    "The library was built thanks to the generosity of one man.": ("ˈɔsᵻɾi", "ˈɑːsᵻɾi"),
 }
 
 

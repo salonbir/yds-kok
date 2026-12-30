@@ -1,0 +1,636 @@
+{
+  "key": "spir",
+  "form": "spir",
+  "meaningTr": "solumak, nefes almak",
+  "origin": "Latince spirare: solumak, nefes almak; spiritus: nefes, ruh",
+  "order": 48,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "spiral",
+      "reasonTr": "Yunanca speira (sarmal, kıvrım) kelimesinden gelir."
+    },
+    {
+      "word": "spider",
+      "reasonTr": "Eski İngilizcedeki 'eğirmek' anlamlı bir kökten gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "inspire-verb",
+      "lemma": "inspire",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spir",
+      "formationTr": "in- (içine) + spir (solumak) + -e",
+      "literalTr": "içine solumak, ruh üflemek",
+      "meaningsTr": [
+        "ilham vermek, esinlemek"
+      ],
+      "examples": [
+        {
+          "en": "Her courage inspired us all.",
+          "tr": "Cesareti hepimize ilham verdi."
+        },
+        {
+          "en": "The film was inspired by a true story.",
+          "tr": "Film gerçek bir öyküden esinlendi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inspire-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The beauty of the lake ____ the poet to write his most famous lines.",
+          "options": [
+            "installed",
+            "insulted",
+            "inspected",
+            "inquired",
+            "inspired"
+          ],
+          "answer": "inspired",
+          "explanationTr": "Gölün güzelliği şaire 'ilham vermiştir'."
+        },
+        {
+          "key": "inspire-verb-q2",
+          "type": "vocabulary",
+          "prompt": "A good teacher can ____ students to do things they never thought possible.",
+          "options": [
+            "inquire",
+            "insult",
+            "install",
+            "inspire",
+            "inspect"
+          ],
+          "answer": "inspire",
+          "explanationTr": "İyi öğretmen öğrenciye 'ilham verir'."
+        },
+        {
+          "key": "inspire-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The design of the building was ____ by the shape of a shell.",
+          "options": [
+            "insulted",
+            "inquired",
+            "inspected",
+            "inspired",
+            "inhabited"
+          ],
+          "answer": "inspired",
+          "explanationTr": "Tasarım deniz kabuğundan 'esinlenmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "inspiration-noun",
+      "lemma": "inspiration",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "inspire-verb",
+      "highlight": "spir",
+      "formationTr": "inspire (ilham vermek) + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ilham, esin (kaynağı)"
+      ],
+      "examples": [
+        {
+          "en": "Nature is a source of inspiration for many artists.",
+          "tr": "Doğa birçok sanatçı için ilham kaynağıdır."
+        },
+        {
+          "en": "She is an inspiration to young women.",
+          "tr": "Genç kadınlar için bir ilham kaynağıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "inspiration-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The painter travelled to Italy in search of ____.",
+          "options": [
+            "inspection",
+            "irritation",
+            "imitation",
+            "inspiration",
+            "inflation"
+          ],
+          "answer": "inspiration",
+          "explanationTr": "Ressam 'ilham' aramak için gitmiştir. inspection 'denetim' demektir."
+        },
+        {
+          "key": "inspiration-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Many writers find ____ in their own childhood memories.",
+          "options": [
+            "imitation",
+            "inspection",
+            "inspiration",
+            "inflation",
+            "irritation"
+          ],
+          "answer": "inspiration",
+          "explanationTr": "Yazarlar çocukluk anılarından 'esinlenir'."
+        },
+        {
+          "key": "inspiration-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The athlete, who lost a leg but still runs, is an ____ to millions of people.",
+          "options": [
+            "inspection",
+            "invitation",
+            "inspiration",
+            "irritation",
+            "inflation"
+          ],
+          "answer": "inspiration",
+          "explanationTr": "Bacağını yitirse de koşan sporcu 'ilham kaynağı'dır."
+        }
+      ]
+    },
+    {
+      "key": "expire-verb",
+      "lemma": "expire",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "pir",
+      "formationTr": "ex- (dışarı) + (s)pir (solumak) + -e",
+      "literalTr": "son nefesini vermek",
+      "meaningsTr": [
+        "süresi dolmak"
+      ],
+      "examples": [
+        {
+          "en": "My passport expires in June.",
+          "tr": "Pasaportumun süresi haziranda doluyor."
+        },
+        {
+          "en": "The contract expired last week.",
+          "tr": "Sözleşmenin süresi geçen hafta doldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "expire-verb-q1",
+          "type": "vocabulary",
+          "prompt": "You cannot travel with this passport because it ____ two months ago.",
+          "options": [
+            "expired",
+            "exported",
+            "explored",
+            "exposed",
+            "explained"
+          ],
+          "answer": "expired",
+          "explanationTr": "Seyahat edilemiyorsa pasaportun 'süresi dolmuştur'."
+        },
+        {
+          "key": "expire-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The offer ____ at midnight, so you must decide today.",
+          "options": [
+            "exports",
+            "explodes",
+            "expires",
+            "explores",
+            "explains"
+          ],
+          "answer": "expires",
+          "explanationTr": "Teklifin 'süresi' gece yarısı 'dolar'."
+        },
+        {
+          "key": "expire-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Renew your licence before it ____, or you will have to take the test again.",
+          "options": [
+            "exposes",
+            "expires",
+            "exports",
+            "explores",
+            "explodes"
+          ],
+          "answer": "expires",
+          "explanationTr": "Ehliyet 'süresi dolmadan' yenilenir."
+        }
+      ]
+    },
+    {
+      "key": "aspire-verb",
+      "lemma": "aspire",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spir",
+      "formationTr": "a- (-e doğru) + spir (solumak) + -e",
+      "literalTr": "bir şeye doğru solumak",
+      "meaningsTr": [
+        "(büyük bir şeyi) istemek, hedeflemek"
+      ],
+      "examples": [
+        {
+          "en": "She aspires to become a judge.",
+          "tr": "Hâkim olmayı hedefliyor."
+        },
+        {
+          "en": "Many young people aspire to a career in music.",
+          "tr": "Birçok genç müzik alanında kariyer hedefler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "aspire-verb-q1",
+          "type": "vocabulary",
+          "prompt": "As a child, he ____ to be a pilot and read every book about planes.",
+          "options": [
+            "accused",
+            "aspired",
+            "assisted",
+            "arranged",
+            "adapted"
+          ],
+          "answer": "aspired",
+          "explanationTr": "Çocukken pilot olmayı 'hedeflemiştir'."
+        },
+        {
+          "key": "aspire-verb-q2",
+          "type": "preposition",
+          "prompt": "Few people from the village aspire ____ a university education.",
+          "options": [
+            "at",
+            "of",
+            "to",
+            "with",
+            "by"
+          ],
+          "answer": "to",
+          "explanationTr": "'aspire to something': bir şeyi hedeflemek. Bu fiil to ile kullanılır."
+        },
+        {
+          "key": "aspire-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Young players who ____ to become champions must train every day.",
+          "options": [
+            "assist",
+            "accuse",
+            "aspire",
+            "assure",
+            "adapt"
+          ],
+          "answer": "aspire",
+          "explanationTr": "Şampiyon olmayı 'hedefleyen' her gün çalışır."
+        }
+      ]
+    },
+    {
+      "key": "aspiration-noun",
+      "lemma": "aspiration",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "aspire-verb",
+      "highlight": "spir",
+      "formationTr": "aspire (hedeflemek) + -ation (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "büyük istek, hedef"
+      ],
+      "examples": [
+        {
+          "en": "He has political aspirations.",
+          "tr": "Siyasi hedefleri var."
+        },
+        {
+          "en": "Parents should respect their children's aspirations.",
+          "tr": "Ebeveynler çocuklarının hedeflerine saygı duymalıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "aspiration-noun-q1",
+          "type": "vocabulary",
+          "prompt": "She has never hidden her ____ to become prime minister.",
+          "options": [
+            "assumption",
+            "aspiration",
+            "adaptation",
+            "association",
+            "accusation"
+          ],
+          "answer": "aspiration",
+          "explanationTr": "Başbakan olmak onun 'büyük isteği'dir."
+        },
+        {
+          "key": "aspiration-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The school helps poor children to achieve their ____.",
+          "options": [
+            "adaptations",
+            "associations",
+            "aspirations",
+            "assumptions",
+            "accusations"
+          ],
+          "answer": "aspirations",
+          "explanationTr": "Okul çocukların 'hedeflerine' ulaşmasına yardım eder."
+        },
+        {
+          "key": "aspiration-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Independence was the main ____ of the people under foreign rule.",
+          "options": [
+            "application",
+            "accusation",
+            "adaptation",
+            "aspiration",
+            "association"
+          ],
+          "answer": "aspiration",
+          "explanationTr": "Yabancı yönetimdeki halkın 'özlemi, hedefi' bağımsızlıktır."
+        }
+      ]
+    },
+    {
+      "key": "respiratory-adjective",
+      "lemma": "respiratory",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spir",
+      "formationTr": "re- (yeniden) + spir (solumak) + -atory (sıfat yapar)",
+      "literalTr": "soluk alıp vermeyle ilgili",
+      "meaningsTr": [
+        "solunumla ilgili"
+      ],
+      "examples": [
+        {
+          "en": "Smoking causes respiratory diseases.",
+          "tr": "Sigara solunum hastalıklarına yol açar."
+        },
+        {
+          "en": "The virus attacks the respiratory system.",
+          "tr": "Virüs solunum sistemine saldırır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "respiratory-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Air pollution increases the number of patients with ____ diseases such as asthma.",
+          "options": [
+            "satisfactory",
+            "compulsory",
+            "explanatory",
+            "respiratory",
+            "contradictory"
+          ],
+          "answer": "respiratory",
+          "explanationTr": "Astım bir 'solunum' hastalığıdır."
+        },
+        {
+          "key": "respiratory-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The lungs are the main organs of the ____ system.",
+          "options": [
+            "respiratory",
+            "satisfactory",
+            "introductory",
+            "migratory",
+            "compulsory"
+          ],
+          "answer": "respiratory",
+          "explanationTr": "Akciğer 'solunum' sisteminin organıdır."
+        },
+        {
+          "key": "respiratory-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Miners often suffer from ____ problems after breathing in dust for years.",
+          "options": [
+            "respiratory",
+            "explanatory",
+            "introductory",
+            "compulsory",
+            "migratory"
+          ],
+          "answer": "respiratory",
+          "explanationTr": "Yıllarca toz soluyan madenci 'solunum' sorunu yaşar."
+        }
+      ]
+    },
+    {
+      "key": "conspire-verb",
+      "lemma": "conspire",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "spir",
+      "formationTr": "con- (birlikte) + spir (solumak) + -e",
+      "literalTr": "birlikte solumak, fısıldaşmak",
+      "meaningsTr": [
+        "gizlice plan kurmak, komplo kurmak"
+      ],
+      "examples": [
+        {
+          "en": "They conspired to kill the king.",
+          "tr": "Kralı öldürmek için komplo kurdular."
+        },
+        {
+          "en": "The two firms conspired to raise prices.",
+          "tr": "İki firma fiyatları yükseltmek için gizlice anlaştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conspire-verb-q1",
+          "type": "vocabulary",
+          "prompt": "A group of officers secretly ____ to remove the president from power.",
+          "options": [
+            "confused",
+            "convinced",
+            "consumed",
+            "conspired",
+            "consoled"
+          ],
+          "answer": "conspired",
+          "explanationTr": "Gizlice iktidarı devirmeyi planlamak 'komplo kurmak'tır."
+        },
+        {
+          "key": "conspire-verb-q2",
+          "type": "preposition",
+          "prompt": "He was accused of conspiring ____ the king and was put in prison.",
+          "options": [
+            "among",
+            "about",
+            "against",
+            "off",
+            "towards"
+          ],
+          "answer": "against",
+          "explanationTr": "'conspire against somebody': birine karşı komplo kurmak."
+        },
+        {
+          "key": "conspire-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The court found that the companies had ____ to keep prices high.",
+          "options": [
+            "consoled",
+            "conspired",
+            "consumed",
+            "confused",
+            "confirmed"
+          ],
+          "answer": "conspired",
+          "explanationTr": "Şirketler fiyat için 'gizlice anlaşmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "conspiracy-noun",
+      "lemma": "conspiracy",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "conspire-verb",
+      "highlight": "spir",
+      "formationTr": "conspire (komplo kurmak) + -acy (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "komplo, gizli plan"
+      ],
+      "examples": [
+        {
+          "en": "The police discovered a conspiracy to rob the bank.",
+          "tr": "Polis bankayı soymaya yönelik gizli bir planı ortaya çıkardı."
+        },
+        {
+          "en": "I do not believe in conspiracy theories.",
+          "tr": "Komplo teorilerine inanmam."
+        }
+      ],
+      "questions": [
+        {
+          "key": "conspiracy-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Five men were arrested for their part in a ____ to kill the minister.",
+          "options": [
+            "conspiracy",
+            "democracy",
+            "literacy",
+            "constituency",
+            "currency"
+          ],
+          "answer": "conspiracy",
+          "explanationTr": "Bakanı öldürmeye yönelik gizli plan 'komplo'dur."
+        },
+        {
+          "key": "conspiracy-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Some people believe that the moon landing was a ____ and never really happened.",
+          "options": [
+            "diplomacy",
+            "currency",
+            "democracy",
+            "pharmacy",
+            "conspiracy"
+          ],
+          "answer": "conspiracy",
+          "explanationTr": "Hiç olmadığı söylenen iniş bir 'komplo' sayılıyor."
+        },
+        {
+          "key": "conspiracy-noun-q3",
+          "type": "vocabulary",
+          "prompt": "There are many ____ theories about the death of President Kennedy.",
+          "options": [
+            "pharmacy",
+            "literacy",
+            "currency",
+            "conspiracy",
+            "accuracy"
+          ],
+          "answer": "conspiracy",
+          "explanationTr": "'conspiracy theory': komplo teorisi."
+        }
+      ]
+    },
+    {
+      "key": "spirit-noun",
+      "lemma": "spirit",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "spir",
+      "formationTr": "spir (solumak) + -it",
+      "literalTr": "nefes, can",
+      "meaningsTr": [
+        "ruh",
+        "moral, ruh hâli"
+      ],
+      "examples": [
+        {
+          "en": "The team played with great spirit.",
+          "tr": "Takım büyük bir ruhla oynadı."
+        },
+        {
+          "en": "She was in high spirits after the exam.",
+          "tr": "Sınavdan sonra morali yüksekti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "spirit-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The local people believe that the ____ of their ancestors live in the forest.",
+          "options": [
+            "sponsors",
+            "spirits",
+            "sports",
+            "splashes",
+            "spiders"
+          ],
+          "answer": "spirits",
+          "explanationTr": "Ataların 'ruhlarının' ormanda yaşadığına inanılır."
+        },
+        {
+          "key": "spirit-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Although they were losing, the players kept their fighting ____ until the end.",
+          "options": [
+            "spirit",
+            "spot",
+            "sport",
+            "spread",
+            "speech"
+          ],
+          "answer": "spirit",
+          "explanationTr": "'fighting spirit': mücadele ruhu."
+        },
+        {
+          "key": "spirit-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He was in low ____ after he heard that he had failed.",
+          "options": [
+            "spices",
+            "spots",
+            "speeches",
+            "sports",
+            "spirits"
+          ],
+          "answer": "spirits",
+          "explanationTr": "'in low spirits': morali bozuk."
+        }
+      ]
+    }
+  ]
+}

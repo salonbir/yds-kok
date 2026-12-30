@@ -1,0 +1,569 @@
+{
+  "key": "sum",
+  "form": "sum / sumpt",
+  "meaningTr": "almak, kullanmak",
+  "origin": "Latince sumere (sumpt-): almak, ele almak, kullanıp tüketmek",
+  "order": 45,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "summer",
+      "reasonTr": "Eski Cermen dillerindeki 'yaz' kelimesinden gelir."
+    },
+    {
+      "word": "summit",
+      "reasonTr": "Latince summus (en yüksek) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "assume-verb",
+      "lemma": "assume",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sum",
+      "formationTr": "as- (-e doğru) + sum (almak) + -e",
+      "literalTr": "kendine almak",
+      "meaningsTr": [
+        "varsaymak, sanmak",
+        "üstlenmek"
+      ],
+      "examples": [
+        {
+          "en": "I assume that you have read the contract.",
+          "tr": "Sözleşmeyi okuduğunu varsayıyorum."
+        },
+        {
+          "en": "She will assume the role of manager in May.",
+          "tr": "Mayısta yöneticilik görevini üstlenecek."
+        }
+      ],
+      "questions": [
+        {
+          "key": "assume-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The lights were off, so I ____ that nobody was at home.",
+          "options": [
+            "assisted",
+            "assembled",
+            "assured",
+            "assumed",
+            "assigned"
+          ],
+          "answer": "assumed",
+          "explanationTr": "Işıklar kapalı olunca evde kimse yok diye 'varsayılır'. assure 'güvence vermek' demektir."
+        },
+        {
+          "key": "assume-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Do not ____ that a product is healthy simply because it is natural.",
+          "options": [
+            "assign",
+            "associate",
+            "assemble",
+            "assume",
+            "assist"
+          ],
+          "answer": "assume",
+          "explanationTr": "Doğal diye sağlıklı olduğunu 'varsaymamak' gerekir."
+        },
+        {
+          "key": "assume-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The new president will ____ office on the first of January.",
+          "options": [
+            "assure",
+            "assess",
+            "assume",
+            "assist",
+            "assemble"
+          ],
+          "answer": "assume",
+          "explanationTr": "'assume office': göreve başlamak."
+        }
+      ]
+    },
+    {
+      "key": "assumption-noun",
+      "lemma": "assumption",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "assume-verb",
+      "highlight": "sumpt",
+      "formationTr": "as- (-e doğru) + sumpt (almak) + -ion (isim yapar)",
+      "literalTr": "doğru kabul etme",
+      "meaningsTr": [
+        "varsayım"
+      ],
+      "examples": [
+        {
+          "en": "Your argument is based on a false assumption.",
+          "tr": "Savın yanlış bir varsayıma dayanıyor."
+        },
+        {
+          "en": "We made the assumption that prices would rise.",
+          "tr": "Fiyatların yükseleceğini varsaydık."
+        }
+      ],
+      "questions": [
+        {
+          "key": "assumption-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The theory was rejected because it was based on a false ____.",
+          "options": [
+            "absorption",
+            "attraction",
+            "assembly",
+            "assistance",
+            "assumption"
+          ],
+          "answer": "assumption",
+          "explanationTr": "Yanlış 'varsayıma' dayanan kuram reddedilir."
+        },
+        {
+          "key": "assumption-noun-q2",
+          "type": "vocabulary",
+          "prompt": "People often make the ____ that all old people are weak.",
+          "options": [
+            "assistance",
+            "addition",
+            "assumption",
+            "attraction",
+            "absorption"
+          ],
+          "answer": "assumption",
+          "explanationTr": "'make the assumption that': diye varsaymak."
+        },
+        {
+          "key": "assumption-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The plan was made on the ____ that the weather would be good.",
+          "options": [
+            "attraction",
+            "assembly",
+            "assumption",
+            "association",
+            "absorption"
+          ],
+          "answer": "assumption",
+          "explanationTr": "'on the assumption that': varsayımıyla."
+        }
+      ]
+    },
+    {
+      "key": "consume-verb",
+      "lemma": "consume",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sum",
+      "formationTr": "con- (tamamen) + sum (kullanmak) + -e",
+      "literalTr": "tümüyle kullanmak",
+      "meaningsTr": [
+        "tüketmek"
+      ],
+      "examples": [
+        {
+          "en": "Big cars consume a lot of fuel.",
+          "tr": "Büyük arabalar çok yakıt tüketir."
+        },
+        {
+          "en": "Too much sugar is consumed today.",
+          "tr": "Bugün çok fazla şeker tüketiliyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consume-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Old refrigerators ____ far more electricity than modern ones.",
+          "options": [
+            "compose",
+            "console",
+            "consume",
+            "confuse",
+            "conclude"
+          ],
+          "answer": "consume",
+          "explanationTr": "Eski buzdolabı daha çok elektrik 'tüketir'."
+        },
+        {
+          "key": "consume-verb-q2",
+          "type": "vocabulary",
+          "prompt": "People who ____ too much salt often have high blood pressure.",
+          "options": [
+            "consume",
+            "confuse",
+            "compose",
+            "conduct",
+            "console"
+          ],
+          "answer": "consume",
+          "explanationTr": "Çok tuz 'tüketenlerin' tansiyonu yükselir."
+        },
+        {
+          "key": "consume-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Forests are disappearing because we ____ more paper every year.",
+          "options": [
+            "consume",
+            "console",
+            "confuse",
+            "conclude",
+            "conquer"
+          ],
+          "answer": "consume",
+          "explanationTr": "Daha çok kâğıt 'tüketmek' ormanları azaltır."
+        }
+      ]
+    },
+    {
+      "key": "consumer-noun",
+      "lemma": "consumer",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "consume-verb",
+      "highlight": "sum",
+      "formationTr": "consume (tüketmek) + -er (yapan kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tüketici"
+      ],
+      "examples": [
+        {
+          "en": "The law protects consumers.",
+          "tr": "Yasa tüketicileri korur."
+        },
+        {
+          "en": "Consumers want cheaper products.",
+          "tr": "Tüketiciler daha ucuz ürün ister."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consumer-noun-q1",
+          "type": "vocabulary",
+          "prompt": "____ have the right to return a product that does not work.",
+          "options": [
+            "Consumers",
+            "Conquerors",
+            "Containers",
+            "Computers",
+            "Composers"
+          ],
+          "answer": "Consumers",
+          "explanationTr": "Bozuk ürünü geri verme hakkı 'tüketicinin'dir."
+        },
+        {
+          "key": "consumer-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Higher taxes on petrol mean that ____ will have to pay more.",
+          "options": [
+            "consumers",
+            "composers",
+            "containers",
+            "contestants",
+            "counters"
+          ],
+          "answer": "consumers",
+          "explanationTr": "Vergi artınca 'tüketici' daha çok öder."
+        },
+        {
+          "key": "consumer-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Advertising tries to persuade ____ to buy things that they do not need.",
+          "options": [
+            "conquerors",
+            "counters",
+            "containers",
+            "consumers",
+            "composers"
+          ],
+          "answer": "consumers",
+          "explanationTr": "Reklam 'tüketiciyi' ikna etmeye çalışır."
+        }
+      ]
+    },
+    {
+      "key": "consumption-noun",
+      "lemma": "consumption",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "consume-verb",
+      "highlight": "sumpt",
+      "formationTr": "con- (tamamen) + sumpt (kullanmak) + -ion (isim yapar)",
+      "literalTr": "tümüyle kullanma",
+      "meaningsTr": [
+        "tüketim"
+      ],
+      "examples": [
+        {
+          "en": "We must reduce our energy consumption.",
+          "tr": "Enerji tüketimimizi azaltmalıyız."
+        },
+        {
+          "en": "Meat consumption is rising in many countries.",
+          "tr": "Birçok ülkede et tüketimi artıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consumption-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Turning off the lights is an easy way to reduce electricity ____.",
+          "options": [
+            "conception",
+            "competition",
+            "conclusion",
+            "connection",
+            "consumption"
+          ],
+          "answer": "consumption",
+          "explanationTr": "Işığı kapatmak elektrik 'tüketimini' azaltır."
+        },
+        {
+          "key": "consumption-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Doctors warn that the ____ of alcohol during pregnancy can harm the baby.",
+          "options": [
+            "composition",
+            "competition",
+            "construction",
+            "consumption",
+            "conception"
+          ],
+          "answer": "consumption",
+          "explanationTr": "Hamilelikte alkol 'tüketimi' zararlıdır."
+        },
+        {
+          "key": "consumption-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The country's oil ____ has doubled because there are more cars on the roads.",
+          "options": [
+            "consumption",
+            "conversation",
+            "conception",
+            "composition",
+            "conclusion"
+          ],
+          "answer": "consumption",
+          "explanationTr": "Araç artınca petrol 'tüketimi' artar."
+        }
+      ]
+    },
+    {
+      "key": "presume-verb",
+      "lemma": "presume",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "sum",
+      "formationTr": "pre- (önceden) + sum (almak) + -e",
+      "literalTr": "önceden doğru almak",
+      "meaningsTr": [
+        "varsaymak, tahmin etmek"
+      ],
+      "examples": [
+        {
+          "en": "I presume you are Mr Smith.",
+          "tr": "Bay Smith siz olmalısınız."
+        },
+        {
+          "en": "The missing sailors are presumed dead.",
+          "tr": "Kayıp denizcilerin öldüğü varsayılıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "presume-verb-q1",
+          "type": "vocabulary",
+          "prompt": "After a month without news, the lost climbers were ____ dead.",
+          "options": [
+            "prevented",
+            "promised",
+            "preserved",
+            "presumed",
+            "prepared"
+          ],
+          "answer": "presumed",
+          "explanationTr": "Bir ay haber alınamayınca öldükleri 'varsayılır'."
+        },
+        {
+          "key": "presume-verb-q2",
+          "type": "vocabulary",
+          "prompt": "In law, a person is ____ innocent until proved guilty.",
+          "options": [
+            "preserved",
+            "prepared",
+            "prevented",
+            "presumed",
+            "prescribed"
+          ],
+          "answer": "presumed",
+          "explanationTr": "Suçu kanıtlanana dek kişi suçsuz 'varsayılır'."
+        },
+        {
+          "key": "presume-verb-q3",
+          "type": "vocabulary",
+          "prompt": "I ____ that he has forgotten our meeting, as he is already an hour late.",
+          "options": [
+            "prevent",
+            "prescribe",
+            "prepare",
+            "preserve",
+            "presume"
+          ],
+          "answer": "presume",
+          "explanationTr": "Bir saat geciken kişinin unuttuğu 'tahmin edilir'."
+        }
+      ]
+    },
+    {
+      "key": "presumably-adverb",
+      "lemma": "presumably",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "presume-verb",
+      "highlight": "sum",
+      "formationTr": "presume (varsaymak) + -ably (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "herhalde, tahminen"
+      ],
+      "examples": [
+        {
+          "en": "Presumably, he missed the bus.",
+          "tr": "Herhalde otobüsü kaçırdı."
+        },
+        {
+          "en": "The flight is late, presumably because of the snow.",
+          "tr": "Uçuş gecikti, herhalde kar yüzünden."
+        }
+      ],
+      "questions": [
+        {
+          "key": "presumably-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "Her car is not here, so she has ____ gone home.",
+          "options": [
+            "precisely",
+            "punctually",
+            "presumably",
+            "privately",
+            "preferably"
+          ],
+          "answer": "presumably",
+          "explanationTr": "Arabası yoksa 'herhalde' eve gitmiştir."
+        },
+        {
+          "key": "presumably-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The bones are very large and ____ belong to an animal that no longer exists.",
+          "options": [
+            "privately",
+            "patiently",
+            "preferably",
+            "presumably",
+            "punctually"
+          ],
+          "answer": "presumably",
+          "explanationTr": "Kesin bilinmiyor, 'tahmin' yürütülüyor."
+        },
+        {
+          "key": "presumably-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "He did not answer the phone, ____ because he was still asleep.",
+          "options": [
+            "properly",
+            "privately",
+            "presumably",
+            "previously",
+            "preferably"
+          ],
+          "answer": "presumably",
+          "explanationTr": "Uyuduğu 'tahmin' ediliyor."
+        }
+      ]
+    },
+    {
+      "key": "resume-verb",
+      "lemma": "resume",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sum",
+      "formationTr": "re- (yeniden) + sum (almak) + -e",
+      "literalTr": "yeniden ele almak",
+      "meaningsTr": [
+        "kaldığı yerden sürdürmek, yeniden başlamak"
+      ],
+      "examples": [
+        {
+          "en": "Talks will resume next week.",
+          "tr": "Görüşmeler gelecek hafta yeniden başlayacak."
+        },
+        {
+          "en": "She resumed her studies after the war.",
+          "tr": "Savaştan sonra öğrenimine kaldığı yerden devam etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "resume-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The match was stopped by rain but ____ an hour later.",
+          "options": [
+            "resulted",
+            "removed",
+            "resumed",
+            "resigned",
+            "reserved"
+          ],
+          "answer": "resumed",
+          "explanationTr": "Yağmurla duran maç bir saat sonra 'yeniden başlamıştır'."
+        },
+        {
+          "key": "resume-verb-q2",
+          "type": "vocabulary",
+          "prompt": "After a short break for lunch, the workers ____ their work.",
+          "options": [
+            "resembled",
+            "resulted",
+            "reminded",
+            "resumed",
+            "rescued"
+          ],
+          "answer": "resumed",
+          "explanationTr": "Moladan sonra işe 'devam edilmiştir'."
+        },
+        {
+          "key": "resume-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Flights will ____ as soon as the fog clears.",
+          "options": [
+            "resume",
+            "resemble",
+            "result",
+            "reserve",
+            "resign"
+          ],
+          "answer": "resume",
+          "explanationTr": "Sis kalkınca uçuşlar 'yeniden başlar'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "key": "cis",
+  "form": "cis / cid",
+  "meaningTr": "kesmek",
+  "origin": "Latince caedere (cid-, cis-): kesmek",
+  "order": 41,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "exercise",
+      "reasonTr": "Latince exercere (çalıştırmak) fiilinden gelir."
+    },
+    {
+      "word": "accident",
+      "reasonTr": "Latince cadere (düşmek) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "decide-verb",
+      "lemma": "decide",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cid",
+      "formationTr": "de- (tamamen) + cid (kesmek)",
+      "literalTr": "kesip atmak",
+      "meaningsTr": [
+        "karar vermek"
+      ],
+      "examples": [
+        {
+          "en": "She decided to study medicine.",
+          "tr": "Tıp okumaya karar verdi."
+        },
+        {
+          "en": "We have not decided where to go yet.",
+          "tr": "Nereye gideceğimize henüz karar vermedik."
+        }
+      ],
+      "questions": [
+        {
+          "key": "decide-verb-q1",
+          "type": "vocabulary",
+          "prompt": "After visiting three universities, he ____ to study in Ankara.",
+          "options": [
+            "declared",
+            "decided",
+            "delivered",
+            "decreased",
+            "described"
+          ],
+          "answer": "decided",
+          "explanationTr": "Gezdikten sonra Ankara'da okumaya 'karar vermiştir'."
+        },
+        {
+          "key": "decide-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The jury must ____ whether the man is guilty or not.",
+          "options": [
+            "deliver",
+            "decorate",
+            "decline",
+            "decrease",
+            "decide"
+          ],
+          "answer": "decide",
+          "explanationTr": "Suçlu olup olmadığına jüri 'karar verir'."
+        },
+        {
+          "key": "decide-verb-q3",
+          "type": "vocabulary",
+          "prompt": "I cannot ____ between the blue shirt and the white one.",
+          "options": [
+            "decrease",
+            "decide",
+            "describe",
+            "deliver",
+            "declare"
+          ],
+          "answer": "decide",
+          "explanationTr": "'decide between': iki şey arasında karar vermek."
+        }
+      ]
+    },
+    {
+      "key": "decision-noun",
+      "lemma": "decision",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "decide-verb",
+      "highlight": "cis",
+      "formationTr": "de- (tamamen) + cis (kesmek) + -ion (isim yapar)",
+      "literalTr": "kesip atma",
+      "meaningsTr": [
+        "karar"
+      ],
+      "examples": [
+        {
+          "en": "It was a difficult decision.",
+          "tr": "Zor bir karardı."
+        },
+        {
+          "en": "The court will announce its decision tomorrow.",
+          "tr": "Mahkeme kararını yarın açıklayacak."
+        }
+      ],
+      "questions": [
+        {
+          "key": "decision-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Leaving his country was the hardest ____ he had ever made.",
+          "options": [
+            "direction",
+            "destination",
+            "division",
+            "decision",
+            "description"
+          ],
+          "answer": "decision",
+          "explanationTr": "'make a decision': karar vermek. division 'bölme' demektir."
+        },
+        {
+          "key": "decision-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The manager will make a final ____ after she has read all the reports.",
+          "options": [
+            "division",
+            "decision",
+            "discussion",
+            "description",
+            "invasion"
+          ],
+          "answer": "decision",
+          "explanationTr": "Raporlar okununca son 'karar' verilir."
+        },
+        {
+          "key": "decision-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The players were angry about the referee's ____ to stop the match.",
+          "options": [
+            "destruction",
+            "decision",
+            "division",
+            "description",
+            "distribution"
+          ],
+          "answer": "decision",
+          "explanationTr": "Maçı durduran hakemin 'kararı' oyuncuları kızdırmıştır."
+        }
+      ]
+    },
+    {
+      "key": "decisive-adjective",
+      "lemma": "decisive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "decide-verb",
+      "highlight": "cis",
+      "formationTr": "de- (tamamen) + cis (kesmek) + -ive (sıfat yapar)",
+      "literalTr": "kesip atan",
+      "meaningsTr": [
+        "belirleyici",
+        "kararlı, çabuk karar veren"
+      ],
+      "examples": [
+        {
+          "en": "The battle was a decisive victory.",
+          "tr": "Savaş belirleyici bir zaferdi."
+        },
+        {
+          "en": "A leader must be decisive.",
+          "tr": "Lider çabuk karar verebilmelidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "decisive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The goal in the last minute was ____ and gave the team the championship.",
+          "options": [
+            "decorative",
+            "defensive",
+            "decisive",
+            "deceptive",
+            "descriptive"
+          ],
+          "answer": "decisive",
+          "explanationTr": "Şampiyonluğu getiren gol 'belirleyici'dir."
+        },
+        {
+          "key": "decisive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "In an emergency, we need a ____ person who can act without hesitating.",
+          "options": [
+            "decorative",
+            "decisive",
+            "passive",
+            "destructive",
+            "descriptive"
+          ],
+          "answer": "decisive",
+          "explanationTr": "Duraksamadan davranan kişi 'çabuk karar veren' biridir."
+        },
+        {
+          "key": "decisive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Money played a ____ role: without it, the project could never have started.",
+          "options": [
+            "descriptive",
+            "deceptive",
+            "defective",
+            "decorative",
+            "decisive"
+          ],
+          "answer": "decisive",
+          "explanationTr": "Onsuz başlanamıyorsa paranın rolü 'belirleyici'dir."
+        }
+      ]
+    },
+    {
+      "key": "precise-adjective",
+      "lemma": "precise",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cis",
+      "formationTr": "pre- (önden) + cise (kesmek)",
+      "literalTr": "ucu düzgün kesilmiş",
+      "meaningsTr": [
+        "kesin, tam, net"
+      ],
+      "examples": [
+        {
+          "en": "Can you give me the precise time?",
+          "tr": "Bana tam saati söyler misin?"
+        },
+        {
+          "en": "The instructions were clear and precise.",
+          "tr": "Yönergeler açık ve kesindi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "precise-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Surgeons need ____ instruments, because a mistake of one millimetre can be fatal.",
+          "options": [
+            "precise",
+            "precious",
+            "obvious",
+            "previous",
+            "anxious"
+          ],
+          "answer": "precise",
+          "explanationTr": "Bir milimetrelik hata ölümcülse alet 'hassas, kesin' olmalıdır. precious 'değerli' demektir."
+        },
+        {
+          "key": "precise-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Nobody knows the ____ number of victims, but it is thought to be about two hundred.",
+          "options": [
+            "precise",
+            "cautious",
+            "delicious",
+            "precious",
+            "previous"
+          ],
+          "answer": "precise",
+          "explanationTr": "'about' yaklaşık demektir; 'kesin' sayı bilinmiyor."
+        },
+        {
+          "key": "precise-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Please be more ____: do you mean this Monday or next Monday?",
+          "options": [
+            "famous",
+            "precise",
+            "previous",
+            "precious",
+            "generous"
+          ],
+          "answer": "precise",
+          "explanationTr": "Hangi pazartesi olduğunu sormak daha 'net' olmayı istemektir."
+        }
+      ]
+    },
+    {
+      "key": "precisely-adverb",
+      "lemma": "precisely",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "precise-adjective",
+      "highlight": "cis",
+      "formationTr": "precise (kesin) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tam olarak, kesin biçimde"
+      ],
+      "examples": [
+        {
+          "en": "The train left at precisely nine o'clock.",
+          "tr": "Tren tam dokuzda kalktı."
+        },
+        {
+          "en": "Scientists can measure time very precisely.",
+          "tr": "Bilim insanları zamanı çok kesin biçimde ölçebilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "precisely-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The satellite allows ships to know ____ where they are, to within a few metres.",
+          "options": [
+            "presumably",
+            "precisely",
+            "preferably",
+            "previously",
+            "privately"
+          ],
+          "answer": "precisely",
+          "explanationTr": "Birkaç metrelik sapma konumun 'tam olarak' bilindiğini gösterir."
+        },
+        {
+          "key": "precisely-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The ingredients must be measured ____, or the cake will not rise.",
+          "options": [
+            "precisely",
+            "presumably",
+            "previously",
+            "preciously",
+            "privately"
+          ],
+          "answer": "precisely",
+          "explanationTr": "Kek kabarsın diye malzeme 'kesin biçimde' ölçülür."
+        },
+        {
+          "key": "precisely-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The meeting began at ____ ten o'clock, not a minute later.",
+          "options": [
+            "previously",
+            "personally",
+            "privately",
+            "particularly",
+            "precisely"
+          ],
+          "answer": "precisely",
+          "explanationTr": "Bir dakika bile gecikmediyse 'tam' onda başlamıştır."
+        }
+      ]
+    },
+    {
+      "key": "precision-noun",
+      "lemma": "precision",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "precise-adjective",
+      "highlight": "cis",
+      "formationTr": "precise (kesin) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kesinlik, hassasiyet"
+      ],
+      "examples": [
+        {
+          "en": "The machine cuts metal with great precision.",
+          "tr": "Makine metali büyük bir hassasiyetle keser."
+        },
+        {
+          "en": "The work requires patience and precision.",
+          "tr": "Bu iş sabır ve hassasiyet ister."
+        }
+      ],
+      "questions": [
+        {
+          "key": "precision-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Lasers allow doctors to operate on the eye with great ____.",
+          "options": [
+            "possession",
+            "permission",
+            "precision",
+            "pressure",
+            "provision"
+          ],
+          "answer": "precision",
+          "explanationTr": "Lazer göz ameliyatında 'hassasiyet' sağlar."
+        },
+        {
+          "key": "precision-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The parts of a watch must be made with ____, as even a tiny error will stop it.",
+          "options": [
+            "permission",
+            "precision",
+            "confusion",
+            "possession",
+            "persuasion"
+          ],
+          "answer": "precision",
+          "explanationTr": "Küçük bir hata saati durduruyorsa 'hassasiyet' gerekir."
+        },
+        {
+          "key": "precision-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ of the measurements was tested by repeating them ten times.",
+          "options": [
+            "permission",
+            "precision",
+            "possession",
+            "procession",
+            "profession"
+          ],
+          "answer": "precision",
+          "explanationTr": "Yinelenen ölçümle 'kesinlik' sınanır."
+        }
+      ]
+    },
+    {
+      "key": "concise-adjective",
+      "lemma": "concise",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "cis",
+      "formationTr": "con- (tamamen) + cise (kesmek)",
+      "literalTr": "fazlası kesilip atılmış",
+      "meaningsTr": [
+        "kısa ve öz"
+      ],
+      "examples": [
+        {
+          "en": "Keep your answers clear and concise.",
+          "tr": "Yanıtların açık ve kısa olsun."
+        },
+        {
+          "en": "She wrote a concise summary of the book.",
+          "tr": "Kitabın kısa ve öz bir özetini yazdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "concise-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The report should be ____: no more than two pages.",
+          "options": [
+            "conscious",
+            "complex",
+            "constant",
+            "confused",
+            "concise"
+          ],
+          "answer": "concise",
+          "explanationTr": "İki sayfayı geçmeyen rapor 'kısa ve öz'dür. conscious 'bilinçli' demektir."
+        },
+        {
+          "key": "concise-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "His speech was ____, and he said everything important in five minutes.",
+          "options": [
+            "concise",
+            "constant",
+            "confused",
+            "endless",
+            "convenient"
+          ],
+          "answer": "concise",
+          "explanationTr": "Her şeyi beş dakikada söyleyen konuşma 'öz'dür."
+        },
+        {
+          "key": "concise-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "A dictionary should give definitions that are ____ but still easy to understand.",
+          "options": [
+            "conscious",
+            "constant",
+            "concise",
+            "confused",
+            "concerned"
+          ],
+          "answer": "concise",
+          "explanationTr": "Sözlük tanımı 'kısa' ama anlaşılır olmalıdır."
+        }
+      ]
+    },
+    {
+      "key": "pesticide-noun",
+      "lemma": "pesticide",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "cid",
+      "formationTr": "pest (zararlı böcek) + -i- + cid (kesmek, öldürmek) + -e",
+      "literalTr": "zararlıyı öldüren",
+      "meaningsTr": [
+        "böcek ilacı, tarım ilacı"
+      ],
+      "examples": [
+        {
+          "en": "Farmers spray pesticides on their crops.",
+          "tr": "Çiftçiler ürünlerine tarım ilacı sıkar."
+        },
+        {
+          "en": "Some pesticides are harmful to bees.",
+          "tr": "Bazı böcek ilaçları arılara zararlıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "pesticide-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Organic farmers protect their crops from insects without using chemical ____.",
+          "options": [
+            "particles",
+            "proteins",
+            "parcels",
+            "pesticides",
+            "passengers"
+          ],
+          "answer": "pesticides",
+          "explanationTr": "Organik tarımda kimyasal 'böcek ilacı' kullanılmaz."
+        },
+        {
+          "key": "pesticide-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Wash the fruit well in order to remove any ____ from its skin.",
+          "options": [
+            "parasol",
+            "participant",
+            "passage",
+            "pesticide",
+            "petition"
+          ],
+          "answer": "pesticide",
+          "explanationTr": "Meyvenin kabuğundaki 'tarım ilacı' yıkanarak giderilir."
+        },
+        {
+          "key": "pesticide-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ was banned because it killed bees as well as harmful insects.",
+          "options": [
+            "petition",
+            "participant",
+            "peasant",
+            "passage",
+            "pesticide"
+          ],
+          "answer": "pesticide",
+          "explanationTr": "Arıları da öldüren 'böcek ilacı' yasaklanmıştır."
+        }
+      ]
+    }
+  ]
+}

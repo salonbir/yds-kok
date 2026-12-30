@@ -1,0 +1,642 @@
+{
+  "key": "solv",
+  "form": "solv / solu",
+  "meaningTr": "çözmek, gevşetmek",
+  "origin": "Latince solvere (solut-): çözmek, gevşetmek, serbest bırakmak",
+  "order": 42,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "solid",
+      "reasonTr": "Latince solidus (sağlam, dolu) kelimesinden gelir."
+    },
+    {
+      "word": "solar",
+      "reasonTr": "Latince sol (güneş) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "solve-verb",
+      "lemma": "solve",
+      "pos": "verb",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "solv",
+      "formationTr": "solv (çözmek) + -e",
+      "literalTr": null,
+      "meaningsTr": [
+        "çözmek"
+      ],
+      "examples": [
+        {
+          "en": "The police solved the crime in two days.",
+          "tr": "Polis suçu iki günde çözdü."
+        },
+        {
+          "en": "Money cannot solve every problem.",
+          "tr": "Para her sorunu çözemez."
+        }
+      ],
+      "questions": [
+        {
+          "key": "solve-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Nobody in the class could ____ the difficult maths problem.",
+          "options": [
+            "solder",
+            "serve",
+            "solve",
+            "save",
+            "sail"
+          ],
+          "answer": "solve",
+          "explanationTr": "Zor matematik sorusunu kimse 'çözememiştir'."
+        },
+        {
+          "key": "solve-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The mystery was finally ____ when an old letter was found in the attic.",
+          "options": [
+            "sealed",
+            "served",
+            "solved",
+            "saved",
+            "sold"
+          ],
+          "answer": "solved",
+          "explanationTr": "Bulunan mektup gizemi 'çözmüştür'."
+        },
+        {
+          "key": "solve-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Building more roads will not ____ the traffic problem; we need better public transport.",
+          "options": [
+            "solve",
+            "save",
+            "share",
+            "shave",
+            "serve"
+          ],
+          "answer": "solve",
+          "explanationTr": "Yol yapmak trafik sorununu 'çözmez'."
+        }
+      ]
+    },
+    {
+      "key": "solution-noun",
+      "lemma": "solution",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "solve-verb",
+      "highlight": "solu",
+      "formationTr": "solu (çözmek) + -tion (isim yapar)",
+      "literalTr": "çözme",
+      "meaningsTr": [
+        "çözüm",
+        "çözelti"
+      ],
+      "examples": [
+        {
+          "en": "There is no easy solution to this problem.",
+          "tr": "Bu sorunun kolay bir çözümü yok."
+        },
+        {
+          "en": "Clean the wound with a salt solution.",
+          "tr": "Yarayı tuzlu suyla temizleyin."
+        }
+      ],
+      "questions": [
+        {
+          "key": "solution-noun-q1",
+          "type": "preposition",
+          "prompt": "The two countries are looking for a peaceful solution ____ the conflict.",
+          "options": [
+            "at",
+            "from",
+            "of",
+            "to",
+            "with"
+          ],
+          "answer": "to",
+          "explanationTr": "'solution to something': bir şeyin çözümü. Bu isim to ile kullanılır."
+        },
+        {
+          "key": "solution-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The best ____ to the shortage of water is to repair the leaking pipes.",
+          "options": [
+            "revolution",
+            "solitude",
+            "selection",
+            "pollution",
+            "solution"
+          ],
+          "answer": "solution",
+          "explanationTr": "Su sıkıntısının 'çözümü' boruları onarmaktır. pollution 'kirlilik' demektir."
+        },
+        {
+          "key": "solution-noun-q3",
+          "type": "vocabulary",
+          "prompt": "To make a weak salt ____, mix one spoon of salt with a litre of water.",
+          "options": [
+            "selection",
+            "revolution",
+            "pollution",
+            "evolution",
+            "solution"
+          ],
+          "answer": "solution",
+          "explanationTr": "Tuzla suyun karışımı 'çözelti'dir."
+        }
+      ]
+    },
+    {
+      "key": "resolve-verb",
+      "lemma": "resolve",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "solv",
+      "formationTr": "re- (yeniden, tamamen) + solv (çözmek) + -e",
+      "literalTr": "düğümü tümüyle çözmek",
+      "meaningsTr": [
+        "çözüme kavuşturmak",
+        "kesin karar vermek"
+      ],
+      "examples": [
+        {
+          "en": "They resolved the dispute without going to court.",
+          "tr": "Anlaşmazlığı mahkemeye gitmeden çözdüler."
+        },
+        {
+          "en": "He resolved to give up smoking.",
+          "tr": "Sigarayı bırakmaya kesin karar verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "resolve-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The two companies finally ____ their dispute after months of talks.",
+          "options": [
+            "revolved",
+            "received",
+            "reserved",
+            "resolved",
+            "revealed"
+          ],
+          "answer": "resolved",
+          "explanationTr": "Aylar süren görüşmeyle anlaşmazlık 'çözülmüştür'. revolve 'dönmek' demektir."
+        },
+        {
+          "key": "resolve-verb-q2",
+          "type": "vocabulary",
+          "prompt": "A good manager tries to ____ conflicts before they get worse.",
+          "options": [
+            "reserve",
+            "receive",
+            "resemble",
+            "revolve",
+            "resolve"
+          ],
+          "answer": "resolve",
+          "explanationTr": "İyi yönetici çatışmaları 'çözüme kavuşturur'."
+        },
+        {
+          "key": "resolve-verb-q3",
+          "type": "vocabulary",
+          "prompt": "After his heart attack, he ____ to take more exercise.",
+          "options": [
+            "resembled",
+            "revealed",
+            "resulted",
+            "resolved",
+            "revolved"
+          ],
+          "answer": "resolved",
+          "explanationTr": "'resolve to do something': bir şeyi yapmaya kesin karar vermek."
+        }
+      ]
+    },
+    {
+      "key": "resolution-noun",
+      "lemma": "resolution",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "resolve-verb",
+      "highlight": "solu",
+      "formationTr": "re- (tamamen) + solu (çözmek) + -tion (isim yapar)",
+      "literalTr": "tümüyle çözme",
+      "meaningsTr": [
+        "çözüm",
+        "karar (metni)",
+        "(görüntü) çözünürlük"
+      ],
+      "examples": [
+        {
+          "en": "We hope for a quick resolution of the crisis.",
+          "tr": "Krizin çabuk çözülmesini umuyoruz."
+        },
+        {
+          "en": "The council passed a resolution against the war.",
+          "tr": "Konsey savaşa karşı bir karar kabul etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "resolution-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The United Nations passed a ____ calling for an end to the fighting.",
+          "options": [
+            "reflection",
+            "reservation",
+            "revolution",
+            "reputation",
+            "resolution"
+          ],
+          "answer": "resolution",
+          "explanationTr": "Birleşmiş Milletler çatışmanın bitmesi için 'karar' almıştır."
+        },
+        {
+          "key": "resolution-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Her New Year's ____ was to learn a new language.",
+          "options": [
+            "reputation",
+            "resolution",
+            "reaction",
+            "reservation",
+            "revolution"
+          ],
+          "answer": "resolution",
+          "explanationTr": "'New Year's resolution': yeni yıl kararı."
+        },
+        {
+          "key": "resolution-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The peaceful ____ of the conflict was welcomed by both countries.",
+          "options": [
+            "reservation",
+            "rejection",
+            "resolution",
+            "reputation",
+            "revolution"
+          ],
+          "answer": "resolution",
+          "explanationTr": "İki ülke çatışmanın barışçıl 'çözümünü' olumlu karşılar."
+        }
+      ]
+    },
+    {
+      "key": "unresolved-adjective",
+      "lemma": "unresolved",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "resolve-verb",
+      "highlight": "solv",
+      "formationTr": "un- (değil) + resolved (çözülmüş)",
+      "literalTr": null,
+      "meaningsTr": [
+        "çözülmemiş"
+      ],
+      "examples": [
+        {
+          "en": "The question remains unresolved.",
+          "tr": "Sorun çözülmeden duruyor."
+        },
+        {
+          "en": "The murder is still unresolved after ten years.",
+          "tr": "Cinayet on yıl sonra hâlâ çözülmedi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "unresolved-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The talks ended without an agreement, so the dispute is still ____.",
+          "options": [
+            "unemployed",
+            "unresolved",
+            "unnecessary",
+            "unimportant",
+            "unexpected"
+          ],
+          "answer": "unresolved",
+          "explanationTr": "Anlaşma olmadıysa sorun 'çözülmemiş'tir."
+        },
+        {
+          "key": "unresolved-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Several issues remain ____, and another meeting will be held to discuss them.",
+          "options": [
+            "unemployed",
+            "unconscious",
+            "uninvited",
+            "unresolved",
+            "uneducated"
+          ],
+          "answer": "unresolved",
+          "explanationTr": "Yeni toplantı 'çözülmemiş' konular içindir."
+        },
+        {
+          "key": "unresolved-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "____ childhood problems can affect a person's relationships later in life.",
+          "options": [
+            "Unresolved",
+            "Unemployed",
+            "Uninvited",
+            "Unlimited",
+            "Unbreakable"
+          ],
+          "answer": "Unresolved",
+          "explanationTr": "'Çözülmemiş' çocukluk sorunları ileride etkisini gösterir."
+        }
+      ]
+    },
+    {
+      "key": "dissolve-verb",
+      "lemma": "dissolve",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "solv",
+      "formationTr": "dis- (ayrı) + solv (çözmek) + -e",
+      "literalTr": "çözüp dağıtmak",
+      "meaningsTr": [
+        "(sıvıda) erimek, eritmek",
+        "feshetmek, dağıtmak"
+      ],
+      "examples": [
+        {
+          "en": "Sugar dissolves in hot water.",
+          "tr": "Şeker sıcak suda erir."
+        },
+        {
+          "en": "The president dissolved parliament.",
+          "tr": "Cumhurbaşkanı meclisi feshetti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "dissolve-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Salt ____ quickly in warm water, and you can no longer see it.",
+          "options": [
+            "dismisses",
+            "disturbs",
+            "dissolves",
+            "discusses",
+            "divides"
+          ],
+          "answer": "dissolves",
+          "explanationTr": "Tuz ılık suda 'erir'."
+        },
+        {
+          "key": "dissolve-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Stir the powder until it has completely ____.",
+          "options": [
+            "dismissed",
+            "discovered",
+            "dissolved",
+            "discussed",
+            "disturbed"
+          ],
+          "answer": "dissolved",
+          "explanationTr": "Toz tamamen 'eriyene' dek karıştırılır."
+        },
+        {
+          "key": "dissolve-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The king ____ parliament and ruled the country alone for eleven years.",
+          "options": [
+            "distributed",
+            "displayed",
+            "dissolved",
+            "discovered",
+            "distinguished"
+          ],
+          "answer": "dissolved",
+          "explanationTr": "Ülkeyi tek başına yöneten kral meclisi 'feshetmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "soluble-adjective",
+      "lemma": "soluble",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "solve-verb",
+      "highlight": "solu",
+      "formationTr": "solu (çözmek) + -ble (-ebilir)",
+      "literalTr": "çözülebilir",
+      "meaningsTr": [
+        "çözünür, eriyebilen"
+      ],
+      "examples": [
+        {
+          "en": "Vitamin C is soluble in water.",
+          "tr": "C vitamini suda çözünür."
+        },
+        {
+          "en": "Oil is not soluble in water.",
+          "tr": "Yağ suda çözünmez."
+        }
+      ],
+      "questions": [
+        {
+          "key": "soluble-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "This tablet is ____, so put it in a glass of water before you take it.",
+          "options": [
+            "sociable",
+            "durable",
+            "soluble",
+            "suitable",
+            "valuable"
+          ],
+          "answer": "soluble",
+          "explanationTr": "Suya konan tablet 'eriyebilen' bir tablettir."
+        },
+        {
+          "key": "soluble-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Sand is not ____ in water; it simply sinks to the bottom.",
+          "options": [
+            "sensible",
+            "valuable",
+            "sociable",
+            "soluble",
+            "suitable"
+          ],
+          "answer": "soluble",
+          "explanationTr": "Dibe çöken kum suda 'çözünmez'."
+        },
+        {
+          "key": "soluble-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Because these vitamins are ____ in fat, the body can store them for months.",
+          "options": [
+            "soluble",
+            "capable",
+            "horrible",
+            "sensible",
+            "sociable"
+          ],
+          "answer": "soluble",
+          "explanationTr": "'soluble in fat': yağda çözünen."
+        }
+      ]
+    },
+    {
+      "key": "absolute-adjective",
+      "lemma": "absolute",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "solu",
+      "formationTr": "ab- (-den, uzağa) + solu (çözmek) + -te",
+      "literalTr": "her bağdan çözülmüş",
+      "meaningsTr": [
+        "mutlak, tam"
+      ],
+      "examples": [
+        {
+          "en": "The king had absolute power.",
+          "tr": "Kralın mutlak gücü vardı."
+        },
+        {
+          "en": "I have absolute trust in her.",
+          "tr": "Ona güvenim tam."
+        }
+      ],
+      "questions": [
+        {
+          "key": "absolute-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The dictator had ____ power, and nobody dared to question him.",
+          "options": [
+            "absent",
+            "artificial",
+            "abstract",
+            "obsolete",
+            "absolute"
+          ],
+          "answer": "absolute",
+          "explanationTr": "Kimse sorgulayamıyorsa güç 'mutlak'tır. obsolete 'modası geçmiş' demektir."
+        },
+        {
+          "key": "absolute-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "There was ____ silence in the hall while the results were being read.",
+          "options": [
+            "abundant",
+            "absolute",
+            "adequate",
+            "absent",
+            "obsolete"
+          ],
+          "answer": "absolute",
+          "explanationTr": "Sonuçlar okunurken 'tam' bir sessizlik vardır."
+        },
+        {
+          "key": "absolute-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "I cannot say with ____ certainty that he is guilty, but the evidence is strong.",
+          "options": [
+            "obsolete",
+            "absolute",
+            "aggressive",
+            "adverse",
+            "absent"
+          ],
+          "answer": "absolute",
+          "explanationTr": "'with absolute certainty': kesinlikle, tam bir kesinlikle."
+        }
+      ]
+    },
+    {
+      "key": "absolutely-adverb",
+      "lemma": "absolutely",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "absolute-adjective",
+      "highlight": "solu",
+      "formationTr": "absolute (mutlak) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kesinlikle, tamamen"
+      ],
+      "examples": [
+        {
+          "en": "You are absolutely right.",
+          "tr": "Kesinlikle haklısın."
+        },
+        {
+          "en": "There is absolutely nothing to worry about.",
+          "tr": "Kaygılanacak hiçbir şey yok."
+        }
+      ],
+      "questions": [
+        {
+          "key": "absolutely-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "It is ____ necessary to wear a mask here, as the gas can kill you.",
+          "options": [
+            "abroad",
+            "annually",
+            "accidentally",
+            "abruptly",
+            "absolutely"
+          ],
+          "answer": "absolutely",
+          "explanationTr": "Gaz öldürücüyse maske 'kesinlikle' gereklidir."
+        },
+        {
+          "key": "absolutely-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "Are you ____ sure that you locked the door?",
+          "options": [
+            "annually",
+            "absolutely",
+            "artificially",
+            "accidentally",
+            "abruptly"
+          ],
+          "answer": "absolutely",
+          "explanationTr": "'absolutely sure': kesinlikle emin."
+        },
+        {
+          "key": "absolutely-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "After running the marathon, she was ____ exhausted and could not stand.",
+          "options": [
+            "artificially",
+            "absently",
+            "absolutely",
+            "accurately",
+            "annually"
+          ],
+          "answer": "absolutely",
+          "explanationTr": "Ayakta duramayan koşucu 'tamamen' tükenmiştir."
+        }
+      ]
+    }
+  ]
+}

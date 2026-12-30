@@ -1,0 +1,844 @@
+{
+  "key": "sta",
+  "form": "sta / stitu",
+  "meaningTr": "durmak, dikmek, kurmak",
+  "origin": "Latince stare: durmak; statuere (stitu-): dikmek, kurmak",
+  "order": 44,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "start",
+      "reasonTr": "Eski İngilizcedeki 'sıçramak' anlamlı bir fiilden gelir."
+    },
+    {
+      "word": "mustard",
+      "reasonTr": "Latince mustum (üzüm şırası) kelimesinden gelir; hardal eskiden şırayla karıştırılırdı."
+    }
+  ],
+  "words": [
+    {
+      "key": "stable-adjective",
+      "lemma": "stable",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sta",
+      "formationTr": "sta (durmak) + -ble (-ebilir)",
+      "literalTr": "yerinde durabilen",
+      "meaningsTr": [
+        "istikrarlı, dengeli, sağlam"
+      ],
+      "examples": [
+        {
+          "en": "The country has a stable economy.",
+          "tr": "Ülkenin istikrarlı bir ekonomisi var."
+        },
+        {
+          "en": "The patient's condition is stable.",
+          "tr": "Hastanın durumu dengeli."
+        }
+      ],
+      "questions": [
+        {
+          "key": "stable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Prices have remained ____ this year, rising by less than one per cent.",
+          "options": [
+            "capable",
+            "sociable",
+            "suitable",
+            "visible",
+            "stable"
+          ],
+          "answer": "stable",
+          "explanationTr": "Çok az değişen fiyatlar 'istikrarlı'dır."
+        },
+        {
+          "key": "stable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Make sure the ladder is ____ before you climb it.",
+          "options": [
+            "edible",
+            "notable",
+            "sociable",
+            "stable",
+            "capable"
+          ],
+          "answer": "stable",
+          "explanationTr": "Merdivene çıkmadan önce 'sağlam' durduğuna bakılır."
+        },
+        {
+          "key": "stable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Children need a ____ home where life does not change all the time.",
+          "options": [
+            "flexible",
+            "soluble",
+            "portable",
+            "capable",
+            "stable"
+          ],
+          "answer": "stable",
+          "explanationTr": "Yaşamın hep değişmediği ev 'istikrarlı' bir evdir."
+        }
+      ]
+    },
+    {
+      "key": "stability-noun",
+      "lemma": "stability",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "stable-adjective",
+      "highlight": "sta",
+      "formationTr": "stable (istikrarlı) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "istikrar, denge"
+      ],
+      "examples": [
+        {
+          "en": "The region needs political stability.",
+          "tr": "Bölgenin siyasi istikrara ihtiyacı var."
+        },
+        {
+          "en": "The wide base gives the lamp stability.",
+          "tr": "Geniş taban lambaya denge sağlar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "stability-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Investors prefer countries with political ____, where governments do not change every few months.",
+          "options": [
+            "disability",
+            "hostility",
+            "publicity",
+            "stability",
+            "scarcity"
+          ],
+          "answer": "stability",
+          "explanationTr": "Hükümetin sık değişmediği ülkede siyasi 'istikrar' vardır."
+        },
+        {
+          "key": "stability-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The central bank raised interest rates in order to protect price ____.",
+          "options": [
+            "sensibility",
+            "disability",
+            "hostility",
+            "stability",
+            "ability"
+          ],
+          "answer": "stability",
+          "explanationTr": "'price stability': fiyat istikrarı."
+        },
+        {
+          "key": "stability-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The wide wheels improve the ____ of the car on icy roads.",
+          "options": [
+            "disability",
+            "stability",
+            "fertility",
+            "hostility",
+            "publicity"
+          ],
+          "answer": "stability",
+          "explanationTr": "Geniş tekerlek arabanın 'dengesini' artırır."
+        }
+      ]
+    },
+    {
+      "key": "unstable-adjective",
+      "lemma": "unstable",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "stable-adjective",
+      "highlight": "sta",
+      "formationTr": "un- (değil) + stable (istikrarlı)",
+      "literalTr": null,
+      "meaningsTr": [
+        "istikrarsız, dengesiz"
+      ],
+      "examples": [
+        {
+          "en": "The political situation is unstable.",
+          "tr": "Siyasi durum istikrarsız."
+        },
+        {
+          "en": "Do not stand on that chair; it is unstable.",
+          "tr": "O sandalyeye çıkma, sağlam durmuyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "unstable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The government is so ____ that it may fall at any moment.",
+          "options": [
+            "unable",
+            "unstable",
+            "unfriendly",
+            "unlikely",
+            "unwilling"
+          ],
+          "answer": "unstable",
+          "explanationTr": "Her an düşebilecek hükümet 'istikrarsız'dır."
+        },
+        {
+          "key": "unstable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The building has been closed because its walls are ____ and could collapse.",
+          "options": [
+            "unfair",
+            "unstable",
+            "unkind",
+            "unlikely",
+            "unable"
+          ],
+          "answer": "unstable",
+          "explanationTr": "Çökebilecek duvarlar 'sağlam değildir'."
+        },
+        {
+          "key": "unstable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "This chemical is highly ____ and explodes if it is shaken.",
+          "options": [
+            "unlikely",
+            "unwilling",
+            "unable",
+            "unstable",
+            "uncertain"
+          ],
+          "answer": "unstable",
+          "explanationTr": "Sallanınca patlayan madde 'dengesiz, kararsız'dır."
+        }
+      ]
+    },
+    {
+      "key": "establish-verb",
+      "lemma": "establish",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sta",
+      "formationTr": "e- + stabl (sağlam) + -ish (fiil yapar)",
+      "literalTr": "sağlam kılmak",
+      "meaningsTr": [
+        "kurmak",
+        "(gerçeği) saptamak, ortaya koymak"
+      ],
+      "examples": [
+        {
+          "en": "The university was established in 1453.",
+          "tr": "Üniversite 1453'te kuruldu."
+        },
+        {
+          "en": "Police are trying to establish the cause of the fire.",
+          "tr": "Polis yangının nedenini saptamaya çalışıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "establish-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The charity was ____ in 1950 to help children who had lost their parents.",
+          "options": [
+            "extinguished",
+            "established",
+            "escaped",
+            "estimated",
+            "embarrassed"
+          ],
+          "answer": "established",
+          "explanationTr": "Dernek 1950'de 'kurulmuştur'."
+        },
+        {
+          "key": "establish-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The two countries ____ diplomatic relations last year and opened embassies.",
+          "options": [
+            "established",
+            "embarrassed",
+            "estimated",
+            "escaped",
+            "extinguished"
+          ],
+          "answer": "established",
+          "explanationTr": "'establish relations': ilişki kurmak."
+        },
+        {
+          "key": "establish-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Tests have ____ a clear link between the chemical and the illness.",
+          "options": [
+            "entertained",
+            "embarrassed",
+            "escaped",
+            "extinguished",
+            "established"
+          ],
+          "answer": "established",
+          "explanationTr": "Testler açık bir bağ 'ortaya koymuştur'."
+        }
+      ]
+    },
+    {
+      "key": "establishment-noun",
+      "lemma": "establishment",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "establish-verb",
+      "highlight": "sta",
+      "formationTr": "establish (kurmak) + -ment (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kurma, kuruluş",
+        "kurum, işletme"
+      ],
+      "examples": [
+        {
+          "en": "The establishment of the new school took five years.",
+          "tr": "Yeni okulun kurulması beş yıl sürdü."
+        },
+        {
+          "en": "Smoking is banned in all public establishments.",
+          "tr": "Sigara içmek bütün kamu kuruluşlarında yasaktır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "establishment-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The treaty led to the ____ of a court to deal with international crimes.",
+          "options": [
+            "advertisement",
+            "entertainment",
+            "encouragement",
+            "embarrassment",
+            "establishment"
+          ],
+          "answer": "establishment",
+          "explanationTr": "Antlaşma bir mahkemenin 'kurulmasına' yol açmıştır."
+        },
+        {
+          "key": "establishment-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Since its ____ in 1920, the organisation has helped millions of refugees.",
+          "options": [
+            "entertainment",
+            "embarrassment",
+            "employment",
+            "excitement",
+            "establishment"
+          ],
+          "answer": "establishment",
+          "explanationTr": "1920'deki 'kuruluşundan' bu yana."
+        },
+        {
+          "key": "establishment-noun-q3",
+          "type": "vocabulary",
+          "prompt": "All restaurants and similar ____ must follow the new hygiene rules.",
+          "options": [
+            "establishments",
+            "achievements",
+            "entertainments",
+            "embarrassments",
+            "arguments"
+          ],
+          "answer": "establishments",
+          "explanationTr": "Lokanta ve benzeri 'işletmeler' kurallara uymalıdır."
+        }
+      ]
+    },
+    {
+      "key": "constitute-verb",
+      "lemma": "constitute",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "stitu",
+      "formationTr": "con- (birlikte) + stitu (dikmek) + -te",
+      "literalTr": "birlikte dikmek",
+      "meaningsTr": [
+        "oluşturmak, meydana getirmek"
+      ],
+      "examples": [
+        {
+          "en": "Women constitute half of the population.",
+          "tr": "Kadınlar nüfusun yarısını oluşturur."
+        },
+        {
+          "en": "This action constitutes a crime.",
+          "tr": "Bu davranış bir suç oluşturur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "constitute-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Immigrants ____ almost twenty per cent of the country's population.",
+          "options": [
+            "convince",
+            "constitute",
+            "contribute",
+            "consult",
+            "confuse"
+          ],
+          "answer": "constitute",
+          "explanationTr": "Göçmenler nüfusun yüzde yirmisini 'oluşturur'."
+        },
+        {
+          "key": "constitute-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Copying another writer's work without permission ____ a crime.",
+          "options": [
+            "constructs",
+            "contributes",
+            "convinces",
+            "consults",
+            "constitutes"
+          ],
+          "answer": "constitutes",
+          "explanationTr": "İzinsiz kopyalamak suç 'oluşturur'."
+        },
+        {
+          "key": "constitute-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Water ____ about sixty per cent of the human body.",
+          "options": [
+            "contributes",
+            "consults",
+            "concentrates",
+            "constitutes",
+            "conceals"
+          ],
+          "answer": "constitutes",
+          "explanationTr": "Su vücudun yüzde altmışını 'oluşturur'."
+        }
+      ]
+    },
+    {
+      "key": "constitution-noun",
+      "lemma": "constitution",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "constitute-verb",
+      "highlight": "stitu",
+      "formationTr": "constitute (oluşturmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "anayasa",
+        "(bedensel) yapı"
+      ],
+      "examples": [
+        {
+          "en": "The constitution protects freedom of speech.",
+          "tr": "Anayasa ifade özgürlüğünü korur."
+        },
+        {
+          "en": "He has a strong constitution and is rarely ill.",
+          "tr": "Güçlü bir bünyesi var, ender hastalanır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "constitution-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Under the country's ____, the president can serve only two terms.",
+          "options": [
+            "contribution",
+            "conversation",
+            "substitution",
+            "consumption",
+            "constitution"
+          ],
+          "answer": "constitution",
+          "explanationTr": "Başkanın görev süresini 'anayasa' belirler."
+        },
+        {
+          "key": "constitution-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The right to a fair trial is guaranteed by the ____.",
+          "options": [
+            "contribution",
+            "constitution",
+            "consumption",
+            "construction",
+            "conclusion"
+          ],
+          "answer": "constitution",
+          "explanationTr": "Adil yargılanma hakkı 'anayasa' güvencesindedir."
+        },
+        {
+          "key": "constitution-noun-q3",
+          "type": "vocabulary",
+          "prompt": "After independence, the new state wrote a ____ that set out the rights of its citizens.",
+          "options": [
+            "constitution",
+            "conversation",
+            "contradiction",
+            "consumption",
+            "contribution"
+          ],
+          "answer": "constitution",
+          "explanationTr": "Yurttaş haklarını belirleyen metin 'anayasa'dır."
+        }
+      ]
+    },
+    {
+      "key": "institution-noun",
+      "lemma": "institution",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "stitu",
+      "formationTr": "in- (içine) + stitu (dikmek) + -tion (isim yapar)",
+      "literalTr": "dikilip kurulan şey",
+      "meaningsTr": [
+        "kurum, kuruluş"
+      ],
+      "examples": [
+        {
+          "en": "Universities are important institutions.",
+          "tr": "Üniversiteler önemli kurumlardır."
+        },
+        {
+          "en": "Marriage is an old institution.",
+          "tr": "Evlilik eski bir kurumdur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "institution-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Banks and other financial ____ were badly affected by the crisis.",
+          "options": [
+            "intentions",
+            "institutions",
+            "instructions",
+            "invitations",
+            "infections"
+          ],
+          "answer": "institutions",
+          "explanationTr": "Bankalar mali 'kurum'dur. instruction 'yönerge' demektir."
+        },
+        {
+          "key": "institution-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The school is one of the oldest educational ____ in Europe.",
+          "options": [
+            "instructions",
+            "institutions",
+            "inventions",
+            "interruptions",
+            "intentions"
+          ],
+          "answer": "institutions",
+          "explanationTr": "Okul bir eğitim 'kurumu'dur."
+        },
+        {
+          "key": "institution-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He gave his fortune to a scientific ____ that studies the oceans.",
+          "options": [
+            "instruction",
+            "invitation",
+            "intention",
+            "institution",
+            "infection"
+          ],
+          "answer": "institution",
+          "explanationTr": "Okyanusları inceleyen yer bilimsel bir 'kurum'dur."
+        }
+      ]
+    },
+    {
+      "key": "substitute-verb",
+      "lemma": "substitute",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "stitu",
+      "formationTr": "sub- (altına, yerine) + stitu (dikmek) + -te",
+      "literalTr": "yerine dikmek",
+      "meaningsTr": [
+        "yerine koymak, yerine kullanmak"
+      ],
+      "examples": [
+        {
+          "en": "You can substitute oil for butter in this recipe.",
+          "tr": "Bu tarifte tereyağı yerine sıvı yağ kullanabilirsin."
+        },
+        {
+          "en": "He substituted for the teacher who was ill.",
+          "tr": "Hasta olan öğretmenin yerine baktı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "substitute-verb-q1",
+          "type": "preposition",
+          "prompt": "If you do not eat meat, you can substitute beans ____ it.",
+          "options": [
+            "at",
+            "by",
+            "of",
+            "from",
+            "for"
+          ],
+          "answer": "for",
+          "explanationTr": "'substitute A for B': B'nin yerine A'yı kullanmak. Bu fiil for ile kullanılır."
+        },
+        {
+          "key": "substitute-verb-q2",
+          "type": "vocabulary",
+          "prompt": "A young actor ____ for the star, who had lost his voice.",
+          "options": [
+            "suffered",
+            "submitted",
+            "substituted",
+            "subscribed",
+            "suggested"
+          ],
+          "answer": "substituted",
+          "explanationTr": "Sesi giden yıldızın 'yerine geçmiştir'."
+        },
+        {
+          "key": "substitute-verb-q3",
+          "type": "vocabulary",
+          "prompt": "In hot countries, many builders ____ clay for wood, because wood is rare.",
+          "options": [
+            "suggest",
+            "subscribe",
+            "surround",
+            "substitute",
+            "submit"
+          ],
+          "answer": "substitute",
+          "explanationTr": "Ağaç az olduğu için kil onun 'yerine kullanılır'."
+        }
+      ]
+    },
+    {
+      "key": "substitute-noun",
+      "lemma": "substitute",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "substitute-verb",
+      "highlight": "stitu",
+      "formationTr": "sub- (altına, yerine) + stitu (dikmek) + -te",
+      "literalTr": "yerine dikilen",
+      "meaningsTr": [
+        "yerine geçen kişi ya da şey, yedek"
+      ],
+      "examples": [
+        {
+          "en": "There is no substitute for hard work.",
+          "tr": "Çok çalışmanın yerini hiçbir şey tutmaz."
+        },
+        {
+          "en": "The coach sent on a substitute.",
+          "tr": "Antrenör oyuna bir yedek soktu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "substitute-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Honey is often used as a ____ for sugar.",
+          "options": [
+            "subject",
+            "suburb",
+            "substitute",
+            "subscriber",
+            "subtitle"
+          ],
+          "answer": "substitute",
+          "explanationTr": "Bal şekerin 'yerine' kullanılır."
+        },
+        {
+          "key": "substitute-noun-q2",
+          "type": "vocabulary",
+          "prompt": "When our teacher was ill, a ____ taught the class for a week.",
+          "options": [
+            "subscription",
+            "suburb",
+            "substance",
+            "substitute",
+            "subtitle"
+          ],
+          "answer": "substitute",
+          "explanationTr": "Hasta öğretmenin 'yerine bakan' kişi ders vermiştir."
+        },
+        {
+          "key": "substitute-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Vitamin pills are not a ____ for a balanced diet.",
+          "options": [
+            "subtitle",
+            "suburb",
+            "surface",
+            "substitute",
+            "subject"
+          ],
+          "answer": "substitute",
+          "explanationTr": "Hap, dengeli beslenmenin 'yerini tutmaz'."
+        }
+      ]
+    },
+    {
+      "key": "circumstance-noun",
+      "lemma": "circumstance",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sta",
+      "formationTr": "circum- (çevresinde) + sta (durmak) + -nce (isim yapar)",
+      "literalTr": "çevrede duran şey",
+      "meaningsTr": [
+        "(çoğul) koşullar, durum"
+      ],
+      "examples": [
+        {
+          "en": "Under normal circumstances, the journey takes two hours.",
+          "tr": "Normal koşullarda yolculuk iki saat sürer."
+        },
+        {
+          "en": "He died in mysterious circumstances.",
+          "tr": "Gizemli koşullarda öldü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "circumstance-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Under no ____ should you open this door; the room is full of gas.",
+          "options": [
+            "circumstances",
+            "consequences",
+            "substances",
+            "distances",
+            "appearances"
+          ],
+          "answer": "circumstances",
+          "explanationTr": "'under no circumstances': hiçbir koşulda."
+        },
+        {
+          "key": "circumstance-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The amount of help you receive depends on your personal ____, such as income and family size.",
+          "options": [
+            "substances",
+            "entrances",
+            "distances",
+            "ambulances",
+            "circumstances"
+          ],
+          "answer": "circumstances",
+          "explanationTr": "Gelir ve aile büyüklüğü kişisel 'koşullar'dır."
+        },
+        {
+          "key": "circumstance-noun-q3",
+          "type": "vocabulary",
+          "prompt": "She did very well under difficult ____, with no money and two small children.",
+          "options": [
+            "substances",
+            "entrances",
+            "distances",
+            "circumstances",
+            "consequences"
+          ],
+          "answer": "circumstances",
+          "explanationTr": "Parasız ve iki çocukla yaşamak zor 'koşullar'dır."
+        }
+      ]
+    },
+    {
+      "key": "obstacle-noun",
+      "lemma": "obstacle",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sta",
+      "formationTr": "ob- (karşısında) + sta (durmak) + -cle (isim yapar)",
+      "literalTr": "karşıda duran şey",
+      "meaningsTr": [
+        "engel"
+      ],
+      "examples": [
+        {
+          "en": "Lack of money is the main obstacle.",
+          "tr": "Para yokluğu başlıca engeldir."
+        },
+        {
+          "en": "The horse jumped over the obstacle.",
+          "tr": "At engelin üzerinden atladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "obstacle-noun-q1",
+          "type": "preposition",
+          "prompt": "Fear of failure is the biggest obstacle ____ success.",
+          "options": [
+            "for",
+            "by",
+            "at",
+            "with",
+            "to"
+          ],
+          "answer": "to",
+          "explanationTr": "'obstacle to something': bir şeyin önündeki engel. Bu isim to ile kullanılır."
+        },
+        {
+          "key": "obstacle-noun-q2",
+          "type": "vocabulary",
+          "prompt": "She overcame many ____ to become the first female pilot in her country.",
+          "options": [
+            "occasions",
+            "obstacles",
+            "obligations",
+            "occupations",
+            "objects"
+          ],
+          "answer": "obstacles",
+          "explanationTr": "'overcome an obstacle': engeli aşmak."
+        },
+        {
+          "key": "obstacle-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A fallen tree was the only ____ on the road, but we could not drive round it.",
+          "options": [
+            "obligation",
+            "obstacle",
+            "occasion",
+            "occupation",
+            "opinion"
+          ],
+          "answer": "obstacle",
+          "explanationTr": "Yoldaki devrik ağaç 'engel'dir."
+        }
+      ]
+    }
+  ]
+}
