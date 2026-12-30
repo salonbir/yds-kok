@@ -1,0 +1,846 @@
+{
+  "key": "fin",
+  "form": "fin",
+  "meaningTr": "son, sınır",
+  "origin": "Latince finis: son, sınır",
+  "order": 32,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "find",
+      "reasonTr": "Eski İngilizce findan (bulmak) fiilinden gelir."
+    },
+    {
+      "word": "finger",
+      "reasonTr": "Eski Cermen dillerindeki 'parmak' kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "final-adjective",
+      "lemma": "final",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fin",
+      "formationTr": "fin (son) + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "son, nihai"
+      ],
+      "examples": [
+        {
+          "en": "The final chapter of the book is the best.",
+          "tr": "Kitabın son bölümü en iyisi."
+        },
+        {
+          "en": "The judge's decision is final.",
+          "tr": "Hâkimin kararı kesindir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "final-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "After months of discussion, the committee made its ____ decision on Friday.",
+          "options": [
+            "fatal",
+            "final",
+            "former",
+            "rural",
+            "floral"
+          ],
+          "answer": "final",
+          "explanationTr": "Aylar süren görüşmeden sonra 'nihai' karar verilir."
+        },
+        {
+          "key": "final-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The team scored in the ____ minute of the match, just before the whistle blew.",
+          "options": [
+            "formal",
+            "federal",
+            "final",
+            "fatal",
+            "initial"
+          ],
+          "answer": "final",
+          "explanationTr": "Düdükten hemen önceki dakika 'son' dakikadır. initial 'ilk' demektir."
+        },
+        {
+          "key": "final-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "This is only a draft; the ____ version of the report will be ready next week.",
+          "options": [
+            "final",
+            "false",
+            "fatal",
+            "former",
+            "initial"
+          ],
+          "answer": "final",
+          "explanationTr": "Taslaktan sonra raporun 'son' hâli hazırlanır."
+        }
+      ]
+    },
+    {
+      "key": "finally-adverb",
+      "lemma": "finally",
+      "pos": "adverb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "final-adjective",
+      "highlight": "fin",
+      "formationTr": "final (son) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sonunda, nihayet",
+        "son olarak"
+      ],
+      "examples": [
+        {
+          "en": "After three hours, the bus finally arrived.",
+          "tr": "Üç saat sonra otobüs nihayet geldi."
+        },
+        {
+          "en": "Finally, I would like to thank my family.",
+          "tr": "Son olarak aileme teşekkür etmek isterim."
+        }
+      ],
+      "questions": [
+        {
+          "key": "finally-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "He failed the driving test four times before he ____ passed it.",
+          "options": [
+            "fairly",
+            "finally",
+            "falsely",
+            "formerly",
+            "firstly"
+          ],
+          "answer": "finally",
+          "explanationTr": "Dört denemeden sonra 'nihayet' geçmiştir."
+        },
+        {
+          "key": "finally-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "After searching for years, the scientists ____ found the cause of the disease.",
+          "options": [
+            "fairly",
+            "finally",
+            "formerly",
+            "barely",
+            "falsely"
+          ],
+          "answer": "finally",
+          "explanationTr": "Yıllar süren aramadan sonra neden 'sonunda' bulunur."
+        },
+        {
+          "key": "finally-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The rain ____ stopped in the evening, and we were able to go out.",
+          "options": [
+            "formerly",
+            "annually",
+            "falsely",
+            "equally",
+            "finally"
+          ],
+          "answer": "finally",
+          "explanationTr": "Yağmur 'nihayet' durunca dışarı çıkılmıştır."
+        }
+      ]
+    },
+    {
+      "key": "define-verb",
+      "lemma": "define",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fin",
+      "formationTr": "de- (tamamen) + fin (sınır)",
+      "literalTr": "sınırını çizmek",
+      "meaningsTr": [
+        "tanımlamak",
+        "belirlemek"
+      ],
+      "examples": [
+        {
+          "en": "It is not easy to define happiness.",
+          "tr": "Mutluluğu tanımlamak kolay değildir."
+        },
+        {
+          "en": "The contract defines the duties of each worker.",
+          "tr": "Sözleşme her çalışanın görevlerini belirler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "define-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Psychologists find it hard to ____ intelligence, as it means different things to different people.",
+          "options": [
+            "delay",
+            "decline",
+            "define",
+            "deny",
+            "defeat"
+          ],
+          "answer": "define",
+          "explanationTr": "Herkes için ayrı anlam taşıyan bir kavramı 'tanımlamak' zordur."
+        },
+        {
+          "key": "define-verb-q2",
+          "type": "vocabulary",
+          "prompt": "In this dictionary, a desert is ____ as an area that receives very little rain.",
+          "options": [
+            "denied",
+            "declined",
+            "defined",
+            "delivered",
+            "defeated"
+          ],
+          "answer": "defined",
+          "explanationTr": "Sözlük çölü 'tanımlar'. 'be defined as': olarak tanımlanmak."
+        },
+        {
+          "key": "define-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The law clearly ____ the rights of tenants and landlords.",
+          "options": [
+            "delays",
+            "defeats",
+            "declines",
+            "descends",
+            "defines"
+          ],
+          "answer": "defines",
+          "explanationTr": "Yasa hakları açıkça 'belirler'."
+        }
+      ]
+    },
+    {
+      "key": "definition-noun",
+      "lemma": "definition",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "define-verb",
+      "highlight": "fin",
+      "formationTr": "define (tanımlamak) + -ition (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tanım"
+      ],
+      "examples": [
+        {
+          "en": "Look up the definition of the word.",
+          "tr": "Kelimenin tanımına bak."
+        },
+        {
+          "en": "There is no single definition of poverty.",
+          "tr": "Yoksulluğun tek bir tanımı yoktur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "definition-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Experts cannot agree on a single ____ of the term 'art'.",
+          "options": [
+            "demolition",
+            "addition",
+            "definition",
+            "ambition",
+            "competition"
+          ],
+          "answer": "definition",
+          "explanationTr": "Bir terimin 'tanımı' üzerinde anlaşılamıyor."
+        },
+        {
+          "key": "definition-noun-q2",
+          "type": "vocabulary",
+          "prompt": "By ____, a triangle has three sides.",
+          "options": [
+            "competition",
+            "definition",
+            "repetition",
+            "condition",
+            "tradition"
+          ],
+          "answer": "definition",
+          "explanationTr": "'by definition': tanımı gereği."
+        },
+        {
+          "key": "definition-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The dictionary gives a clear ____ of each word, followed by an example.",
+          "options": [
+            "recognition",
+            "ambition",
+            "exhibition",
+            "definition",
+            "condition"
+          ],
+          "answer": "definition",
+          "explanationTr": "Sözlük her kelimenin 'tanımını' verir."
+        }
+      ]
+    },
+    {
+      "key": "definite-adjective",
+      "lemma": "definite",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fin",
+      "formationTr": "define (sınırını çizmek) + -ite (sıfat yapar)",
+      "literalTr": "sınırı çizilmiş",
+      "meaningsTr": [
+        "kesin, belirli"
+      ],
+      "examples": [
+        {
+          "en": "We need a definite answer by Monday.",
+          "tr": "Pazartesiye kadar kesin bir yanıt gerekiyor."
+        },
+        {
+          "en": "There has been a definite improvement in her health.",
+          "tr": "Sağlığında belirgin bir iyileşme oldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "definite-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "He said he might come, but he would not give us a ____ answer.",
+          "options": [
+            "desperate",
+            "definite",
+            "delicate",
+            "deliberate",
+            "private"
+          ],
+          "answer": "definite",
+          "explanationTr": "'might' belirsizlik gösterir; 'kesin' yanıt vermemiştir."
+        },
+        {
+          "key": "definite-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "No ____ date has been set for the wedding; it may be in May or June.",
+          "options": [
+            "desperate",
+            "delicate",
+            "moderate",
+            "definite",
+            "infinite"
+          ],
+          "answer": "definite",
+          "explanationTr": "Mayıs mı haziran mı belli değilse 'kesin' tarih yoktur."
+        },
+        {
+          "key": "definite-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "There is a ____ link between smoking and lung cancer, proved by hundreds of studies.",
+          "options": [
+            "delicate",
+            "deliberate",
+            "definite",
+            "fortunate",
+            "desperate"
+          ],
+          "answer": "definite",
+          "explanationTr": "Yüzlerce çalışmayla kanıtlanan bağ 'kesin'dir."
+        }
+      ]
+    },
+    {
+      "key": "definitely-adverb",
+      "lemma": "definitely",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "definite-adjective",
+      "highlight": "fin",
+      "formationTr": "definite (kesin) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kesinlikle"
+      ],
+      "examples": [
+        {
+          "en": "I will definitely call you tomorrow.",
+          "tr": "Seni yarın kesinlikle arayacağım."
+        },
+        {
+          "en": "This is definitely the best film of the year.",
+          "tr": "Bu kesinlikle yılın en iyi filmi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "definitely-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "I am not sure about Ali, but Zeynep will ____ come, as she has already bought her ticket.",
+          "options": [
+            "delicately",
+            "definitely",
+            "separately",
+            "desperately",
+            "immediately"
+          ],
+          "answer": "definitely",
+          "explanationTr": "Biletini almış olan kişi 'kesinlikle' gelir."
+        },
+        {
+          "key": "definitely-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The painting is ____ not by Picasso; tests show it was made after his death.",
+          "options": [
+            "definitely",
+            "accidentally",
+            "delicately",
+            "privately",
+            "desperately"
+          ],
+          "answer": "definitely",
+          "explanationTr": "Ölümünden sonra yapılan tablo 'kesinlikle' onun değildir."
+        },
+        {
+          "key": "definitely-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "We have not ____ decided where to go, but Italy is the most likely choice.",
+          "options": [
+            "repeatedly",
+            "fortunately",
+            "delicately",
+            "definitely",
+            "desperately"
+          ],
+          "answer": "definitely",
+          "explanationTr": "'most likely' kararın 'kesin' olmadığını gösterir."
+        }
+      ]
+    },
+    {
+      "key": "indefinitely-adverb",
+      "lemma": "indefinitely",
+      "pos": "adverb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "definite-adjective",
+      "highlight": "fin",
+      "formationTr": "in- (değil) + definite (belirli) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "süresiz olarak"
+      ],
+      "examples": [
+        {
+          "en": "The match was postponed indefinitely.",
+          "tr": "Maç süresiz olarak ertelendi."
+        },
+        {
+          "en": "You cannot keep milk indefinitely.",
+          "tr": "Sütü sonsuza dek saklayamazsın."
+        }
+      ],
+      "questions": [
+        {
+          "key": "indefinitely-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The museum will remain closed ____, as nobody knows when the repairs will end.",
+          "options": [
+            "independently",
+            "indefinitely",
+            "immediately",
+            "intelligently",
+            "incorrectly"
+          ],
+          "answer": "indefinitely",
+          "explanationTr": "Bitiş tarihi belli değilse müze 'süresiz' kapalıdır."
+        },
+        {
+          "key": "indefinitely-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "Honey can be stored almost ____ because bacteria cannot grow in it.",
+          "options": [
+            "indefinitely",
+            "incorrectly",
+            "unfortunately",
+            "inefficiently",
+            "independently"
+          ],
+          "answer": "indefinitely",
+          "explanationTr": "Bozulmayan bal neredeyse 'süresiz' saklanır."
+        },
+        {
+          "key": "indefinitely-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The strike may continue ____ if the two sides refuse to talk.",
+          "options": [
+            "inaccurately",
+            "separately",
+            "intelligently",
+            "previously",
+            "indefinitely"
+          ],
+          "answer": "indefinitely",
+          "explanationTr": "Görüşme olmazsa grev 'süresiz' sürebilir."
+        }
+      ]
+    },
+    {
+      "key": "infinite-adjective",
+      "lemma": "infinite",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "fin",
+      "formationTr": "in- (değil) + finite (sınırlı)",
+      "literalTr": "sınırı olmayan",
+      "meaningsTr": [
+        "sonsuz, sınırsız"
+      ],
+      "examples": [
+        {
+          "en": "Is the universe infinite?",
+          "tr": "Evren sonsuz mudur?"
+        },
+        {
+          "en": "A good teacher needs infinite patience.",
+          "tr": "İyi bir öğretmenin sonsuz sabrı olmalıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "infinite-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The earth's resources are not ____, so we must use them carefully.",
+          "options": [
+            "infinite",
+            "definite",
+            "inactive",
+            "innocent",
+            "intimate"
+          ],
+          "answer": "infinite",
+          "explanationTr": "Dikkatli kullanmak gerekiyorsa kaynaklar 'sınırsız' değildir. definite 'kesin' demektir."
+        },
+        {
+          "key": "infinite-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "With thirty colours to choose from, the number of possible designs seems almost ____.",
+          "options": [
+            "infinite",
+            "intimate",
+            "absolute",
+            "definite",
+            "immediate"
+          ],
+          "answer": "infinite",
+          "explanationTr": "Otuz renkle olası desen sayısı neredeyse 'sonsuz'dur."
+        },
+        {
+          "key": "infinite-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "In mathematics, the set of whole numbers is ____: you can always add one more.",
+          "options": [
+            "accurate",
+            "intimate",
+            "inadequate",
+            "infinite",
+            "definite"
+          ],
+          "answer": "infinite",
+          "explanationTr": "Hep bir ekleyebiliyorsan küme 'sonsuz'dur."
+        }
+      ]
+    },
+    {
+      "key": "confine-verb",
+      "lemma": "confine",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fin",
+      "formationTr": "con- (birlikte) + fin (sınır)",
+      "literalTr": "sınırlar içine almak",
+      "meaningsTr": [
+        "sınırlamak",
+        "kapatmak, hapsetmek"
+      ],
+      "examples": [
+        {
+          "en": "Please confine your questions to today's topic.",
+          "tr": "Lütfen sorularınızı bugünkü konuyla sınırlayın."
+        },
+        {
+          "en": "The illness confined him to bed for a month.",
+          "tr": "Hastalık onu bir ay yatağa bağladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "confine-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The disease is no longer ____ to tropical countries and is now seen in Europe.",
+          "options": [
+            "confused",
+            "confined",
+            "convinced",
+            "confirmed",
+            "consulted"
+          ],
+          "answer": "confined",
+          "explanationTr": "Avrupa'da da görüldüğüne göre tropik ülkelerle 'sınırlı' değildir."
+        },
+        {
+          "key": "confine-verb-q2",
+          "type": "preposition",
+          "prompt": "During the epidemic, people were confined ____ their homes for weeks.",
+          "options": [
+            "with",
+            "to",
+            "by",
+            "for",
+            "of"
+          ],
+          "answer": "to",
+          "explanationTr": "'be confined to somewhere': bir yere kapanmak. Bu fiil to ile kullanılır."
+        },
+        {
+          "key": "confine-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Firefighters managed to ____ the fire to one floor of the building.",
+          "options": [
+            "confirm",
+            "confine",
+            "convince",
+            "confess",
+            "confuse"
+          ],
+          "answer": "confine",
+          "explanationTr": "İtfaiye yangını tek katla 'sınırlamıştır'."
+        }
+      ]
+    },
+    {
+      "key": "refine-verb",
+      "lemma": "refine",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "fin",
+      "formationTr": "re- (yeniden) + fine (ince, saf)",
+      "literalTr": "yeniden inceltmek",
+      "meaningsTr": [
+        "arıtmak, rafine etmek",
+        "geliştirmek, inceltmek"
+      ],
+      "examples": [
+        {
+          "en": "Oil is refined before it is used in cars.",
+          "tr": "Petrol, arabalarda kullanılmadan önce rafine edilir."
+        },
+        {
+          "en": "The team refined the design after the first tests.",
+          "tr": "Ekip ilk testlerden sonra tasarımı geliştirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "refine-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Crude oil must be ____ before it can be used as fuel.",
+          "options": [
+            "revealed",
+            "relaxed",
+            "refused",
+            "refunded",
+            "refined"
+          ],
+          "answer": "refined",
+          "explanationTr": "Ham petrol yakıt olmadan önce 'arıtılır'."
+        },
+        {
+          "key": "refine-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The engineers have ____ the method over the years, and it now gives far more accurate results.",
+          "options": [
+            "refined",
+            "refunded",
+            "regretted",
+            "resisted",
+            "refused"
+          ],
+          "answer": "refined",
+          "explanationTr": "Daha doğru sonuç veren yöntem yıllar içinde 'geliştirilmiştir'."
+        },
+        {
+          "key": "refine-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Sugar is ____ to remove its natural brown colour.",
+          "options": [
+            "refined",
+            "refunded",
+            "reminded",
+            "refused",
+            "rescued"
+          ],
+          "answer": "refined",
+          "explanationTr": "Doğal rengi gidermek için şeker 'rafine edilir'."
+        }
+      ]
+    },
+    {
+      "key": "finance-noun",
+      "lemma": "finance",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "fin",
+      "formationTr": "fin (son, ödemeyi bitirme) + -ance (isim yapar)",
+      "literalTr": "borcu sona erdirme",
+      "meaningsTr": [
+        "maliye, finans",
+        "(çoğul) mali durum"
+      ],
+      "examples": [
+        {
+          "en": "She studied finance at university.",
+          "tr": "Üniversitede finans okudu."
+        },
+        {
+          "en": "The club's finances are in bad shape.",
+          "tr": "Kulübün mali durumu kötü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "finance-noun-q1",
+          "type": "vocabulary",
+          "prompt": "He works in ____, advising companies on how to manage their money.",
+          "options": [
+            "finance",
+            "fragrance",
+            "substance",
+            "entrance",
+            "distance"
+          ],
+          "answer": "finance",
+          "explanationTr": "Para yönetimi 'finans' alanıdır."
+        },
+        {
+          "key": "finance-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The new minister of ____ promised to cut taxes and reduce the national debt.",
+          "options": [
+            "instance",
+            "finance",
+            "distance",
+            "insurance",
+            "appearance"
+          ],
+          "answer": "finance",
+          "explanationTr": "Vergi ve borç 'maliye' bakanının işidir."
+        },
+        {
+          "key": "finance-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The city's ____ improved after it sold several public buildings.",
+          "options": [
+            "entrances",
+            "instances",
+            "substances",
+            "finances",
+            "distances"
+          ],
+          "answer": "finances",
+          "explanationTr": "Bina satışı şehrin 'mali durumunu' düzeltmiştir."
+        }
+      ]
+    },
+    {
+      "key": "financial-adjective",
+      "lemma": "financial",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "finance-noun",
+      "highlight": "fin",
+      "formationTr": "finance (finans) + -ial (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "mali, parasal"
+      ],
+      "examples": [
+        {
+          "en": "The company is in serious financial trouble.",
+          "tr": "Şirketin ciddi mali sıkıntısı var."
+        },
+        {
+          "en": "London is an important financial centre.",
+          "tr": "Londra önemli bir finans merkezidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "financial-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "He had to leave university for ____ reasons, as his family could no longer pay the fees.",
+          "options": [
+            "financial",
+            "initial",
+            "beneficial",
+            "official",
+            "artificial"
+          ],
+          "answer": "financial",
+          "explanationTr": "Harç ödenemiyorsa neden 'mali'dir."
+        },
+        {
+          "key": "financial-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The government offers ____ support to families with low incomes.",
+          "options": [
+            "financial",
+            "racial",
+            "artificial",
+            "commercial",
+            "superficial"
+          ],
+          "answer": "financial",
+          "explanationTr": "Düşük gelirliye 'parasal' destek verilir."
+        },
+        {
+          "key": "financial-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The bank collapsed during the ____ crisis of 2008.",
+          "options": [
+            "beneficial",
+            "facial",
+            "financial",
+            "initial",
+            "artificial"
+          ],
+          "answer": "financial",
+          "explanationTr": "Bankaları batıran kriz 'mali' krizdir."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,913 @@
+{
+  "key": "lect",
+  "form": "lect / leg / lig",
+  "meaningTr": "seçmek, toplamak",
+  "origin": "Latince legere (lect-): seçmek, toplamak, okumak",
+  "order": 33,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "electric",
+      "reasonTr": "Yunanca elektron (kehribar) kelimesinden gelir; kehribar sürtülünce elektriklenir."
+    },
+    {
+      "word": "delegate",
+      "reasonTr": "Latince legare (görevle göndermek) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "select-verb",
+      "lemma": "select",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "lect",
+      "formationTr": "se- (ayrı) + lect (seçmek)",
+      "literalTr": "ayırıp seçmek",
+      "meaningsTr": [
+        "seçmek"
+      ],
+      "examples": [
+        {
+          "en": "Ten students were selected for the exchange programme.",
+          "tr": "Değişim programı için on öğrenci seçildi."
+        },
+        {
+          "en": "Select the correct answer.",
+          "tr": "Doğru yanıtı seçin."
+        }
+      ],
+      "questions": [
+        {
+          "key": "select-verb-q1",
+          "type": "vocabulary",
+          "prompt": "From over two hundred applicants, the company ____ only three for interview.",
+          "options": [
+            "reflected",
+            "neglected",
+            "collapsed",
+            "selected",
+            "suspected"
+          ],
+          "answer": "selected",
+          "explanationTr": "İki yüz başvurudan üçü 'seçilmiştir'."
+        },
+        {
+          "key": "select-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Farmers ____ the strongest plants and use their seeds the following year.",
+          "options": [
+            "reject",
+            "select",
+            "infect",
+            "reflect",
+            "neglect"
+          ],
+          "answer": "select",
+          "explanationTr": "Tohumu kullanılacak en güçlü bitkiler 'seçilir'."
+        },
+        {
+          "key": "select-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The members of the jury are ____ at random from a list of citizens.",
+          "options": [
+            "reflected",
+            "infected",
+            "predicted",
+            "neglected",
+            "selected"
+          ],
+          "answer": "selected",
+          "explanationTr": "Jüri üyeleri rastgele 'seçilir'."
+        }
+      ]
+    },
+    {
+      "key": "selection-noun",
+      "lemma": "selection",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "select-verb",
+      "highlight": "lect",
+      "formationTr": "select (seçmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "seçim, seçme",
+        "(satışta) çeşit"
+      ],
+      "examples": [
+        {
+          "en": "The selection of the new director took months.",
+          "tr": "Yeni müdürün seçimi aylar sürdü."
+        },
+        {
+          "en": "The shop has a wide selection of cheeses.",
+          "tr": "Dükkânda çok çeşitli peynir var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "selection-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ process is tough: only one candidate in fifty is accepted.",
+          "options": [
+            "objection",
+            "infection",
+            "direction",
+            "selection",
+            "reflection"
+          ],
+          "answer": "selection",
+          "explanationTr": "Elli adaydan birini alan süreç 'seçme' sürecidir."
+        },
+        {
+          "key": "selection-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The library has an excellent ____ of books on local history.",
+          "options": [
+            "election",
+            "infection",
+            "reflection",
+            "selection",
+            "rejection"
+          ],
+          "answer": "selection",
+          "explanationTr": "'a selection of': çeşitli, bir seçki."
+        },
+        {
+          "key": "selection-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Darwin explained evolution by natural ____.",
+          "options": [
+            "correction",
+            "connection",
+            "protection",
+            "reflection",
+            "selection"
+          ],
+          "answer": "selection",
+          "explanationTr": "'natural selection': doğal seçilim."
+        }
+      ]
+    },
+    {
+      "key": "elect-verb",
+      "lemma": "elect",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "lect",
+      "formationTr": "e- (dışarı) + lect (seçmek)",
+      "literalTr": "içinden seçip çıkarmak",
+      "meaningsTr": [
+        "(oyla) seçmek"
+      ],
+      "examples": [
+        {
+          "en": "They elected a new president last month.",
+          "tr": "Geçen ay yeni bir başkan seçtiler."
+        },
+        {
+          "en": "She was elected to parliament at the age of thirty.",
+          "tr": "Otuz yaşında milletvekili seçildi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "elect-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The club members ____ a new chairman every two years by secret vote.",
+          "options": [
+            "expect",
+            "exhibit",
+            "elect",
+            "eject",
+            "erect"
+          ],
+          "answer": "elect",
+          "explanationTr": "Gizli oyla başkan 'seçilir'."
+        },
+        {
+          "key": "elect-verb-q2",
+          "type": "vocabulary",
+          "prompt": "In 1960, Kennedy was ____ president of the United States.",
+          "options": [
+            "erected",
+            "ejected",
+            "expected",
+            "elected",
+            "examined"
+          ],
+          "answer": "elected",
+          "explanationTr": "Kennedy başkan 'seçilmiştir'."
+        },
+        {
+          "key": "elect-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The mayor is ____ directly by the people who live in the city.",
+          "options": [
+            "ejected",
+            "erected",
+            "erased",
+            "elected",
+            "evolved"
+          ],
+          "answer": "elected",
+          "explanationTr": "Belediye başkanını halk 'seçer'."
+        }
+      ]
+    },
+    {
+      "key": "election-noun",
+      "lemma": "election",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "elect-verb",
+      "highlight": "lect",
+      "formationTr": "elect (oyla seçmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "seçim"
+      ],
+      "examples": [
+        {
+          "en": "The party lost the election.",
+          "tr": "Parti seçimi kaybetti."
+        },
+        {
+          "en": "Elections are held every five years.",
+          "tr": "Seçimler beş yılda bir yapılır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "election-noun-q1",
+          "type": "vocabulary",
+          "prompt": "More than eighty per cent of citizens voted in the last ____.",
+          "options": [
+            "reflection",
+            "selection",
+            "collection",
+            "election",
+            "erection"
+          ],
+          "answer": "election",
+          "explanationTr": "Yurttaşların oy verdiği şey 'seçim'dir."
+        },
+        {
+          "key": "election-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The prime minister called an early ____ in the hope of winning more seats.",
+          "options": [
+            "infection",
+            "collection",
+            "election",
+            "edition",
+            "emotion"
+          ],
+          "answer": "election",
+          "explanationTr": "'call an early election': erken seçim ilan etmek."
+        },
+        {
+          "key": "election-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Local ____ will be held in March to choose new mayors.",
+          "options": [
+            "reflections",
+            "elections",
+            "collections",
+            "selections",
+            "emotions"
+          ],
+          "answer": "elections",
+          "explanationTr": "Belediye başkanı yerel 'seçimle' belirlenir."
+        }
+      ]
+    },
+    {
+      "key": "collect-verb",
+      "lemma": "collect",
+      "pos": "verb",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "lect",
+      "formationTr": "col- (birlikte) + lect (toplamak)",
+      "literalTr": "bir araya toplamak",
+      "meaningsTr": [
+        "toplamak",
+        "gidip almak"
+      ],
+      "examples": [
+        {
+          "en": "Researchers collected data from five countries.",
+          "tr": "Araştırmacılar beş ülkeden veri topladı."
+        },
+        {
+          "en": "I have to collect my son from school.",
+          "tr": "Oğlumu okuldan almam gerekiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "collect-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Volunteers ____ clothes and blankets for the victims of the earthquake.",
+          "options": [
+            "connected",
+            "corrected",
+            "collapsed",
+            "competed",
+            "collected"
+          ],
+          "answer": "collected",
+          "explanationTr": "Depremzedeler için giysi 'toplanır'."
+        },
+        {
+          "key": "collect-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The scientists ____ samples of water from the river and tested them in the laboratory.",
+          "options": [
+            "corrected",
+            "convinced",
+            "collected",
+            "collapsed",
+            "connected"
+          ],
+          "answer": "collected",
+          "explanationTr": "Test edilecek örnekler nehirden 'toplanmıştır'."
+        },
+        {
+          "key": "collect-verb-q3",
+          "type": "vocabulary",
+          "prompt": "As a child, he used to ____ stamps from all over the world.",
+          "options": [
+            "collapse",
+            "conduct",
+            "correct",
+            "collect",
+            "connect"
+          ],
+          "answer": "collect",
+          "explanationTr": "Pul 'biriktirilir, toplanır'."
+        }
+      ]
+    },
+    {
+      "key": "collection-noun",
+      "lemma": "collection",
+      "pos": "noun",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "collect-verb",
+      "highlight": "lect",
+      "formationTr": "collect (toplamak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "koleksiyon",
+        "toplama"
+      ],
+      "examples": [
+        {
+          "en": "The museum has a fine collection of old maps.",
+          "tr": "Müzenin güzel bir eski harita koleksiyonu var."
+        },
+        {
+          "en": "Rubbish collection takes place on Mondays.",
+          "tr": "Çöp toplama pazartesi günleri yapılır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "collection-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The millionaire gave his entire ____ of modern paintings to the national gallery.",
+          "options": [
+            "collision",
+            "condition",
+            "collection",
+            "connection",
+            "correction"
+          ],
+          "answer": "collection",
+          "explanationTr": "Galeriye tablo 'koleksiyonu' bağışlanmıştır."
+        },
+        {
+          "key": "collection-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ of data took two years, but analysing it took only a month.",
+          "options": [
+            "correction",
+            "corruption",
+            "collision",
+            "collection",
+            "connection"
+          ],
+          "answer": "collection",
+          "explanationTr": "Çözümlemeden önce veri 'toplama' gelir."
+        },
+        {
+          "key": "collection-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The poet's first ____ of poems was published when she was only nineteen.",
+          "options": [
+            "construction",
+            "collision",
+            "collection",
+            "connection",
+            "correction"
+          ],
+          "answer": "collection",
+          "explanationTr": "'a collection of poems': şiir derlemesi, kitabı."
+        }
+      ]
+    },
+    {
+      "key": "neglect-verb",
+      "lemma": "neglect",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "lect",
+      "formationTr": "neg- (değil) + lect (toplamak, seçmek)",
+      "literalTr": "toplamadan bırakmak",
+      "meaningsTr": [
+        "ihmal etmek"
+      ],
+      "examples": [
+        {
+          "en": "He neglected his health for years.",
+          "tr": "Sağlığını yıllarca ihmal etti."
+        },
+        {
+          "en": "The old house has been neglected.",
+          "tr": "Eski ev bakımsız bırakılmış."
+        }
+      ],
+      "questions": [
+        {
+          "key": "neglect-verb-q1",
+          "type": "vocabulary",
+          "prompt": "She was so busy with her career that she began to ____ her children.",
+          "options": [
+            "expect",
+            "protect",
+            "select",
+            "neglect",
+            "respect"
+          ],
+          "answer": "neglect",
+          "explanationTr": "İşe dalıp çocuklarını 'ihmal etmeye' başlamıştır."
+        },
+        {
+          "key": "neglect-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The garden had been ____ for years and was full of weeds.",
+          "options": [
+            "inspected",
+            "protected",
+            "neglected",
+            "respected",
+            "selected"
+          ],
+          "answer": "neglected",
+          "explanationTr": "Otlarla dolan bahçe 'bakımsız bırakılmıştır'."
+        },
+        {
+          "key": "neglect-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Do not ____ to lock the door when you leave the laboratory.",
+          "options": [
+            "protect",
+            "reflect",
+            "expect",
+            "select",
+            "neglect"
+          ],
+          "answer": "neglect",
+          "explanationTr": "'neglect to do something': yapmayı ihmal etmek."
+        }
+      ]
+    },
+    {
+      "key": "negligence-noun",
+      "lemma": "negligence",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "neglect-verb",
+      "highlight": "lig",
+      "formationTr": "neg- (değil) + lig (toplamak) + -ence (isim yapar)",
+      "literalTr": "özen göstermeme",
+      "meaningsTr": [
+        "ihmal, dikkatsizlik"
+      ],
+      "examples": [
+        {
+          "en": "The accident was caused by the driver's negligence.",
+          "tr": "Kazaya sürücünün ihmali yol açtı."
+        },
+        {
+          "en": "The hospital was accused of negligence.",
+          "tr": "Hastane ihmalle suçlandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "negligence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The patient's family sued the doctor for ____ after he gave her the wrong drug.",
+          "options": [
+            "innocence",
+            "diligence",
+            "preference",
+            "intelligence",
+            "negligence"
+          ],
+          "answer": "negligence",
+          "explanationTr": "Yanlış ilaç vermek 'ihmal'dir. diligence 'çalışkanlık' demektir."
+        },
+        {
+          "key": "negligence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The report blamed the fire on ____: nobody had checked the wiring for ten years.",
+          "options": [
+            "diligence",
+            "evidence",
+            "negligence",
+            "presence",
+            "confidence"
+          ],
+          "answer": "negligence",
+          "explanationTr": "On yıl kontrol etmemek 'ihmal'dir."
+        },
+        {
+          "key": "negligence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Through sheer ____, he left the medicine where the children could reach it.",
+          "options": [
+            "intelligence",
+            "patience",
+            "obedience",
+            "negligence",
+            "diligence"
+          ],
+          "answer": "negligence",
+          "explanationTr": "İlacı çocukların erişeceği yerde bırakmak 'dikkatsizlik'tir."
+        }
+      ]
+    },
+    {
+      "key": "negligible-adjective",
+      "lemma": "negligible",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "lig",
+      "formationTr": "neg- (değil) + lig (toplamak) + -ible (-ebilir)",
+      "literalTr": "toplamaya değmez",
+      "meaningsTr": [
+        "önemsenmeyecek kadar az"
+      ],
+      "examples": [
+        {
+          "en": "The difference in price is negligible.",
+          "tr": "Fiyat farkı önemsenmeyecek kadar az."
+        },
+        {
+          "en": "The drug had a negligible effect on the disease.",
+          "tr": "İlacın hastalık üzerinde yok denecek kadar az etkisi oldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "negligible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The damage was ____, and the ship was able to continue its journey at once.",
+          "options": [
+            "terrible",
+            "considerable",
+            "remarkable",
+            "negligible",
+            "horrible"
+          ],
+          "answer": "negligible",
+          "explanationTr": "Hemen yola devam edildiyse hasar 'önemsiz'dir."
+        },
+        {
+          "key": "negligible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The two methods cost almost the same, so the difference is ____.",
+          "options": [
+            "considerable",
+            "enormous",
+            "negligible",
+            "remarkable",
+            "eligible"
+          ],
+          "answer": "negligible",
+          "explanationTr": "Maliyet neredeyse aynıysa fark 'yok denecek kadar az'dır."
+        },
+        {
+          "key": "negligible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Compared with that of large factories, the pollution caused by bicycles is ____.",
+          "options": [
+            "considerable",
+            "substantial",
+            "incredible",
+            "terrible",
+            "negligible"
+          ],
+          "answer": "negligible",
+          "explanationTr": "Bisikletin kirliliği 'önemsenmeyecek kadar az'dır."
+        }
+      ]
+    },
+    {
+      "key": "eligible-adjective",
+      "lemma": "eligible",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "lig",
+      "formationTr": "e- (dışarı) + lig (seçmek) + -ible (-ebilir)",
+      "literalTr": "seçilebilir",
+      "meaningsTr": [
+        "uygun, hak sahibi"
+      ],
+      "examples": [
+        {
+          "en": "You are eligible for a free ticket.",
+          "tr": "Ücretsiz bilet almaya hakkın var."
+        },
+        {
+          "en": "Only citizens are eligible to vote.",
+          "tr": "Yalnızca vatandaşlar oy kullanabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "eligible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Students whose families earn very little are ____ for a scholarship.",
+          "options": [
+            "credible",
+            "eligible",
+            "horrible",
+            "edible",
+            "flexible"
+          ],
+          "answer": "eligible",
+          "explanationTr": "Ailesi az kazanan öğrenci bursa 'hak kazanır'."
+        },
+        {
+          "key": "eligible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "You must be at least eighteen to be ____ to vote in this country.",
+          "options": [
+            "negligible",
+            "flexible",
+            "visible",
+            "edible",
+            "eligible"
+          ],
+          "answer": "eligible",
+          "explanationTr": "Oy vermeye 'hak sahibi' olmak için yaş sınırı vardır."
+        },
+        {
+          "key": "eligible-adjective-q3",
+          "type": "preposition",
+          "prompt": "Workers are eligible ____ paid holiday after six months in the job.",
+          "options": [
+            "with",
+            "from",
+            "at",
+            "of",
+            "for"
+          ],
+          "answer": "for",
+          "explanationTr": "'eligible for something': bir şeye hak kazanmış. Bu sıfat for ile kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "intelligent-adjective",
+      "lemma": "intelligent",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "lig",
+      "formationTr": "intel- (arasından) + lig (seçmek) + -ent (sıfat yapar)",
+      "literalTr": "aradan seçip ayırabilen",
+      "meaningsTr": [
+        "zeki"
+      ],
+      "examples": [
+        {
+          "en": "Dolphins are highly intelligent animals.",
+          "tr": "Yunuslar çok zeki hayvanlardır."
+        },
+        {
+          "en": "She asked several intelligent questions.",
+          "tr": "Birkaç zekice soru sordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "intelligent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Crows are surprisingly ____: they can use tools and solve simple puzzles.",
+          "options": [
+            "innocent",
+            "independent",
+            "intelligent",
+            "indifferent",
+            "insufficient"
+          ],
+          "answer": "intelligent",
+          "explanationTr": "Alet kullanıp bulmaca çözen karga 'zeki'dir."
+        },
+        {
+          "key": "intelligent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "He was the most ____ student in the class and finished university at sixteen.",
+          "options": [
+            "insufficient",
+            "indifferent",
+            "intelligent",
+            "evident",
+            "convenient"
+          ],
+          "answer": "intelligent",
+          "explanationTr": "On altı yaşında üniversite bitiren öğrenci 'zeki'dir."
+        },
+        {
+          "key": "intelligent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Some scientists believe there may be ____ life on other planets.",
+          "options": [
+            "inconsistent",
+            "inconvenient",
+            "negligent",
+            "insufficient",
+            "intelligent"
+          ],
+          "answer": "intelligent",
+          "explanationTr": "'intelligent life': akıllı yaşam."
+        }
+      ]
+    },
+    {
+      "key": "intelligence-noun",
+      "lemma": "intelligence",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "intelligent-adjective",
+      "highlight": "lig",
+      "formationTr": "intelligent (zeki) + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "zekâ",
+        "istihbarat"
+      ],
+      "examples": [
+        {
+          "en": "The test measures intelligence.",
+          "tr": "Test zekâyı ölçer."
+        },
+        {
+          "en": "Artificial intelligence is changing the way we work.",
+          "tr": "Yapay zekâ çalışma biçimimizi değiştiriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "intelligence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The child showed remarkable ____ and learned to read at the age of three.",
+          "options": [
+            "intelligence",
+            "negligence",
+            "innocence",
+            "insistence",
+            "inconvenience"
+          ],
+          "answer": "intelligence",
+          "explanationTr": "Üç yaşında okumak 'zekâ' göstergesidir."
+        },
+        {
+          "key": "intelligence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Artificial ____ allows computers to recognise faces and translate texts.",
+          "options": [
+            "existence",
+            "experience",
+            "independence",
+            "innocence",
+            "intelligence"
+          ],
+          "answer": "intelligence",
+          "explanationTr": "'artificial intelligence': yapay zekâ."
+        },
+        {
+          "key": "intelligence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "According to secret ____ reports, the enemy was preparing an attack.",
+          "options": [
+            "negligence",
+            "indifference",
+            "existence",
+            "intelligence",
+            "influence"
+          ],
+          "answer": "intelligence",
+          "explanationTr": "Düşmanla ilgili gizli bilgi 'istihbarat'tır."
+        }
+      ]
+    },
+    {
+      "key": "intellectual-adjective",
+      "lemma": "intellectual",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "lect",
+      "formationTr": "intel- (arasından) + lect (seçmek) + -ual (sıfat yapar)",
+      "literalTr": "ayırt etmeyle ilgili",
+      "meaningsTr": [
+        "zihinsel, düşünsel"
+      ],
+      "examples": [
+        {
+          "en": "Chess is an intellectual activity.",
+          "tr": "Satranç zihinsel bir etkinliktir."
+        },
+        {
+          "en": "Reading supports a child's intellectual development.",
+          "tr": "Okumak çocuğun zihinsel gelişimini destekler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "intellectual-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Vitamin deficiency in early childhood may slow both physical and ____ development.",
+          "options": [
+            "international",
+            "initial",
+            "industrial",
+            "intellectual",
+            "informal"
+          ],
+          "answer": "intellectual",
+          "explanationTr": "Bedensel gelişimin yanında 'zihinsel' gelişim gelir."
+        },
+        {
+          "key": "intellectual-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The university offers an ____ environment where new ideas are discussed freely.",
+          "options": [
+            "industrial",
+            "initial",
+            "agricultural",
+            "annual",
+            "intellectual"
+          ],
+          "answer": "intellectual",
+          "explanationTr": "Fikirlerin tartışıldığı ortam 'düşünsel' bir ortamdır."
+        },
+        {
+          "key": "intellectual-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Copying another person's design without permission violates ____ property rights.",
+          "options": [
+            "industrious",
+            "eventual",
+            "initial",
+            "agricultural",
+            "intellectual"
+          ],
+          "answer": "intellectual",
+          "explanationTr": "'intellectual property': fikri mülkiyet."
+        }
+      ]
+    }
+  ]
+}

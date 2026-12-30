@@ -1,0 +1,914 @@
+{
+  "key": "sens",
+  "form": "sens / sent",
+  "meaningTr": "hissetmek, düşünmek",
+  "origin": "Latince sentire (sens-): hissetmek, düşünmek",
+  "order": 36,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "absent",
+      "reasonTr": "Latince abesse (uzakta olmak) fiilinden gelir."
+    },
+    {
+      "word": "present",
+      "reasonTr": "Latince praeesse (önünde bulunmak) fiilinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "sense-noun",
+      "lemma": "sense",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sens",
+      "formationTr": "sens (hissetmek)",
+      "literalTr": "hissetme",
+      "meaningsTr": [
+        "duyu",
+        "duygu, his",
+        "anlam"
+      ],
+      "examples": [
+        {
+          "en": "Dogs have a strong sense of smell.",
+          "tr": "Köpeklerin güçlü bir koku duyusu vardır."
+        },
+        {
+          "en": "This sentence does not make sense.",
+          "tr": "Bu cümle bir anlam ifade etmiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sense-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Bats have poor eyesight but an excellent ____ of hearing.",
+          "options": [
+            "sense",
+            "sentence",
+            "science",
+            "source",
+            "scene"
+          ],
+          "answer": "sense",
+          "explanationTr": "'sense of hearing': işitme duyusu."
+        },
+        {
+          "key": "sense-noun-q2",
+          "type": "vocabulary",
+          "prompt": "He felt a deep ____ of relief when he heard that his son was safe.",
+          "options": [
+            "series",
+            "sentence",
+            "scene",
+            "sense",
+            "science"
+          ],
+          "answer": "sense",
+          "explanationTr": "'a sense of relief': rahatlama duygusu."
+        },
+        {
+          "key": "sense-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The instructions were so badly translated that they made no ____ at all.",
+          "options": [
+            "scene",
+            "science",
+            "sense",
+            "sign",
+            "sentence"
+          ],
+          "answer": "sense",
+          "explanationTr": "'make no sense': anlamsız olmak."
+        }
+      ]
+    },
+    {
+      "key": "sensitive-adjective",
+      "lemma": "sensitive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "sense-noun",
+      "highlight": "sens",
+      "formationTr": "sense (his) + -itive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "duyarlı, hassas"
+      ],
+      "examples": [
+        {
+          "en": "My skin is sensitive to the sun.",
+          "tr": "Cildim güneşe karşı hassastır."
+        },
+        {
+          "en": "She is very sensitive about her weight.",
+          "tr": "Kilosu konusunda çok hassastır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sensitive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Babies' skin is very ____ and burns easily in the sun.",
+          "options": [
+            "sentimental",
+            "severe",
+            "sensible",
+            "selective",
+            "sensitive"
+          ],
+          "answer": "sensitive",
+          "explanationTr": "Kolay yanan cilt 'hassas'tır. sensible 'mantıklı' demektir."
+        },
+        {
+          "key": "sensitive-adjective-q2",
+          "type": "preposition",
+          "prompt": "Some plants are extremely sensitive ____ changes in temperature.",
+          "options": [
+            "at",
+            "of",
+            "with",
+            "to",
+            "by"
+          ],
+          "answer": "to",
+          "explanationTr": "'sensitive to something': bir şeye duyarlı. Bu anlamda to ile kullanılır."
+        },
+        {
+          "key": "sensitive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "This ____ instrument can measure even the smallest movement of the ground.",
+          "options": [
+            "sincere",
+            "sentimental",
+            "selfish",
+            "sensible",
+            "sensitive"
+          ],
+          "answer": "sensitive",
+          "explanationTr": "En küçük hareketi ölçen alet 'hassas'tır."
+        }
+      ]
+    },
+    {
+      "key": "sensitivity-noun",
+      "lemma": "sensitivity",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "sensitive-adjective",
+      "highlight": "sens",
+      "formationTr": "sensitive (duyarlı) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "duyarlılık, hassasiyet"
+      ],
+      "examples": [
+        {
+          "en": "The nurse treated him with great sensitivity.",
+          "tr": "Hemşire ona büyük bir duyarlılıkla davrandı."
+        },
+        {
+          "en": "Sensitivity to light is a common symptom.",
+          "tr": "Işığa karşı hassasiyet yaygın bir belirtidir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sensitivity-noun-q1",
+          "type": "vocabulary",
+          "prompt": "People with this disease show increased ____ to light and prefer dark rooms.",
+          "options": [
+            "simplicity",
+            "sincerity",
+            "sensitivity",
+            "similarity",
+            "security"
+          ],
+          "answer": "sensitivity",
+          "explanationTr": "Karanlığı yeğleyen kişinin ışığa 'hassasiyeti' vardır."
+        },
+        {
+          "key": "sensitivity-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The subject of death should be handled with ____ when talking to children.",
+          "options": [
+            "captivity",
+            "similarity",
+            "electricity",
+            "sensitivity",
+            "publicity"
+          ],
+          "answer": "sensitivity",
+          "explanationTr": "Ölüm konusu 'duyarlılıkla' ele alınmalıdır."
+        },
+        {
+          "key": "sensitivity-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ of the new camera allows it to take clear pictures in almost total darkness.",
+          "options": [
+            "sensitivity",
+            "sincerity",
+            "scarcity",
+            "hostility",
+            "similarity"
+          ],
+          "answer": "sensitivity",
+          "explanationTr": "Karanlıkta çeken kameranın 'duyarlılığı' yüksektir."
+        }
+      ]
+    },
+    {
+      "key": "insensitive-adjective",
+      "lemma": "insensitive",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "sensitive-adjective",
+      "highlight": "sens",
+      "formationTr": "in- (değil) + sensitive (duyarlı)",
+      "literalTr": null,
+      "meaningsTr": [
+        "duyarsız, düşüncesiz"
+      ],
+      "examples": [
+        {
+          "en": "It was insensitive to joke about the accident.",
+          "tr": "Kaza hakkında şaka yapmak düşüncesizlikti."
+        },
+        {
+          "en": "He is insensitive to other people's feelings.",
+          "tr": "Başkalarının duygularına karşı duyarsızdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "insensitive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "His ____ remarks about her illness made her cry.",
+          "options": [
+            "inexpensive",
+            "instructive",
+            "insensitive",
+            "inclusive",
+            "inventive"
+          ],
+          "answer": "insensitive",
+          "explanationTr": "Ağlatan sözler 'düşüncesiz' sözlerdir."
+        },
+        {
+          "key": "insensitive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The mayor was criticised for his ____ response to the families of the victims.",
+          "options": [
+            "impressive",
+            "insensitive",
+            "inexpensive",
+            "intensive",
+            "inclusive"
+          ],
+          "answer": "insensitive",
+          "explanationTr": "Kurban ailelerine verilen yanıt 'duyarsız' olduğu için eleştirilmiştir."
+        },
+        {
+          "key": "insensitive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "It would be ____ to ask her about money so soon after her husband's death.",
+          "options": [
+            "insensitive",
+            "inexpensive",
+            "intensive",
+            "inventive",
+            "impressive"
+          ],
+          "answer": "insensitive",
+          "explanationTr": "Yastaki birine para sormak 'düşüncesizlik' olur."
+        }
+      ]
+    },
+    {
+      "key": "sensible-adjective",
+      "lemma": "sensible",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "sense-noun",
+      "highlight": "sens",
+      "formationTr": "sense (sağduyu) + -ible (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "mantıklı, aklı başında"
+      ],
+      "examples": [
+        {
+          "en": "It is sensible to save some money every month.",
+          "tr": "Her ay biraz para biriktirmek mantıklıdır."
+        },
+        {
+          "en": "Be sensible and take a coat.",
+          "tr": "Aklını kullan, yanına mont al."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sensible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "It would be ____ to book early, as the hotel is always full in August.",
+          "options": [
+            "sentimental",
+            "suspicious",
+            "severe",
+            "sensitive",
+            "sensible"
+          ],
+          "answer": "sensible",
+          "explanationTr": "Dolan otelde erken yer ayırtmak 'mantıklı'dır. sensitive 'hassas' demektir."
+        },
+        {
+          "key": "sensible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Wear ____ shoes, because we will be walking on rocky paths all day.",
+          "options": [
+            "sentimental",
+            "sensible",
+            "selfish",
+            "sensitive",
+            "sincere"
+          ],
+          "answer": "sensible",
+          "explanationTr": "Kayalık yola 'uygun, akıllıca' seçilmiş ayakkabı gerekir."
+        },
+        {
+          "key": "sensible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "She is a ____ girl who always thinks before she acts.",
+          "options": [
+            "sentimental",
+            "sensible",
+            "stubborn",
+            "sensitive",
+            "selfish"
+          ],
+          "answer": "sensible",
+          "explanationTr": "Düşünüp hareket eden kız 'aklı başında'dır."
+        }
+      ]
+    },
+    {
+      "key": "sensation-noun",
+      "lemma": "sensation",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sens",
+      "formationTr": "sens (hissetmek) + -ation (isim yapar)",
+      "literalTr": "hissetme",
+      "meaningsTr": [
+        "his, duyum",
+        "büyük heyecan, sansasyon"
+      ],
+      "examples": [
+        {
+          "en": "I had a burning sensation in my throat.",
+          "tr": "Boğazımda yanma hissi vardı."
+        },
+        {
+          "en": "Her first film caused a sensation.",
+          "tr": "İlk filmi büyük heyecan yarattı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sensation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "After the injection, he lost all ____ in his left hand for an hour.",
+          "options": [
+            "situation",
+            "separation",
+            "selection",
+            "starvation",
+            "sensation"
+          ],
+          "answer": "sensation",
+          "explanationTr": "İğneden sonra eldeki 'his' gitmiştir."
+        },
+        {
+          "key": "sensation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The discovery of the tomb caused a ____, and newspapers all over the world wrote about it.",
+          "options": [
+            "station",
+            "separation",
+            "sensation",
+            "starvation",
+            "selection"
+          ],
+          "answer": "sensation",
+          "explanationTr": "'cause a sensation': büyük heyecan yaratmak."
+        },
+        {
+          "key": "sensation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Patients often describe a tingling ____ in their fingers and toes.",
+          "options": [
+            "suggestion",
+            "situation",
+            "sensation",
+            "separation",
+            "selection"
+          ],
+          "answer": "sensation",
+          "explanationTr": "'tingling sensation': karıncalanma hissi."
+        }
+      ]
+    },
+    {
+      "key": "nonsense-noun",
+      "lemma": "nonsense",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sens",
+      "formationTr": "non- (değil) + sense (anlam)",
+      "literalTr": "anlamı olmayan",
+      "meaningsTr": [
+        "saçmalık"
+      ],
+      "examples": [
+        {
+          "en": "Do not listen to him; he is talking nonsense.",
+          "tr": "Onu dinleme, saçmalıyor."
+        },
+        {
+          "en": "The idea that cats have nine lives is nonsense.",
+          "tr": "Kedilerin dokuz canlı olduğu düşüncesi saçmalıktır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "nonsense-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The claim that the moon is made of cheese is complete ____.",
+          "options": [
+            "novelty",
+            "notice",
+            "nonsense",
+            "evidence",
+            "necessity"
+          ],
+          "answer": "nonsense",
+          "explanationTr": "Ayın peynirden olduğu savı 'saçmalık'tır."
+        },
+        {
+          "key": "nonsense-noun-q2",
+          "type": "vocabulary",
+          "prompt": "He was so ill with fever that he began to talk ____.",
+          "options": [
+            "evidence",
+            "notice",
+            "neglect",
+            "nonsense",
+            "novelty"
+          ],
+          "answer": "nonsense",
+          "explanationTr": "Ateşli hasta 'saçma sapan' konuşur."
+        },
+        {
+          "key": "nonsense-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Scientists dismissed the theory as ____, since no facts supported it.",
+          "options": [
+            "nonsense",
+            "reference",
+            "evidence",
+            "necessity",
+            "novelty"
+          ],
+          "answer": "nonsense",
+          "explanationTr": "Hiçbir olguya dayanmayan kuram 'saçmalık' sayılmıştır."
+        }
+      ]
+    },
+    {
+      "key": "consent-noun",
+      "lemma": "consent",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sent",
+      "formationTr": "con- (birlikte) + sent (hissetmek)",
+      "literalTr": "aynı şeyi hissetmek",
+      "meaningsTr": [
+        "rıza, onay"
+      ],
+      "examples": [
+        {
+          "en": "The doctor cannot operate without your consent.",
+          "tr": "Doktor sizin onayınız olmadan ameliyat yapamaz."
+        },
+        {
+          "en": "She took the car without her father's consent.",
+          "tr": "Arabayı babasının izni olmadan aldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consent-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Children cannot take part in the trip without the written ____ of their parents.",
+          "options": [
+            "concert",
+            "consent",
+            "contest",
+            "concept",
+            "content"
+          ],
+          "answer": "consent",
+          "explanationTr": "Gezi için ailenin yazılı 'onayı' gerekir. content 'içerik' demektir."
+        },
+        {
+          "key": "consent-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Patients must give their ____ before any surgery is carried out.",
+          "options": [
+            "contract",
+            "content",
+            "consent",
+            "concept",
+            "contest"
+          ],
+          "answer": "consent",
+          "explanationTr": "Ameliyattan önce hasta 'rıza' verir."
+        },
+        {
+          "key": "consent-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The photographs were published without the actor's ____, so he took the paper to court.",
+          "options": [
+            "concert",
+            "concern",
+            "contest",
+            "content",
+            "consent"
+          ],
+          "answer": "consent",
+          "explanationTr": "'Onayı' alınmadığı için dava açmıştır."
+        }
+      ]
+    },
+    {
+      "key": "consensus-noun",
+      "lemma": "consensus",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "sens",
+      "formationTr": "con- (birlikte) + sens (hissetmek) + -us (isim eki)",
+      "literalTr": "birlikte hissetme",
+      "meaningsTr": [
+        "görüş birliği"
+      ],
+      "examples": [
+        {
+          "en": "There is a consensus that the climate is changing.",
+          "tr": "İklimin değiştiği konusunda görüş birliği var."
+        },
+        {
+          "en": "The members failed to reach a consensus.",
+          "tr": "Üyeler görüş birliğine varamadı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "consensus-noun-q1",
+          "type": "vocabulary",
+          "prompt": "After hours of debate, the ministers reached a ____, and all of them signed the text.",
+          "options": [
+            "census",
+            "consensus",
+            "conflict",
+            "contrast",
+            "campus"
+          ],
+          "answer": "consensus",
+          "explanationTr": "Hepsi imzaladığına göre 'görüş birliğine' varılmıştır. census 'nüfus sayımı' demektir."
+        },
+        {
+          "key": "consensus-noun-q2",
+          "type": "vocabulary",
+          "prompt": "There is a broad scientific ____ that smoking causes cancer.",
+          "options": [
+            "virus",
+            "census",
+            "contest",
+            "consensus",
+            "conflict"
+          ],
+          "answer": "consensus",
+          "explanationTr": "Bilim insanları bu konuda 'görüş birliği' içindedir."
+        },
+        {
+          "key": "consensus-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The two parties could not reach a ____ on tax reform, so the talks were suspended.",
+          "options": [
+            "campus",
+            "consensus",
+            "census",
+            "conflict",
+            "bonus"
+          ],
+          "answer": "consensus",
+          "explanationTr": "Anlaşma çıkmadığı için 'görüş birliği' yoktur."
+        }
+      ]
+    },
+    {
+      "key": "resent-verb",
+      "lemma": "resent",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "sent",
+      "formationTr": "re- (yoğun biçimde) + sent (hissetmek)",
+      "literalTr": "içinde güçlü biçimde hissetmek",
+      "meaningsTr": [
+        "içerlemek, gücenmek"
+      ],
+      "examples": [
+        {
+          "en": "He resents being treated like a child.",
+          "tr": "Çocuk muamelesi görmeye içerliyor."
+        },
+        {
+          "en": "She resented her brother's success.",
+          "tr": "Kardeşinin başarısını çekemiyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "resent-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Workers ____ the fact that the managers received a pay rise while they did not.",
+          "options": [
+            "resembled",
+            "reserved",
+            "resented",
+            "represented",
+            "rescued"
+          ],
+          "answer": "resented",
+          "explanationTr": "Kendilerine zam yapılmayan işçiler duruma 'içerlemiştir'."
+        },
+        {
+          "key": "resent-verb-q2",
+          "type": "vocabulary",
+          "prompt": "She ____ having to look after her brothers while her friends were out having fun.",
+          "options": [
+            "resembled",
+            "resented",
+            "resulted",
+            "reminded",
+            "represented"
+          ],
+          "answer": "resented",
+          "explanationTr": "Arkadaşları eğlenirken evde kalmaya 'içerlemiştir'."
+        },
+        {
+          "key": "resent-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Older children sometimes ____ a new baby because it gets all the attention.",
+          "options": [
+            "resent",
+            "resign",
+            "rescue",
+            "represent",
+            "resemble"
+          ],
+          "answer": "resent",
+          "explanationTr": "Büyük çocuk ilgiyi alan bebeğe 'içerleyebilir'."
+        }
+      ]
+    },
+    {
+      "key": "resentment-noun",
+      "lemma": "resentment",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "resent-verb",
+      "highlight": "sent",
+      "formationTr": "resent (içerlemek) + -ment (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "içerleme, kırgınlık"
+      ],
+      "examples": [
+        {
+          "en": "There was a lot of resentment among the staff.",
+          "tr": "Çalışanlar arasında büyük bir kırgınlık vardı."
+        },
+        {
+          "en": "He felt resentment towards his boss.",
+          "tr": "Patronuna karşı içerliyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "resentment-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The unfair distribution of land caused deep ____ among the peasants.",
+          "options": [
+            "refreshment",
+            "replacement",
+            "requirement",
+            "retirement",
+            "resentment"
+          ],
+          "answer": "resentment",
+          "explanationTr": "Haksız dağıtım köylülerde 'kırgınlık' yaratmıştır."
+        },
+        {
+          "key": "resentment-noun-q2",
+          "type": "vocabulary",
+          "prompt": "She felt no ____ towards the man who had injured her, and she even forgave him.",
+          "options": [
+            "refreshment",
+            "retirement",
+            "resentment",
+            "enjoyment",
+            "replacement"
+          ],
+          "answer": "resentment",
+          "explanationTr": "Bağışladığına göre ona karşı 'kin, kırgınlık' duymamıştır."
+        },
+        {
+          "key": "resentment-noun-q3",
+          "type": "vocabulary",
+          "prompt": "If one child is always praised, ____ may grow between brothers and sisters.",
+          "options": [
+            "retirement",
+            "refreshment",
+            "excitement",
+            "requirement",
+            "resentment"
+          ],
+          "answer": "resentment",
+          "explanationTr": "Hep birinin övülmesi kardeşler arasında 'kırgınlık' yaratır."
+        }
+      ]
+    },
+    {
+      "key": "sentiment-noun",
+      "lemma": "sentiment",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "sent",
+      "formationTr": "sent (hissetmek) + -iment (isim yapar)",
+      "literalTr": "hissedilen şey",
+      "meaningsTr": [
+        "duygu, görüş"
+      ],
+      "examples": [
+        {
+          "en": "Public sentiment turned against the war.",
+          "tr": "Halkın görüşü savaşın aleyhine döndü."
+        },
+        {
+          "en": "I agree with the sentiments you have expressed.",
+          "tr": "Dile getirdiğiniz duygulara katılıyorum."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sentiment-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Public ____ turned against the government after the scandal, and protests began.",
+          "options": [
+            "sentiment",
+            "treatment",
+            "sediment",
+            "settlement",
+            "equipment"
+          ],
+          "answer": "sentiment",
+          "explanationTr": "'public sentiment': halkın duygusu, görüşü."
+        },
+        {
+          "key": "sentiment-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Many people share the ____ that politicians do not listen to them.",
+          "options": [
+            "treatment",
+            "settlement",
+            "sentiment",
+            "shipment",
+            "sediment"
+          ],
+          "answer": "sentiment",
+          "explanationTr": "Pek çok kişi aynı 'duyguyu' paylaşıyor."
+        },
+        {
+          "key": "sentiment-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The rise in anti-war ____ forced the president to bring the troops home.",
+          "options": [
+            "sentiment",
+            "settlement",
+            "equipment",
+            "shipment",
+            "sediment"
+          ],
+          "answer": "sentiment",
+          "explanationTr": "'anti-war sentiment': savaş karşıtı duygu."
+        }
+      ]
+    },
+    {
+      "key": "sentimental-adjective",
+      "lemma": "sentimental",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "sentiment-noun",
+      "highlight": "sent",
+      "formationTr": "sentiment (duygu) + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "duygusal, manevi",
+        "aşırı duygusal"
+      ],
+      "examples": [
+        {
+          "en": "The ring has great sentimental value.",
+          "tr": "Yüzüğün büyük bir manevi değeri var."
+        },
+        {
+          "en": "I do not like sentimental songs.",
+          "tr": "Aşırı duygusal şarkıları sevmem."
+        }
+      ],
+      "questions": [
+        {
+          "key": "sentimental-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The old watch is worth little money, but it has great ____ value because it was my grandfather's.",
+          "options": [
+            "experimental",
+            "continental",
+            "sentimental",
+            "governmental",
+            "environmental"
+          ],
+          "answer": "sentimental",
+          "explanationTr": "Dededen kalan saatin 'manevi' değeri vardır."
+        },
+        {
+          "key": "sentimental-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The film was so ____ that half the audience was in tears by the end.",
+          "options": [
+            "environmental",
+            "governmental",
+            "sentimental",
+            "horizontal",
+            "continental"
+          ],
+          "answer": "sentimental",
+          "explanationTr": "Seyirciyi ağlatan film 'duygusal'dır."
+        },
+        {
+          "key": "sentimental-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "He is not at all ____ and threw away all his old love letters.",
+          "options": [
+            "accidental",
+            "sentimental",
+            "continental",
+            "occidental",
+            "experimental"
+          ],
+          "answer": "sentimental",
+          "explanationTr": "Aşk mektuplarını atan kişi 'duygusal' değildir."
+        }
+      ]
+    }
+  ]
+}

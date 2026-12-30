@@ -1,0 +1,843 @@
+{
+  "key": "cur",
+  "form": "cur / curs",
+  "meaningTr": "koşmak, akmak",
+  "origin": "Latince currere (curs-): koşmak",
+  "order": 35,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "cure",
+      "reasonTr": "Latince cura (bakım, özen) kelimesinden gelir."
+    },
+    {
+      "word": "curve",
+      "reasonTr": "Latince curvus (eğri) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "occur-verb",
+      "lemma": "occur",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cur",
+      "formationTr": "oc- (-e doğru) + cur (koşmak)",
+      "literalTr": "karşısına koşup çıkmak",
+      "meaningsTr": [
+        "meydana gelmek",
+        "aklına gelmek"
+      ],
+      "examples": [
+        {
+          "en": "The accident occurred at midnight.",
+          "tr": "Kaza gece yarısı meydana geldi."
+        },
+        {
+          "en": "It never occurred to me to ask for help.",
+          "tr": "Yardım istemek hiç aklıma gelmedi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "occur-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Most earthquakes ____ along the edges of the earth's plates.",
+          "options": [
+            "occupy",
+            "obtain",
+            "occur",
+            "owe",
+            "offer"
+          ],
+          "answer": "occur",
+          "explanationTr": "Depremler levha kenarlarında 'meydana gelir'."
+        },
+        {
+          "key": "occur-verb-q2",
+          "type": "preposition",
+          "prompt": "It did not occur ____ him that the shop might be closed on Sunday.",
+          "options": [
+            "on",
+            "by",
+            "for",
+            "to",
+            "with"
+          ],
+          "answer": "to",
+          "explanationTr": "'occur to somebody': birinin aklına gelmek. Bu anlamda to ile kullanılır."
+        },
+        {
+          "key": "occur-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The error ____ because two files had the same name.",
+          "options": [
+            "obtained",
+            "obeyed",
+            "offered",
+            "occupied",
+            "occurred"
+          ],
+          "answer": "occurred",
+          "explanationTr": "Hata iki dosyanın adı aynı olduğu için 'oluşmuştur'."
+        }
+      ]
+    },
+    {
+      "key": "occurrence-noun",
+      "lemma": "occurrence",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "occur-verb",
+      "highlight": "cur",
+      "formationTr": "occur (meydana gelmek) + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "olay",
+        "görülme, meydana gelme"
+      ],
+      "examples": [
+        {
+          "en": "Heavy snow is a rare occurrence here.",
+          "tr": "Yoğun kar burada ender görülen bir olaydır."
+        },
+        {
+          "en": "Regular exercise reduces the occurrence of heart disease.",
+          "tr": "Düzenli egzersiz kalp hastalığının görülmesini azaltır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "occurrence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Power cuts are an everyday ____ in the village, so every house has candles.",
+          "options": [
+            "absence",
+            "obedience",
+            "conference",
+            "audience",
+            "occurrence"
+          ],
+          "answer": "occurrence",
+          "explanationTr": "Elektrik kesintisi her günkü 'olay'dır."
+        },
+        {
+          "key": "occurrence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Total eclipses of the sun are a rare ____ and attract thousands of visitors.",
+          "options": [
+            "difference",
+            "evidence",
+            "conference",
+            "obedience",
+            "occurrence"
+          ],
+          "answer": "occurrence",
+          "explanationTr": "Tam güneş tutulması ender bir 'olay'dır."
+        },
+        {
+          "key": "occurrence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Washing your hands lowers the ____ of stomach infections.",
+          "options": [
+            "preference",
+            "obedience",
+            "occurrence",
+            "audience",
+            "intelligence"
+          ],
+          "answer": "occurrence",
+          "explanationTr": "El yıkamak enfeksiyonun 'görülmesini' azaltır."
+        }
+      ]
+    },
+    {
+      "key": "recur-verb",
+      "lemma": "recur",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "cur",
+      "formationTr": "re- (yeniden) + cur (koşmak)",
+      "literalTr": "geri koşup gelmek",
+      "meaningsTr": [
+        "tekrarlamak, yinelenmek"
+      ],
+      "examples": [
+        {
+          "en": "The pain may recur after a few weeks.",
+          "tr": "Ağrı birkaç hafta sonra tekrarlayabilir."
+        },
+        {
+          "en": "The same theme recurs in all his novels.",
+          "tr": "Aynı tema bütün romanlarında yinelenir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "recur-verb-q1",
+          "type": "vocabulary",
+          "prompt": "If the problem ____, please contact our technical team again.",
+          "options": [
+            "recurs",
+            "rejoices",
+            "recalls",
+            "reminds",
+            "recites"
+          ],
+          "answer": "recurs",
+          "explanationTr": "Sorun 'tekrarlarsa' yeniden aranacaktır."
+        },
+        {
+          "key": "recur-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Doctors removed the tumour, but they warned that the disease might ____.",
+          "options": [
+            "recite",
+            "recycle",
+            "recruit",
+            "recall",
+            "recur"
+          ],
+          "answer": "recur",
+          "explanationTr": "Alınan tümör 'yineleyebilir'."
+        },
+        {
+          "key": "recur-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Safety rules were changed so that such an accident would never ____.",
+          "options": [
+            "recur",
+            "recruit",
+            "recite",
+            "recover",
+            "rely"
+          ],
+          "answer": "recur",
+          "explanationTr": "Kurallar kaza 'tekrarlamasın' diye değiştirilmiştir. recover 'iyileşmek' demektir."
+        }
+      ]
+    },
+    {
+      "key": "recurrent-adjective",
+      "lemma": "recurrent",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "recur-verb",
+      "highlight": "cur",
+      "formationTr": "recur (yinelenmek) + -ent (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yinelenen"
+      ],
+      "examples": [
+        {
+          "en": "He suffers from recurrent headaches.",
+          "tr": "Yinelenen baş ağrıları çekiyor."
+        },
+        {
+          "en": "Drought is a recurrent problem in the region.",
+          "tr": "Kuraklık bölgede tekrar eden bir sorundur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "recurrent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "She has suffered from ____ nightmares since the accident, sometimes three times a week.",
+          "options": [
+            "recurrent",
+            "resistant",
+            "relevant",
+            "redundant",
+            "reluctant"
+          ],
+          "answer": "recurrent",
+          "explanationTr": "Haftada üç kez görülen kâbus 'yinelenen' bir kâbustur."
+        },
+        {
+          "key": "recurrent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Floods are a ____ problem here: the town has been under water four times in ten years.",
+          "options": [
+            "relevant",
+            "reluctant",
+            "resistant",
+            "redundant",
+            "recurrent"
+          ],
+          "answer": "recurrent",
+          "explanationTr": "On yılda dört kez olan sel 'tekrarlayan' bir sorundur."
+        },
+        {
+          "key": "recurrent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Revenge is a ____ theme in his plays and appears in nearly all of them.",
+          "options": [
+            "recurrent",
+            "reluctant",
+            "redundant",
+            "resistant",
+            "transparent"
+          ],
+          "answer": "recurrent",
+          "explanationTr": "Neredeyse her oyunda geçen tema 'yinelenen' bir temadır."
+        }
+      ]
+    },
+    {
+      "key": "current-adjective",
+      "lemma": "current",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cur",
+      "formationTr": "cur (koşmak) + -ent (-en)",
+      "literalTr": "koşmakta, akmakta olan",
+      "meaningsTr": [
+        "şu anki, güncel"
+      ],
+      "examples": [
+        {
+          "en": "What is your current address?",
+          "tr": "Şu anki adresiniz nedir?"
+        },
+        {
+          "en": "The current system does not work well.",
+          "tr": "Şimdiki sistem iyi işlemiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "current-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ manager took over the job only two months ago.",
+          "options": [
+            "crucial",
+            "correct",
+            "current",
+            "ancient",
+            "curious"
+          ],
+          "answer": "current",
+          "explanationTr": "İki ay önce göreve başlayan kişi 'şimdiki' müdürdür."
+        },
+        {
+          "key": "current-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "At the ____ rate of use, the oil in this field will run out in ten years.",
+          "options": [
+            "urgent",
+            "curious",
+            "current",
+            "ancient",
+            "cultural"
+          ],
+          "answer": "current",
+          "explanationTr": "'at the current rate': şu anki hızla."
+        },
+        {
+          "key": "current-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The magazine covers ____ events such as elections and conflicts.",
+          "options": [
+            "concrete",
+            "curious",
+            "ancient",
+            "urban",
+            "current"
+          ],
+          "answer": "current",
+          "explanationTr": "'current events': güncel olaylar."
+        }
+      ]
+    },
+    {
+      "key": "currently-adverb",
+      "lemma": "currently",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "current-adjective",
+      "highlight": "cur",
+      "formationTr": "current (şu anki) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "şu anda"
+      ],
+      "examples": [
+        {
+          "en": "The museum is currently closed.",
+          "tr": "Müze şu anda kapalı."
+        },
+        {
+          "en": "She is currently working on a new novel.",
+          "tr": "Şu anda yeni bir roman üzerinde çalışıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "currently-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The bridge is ____ being repaired, so drivers must use another road.",
+          "options": [
+            "correctly",
+            "formerly",
+            "currently",
+            "previously",
+            "curiously"
+          ],
+          "answer": "currently",
+          "explanationTr": "Onarım 'şu anda' sürüyor."
+        },
+        {
+          "key": "currently-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "The company, which ____ employs fifty people, plans to hire twenty more.",
+          "options": [
+            "currently",
+            "previously",
+            "curiously",
+            "correctly",
+            "formerly"
+          ],
+          "answer": "currently",
+          "explanationTr": "Şirketin 'şu anda' elli çalışanı var."
+        },
+        {
+          "key": "currently-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "There is ____ no cure for this disease, but scientists hope to find one soon.",
+          "options": [
+            "previously",
+            "correctly",
+            "currently",
+            "curiously",
+            "formerly"
+          ],
+          "answer": "currently",
+          "explanationTr": "Yakında bulunması umulduğuna göre 'şu anda' tedavi yoktur."
+        }
+      ]
+    },
+    {
+      "key": "current-noun",
+      "lemma": "current",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "cur",
+      "formationTr": "cur (koşmak, akmak) + -ent (-en)",
+      "literalTr": "akan şey",
+      "meaningsTr": [
+        "akıntı",
+        "(elektrik) akım"
+      ],
+      "examples": [
+        {
+          "en": "The swimmer was carried away by a strong current.",
+          "tr": "Yüzücüyü güçlü bir akıntı sürükledi."
+        },
+        {
+          "en": "Copper carries electric current well.",
+          "tr": "Bakır elektrik akımını iyi iletir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "current-noun-q1",
+          "type": "vocabulary",
+          "prompt": "It is dangerous to swim here because the ____ can pull you out to sea.",
+          "options": [
+            "current",
+            "curve",
+            "currency",
+            "carpet",
+            "curtain"
+          ],
+          "answer": "current",
+          "explanationTr": "Yüzeni denize çeken şey 'akıntı'dır."
+        },
+        {
+          "key": "current-noun-q2",
+          "type": "vocabulary",
+          "prompt": "An electric ____ passes through the wire and heats it.",
+          "options": [
+            "currency",
+            "current",
+            "curtain",
+            "curve",
+            "cousin"
+          ],
+          "answer": "current",
+          "explanationTr": "Telden geçen elektrik 'akımı'dır."
+        },
+        {
+          "key": "current-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Warm ocean ____ such as the Gulf Stream affect the climate of Europe.",
+          "options": [
+            "currents",
+            "curtains",
+            "curves",
+            "currencies",
+            "customs"
+          ],
+          "answer": "currents",
+          "explanationTr": "Gulf Stream bir okyanus 'akıntısı'dır."
+        }
+      ]
+    },
+    {
+      "key": "currency-noun",
+      "lemma": "currency",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cur",
+      "formationTr": "cur (koşmak) + -ency (isim yapar)",
+      "literalTr": "elden ele dolaşan şey",
+      "meaningsTr": [
+        "para birimi, döviz"
+      ],
+      "examples": [
+        {
+          "en": "The euro is the currency of many European countries.",
+          "tr": "Avro birçok Avrupa ülkesinin para birimidir."
+        },
+        {
+          "en": "You can change foreign currency at the bank.",
+          "tr": "Döviz bankada bozdurulabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "currency-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The yen is the official ____ of Japan.",
+          "options": [
+            "emergency",
+            "agency",
+            "frequency",
+            "tendency",
+            "currency"
+          ],
+          "answer": "currency",
+          "explanationTr": "Yen, Japonya'nın 'para birimi'dir."
+        },
+        {
+          "key": "currency-noun-q2",
+          "type": "vocabulary",
+          "prompt": "When the national ____ loses value, imported goods become more expensive.",
+          "options": [
+            "agency",
+            "urgency",
+            "efficiency",
+            "currency",
+            "frequency"
+          ],
+          "answer": "currency",
+          "explanationTr": "Ulusal 'para' değer yitirince ithal mal pahalanır."
+        },
+        {
+          "key": "currency-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Tourists bring foreign ____ into the country, which helps the economy.",
+          "options": [
+            "urgency",
+            "frequency",
+            "tendency",
+            "currency",
+            "emergency"
+          ],
+          "answer": "currency",
+          "explanationTr": "'foreign currency': döviz."
+        }
+      ]
+    },
+    {
+      "key": "incur-verb",
+      "lemma": "incur",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cur",
+      "formationTr": "in- (içine) + cur (koşmak)",
+      "literalTr": "içine koşmak",
+      "meaningsTr": [
+        "(borç, masraf) altına girmek",
+        "(öfke) üzerine çekmek"
+      ],
+      "examples": [
+        {
+          "en": "The company incurred heavy losses.",
+          "tr": "Şirket ağır zarara uğradı."
+        },
+        {
+          "en": "You will incur extra costs if you cancel late.",
+          "tr": "Geç iptal ederseniz ek masraf ödersiniz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "incur-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The firm ____ huge debts while it was building the new factory.",
+          "options": [
+            "informed",
+            "inspired",
+            "invented",
+            "invited",
+            "incurred"
+          ],
+          "answer": "incurred",
+          "explanationTr": "Fabrika yapılırken büyük borç 'altına girilmiştir'."
+        },
+        {
+          "key": "incur-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Drivers who park here will ____ a fine of fifty pounds.",
+          "options": [
+            "inquire",
+            "inform",
+            "incur",
+            "insist",
+            "inspire"
+          ],
+          "answer": "incur",
+          "explanationTr": "Buraya park eden cezayı 'üstlenir'."
+        },
+        {
+          "key": "incur-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Any travel expenses ____ during the training will be paid by the company.",
+          "options": [
+            "insisted",
+            "inhabited",
+            "invented",
+            "incurred",
+            "inspired"
+          ],
+          "answer": "incurred",
+          "explanationTr": "Eğitim sırasında 'doğan' masraflar ödenecektir."
+        }
+      ]
+    },
+    {
+      "key": "excursion-noun",
+      "lemma": "excursion",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "curs",
+      "formationTr": "ex- (dışarı) + curs (koşmak) + -ion (isim yapar)",
+      "literalTr": "dışarı koşma",
+      "meaningsTr": [
+        "gezi"
+      ],
+      "examples": [
+        {
+          "en": "We went on an excursion to the lake.",
+          "tr": "Göle bir gezi yaptık."
+        },
+        {
+          "en": "The hotel organises daily excursions.",
+          "tr": "Otel günlük geziler düzenler."
+        }
+      ],
+      "questions": [
+        {
+          "key": "excursion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The school organised a one-day ____ to the castle for the older pupils.",
+          "options": [
+            "excursion",
+            "expression",
+            "explosion",
+            "exclusion",
+            "expansion"
+          ],
+          "answer": "excursion",
+          "explanationTr": "Kaleye bir günlük 'gezi' düzenlenmiştir."
+        },
+        {
+          "key": "excursion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The price includes breakfast and a boat ____ to the islands.",
+          "options": [
+            "explosion",
+            "exclusion",
+            "excursion",
+            "extension",
+            "exception"
+          ],
+          "answer": "excursion",
+          "explanationTr": "Adalara tekne 'gezisi' fiyata dâhildir."
+        },
+        {
+          "key": "excursion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "During their holiday, they went on several ____ into the mountains.",
+          "options": [
+            "excursions",
+            "expressions",
+            "extensions",
+            "explosions",
+            "exceptions"
+          ],
+          "answer": "excursions",
+          "explanationTr": "'go on an excursion': geziye çıkmak."
+        }
+      ]
+    },
+    {
+      "key": "curriculum-noun",
+      "lemma": "curriculum",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "cur",
+      "formationTr": "curriculum (koşu yolu)",
+      "literalTr": "baştan sona koşulacak yol",
+      "meaningsTr": [
+        "müfredat, öğretim programı"
+      ],
+      "examples": [
+        {
+          "en": "Music is part of the school curriculum.",
+          "tr": "Müzik okul müfredatının bir parçasıdır."
+        },
+        {
+          "en": "The ministry is changing the curriculum.",
+          "tr": "Bakanlık müfredatı değiştiriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "curriculum-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Computer science has been added to the national ____, so all pupils will study it.",
+          "options": [
+            "momentum",
+            "stadium",
+            "equilibrium",
+            "premium",
+            "curriculum"
+          ],
+          "answer": "curriculum",
+          "explanationTr": "Bütün öğrencilerin okuyacağı ders 'müfredata' eklenmiştir."
+        },
+        {
+          "key": "curriculum-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Teachers complained that the ____ was too full to finish in one year.",
+          "options": [
+            "curriculum",
+            "symptom",
+            "aquarium",
+            "stadium",
+            "momentum"
+          ],
+          "answer": "curriculum",
+          "explanationTr": "Bir yılda bitmeyen 'müfredat' öğretmenleri yormuştur."
+        },
+        {
+          "key": "curriculum-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The university revised its medical ____ to include more practical training.",
+          "options": [
+            "curriculum",
+            "museum",
+            "equilibrium",
+            "minimum",
+            "aquarium"
+          ],
+          "answer": "curriculum",
+          "explanationTr": "Uygulama eklemek için tıp 'öğretim programı' değişmiştir."
+        }
+      ]
+    },
+    {
+      "key": "precursor-noun",
+      "lemma": "precursor",
+      "pos": "noun",
+      "level": "C2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "curs",
+      "formationTr": "pre- (önce) + curs (koşmak) + -or (-an kişi ya da şey)",
+      "literalTr": "önden koşan",
+      "meaningsTr": [
+        "öncü, haberci"
+      ],
+      "examples": [
+        {
+          "en": "The telegraph was a precursor of the telephone.",
+          "tr": "Telgraf, telefonun öncüsüydü."
+        },
+        {
+          "en": "Small shocks can be precursors of a big earthquake.",
+          "tr": "Küçük sarsıntılar büyük bir depremin habercisi olabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "precursor-noun-q1",
+          "type": "vocabulary",
+          "prompt": "This simple machine from the 1840s is seen as a ____ of the modern computer.",
+          "options": [
+            "passenger",
+            "prisoner",
+            "predator",
+            "precursor",
+            "professor"
+          ],
+          "answer": "precursor",
+          "explanationTr": "Çağdaş bilgisayardan önce gelen makine onun 'öncüsü'dür."
+        },
+        {
+          "key": "precursor-noun-q2",
+          "type": "vocabulary",
+          "prompt": "High blood pressure is often a ____ of heart disease, so it must be treated early.",
+          "options": [
+            "passenger",
+            "prisoner",
+            "predator",
+            "precursor",
+            "protector"
+          ],
+          "answer": "precursor",
+          "explanationTr": "Yüksek tansiyon kalp hastalığının 'habercisi'dir."
+        },
+        {
+          "key": "precursor-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Border conflicts were the ____ of a much larger war that broke out a year later.",
+          "options": [
+            "professors",
+            "producers",
+            "precursors",
+            "protectors",
+            "predators"
+          ],
+          "answer": "precursors",
+          "explanationTr": "Bir yıl sonraki savaştan önceki çatışmalar onun 'habercisi'dir."
+        }
+      ]
+    }
+  ]
+}

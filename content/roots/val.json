@@ -1,0 +1,844 @@
+{
+  "key": "val",
+  "form": "val / vail",
+  "meaningTr": "güçlü olmak, değerli olmak",
+  "origin": "Latince valere: güçlü olmak, değerli olmak",
+  "order": 34,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "valley",
+      "reasonTr": "Latince vallis (vadi) kelimesinden gelir."
+    },
+    {
+      "word": "interval",
+      "reasonTr": "Latince vallum (siper, duvar) kelimesinden gelir; ilk anlamı 'iki siper arası'dır."
+    }
+  ],
+  "words": [
+    {
+      "key": "value-noun",
+      "lemma": "value",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "val",
+      "formationTr": "val (değerli olmak) + -ue",
+      "literalTr": "değerli olma",
+      "meaningsTr": [
+        "değer"
+      ],
+      "examples": [
+        {
+          "en": "The value of the house has doubled.",
+          "tr": "Evin değeri ikiye katlandı."
+        },
+        {
+          "en": "Moral values differ from culture to culture.",
+          "tr": "Ahlaki değerler kültürden kültüre değişir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "value-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ of the painting rose sharply after the artist's death.",
+          "options": [
+            "volume",
+            "venue",
+            "virtue",
+            "voyage",
+            "value"
+          ],
+          "answer": "value",
+          "explanationTr": "Ressam ölünce tablonun 'değeri' artmıştır."
+        },
+        {
+          "key": "value-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Because of high inflation, the money in my account is losing its ____ every day.",
+          "options": [
+            "venue",
+            "voice",
+            "value",
+            "volume",
+            "virtue"
+          ],
+          "answer": "value",
+          "explanationTr": "Enflasyonda para 'değer' kaybeder."
+        },
+        {
+          "key": "value-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Old letters may have little market ____, but they are important to historians.",
+          "options": [
+            "virtue",
+            "view",
+            "voyage",
+            "venue",
+            "value"
+          ],
+          "answer": "value",
+          "explanationTr": "'market value': piyasa değeri."
+        }
+      ]
+    },
+    {
+      "key": "valuable-adjective",
+      "lemma": "valuable",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "value-noun",
+      "highlight": "val",
+      "formationTr": "value (değer) + -able (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "değerli"
+      ],
+      "examples": [
+        {
+          "en": "Time is our most valuable resource.",
+          "tr": "Zaman en değerli kaynağımızdır."
+        },
+        {
+          "en": "She gave me some valuable advice.",
+          "tr": "Bana değerli öğütler verdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "valuable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The thieves took only the most ____ paintings, worth millions of dollars.",
+          "options": [
+            "valuable",
+            "vulnerable",
+            "visible",
+            "variable",
+            "available"
+          ],
+          "answer": "valuable",
+          "explanationTr": "Milyonlar eden tablolar 'değerli'dir. variable 'değişken' demektir."
+        },
+        {
+          "key": "valuable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Working abroad was a ____ experience that taught him a great deal.",
+          "options": [
+            "variable",
+            "visible",
+            "vertical",
+            "valuable",
+            "vulnerable"
+          ],
+          "answer": "valuable",
+          "explanationTr": "Çok şey öğreten deneyim 'değerli'dir."
+        },
+        {
+          "key": "valuable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The information you gave us was extremely ____ and helped us solve the case.",
+          "options": [
+            "unreliable",
+            "vulnerable",
+            "valuable",
+            "visible",
+            "variable"
+          ],
+          "answer": "valuable",
+          "explanationTr": "Olayı çözdüren bilgi 'değerli'dir."
+        }
+      ]
+    },
+    {
+      "key": "evaluate-verb",
+      "lemma": "evaluate",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "val",
+      "formationTr": "e- (dışarı) + value (değer) + -ate (fiil yapar)",
+      "literalTr": "değerini ortaya çıkarmak",
+      "meaningsTr": [
+        "değerlendirmek"
+      ],
+      "examples": [
+        {
+          "en": "Teachers evaluate the students at the end of each term.",
+          "tr": "Öğretmenler her dönemin sonunda öğrencileri değerlendirir."
+        },
+        {
+          "en": "We need more time to evaluate the results.",
+          "tr": "Sonuçları değerlendirmek için daha çok zamana ihtiyacımız var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "evaluate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The committee will ____ each proposal and choose the best one.",
+          "options": [
+            "elevate",
+            "educate",
+            "evaluate",
+            "evacuate",
+            "eliminate"
+          ],
+          "answer": "evaluate",
+          "explanationTr": "En iyisini seçmek için öneriler 'değerlendirilir'. evacuate 'tahliye etmek' demektir."
+        },
+        {
+          "key": "evaluate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "It is too early to ____ the effects of the new law, as it came into force only last week.",
+          "options": [
+            "imitate",
+            "educate",
+            "exaggerate",
+            "evaluate",
+            "evacuate"
+          ],
+          "answer": "evaluate",
+          "explanationTr": "Bir haftalık yasanın etkisini 'değerlendirmek' için erkendir."
+        },
+        {
+          "key": "evaluate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Before the drug is sold, experts carefully ____ its safety.",
+          "options": [
+            "educate",
+            "evacuate",
+            "evaluate",
+            "celebrate",
+            "irritate"
+          ],
+          "answer": "evaluate",
+          "explanationTr": "İlacın güvenliği uzmanlarca 'değerlendirilir'."
+        }
+      ]
+    },
+    {
+      "key": "evaluation-noun",
+      "lemma": "evaluation",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "evaluate-verb",
+      "highlight": "val",
+      "formationTr": "evaluate (değerlendirmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "değerlendirme"
+      ],
+      "examples": [
+        {
+          "en": "We carried out an evaluation of the project.",
+          "tr": "Projenin bir değerlendirmesini yaptık."
+        },
+        {
+          "en": "Every employee receives a yearly evaluation.",
+          "tr": "Her çalışan yılda bir değerlendirilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "evaluation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "After a careful ____ of the evidence, the judge decided to free the prisoner.",
+          "options": [
+            "evaluation",
+            "elevation",
+            "education",
+            "evacuation",
+            "exaggeration"
+          ],
+          "answer": "evaluation",
+          "explanationTr": "Karar kanıtların 'değerlendirilmesinden' sonra verilir."
+        },
+        {
+          "key": "evaluation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Students fill in a course ____ form to say what they liked and what should change.",
+          "options": [
+            "evacuation",
+            "evaluation",
+            "evolution",
+            "imitation",
+            "exploration"
+          ],
+          "answer": "evaluation",
+          "explanationTr": "'course evaluation form': ders değerlendirme formu."
+        },
+        {
+          "key": "evaluation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The programme will continue only if it receives a positive ____ from independent experts.",
+          "options": [
+            "evacuation",
+            "exaggeration",
+            "irritation",
+            "evolution",
+            "evaluation"
+          ],
+          "answer": "evaluation",
+          "explanationTr": "Programın sürmesi olumlu bir 'değerlendirmeye' bağlıdır."
+        }
+      ]
+    },
+    {
+      "key": "valid-adjective",
+      "lemma": "valid",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "val",
+      "formationTr": "val (güçlü olmak) + -id (sıfat yapar)",
+      "literalTr": "gücü olan",
+      "meaningsTr": [
+        "geçerli"
+      ],
+      "examples": [
+        {
+          "en": "You need a valid passport to travel.",
+          "tr": "Seyahat etmek için geçerli bir pasaport gerekir."
+        },
+        {
+          "en": "She had a valid reason for being late.",
+          "tr": "Geç kalmak için geçerli bir nedeni vardı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "valid-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "This ticket is ____ for three months from the date of purchase.",
+          "options": [
+            "vivid",
+            "humid",
+            "solid",
+            "rapid",
+            "valid"
+          ],
+          "answer": "valid",
+          "explanationTr": "Bilet üç ay 'geçerli'dir. vivid 'canlı, parlak' demektir."
+        },
+        {
+          "key": "valid-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The argument is not ____, because it is based on false information.",
+          "options": [
+            "valid",
+            "vivid",
+            "humid",
+            "stupid",
+            "rigid"
+          ],
+          "answer": "valid",
+          "explanationTr": "Yanlış bilgiye dayanan sav 'geçerli' değildir."
+        },
+        {
+          "key": "valid-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "You cannot drive here without a ____ driving licence.",
+          "options": [
+            "vital",
+            "liquid",
+            "vivid",
+            "valid",
+            "solid"
+          ],
+          "answer": "valid",
+          "explanationTr": "Araç kullanmak için 'geçerli' ehliyet gerekir."
+        }
+      ]
+    },
+    {
+      "key": "invalid-adjective",
+      "lemma": "invalid",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "valid-adjective",
+      "highlight": "val",
+      "formationTr": "in- (değil) + valid (geçerli)",
+      "literalTr": null,
+      "meaningsTr": [
+        "geçersiz"
+      ],
+      "examples": [
+        {
+          "en": "The contract is invalid without a signature.",
+          "tr": "Sözleşme imza olmadan geçersizdir."
+        },
+        {
+          "en": "Your password is invalid.",
+          "tr": "Şifreniz geçersiz."
+        }
+      ],
+      "questions": [
+        {
+          "key": "invalid-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The vote was declared ____ because some people had voted twice.",
+          "options": [
+            "innocent",
+            "incredible",
+            "intact",
+            "invalid",
+            "invisible"
+          ],
+          "answer": "invalid",
+          "explanationTr": "İki kez oy kullanılınca oylama 'geçersiz' sayılır."
+        },
+        {
+          "key": "invalid-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Any passport that has expired is ____ and cannot be used for travel.",
+          "options": [
+            "invalid",
+            "inevitable",
+            "invisible",
+            "individual",
+            "innocent"
+          ],
+          "answer": "invalid",
+          "explanationTr": "Süresi dolmuş pasaport 'geçersiz'dir."
+        },
+        {
+          "key": "invalid-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The results are ____, since the researchers used the wrong measurements.",
+          "options": [
+            "intense",
+            "invalid",
+            "invisible",
+            "innocent",
+            "infinite"
+          ],
+          "answer": "invalid",
+          "explanationTr": "Yanlış ölçümle elde edilen sonuç 'geçersiz'dir."
+        }
+      ]
+    },
+    {
+      "key": "validity-noun",
+      "lemma": "validity",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "valid-adjective",
+      "highlight": "val",
+      "formationTr": "valid (geçerli) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "geçerlilik"
+      ],
+      "examples": [
+        {
+          "en": "Scientists questioned the validity of the test.",
+          "tr": "Bilim insanları testin geçerliliğini sorguladı."
+        },
+        {
+          "en": "The validity of the visa is six months.",
+          "tr": "Vizenin geçerlilik süresi altı aydır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "validity-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Other scientists doubted the ____ of the results and repeated the experiment.",
+          "options": [
+            "vanity",
+            "validity",
+            "velocity",
+            "vicinity",
+            "vitality"
+          ],
+          "answer": "validity",
+          "explanationTr": "Deneyi yinelemek sonucun 'geçerliliğinden' kuşku duymaktır."
+        },
+        {
+          "key": "validity-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The court will decide on the ____ of the agreement, which was never signed.",
+          "options": [
+            "charity",
+            "validity",
+            "vanity",
+            "variety",
+            "velocity"
+          ],
+          "answer": "validity",
+          "explanationTr": "İmzasız anlaşmanın 'geçerliliğine' mahkeme karar verir."
+        },
+        {
+          "key": "validity-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Asking only ten people reduces the ____ of a survey.",
+          "options": [
+            "validity",
+            "velocity",
+            "electricity",
+            "vicinity",
+            "vanity"
+          ],
+          "answer": "validity",
+          "explanationTr": "On kişiye sormak anketin 'geçerliliğini' azaltır."
+        }
+      ]
+    },
+    {
+      "key": "equivalent-adjective",
+      "lemma": "equivalent",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "val",
+      "formationTr": "equi- (eşit) + val (değerli olmak) + -ent (sıfat yapar)",
+      "literalTr": "eşit değerde",
+      "meaningsTr": [
+        "eşdeğer, denk"
+      ],
+      "examples": [
+        {
+          "en": "One mile is equivalent to 1.6 kilometres.",
+          "tr": "Bir mil 1,6 kilometreye denktir."
+        },
+        {
+          "en": "The two courses are equivalent.",
+          "tr": "İki ders birbirine denktir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "equivalent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Smoking a pack a day costs him a sum ____ to a month's rent every year.",
+          "options": [
+            "essential",
+            "equipped",
+            "evident",
+            "equivalent",
+            "efficient"
+          ],
+          "answer": "equivalent",
+          "explanationTr": "Bir aylık kiraya 'denk' bir tutar harcıyor."
+        },
+        {
+          "key": "equivalent-adjective-q2",
+          "type": "preposition",
+          "prompt": "Eight kilometres is roughly equivalent ____ five miles.",
+          "options": [
+            "by",
+            "at",
+            "of",
+            "from",
+            "to"
+          ],
+          "answer": "to",
+          "explanationTr": "'equivalent to something': bir şeye denk. Bu sıfat to ile kullanılır."
+        },
+        {
+          "key": "equivalent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "You need a university degree or an ____ qualification to apply for the job.",
+          "options": [
+            "excellent",
+            "absent",
+            "ancient",
+            "evident",
+            "equivalent"
+          ],
+          "answer": "equivalent",
+          "explanationTr": "Diploma ya da ona 'denk' bir belge istenir."
+        }
+      ]
+    },
+    {
+      "key": "prevail-verb",
+      "lemma": "prevail",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vail",
+      "formationTr": "pre- (önde) + vail (güçlü olmak)",
+      "literalTr": "daha güçlü çıkmak",
+      "meaningsTr": [
+        "üstün gelmek",
+        "yaygın olmak"
+      ],
+      "examples": [
+        {
+          "en": "Justice will prevail in the end.",
+          "tr": "Sonunda adalet üstün gelecek."
+        },
+        {
+          "en": "Poor conditions still prevail in many prisons.",
+          "tr": "Birçok cezaevinde kötü koşullar hâlâ yaygın."
+        }
+      ],
+      "questions": [
+        {
+          "key": "prevail-verb-q1",
+          "type": "vocabulary",
+          "prompt": "After a long struggle, common sense finally ____ and the war ended.",
+          "options": [
+            "prevailed",
+            "prepared",
+            "prescribed",
+            "pretended",
+            "prevented"
+          ],
+          "answer": "prevailed",
+          "explanationTr": "Savaş bittiğine göre sağduyu 'üstün gelmiştir'."
+        },
+        {
+          "key": "prevail-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Silence ____ in the hall as everyone waited for the results.",
+          "options": [
+            "preferred",
+            "prevailed",
+            "prevented",
+            "provided",
+            "promoted"
+          ],
+          "answer": "prevailed",
+          "explanationTr": "Herkes beklerken salona sessizlik 'hâkimdir'."
+        },
+        {
+          "key": "prevail-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The belief that the earth was flat ____ in some regions for centuries.",
+          "options": [
+            "prevented",
+            "prevailed",
+            "proposed",
+            "predicted",
+            "pretended"
+          ],
+          "answer": "prevailed",
+          "explanationTr": "İnanış yüzyıllarca 'yaygın kalmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "prevalent-adjective",
+      "lemma": "prevalent",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "prevail-verb",
+      "highlight": "val",
+      "formationTr": "prevail (yaygın olmak) + -ent (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yaygın"
+      ],
+      "examples": [
+        {
+          "en": "Malaria is prevalent in hot, wet regions.",
+          "tr": "Sıtma sıcak ve nemli bölgelerde yaygındır."
+        },
+        {
+          "en": "This view is prevalent among young people.",
+          "tr": "Bu görüş gençler arasında yaygındır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "prevalent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Obesity is more ____ in countries where people eat a lot of fast food.",
+          "options": [
+            "prominent",
+            "obedient",
+            "prevalent",
+            "efficient",
+            "fluent"
+          ],
+          "answer": "prevalent",
+          "explanationTr": "Fast food çok yenen ülkelerde obezite daha 'yaygın'dır."
+        },
+        {
+          "key": "prevalent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Asthma has become so ____ that one child in ten now suffers from it.",
+          "options": [
+            "silent",
+            "reluctant",
+            "intelligent",
+            "prevalent",
+            "patient"
+          ],
+          "answer": "prevalent",
+          "explanationTr": "On çocuktan birinde varsa astım 'yaygın'dır."
+        },
+        {
+          "key": "prevalent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Colds are most ____ in winter, when people spend more time indoors.",
+          "options": [
+            "innocent",
+            "prevalent",
+            "ignorant",
+            "silent",
+            "fluent"
+          ],
+          "answer": "prevalent",
+          "explanationTr": "Nezle en çok kışın 'yaygın'dır."
+        }
+      ]
+    },
+    {
+      "key": "available-adjective",
+      "lemma": "available",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vail",
+      "formationTr": "a- (-e) + vail (değerli olmak, işe yaramak) + -able (-ebilir)",
+      "literalTr": "işe yarayabilir",
+      "meaningsTr": [
+        "mevcut, elde edilebilir",
+        "müsait"
+      ],
+      "examples": [
+        {
+          "en": "Tickets are available online.",
+          "tr": "Biletler internetten alınabilir."
+        },
+        {
+          "en": "The doctor is not available today.",
+          "tr": "Doktor bugün müsait değil."
+        }
+      ],
+      "questions": [
+        {
+          "key": "available-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The book is no longer ____ in shops, so I had to borrow it from the library.",
+          "options": [
+            "acceptable",
+            "variable",
+            "valuable",
+            "vulnerable",
+            "available"
+          ],
+          "answer": "available",
+          "explanationTr": "Dükkânda 'bulunmadığı' için kitap ödünç alınmıştır."
+        },
+        {
+          "key": "available-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Clean water is not ____ to everyone; millions of people drink from dirty rivers.",
+          "options": [
+            "variable",
+            "remarkable",
+            "vulnerable",
+            "available",
+            "avoidable"
+          ],
+          "answer": "available",
+          "explanationTr": "Kirli nehirden içenler için temiz su 'erişilebilir' değildir."
+        },
+        {
+          "key": "available-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "I would like to speak to the manager if she is ____ this afternoon.",
+          "options": [
+            "avoidable",
+            "available",
+            "variable",
+            "portable",
+            "valuable"
+          ],
+          "answer": "available",
+          "explanationTr": "Görüşmek için müdürün 'müsait' olması gerekir."
+        }
+      ]
+    },
+    {
+      "key": "availability-noun",
+      "lemma": "availability",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "available-adjective",
+      "highlight": "vail",
+      "formationTr": "available (mevcut) + -ity (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bulunabilirlik, elde edilebilirlik"
+      ],
+      "examples": [
+        {
+          "en": "The price depends on the availability of the product.",
+          "tr": "Fiyat, ürünün bulunabilirliğine bağlıdır."
+        },
+        {
+          "en": "Please check the availability of rooms before you travel.",
+          "tr": "Yola çıkmadan önce boş oda olup olmadığına bakın."
+        }
+      ],
+      "questions": [
+        {
+          "key": "availability-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The number of animals in an area depends on the ____ of food and water.",
+          "options": [
+            "liability",
+            "availability",
+            "responsibility",
+            "visibility",
+            "disability"
+          ],
+          "answer": "availability",
+          "explanationTr": "Hayvan sayısı besinin 'bulunabilirliğine' bağlıdır."
+        },
+        {
+          "key": "availability-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The wider ____ of vaccines has saved millions of lives in poor countries.",
+          "options": [
+            "availability",
+            "mentality",
+            "liability",
+            "disability",
+            "hostility"
+          ],
+          "answer": "availability",
+          "explanationTr": "Aşıya daha kolay 'erişim' hayat kurtarmıştır."
+        },
+        {
+          "key": "availability-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Fresh fruit is cheaper in summer because of its greater ____.",
+          "options": [
+            "capability",
+            "disability",
+            "stability",
+            "responsibility",
+            "availability"
+          ],
+          "answer": "availability",
+          "explanationTr": "Yazın bol 'bulunduğu' için meyve ucuzdur."
+        }
+      ]
+    }
+  ]
+}

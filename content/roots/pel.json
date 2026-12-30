@@ -1,0 +1,775 @@
+{
+  "key": "pel",
+  "form": "pel / puls",
+  "meaningTr": "itmek",
+  "origin": "Latince pellere (puls-): itmek, sürmek",
+  "order": 38,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "spell",
+      "reasonTr": "Eski Cermen dillerindeki 'söz, anlatmak' kelimesinden gelir."
+    },
+    {
+      "word": "gospel",
+      "reasonTr": "Eski İngilizce godspel (iyi haber) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "compel-verb",
+      "lemma": "compel",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "pel",
+      "formationTr": "com- (birlikte) + pel (itmek)",
+      "literalTr": "bir yere doğru itmek",
+      "meaningsTr": [
+        "zorlamak, mecbur etmek"
+      ],
+      "examples": [
+        {
+          "en": "The law compels parents to send their children to school.",
+          "tr": "Yasa, ebeveynleri çocuklarını okula göndermeye mecbur eder."
+        },
+        {
+          "en": "Bad health compelled him to retire.",
+          "tr": "Kötü sağlığı onu emekli olmaya zorladı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compel-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The storm ____ the captain to return to the port.",
+          "options": [
+            "compelled",
+            "competed",
+            "compared",
+            "completed",
+            "complained"
+          ],
+          "answer": "compelled",
+          "explanationTr": "Fırtına kaptanı dönmeye 'zorlamıştır'."
+        },
+        {
+          "key": "compel-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The new law ____ companies to publish how much they pollute.",
+          "options": [
+            "competes",
+            "complains",
+            "compels",
+            "compares",
+            "commutes"
+          ],
+          "answer": "compels",
+          "explanationTr": "Yasa şirketleri bunu açıklamaya 'mecbur eder'."
+        },
+        {
+          "key": "compel-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Nobody can ____ you to sign a contract against your will.",
+          "options": [
+            "complain",
+            "compose",
+            "compel",
+            "compete",
+            "compare"
+          ],
+          "answer": "compel",
+          "explanationTr": "İsteğin dışında kimse seni 'zorlayamaz'."
+        }
+      ]
+    },
+    {
+      "key": "compelling-adjective",
+      "lemma": "compelling",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "compel-verb",
+      "highlight": "pel",
+      "formationTr": "compel (zorlamak) + -ing (-ici)",
+      "literalTr": "insanı iten",
+      "meaningsTr": [
+        "ikna edici, güçlü",
+        "sürükleyici"
+      ],
+      "examples": [
+        {
+          "en": "There is compelling evidence that the drug works.",
+          "tr": "İlacın işe yaradığına dair güçlü kanıt var."
+        },
+        {
+          "en": "The novel tells a compelling story.",
+          "tr": "Roman sürükleyici bir öykü anlatır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compelling-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The evidence against him was so ____ that the jury took only ten minutes to decide.",
+          "options": [
+            "competing",
+            "complaining",
+            "compelling",
+            "depressing",
+            "confusing"
+          ],
+          "answer": "compelling",
+          "explanationTr": "Jüriyi on dakikada karara götüren kanıt 'ikna edici'dir."
+        },
+        {
+          "key": "compelling-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "It is such a ____ book that I read it in a single night.",
+          "options": [
+            "competing",
+            "disappointing",
+            "confusing",
+            "compelling",
+            "boring"
+          ],
+          "answer": "compelling",
+          "explanationTr": "Bir gecede biten kitap 'sürükleyici'dir."
+        },
+        {
+          "key": "compelling-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Unless there is a ____ reason to change the plan, we should keep it.",
+          "options": [
+            "shrinking",
+            "competing",
+            "compelling",
+            "sleeping",
+            "confusing"
+          ],
+          "answer": "compelling",
+          "explanationTr": "Planı değiştirmek için 'güçlü' bir neden gerekir."
+        }
+      ]
+    },
+    {
+      "key": "compulsory-adjective",
+      "lemma": "compulsory",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "compel-verb",
+      "highlight": "puls",
+      "formationTr": "com- (birlikte) + puls (itilmiş) + -ory (sıfat yapar)",
+      "literalTr": "zorla yaptırılan",
+      "meaningsTr": [
+        "zorunlu"
+      ],
+      "examples": [
+        {
+          "en": "Education is compulsory until the age of eighteen.",
+          "tr": "Eğitim on sekiz yaşına kadar zorunludur."
+        },
+        {
+          "en": "Wearing a helmet is compulsory.",
+          "tr": "Kask takmak zorunludur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compulsory-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Mathematics is ____ for all pupils, whereas music is optional.",
+          "options": [
+            "compulsory",
+            "satisfactory",
+            "temporary",
+            "imaginary",
+            "contradictory"
+          ],
+          "answer": "compulsory",
+          "explanationTr": "whereas karşıtlık kurar: müzik seçmeli, matematik 'zorunlu'dur."
+        },
+        {
+          "key": "compulsory-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "In many countries, military service is no longer ____, and the army consists of volunteers.",
+          "options": [
+            "satisfactory",
+            "temporary",
+            "introductory",
+            "compulsory",
+            "primary"
+          ],
+          "answer": "compulsory",
+          "explanationTr": "Ordu gönüllülerden oluşuyorsa askerlik 'zorunlu' değildir."
+        },
+        {
+          "key": "compulsory-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Wearing a seat belt is ____ in all cars, and drivers who do not are fined.",
+          "options": [
+            "compulsory",
+            "contradictory",
+            "voluntary",
+            "temporary",
+            "imaginary"
+          ],
+          "answer": "compulsory",
+          "explanationTr": "Ceza kesiliyorsa kemer 'zorunlu'dur. voluntary tersidir."
+        }
+      ]
+    },
+    {
+      "key": "compulsive-adjective",
+      "lemma": "compulsive",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "compel-verb",
+      "highlight": "puls",
+      "formationTr": "com- (birlikte) + puls (itilmiş) + -ive (sıfat yapar)",
+      "literalTr": "içten gelen bir itmeyle yapılan",
+      "meaningsTr": [
+        "kendini alamayan, takıntılı"
+      ],
+      "examples": [
+        {
+          "en": "He is a compulsive gambler.",
+          "tr": "Kumar oynamaktan kendini alamıyor."
+        },
+        {
+          "en": "Compulsive shopping can lead to serious debt.",
+          "tr": "Takıntılı alışveriş ciddi borçlara yol açabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compulsive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "He is a ____ liar who cannot stop inventing stories even when there is no reason to.",
+          "options": [
+            "competitive",
+            "compulsive",
+            "constructive",
+            "comprehensive",
+            "cooperative"
+          ],
+          "answer": "compulsive",
+          "explanationTr": "Nedensiz yere yalan uyduran 'kendini alamayan' bir yalancıdır."
+        },
+        {
+          "key": "compulsive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "____ hand washing, sometimes fifty times a day, may be a sign of a mental illness.",
+          "options": [
+            "Cooperative",
+            "Competitive",
+            "Comprehensive",
+            "Compulsive",
+            "Collective"
+          ],
+          "answer": "Compulsive",
+          "explanationTr": "Günde elli kez el yıkamak 'takıntılı' bir davranıştır."
+        },
+        {
+          "key": "compulsive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Many ____ shoppers buy things that they do not need and never use.",
+          "options": [
+            "constructive",
+            "collective",
+            "compulsive",
+            "comprehensive",
+            "cooperative"
+          ],
+          "answer": "compulsive",
+          "explanationTr": "Gerekmeyen şeyleri alanlar 'takıntılı' alışverişçidir."
+        }
+      ]
+    },
+    {
+      "key": "expel-verb",
+      "lemma": "expel",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "pel",
+      "formationTr": "ex- (dışarı) + pel (itmek)",
+      "literalTr": "dışarı itmek",
+      "meaningsTr": [
+        "kovmak, atmak"
+      ],
+      "examples": [
+        {
+          "en": "He was expelled from school for cheating.",
+          "tr": "Kopya çektiği için okuldan atıldı."
+        },
+        {
+          "en": "The government expelled three diplomats.",
+          "tr": "Hükümet üç diplomatı sınır dışı etti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "expel-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The student was ____ from the university after he was caught selling exam papers.",
+          "options": [
+            "explained",
+            "explored",
+            "expected",
+            "expelled",
+            "expanded"
+          ],
+          "answer": "expelled",
+          "explanationTr": "Sınav kâğıdı satan öğrenci okuldan 'atılır'."
+        },
+        {
+          "key": "expel-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The country ____ two foreign diplomats who were accused of spying.",
+          "options": [
+            "explored",
+            "experienced",
+            "expelled",
+            "expanded",
+            "expressed"
+          ],
+          "answer": "expelled",
+          "explanationTr": "Casuslukla suçlanan diplomatlar 'sınır dışı edilir'."
+        },
+        {
+          "key": "expel-verb-q3",
+          "type": "preposition",
+          "prompt": "Any member who breaks the rules will be expelled ____ the club.",
+          "options": [
+            "from",
+            "with",
+            "by",
+            "of",
+            "at"
+          ],
+          "answer": "from",
+          "explanationTr": "'expel somebody from somewhere': birini bir yerden atmak. Bu fiil from ile kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "expulsion-noun",
+      "lemma": "expulsion",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "expel-verb",
+      "highlight": "puls",
+      "formationTr": "ex- (dışarı) + puls (itilmiş) + -ion (isim yapar)",
+      "literalTr": "dışarı itme",
+      "meaningsTr": [
+        "kovma, atılma"
+      ],
+      "examples": [
+        {
+          "en": "The boy faces expulsion from school.",
+          "tr": "Çocuk okuldan atılma tehlikesiyle karşı karşıya."
+        },
+        {
+          "en": "The expulsion of the ambassador shocked everyone.",
+          "tr": "Büyükelçinin sınır dışı edilmesi herkesi şaşırttı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "expulsion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Students who bring weapons to school face immediate ____.",
+          "options": [
+            "expansion",
+            "exposure",
+            "expression",
+            "expulsion",
+            "explosion"
+          ],
+          "answer": "expulsion",
+          "explanationTr": "Silah getiren öğrenci okuldan 'atılır'. explosion 'patlama' demektir."
+        },
+        {
+          "key": "expulsion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ of the diplomats made relations between the two countries even worse.",
+          "options": [
+            "expression",
+            "extension",
+            "expansion",
+            "explosion",
+            "expulsion"
+          ],
+          "answer": "expulsion",
+          "explanationTr": "Diplomatların 'sınır dışı edilmesi' ilişkileri bozar."
+        },
+        {
+          "key": "expulsion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The party voted for the ____ of two members who had secretly helped its rivals.",
+          "options": [
+            "expansion",
+            "expulsion",
+            "extension",
+            "explosion",
+            "impression"
+          ],
+          "answer": "expulsion",
+          "explanationTr": "Rakibe yardım eden üyeler partiden 'atılır'."
+        }
+      ]
+    },
+    {
+      "key": "propel-verb",
+      "lemma": "propel",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "pel",
+      "formationTr": "pro- (ileri) + pel (itmek)",
+      "literalTr": "ileri itmek",
+      "meaningsTr": [
+        "ileri itmek, yürütmek"
+      ],
+      "examples": [
+        {
+          "en": "The boat is propelled by a small engine.",
+          "tr": "Tekneyi küçük bir motor yürütür."
+        },
+        {
+          "en": "A strong wind propelled the ship across the sea.",
+          "tr": "Güçlü bir rüzgâr gemiyi deniz boyunca sürükledi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "propel-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The rocket is ____ into space by two powerful engines.",
+          "options": [
+            "proposed",
+            "protected",
+            "prohibited",
+            "promised",
+            "propelled"
+          ],
+          "answer": "propelled",
+          "explanationTr": "Roketi motorlar uzaya 'iter'."
+        },
+        {
+          "key": "propel-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Fish use their tails to ____ themselves through the water.",
+          "options": [
+            "propose",
+            "prohibit",
+            "protest",
+            "promise",
+            "propel"
+          ],
+          "answer": "propel",
+          "explanationTr": "Balık kuyruğuyla kendini 'ileri iter'."
+        },
+        {
+          "key": "propel-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The success of her first song ____ her to world fame.",
+          "options": [
+            "prohibited",
+            "pretended",
+            "protested",
+            "predicted",
+            "propelled"
+          ],
+          "answer": "propelled",
+          "explanationTr": "İlk şarkının başarısı onu üne 'taşımıştır'."
+        }
+      ]
+    },
+    {
+      "key": "repel-verb",
+      "lemma": "repel",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "pel",
+      "formationTr": "re- (geri) + pel (itmek)",
+      "literalTr": "geri itmek",
+      "meaningsTr": [
+        "püskürtmek, uzaklaştırmak",
+        "iğrendirmek"
+      ],
+      "examples": [
+        {
+          "en": "This spray repels mosquitoes.",
+          "tr": "Bu sprey sivrisinekleri uzaklaştırır."
+        },
+        {
+          "en": "The army repelled the attack.",
+          "tr": "Ordu saldırıyı püskürttü."
+        }
+      ],
+      "questions": [
+        {
+          "key": "repel-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The smell of this plant ____ insects, so farmers grow it next to their vegetables.",
+          "options": [
+            "replies",
+            "repeats",
+            "repairs",
+            "repels",
+            "replaces"
+          ],
+          "answer": "repels",
+          "explanationTr": "Sebzelerin yanına ekildiğine göre koku böcekleri 'uzaklaştırır'."
+        },
+        {
+          "key": "repel-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The soldiers managed to ____ the enemy and keep control of the bridge.",
+          "options": [
+            "repeat",
+            "repel",
+            "repay",
+            "reply",
+            "repair"
+          ],
+          "answer": "repel",
+          "explanationTr": "Köprü elde kaldığına göre düşman 'püskürtülmüştür'."
+        },
+        {
+          "key": "repel-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Two magnets ____ each other when their north poles face each other.",
+          "options": [
+            "repeat",
+            "repair",
+            "repay",
+            "replace",
+            "repel"
+          ],
+          "answer": "repel",
+          "explanationTr": "Aynı kutuplar birbirini 'iter'."
+        }
+      ]
+    },
+    {
+      "key": "impulse-noun",
+      "lemma": "impulse",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "puls",
+      "formationTr": "im- (içine) + puls (itilmiş)",
+      "literalTr": "içten gelen itme",
+      "meaningsTr": [
+        "dürtü, ani istek"
+      ],
+      "examples": [
+        {
+          "en": "I bought the shoes on impulse.",
+          "tr": "Ayakkabıları bir anlık istekle aldım."
+        },
+        {
+          "en": "She felt a sudden impulse to laugh.",
+          "tr": "İçinden birden gülmek geldi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "impulse-noun-q1",
+          "type": "vocabulary",
+          "prompt": "I did not plan to buy the coat; I bought it on ____.",
+          "options": [
+            "import",
+            "impact",
+            "income",
+            "insult",
+            "impulse"
+          ],
+          "answer": "impulse",
+          "explanationTr": "'on impulse': bir anlık istekle, düşünmeden."
+        },
+        {
+          "key": "impulse-noun-q2",
+          "type": "vocabulary",
+          "prompt": "He had to control his ____ to shout at the rude waiter.",
+          "options": [
+            "income",
+            "import",
+            "impact",
+            "impression",
+            "impulse"
+          ],
+          "answer": "impulse",
+          "explanationTr": "Garsona bağırma 'dürtüsünü' bastırmıştır."
+        },
+        {
+          "key": "impulse-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Teenagers often act on ____ without thinking about the consequences.",
+          "options": [
+            "improvement",
+            "impulse",
+            "impact",
+            "income",
+            "import"
+          ],
+          "answer": "impulse",
+          "explanationTr": "Sonucu düşünmeden davranmak 'dürtüyle' davranmaktır."
+        }
+      ]
+    },
+    {
+      "key": "impulsive-adjective",
+      "lemma": "impulsive",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "impulse-noun",
+      "highlight": "puls",
+      "formationTr": "impulse (dürtü) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "düşünmeden davranan"
+      ],
+      "examples": [
+        {
+          "en": "He is too impulsive to be a good leader.",
+          "tr": "İyi bir lider olamayacak kadar düşünmeden hareket ediyor."
+        },
+        {
+          "en": "It was an impulsive decision.",
+          "tr": "Düşünmeden verilmiş bir karardı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "impulsive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "She is so ____ that she once bought a car five minutes after seeing it.",
+          "options": [
+            "impulsive",
+            "inclusive",
+            "passive",
+            "expensive",
+            "impressive"
+          ],
+          "answer": "impulsive",
+          "explanationTr": "Beş dakikada araba alan kişi 'düşünmeden davranan' biridir."
+        },
+        {
+          "key": "impulsive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Leaving his job without another one was an ____ decision that he soon regretted.",
+          "options": [
+            "objective",
+            "impulsive",
+            "inclusive",
+            "intensive",
+            "impressive"
+          ],
+          "answer": "impulsive",
+          "explanationTr": "Sonradan pişman olunan karar 'düşünmeden' verilmiştir."
+        },
+        {
+          "key": "impulsive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Wait a day before you spend a lot of money, and you will avoid ____ purchases.",
+          "options": [
+            "extensive",
+            "inclusive",
+            "impulsive",
+            "impressive",
+            "passive"
+          ],
+          "answer": "impulsive",
+          "explanationTr": "Bir gün beklemek 'düşünmeden' yapılan alışverişi önler."
+        }
+      ]
+    },
+    {
+      "key": "dispel-verb",
+      "lemma": "dispel",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "pel",
+      "formationTr": "dis- (ayrı, uzağa) + pel (itmek)",
+      "literalTr": "iterek dağıtmak",
+      "meaningsTr": [
+        "(kuşku, korku) gidermek"
+      ],
+      "examples": [
+        {
+          "en": "The doctor dispelled my fears.",
+          "tr": "Doktor korkularımı giderdi."
+        },
+        {
+          "en": "This book dispels many myths about sharks.",
+          "tr": "Bu kitap köpekbalıklarıyla ilgili birçok yanlış inancı ortadan kaldırıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "dispel-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The minister tried to ____ rumours that he was seriously ill by appearing on television.",
+          "options": [
+            "disguise",
+            "dispel",
+            "distribute",
+            "display",
+            "discover"
+          ],
+          "answer": "dispel",
+          "explanationTr": "Televizyona çıkmak söylentileri 'gidermek' içindir."
+        },
+        {
+          "key": "dispel-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The pilot's calm voice helped to ____ the passengers' fears.",
+          "options": [
+            "dispel",
+            "discover",
+            "display",
+            "disturb",
+            "disguise"
+          ],
+          "answer": "dispel",
+          "explanationTr": "Sakin ses korkuyu 'giderir'."
+        },
+        {
+          "key": "dispel-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The article aims to ____ the myth that we use only ten per cent of our brains.",
+          "options": [
+            "display",
+            "distribute",
+            "dispel",
+            "discover",
+            "disturb"
+          ],
+          "answer": "dispel",
+          "explanationTr": "Yanlış inanç 'ortadan kaldırılmak' isteniyor."
+        }
+      ]
+    }
+  ]
+}

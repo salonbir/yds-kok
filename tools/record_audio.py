@@ -31,6 +31,7 @@ STRESS = {
     "noun|subject": "sˈʌbdʒɛkt", "adjective|subject": "sˈʌbdʒɛkt", "verb|suspect": "səspˈɛkt", "verb|transfer": "tɹænsfˈɜː",
     "verb|transport": "tɹænspˈɔːɹt", "verb|export": "ɛkspˈɔːɹt", "verb|graduate": "ɡɹˈædʒuːˌeɪt", "verb|interrupt": "ˌɪntɚɹˈʌpt",
     "adjective|abstract": "ˈæbstɹækt", "noun|abstract": "ˈæbstɹækt",
+    "noun|advocate": "ˈædvəkət",
 }
 
 # The same problem inside sentences: what the model reads -> what it should read.
@@ -55,6 +56,9 @@ IN_SENTENCE = {
     "The teacher uses visual materials in class.": ("jˈuːsᵻz", "jˈuːzᵻz"),
     "The factory uses a new process to clean water.": ("jˈuːsᵻz", "jˈuːzᵻz"),
     "The company uses aggressive advertising.": ("jˈuːsᵻz", "jˈuːzᵻz"),
+    "She is a strong advocate of women's rights.": ("ˈædvəkˌeɪt", "ˈædvəkət"),
+    "Advocates of the plan say it will create jobs.": ("ˈædvəkˌeɪts", "ˈædvəkəts"),
+    "The club's finances are in bad shape.": ("faɪnˈænsᵻz", "fˈaɪnænsᵻz"),
 }
 
 

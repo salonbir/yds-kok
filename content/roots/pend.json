@@ -1,0 +1,849 @@
+{
+  "key": "pend",
+  "form": "pend / pens",
+  "meaningTr": "asmak, tartmak",
+  "origin": "Latince pendere: asmak, sarkmak; tartmak, ödemek",
+  "order": 31,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "happen",
+      "reasonTr": "Eski İskandinav dilindeki happ (şans, rastlantı) kelimesinden gelir; -en eki almıştır."
+    },
+    {
+      "word": "pencil",
+      "reasonTr": "Latince penicillus (küçük fırça) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "depend-verb",
+      "lemma": "depend",
+      "pos": "verb",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pend",
+      "formationTr": "de- (aşağı) + pend (asılmak)",
+      "literalTr": "bir şeyden aşağı sarkmak",
+      "meaningsTr": [
+        "bağlı olmak",
+        "güvenmek"
+      ],
+      "examples": [
+        {
+          "en": "The price depends on the size of the room.",
+          "tr": "Fiyat odanın büyüklüğüne bağlıdır."
+        },
+        {
+          "en": "You can depend on her in an emergency.",
+          "tr": "Acil bir durumda ona güvenebilirsin."
+        }
+      ],
+      "questions": [
+        {
+          "key": "depend-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The success of the harvest ____ largely on the amount of rain in spring.",
+          "options": [
+            "demands",
+            "defends",
+            "deserves",
+            "descends",
+            "depends"
+          ],
+          "answer": "depends",
+          "explanationTr": "'depend on something': bir şeye bağlı olmak. defend 'savunmak' demektir."
+        },
+        {
+          "key": "depend-verb-q2",
+          "type": "preposition",
+          "prompt": "Many small islands depend ____ tourism for most of their income.",
+          "options": [
+            "with",
+            "at",
+            "of",
+            "from",
+            "on"
+          ],
+          "answer": "on",
+          "explanationTr": "'depend on something': bir şeye bağlı olmak. Bu fiil on ile kullanılır."
+        },
+        {
+          "key": "depend-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Whether we go on the trip or not will ____ on the weather.",
+          "options": [
+            "descend",
+            "decide",
+            "depart",
+            "depend",
+            "defend"
+          ],
+          "answer": "depend",
+          "explanationTr": "Geziye gidilip gidilmeyeceği havaya 'bağlıdır'."
+        }
+      ]
+    },
+    {
+      "key": "dependent-adjective",
+      "lemma": "dependent",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "depend-verb",
+      "highlight": "pend",
+      "formationTr": "depend (bağlı olmak) + -ent (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bağımlı, bağlı"
+      ],
+      "examples": [
+        {
+          "en": "The country is dependent on imported oil.",
+          "tr": "Ülke ithal petrole bağımlıdır."
+        },
+        {
+          "en": "Young birds are dependent on their parents for food.",
+          "tr": "Yavru kuşlar beslenmek için anne babalarına bağımlıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "dependent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Newborn babies are completely ____ on adults for food and safety.",
+          "options": [
+            "different",
+            "ancient",
+            "efficient",
+            "distant",
+            "dependent"
+          ],
+          "answer": "dependent",
+          "explanationTr": "Yenidoğan bebekler yetişkinlere 'bağımlıdır'."
+        },
+        {
+          "key": "dependent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The village is heavily ____ on a single factory, so its closure would be a disaster.",
+          "options": [
+            "absent",
+            "dependent",
+            "convenient",
+            "distant",
+            "confident"
+          ],
+          "answer": "dependent",
+          "explanationTr": "Tek fabrika kapanınca felaket olacaksa köy ona 'bağımlıdır'."
+        },
+        {
+          "key": "dependent-adjective-q3",
+          "type": "preposition",
+          "prompt": "Patients can become dependent ____ painkillers if they use them for too long.",
+          "options": [
+            "by",
+            "with",
+            "at",
+            "on",
+            "of"
+          ],
+          "answer": "on",
+          "explanationTr": "'dependent on something': bir şeye bağımlı. Bu sıfat on ile kullanılır."
+        }
+      ]
+    },
+    {
+      "key": "dependence-noun",
+      "lemma": "dependence",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "dependent-adjective",
+      "highlight": "pend",
+      "formationTr": "depend (bağlı olmak) + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bağımlılık"
+      ],
+      "examples": [
+        {
+          "en": "We must reduce our dependence on coal.",
+          "tr": "Kömüre bağımlılığımızı azaltmalıyız."
+        },
+        {
+          "en": "His dependence on alcohol ruined his career.",
+          "tr": "Alkol bağımlılığı kariyerini mahvetti."
+        }
+      ],
+      "questions": [
+        {
+          "key": "dependence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Solar panels can reduce a country's ____ on imported gas.",
+          "options": [
+            "audience",
+            "difference",
+            "absence",
+            "evidence",
+            "dependence"
+          ],
+          "answer": "dependence",
+          "explanationTr": "Güneş paneli ithal gaza 'bağımlılığı' azaltır."
+        },
+        {
+          "key": "dependence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The charity teaches farming skills in order to end the villagers' ____ on food aid.",
+          "options": [
+            "patience",
+            "audience",
+            "conference",
+            "existence",
+            "dependence"
+          ],
+          "answer": "dependence",
+          "explanationTr": "Çiftçilik öğretmek gıda yardımına 'bağımlılığı' bitirmek içindir."
+        },
+        {
+          "key": "dependence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Doctors are worried about the growing ____ of teenagers on their phones.",
+          "options": [
+            "dependence",
+            "absence",
+            "difference",
+            "evidence",
+            "silence"
+          ],
+          "answer": "dependence",
+          "explanationTr": "Gençlerin telefona 'bağımlılığı' doktorları kaygılandırır."
+        }
+      ]
+    },
+    {
+      "key": "independent-adjective",
+      "lemma": "independent",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "dependent-adjective",
+      "highlight": "pend",
+      "formationTr": "in- (değil) + dependent (bağımlı)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bağımsız"
+      ],
+      "examples": [
+        {
+          "en": "India became independent in 1947.",
+          "tr": "Hindistan 1947'de bağımsız oldu."
+        },
+        {
+          "en": "She is an independent woman who earns her own money.",
+          "tr": "Kendi parasını kazanan, bağımsız bir kadındır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "independent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The country became ____ in 1960 after decades of foreign rule.",
+          "options": [
+            "insufficient",
+            "indifferent",
+            "inconvenient",
+            "intelligent",
+            "independent"
+          ],
+          "answer": "independent",
+          "explanationTr": "Yabancı yönetim bitince ülke 'bağımsız' olur."
+        },
+        {
+          "key": "independent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "An ____ expert with no links to the company checked the results.",
+          "options": [
+            "evident",
+            "inefficient",
+            "insufficient",
+            "independent",
+            "inconvenient"
+          ],
+          "answer": "independent",
+          "explanationTr": "Şirketle ilişkisi olmayan uzman 'bağımsız'dır."
+        },
+        {
+          "key": "independent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Having her own job made her financially ____ of her parents.",
+          "options": [
+            "inconsistent",
+            "insufficient",
+            "intelligent",
+            "independent",
+            "indifferent"
+          ],
+          "answer": "independent",
+          "explanationTr": "Kendi işi olan kişi ailesinden maddi olarak 'bağımsız' olur."
+        }
+      ]
+    },
+    {
+      "key": "independence-noun",
+      "lemma": "independence",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "independent-adjective",
+      "highlight": "pend",
+      "formationTr": "independent (bağımsız) + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "bağımsızlık"
+      ],
+      "examples": [
+        {
+          "en": "The country gained its independence in 1962.",
+          "tr": "Ülke 1962'de bağımsızlığını kazandı."
+        },
+        {
+          "en": "Old people do not want to lose their independence.",
+          "tr": "Yaşlılar bağımsızlıklarını kaybetmek istemez."
+        }
+      ],
+      "questions": [
+        {
+          "key": "independence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The colony fought a long war to win its ____ from the empire.",
+          "options": [
+            "experience",
+            "innocence",
+            "independence",
+            "intelligence",
+            "influence"
+          ],
+          "answer": "independence",
+          "explanationTr": "Sömürge, imparatorluktan 'bağımsızlığını' kazanmak için savaşır."
+        },
+        {
+          "key": "independence-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Learning to drive gave her a sense of ____ because she no longer needed lifts from friends.",
+          "options": [
+            "violence",
+            "innocence",
+            "indifference",
+            "independence",
+            "negligence"
+          ],
+          "answer": "independence",
+          "explanationTr": "Kimseye ihtiyaç duymamak 'bağımsızlık' duygusu verir."
+        },
+        {
+          "key": "independence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The ____ of judges is essential, since they must not take orders from politicians.",
+          "options": [
+            "insistence",
+            "inconvenience",
+            "independence",
+            "experience",
+            "ignorance"
+          ],
+          "answer": "independence",
+          "explanationTr": "Siyasetçiden emir almamak yargıç 'bağımsızlığıdır'."
+        }
+      ]
+    },
+    {
+      "key": "suspend-verb",
+      "lemma": "suspend",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pend",
+      "formationTr": "sus- (aşağıdan, yukarı) + pend (asmak)",
+      "literalTr": "havada asılı bırakmak",
+      "meaningsTr": [
+        "askıya almak, geçici olarak durdurmak",
+        "(okuldan, görevden) uzaklaştırmak",
+        "asmak"
+      ],
+      "examples": [
+        {
+          "en": "Flights were suspended because of the fog.",
+          "tr": "Uçuşlar sis yüzünden durduruldu."
+        },
+        {
+          "en": "The boy was suspended from school for a week.",
+          "tr": "Çocuk bir hafta okuldan uzaklaştırıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "suspend-verb-q1",
+          "type": "vocabulary",
+          "prompt": "All ferry services were ____ until the storm had passed.",
+          "options": [
+            "supported",
+            "surprised",
+            "succeeded",
+            "suggested",
+            "suspended"
+          ],
+          "answer": "suspended",
+          "explanationTr": "Fırtına geçene dek seferler 'durdurulmuştur'."
+        },
+        {
+          "key": "suspend-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The officer has been ____ from duty while the complaint is being investigated.",
+          "options": [
+            "surrounded",
+            "supplied",
+            "supposed",
+            "suspended",
+            "supported"
+          ],
+          "answer": "suspended",
+          "explanationTr": "Soruşturma sürerken memur görevden 'uzaklaştırılır'."
+        },
+        {
+          "key": "suspend-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The bank threatened to ____ his account if he did not provide the missing documents.",
+          "options": [
+            "suspend",
+            "succeed",
+            "suggest",
+            "suffer",
+            "surprise"
+          ],
+          "answer": "suspend",
+          "explanationTr": "Banka hesabı 'askıya almakla' uyarmıştır."
+        }
+      ]
+    },
+    {
+      "key": "suspension-noun",
+      "lemma": "suspension",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "suspend-verb",
+      "highlight": "pens",
+      "formationTr": "suspend (askıya almak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "askıya alma, durdurma",
+        "(okuldan, görevden) uzaklaştırma"
+      ],
+      "examples": [
+        {
+          "en": "The suspension of the talks surprised everyone.",
+          "tr": "Görüşmelerin askıya alınması herkesi şaşırttı."
+        },
+        {
+          "en": "The player received a three-match suspension.",
+          "tr": "Oyuncu üç maç ceza aldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "suspension-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The accident led to the temporary ____ of all work at the mine.",
+          "options": [
+            "superstition",
+            "succession",
+            "suspension",
+            "suggestion",
+            "supposition"
+          ],
+          "answer": "suspension",
+          "explanationTr": "Kaza, madende çalışmanın geçici olarak 'durdurulmasına' yol açmıştır."
+        },
+        {
+          "key": "suspension-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The athlete was given a two-year ____ after failing a drug test.",
+          "options": [
+            "revision",
+            "impression",
+            "suggestion",
+            "suspension",
+            "provision"
+          ],
+          "answer": "suspension",
+          "explanationTr": "Doping yapan sporcu iki yıl 'men cezası' alır."
+        },
+        {
+          "key": "suspension-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Fighting in the playground usually results in ____ from school for a few days.",
+          "options": [
+            "supervision",
+            "succession",
+            "suspicion",
+            "suspension",
+            "persuasion"
+          ],
+          "answer": "suspension",
+          "explanationTr": "Kavga eden öğrenci okuldan 'uzaklaştırılır'. suspicion 'şüphe' demektir."
+        }
+      ]
+    },
+    {
+      "key": "expense-noun",
+      "lemma": "expense",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pens",
+      "formationTr": "ex- (dışarı) + pens (tartılmış, ödenmiş)",
+      "literalTr": "tartılıp dışarı verilen para",
+      "meaningsTr": [
+        "masraf, gider"
+      ],
+      "examples": [
+        {
+          "en": "The company pays all my travel expenses.",
+          "tr": "Şirket bütün yol masraflarımı ödüyor."
+        },
+        {
+          "en": "We repaired the house at great expense.",
+          "tr": "Evi büyük masrafla onardık."
+        }
+      ],
+      "questions": [
+        {
+          "key": "expense-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Heating is our biggest ____ in winter, so we keep the windows closed.",
+          "options": [
+            "example",
+            "expense",
+            "excuse",
+            "expert",
+            "exercise"
+          ],
+          "answer": "expense",
+          "explanationTr": "Isınma kışın en büyük 'gider'dir."
+        },
+        {
+          "key": "expense-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The museum was restored at an enormous ____, and the city is still paying for it.",
+          "options": [
+            "event",
+            "extent",
+            "expense",
+            "excuse",
+            "exit"
+          ],
+          "answer": "expense",
+          "explanationTr": "'at enormous expense': çok büyük masrafla."
+        },
+        {
+          "key": "expense-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Students living away from home have extra ____ such as rent and food.",
+          "options": [
+            "expenses",
+            "excuses",
+            "exits",
+            "exercises",
+            "experts"
+          ],
+          "answer": "expenses",
+          "explanationTr": "Kira ve yemek ek 'masraf'tır."
+        }
+      ]
+    },
+    {
+      "key": "expensive-adjective",
+      "lemma": "expensive",
+      "pos": "adjective",
+      "level": "A1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "expense-noun",
+      "highlight": "pens",
+      "formationTr": "expense (masraf) + -ive (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "pahalı"
+      ],
+      "examples": [
+        {
+          "en": "This restaurant is too expensive for us.",
+          "tr": "Bu lokanta bizim için fazla pahalı."
+        },
+        {
+          "en": "Living in a big city is expensive.",
+          "tr": "Büyük şehirde yaşamak pahalıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "expensive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The treatment is so ____ that most patients cannot afford it.",
+          "options": [
+            "impressive",
+            "explosive",
+            "expensive",
+            "expressive",
+            "extensive"
+          ],
+          "answer": "expensive",
+          "explanationTr": "Hastaların parası yetmiyorsa tedavi 'pahalı'dır. extensive 'geniş kapsamlı' demektir."
+        },
+        {
+          "key": "expensive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Electric cars used to be very ____, but their prices have fallen recently.",
+          "options": [
+            "explosive",
+            "expensive",
+            "aggressive",
+            "extensive",
+            "expressive"
+          ],
+          "answer": "expensive",
+          "explanationTr": "Fiyat düştüğüne göre eskiden 'pahalı'ydı."
+        },
+        {
+          "key": "expensive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "It is less ____ to repair the old machine than to buy a new one.",
+          "options": [
+            "explosive",
+            "expressive",
+            "extensive",
+            "expensive",
+            "aggressive"
+          ],
+          "answer": "expensive",
+          "explanationTr": "Onarmak yenisini almaktan daha az 'pahalı'dır."
+        }
+      ]
+    },
+    {
+      "key": "compensate-verb",
+      "lemma": "compensate",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pens",
+      "formationTr": "com- (birlikte) + pens (tartmak) + -ate (fiil yapar)",
+      "literalTr": "karşı ağırlık koyup dengelemek",
+      "meaningsTr": [
+        "telafi etmek",
+        "tazminat ödemek"
+      ],
+      "examples": [
+        {
+          "en": "Nothing can compensate for the loss of a child.",
+          "tr": "Hiçbir şey çocuk kaybını telafi edemez."
+        },
+        {
+          "en": "The airline compensated the passengers for the delay.",
+          "tr": "Havayolu, gecikme için yolculara tazminat ödedi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compensate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The factory had to ____ local farmers for the damage to their fields.",
+          "options": [
+            "communicate",
+            "compensate",
+            "celebrate",
+            "complicate",
+            "concentrate"
+          ],
+          "answer": "compensate",
+          "explanationTr": "Zarar gören çiftçiye 'tazminat ödenir'."
+        },
+        {
+          "key": "compensate-verb-q2",
+          "type": "preposition",
+          "prompt": "Her enthusiasm more than compensates ____ her lack of experience.",
+          "options": [
+            "from",
+            "at",
+            "for",
+            "of",
+            "by"
+          ],
+          "answer": "for",
+          "explanationTr": "'compensate for something': bir şeyi telafi etmek. Bu anlamda for ile kullanılır."
+        },
+        {
+          "key": "compensate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "When people lose their sight, their hearing often improves to ____ for it.",
+          "options": [
+            "concentrate",
+            "compensate",
+            "complicate",
+            "cooperate",
+            "communicate"
+          ],
+          "answer": "compensate",
+          "explanationTr": "İşitme, görme kaybını 'telafi eder'."
+        }
+      ]
+    },
+    {
+      "key": "compensation-noun",
+      "lemma": "compensation",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "compensate-verb",
+      "highlight": "pens",
+      "formationTr": "compensate (telafi etmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tazminat",
+        "telafi"
+      ],
+      "examples": [
+        {
+          "en": "She received compensation for her injuries.",
+          "tr": "Yaralanmaları için tazminat aldı."
+        },
+        {
+          "en": "The victims are demanding compensation.",
+          "tr": "Mağdurlar tazminat istiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compensation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The court ordered the driver to pay ____ to the man he had injured.",
+          "options": [
+            "compensation",
+            "composition",
+            "competition",
+            "concentration",
+            "communication"
+          ],
+          "answer": "compensation",
+          "explanationTr": "Mahkeme, yaralanan kişiye 'tazminat' ödetir."
+        },
+        {
+          "key": "compensation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Passengers can claim ____ if their flight is delayed by more than three hours.",
+          "options": [
+            "communication",
+            "composition",
+            "concentration",
+            "compensation",
+            "combination"
+          ],
+          "answer": "compensation",
+          "explanationTr": "Uçağı geciken yolcu 'tazminat' isteyebilir."
+        },
+        {
+          "key": "compensation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The workers lost their jobs and were offered six months' salary in ____.",
+          "options": [
+            "conversation",
+            "cooperation",
+            "concentration",
+            "competition",
+            "compensation"
+          ],
+          "answer": "compensation",
+          "explanationTr": "'in compensation': tazminat olarak, karşılığında."
+        }
+      ]
+    },
+    {
+      "key": "indispensable-adjective",
+      "lemma": "indispensable",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pens",
+      "formationTr": "in- (değil) + dispens (dağıtmak, vazgeçmek) + -able (-ebilir)",
+      "literalTr": "vazgeçilemez",
+      "meaningsTr": [
+        "vazgeçilmez, zorunlu"
+      ],
+      "examples": [
+        {
+          "en": "The internet is now indispensable for business.",
+          "tr": "İnternet artık iş dünyası için vazgeçilmezdir."
+        },
+        {
+          "en": "Water is indispensable to life.",
+          "tr": "Su, yaşam için vazgeçilmezdir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "indispensable-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Bees are ____ to farming, since most crops could not grow without them.",
+          "options": [
+            "incapable",
+            "unfavourable",
+            "indispensable",
+            "inevitable",
+            "irritable"
+          ],
+          "answer": "indispensable",
+          "explanationTr": "Onlarsız ürün yetişmiyorsa arılar 'vazgeçilmez'dir."
+        },
+        {
+          "key": "indispensable-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "A good dictionary is an ____ tool for anyone who translates for a living.",
+          "options": [
+            "unavoidable",
+            "indispensable",
+            "unreliable",
+            "uncomfortable",
+            "inedible"
+          ],
+          "answer": "indispensable",
+          "explanationTr": "İyi sözlük çevirmen için 'vazgeçilmez' bir araçtır."
+        },
+        {
+          "key": "indispensable-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "She knows every detail of the project, which makes her ____ to the team.",
+          "options": [
+            "unsuitable",
+            "invisible",
+            "indispensable",
+            "incompatible",
+            "inaccessible"
+          ],
+          "answer": "indispensable",
+          "explanationTr": "Her ayrıntıyı bilen kişi ekip için 'vazgeçilmez'dir."
+        }
+      ]
+    }
+  ]
+}

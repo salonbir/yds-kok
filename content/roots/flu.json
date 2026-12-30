@@ -1,0 +1,837 @@
+{
+  "key": "flu",
+  "form": "flu / flux",
+  "meaningTr": "akmak",
+  "origin": "Latince fluere (flux-): akmak",
+  "order": 39,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "flute",
+      "reasonTr": "Eski Fransızca flaute kelimesinden gelir; fluere ile ilgisi yoktur."
+    }
+  ],
+  "words": [
+    {
+      "key": "fluent-adjective",
+      "lemma": "fluent",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "flu",
+      "formationTr": "flu (akmak) + -ent (-an)",
+      "literalTr": "akan",
+      "meaningsTr": [
+        "akıcı"
+      ],
+      "examples": [
+        {
+          "en": "She is fluent in three languages.",
+          "tr": "Üç dili akıcı konuşur."
+        },
+        {
+          "en": "He speaks fluent German.",
+          "tr": "Akıcı bir Almanca konuşur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "fluent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "After ten years in Paris, he speaks ____ French.",
+          "options": [
+            "urgent",
+            "silent",
+            "fluent",
+            "violent",
+            "frequent"
+          ],
+          "answer": "fluent",
+          "explanationTr": "Paris'te on yıl yaşayan kişi 'akıcı' Fransızca konuşur."
+        },
+        {
+          "key": "fluent-adjective-q2",
+          "type": "preposition",
+          "prompt": "The job requires someone who is fluent ____ both English and Arabic.",
+          "options": [
+            "at",
+            "with",
+            "of",
+            "on",
+            "in"
+          ],
+          "answer": "in",
+          "explanationTr": "'fluent in a language': bir dili akıcı konuşan. Bu sıfat in ile kullanılır."
+        },
+        {
+          "key": "fluent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "You do not have to be ____ to travel; a few simple phrases are enough.",
+          "options": [
+            "frequent",
+            "urgent",
+            "fluent",
+            "silent",
+            "absent"
+          ],
+          "answer": "fluent",
+          "explanationTr": "Birkaç kalıp yetiyorsa 'akıcı' konuşmak gerekmez."
+        }
+      ]
+    },
+    {
+      "key": "fluently-adverb",
+      "lemma": "fluently",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "fluent-adjective",
+      "highlight": "flu",
+      "formationTr": "fluent (akıcı) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "akıcı biçimde"
+      ],
+      "examples": [
+        {
+          "en": "She speaks English fluently.",
+          "tr": "İngilizceyi akıcı biçimde konuşur."
+        },
+        {
+          "en": "Children who move abroad soon speak the language fluently.",
+          "tr": "Yurt dışına taşınan çocuklar dili kısa sürede akıcı konuşur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "fluently-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "He reads Spanish well, but he cannot speak it ____ yet.",
+          "options": [
+            "fluently",
+            "recently",
+            "violently",
+            "frequently",
+            "urgently"
+          ],
+          "answer": "fluently",
+          "explanationTr": "İyi okuyor ama henüz 'akıcı' konuşamıyor."
+        },
+        {
+          "key": "fluently-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "Although she left Russia as a child, she still speaks Russian ____.",
+          "options": [
+            "recently",
+            "fluently",
+            "silently",
+            "violently",
+            "urgently"
+          ],
+          "answer": "fluently",
+          "explanationTr": "Çocukken ayrılsa da hâlâ 'akıcı' konuşuyor."
+        },
+        {
+          "key": "fluently-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "To work as a guide, you must speak at least two languages ____.",
+          "options": [
+            "silently",
+            "fluently",
+            "differently",
+            "recently",
+            "violently"
+          ],
+          "answer": "fluently",
+          "explanationTr": "Rehberin iki dili 'akıcı' konuşması gerekir."
+        }
+      ]
+    },
+    {
+      "key": "fluency-noun",
+      "lemma": "fluency",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "fluent-adjective",
+      "highlight": "flu",
+      "formationTr": "fluent (akıcı) + -cy (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "akıcılık"
+      ],
+      "examples": [
+        {
+          "en": "Daily practice improves your fluency.",
+          "tr": "Her gün pratik yapmak akıcılığını geliştirir."
+        },
+        {
+          "en": "Fluency in English is required for this job.",
+          "tr": "Bu iş için akıcı İngilizce şarttır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "fluency-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Talking to native speakers is the best way to gain ____ in a language.",
+          "options": [
+            "currency",
+            "privacy",
+            "frequency",
+            "urgency",
+            "fluency"
+          ],
+          "answer": "fluency",
+          "explanationTr": "Konuşarak dilde 'akıcılık' kazanılır. frequency 'sıklık' demektir."
+        },
+        {
+          "key": "fluency-noun-q2",
+          "type": "vocabulary",
+          "prompt": "____ in Japanese is essential, since you will talk to customers in Tokyo every day.",
+          "options": [
+            "Urgency",
+            "Currency",
+            "Fluency",
+            "Privacy",
+            "Frequency"
+          ],
+          "answer": "Fluency",
+          "explanationTr": "Her gün müşteriyle konuşmak için 'akıcı konuşma' şarttır."
+        },
+        {
+          "key": "fluency-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The reading programme improved the children's speed and ____.",
+          "options": [
+            "agency",
+            "emergency",
+            "urgency",
+            "currency",
+            "fluency"
+          ],
+          "answer": "fluency",
+          "explanationTr": "Okuma programı hızı ve 'akıcılığı' artırır."
+        }
+      ]
+    },
+    {
+      "key": "influence-noun",
+      "lemma": "influence",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "flu",
+      "formationTr": "in- (içine) + flu (akmak) + -ence (isim yapar)",
+      "literalTr": "içine akma",
+      "meaningsTr": [
+        "etki"
+      ],
+      "examples": [
+        {
+          "en": "Parents have a strong influence on their children.",
+          "tr": "Ebeveynlerin çocukları üzerinde güçlü bir etkisi vardır."
+        },
+        {
+          "en": "He was driving under the influence of alcohol.",
+          "tr": "Alkolün etkisi altında araba kullanıyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "influence-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Television has a powerful ____ on what children want to buy.",
+          "options": [
+            "influence",
+            "independence",
+            "insurance",
+            "intelligence",
+            "innocence"
+          ],
+          "answer": "influence",
+          "explanationTr": "Televizyonun çocuklar üzerinde 'etkisi' vardır."
+        },
+        {
+          "key": "influence-noun-q2",
+          "type": "preposition",
+          "prompt": "The influence of climate ____ human behaviour has been studied for years.",
+          "options": [
+            "at",
+            "for",
+            "by",
+            "on",
+            "of"
+          ],
+          "answer": "on",
+          "explanationTr": "'influence on something': bir şey üzerindeki etki. Bu isim on ile kullanılır."
+        },
+        {
+          "key": "influence-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He used his political ____ to get a job for his nephew.",
+          "options": [
+            "absence",
+            "influence",
+            "insurance",
+            "innocence",
+            "ignorance"
+          ],
+          "answer": "influence",
+          "explanationTr": "Yeğenine iş bulmak için siyasi 'nüfuzunu' kullanmıştır."
+        }
+      ]
+    },
+    {
+      "key": "influence-verb",
+      "lemma": "influence",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "influence-noun",
+      "highlight": "flu",
+      "formationTr": "in- (içine) + flu (akmak) + -ence",
+      "literalTr": "içine akmak",
+      "meaningsTr": [
+        "etkilemek"
+      ],
+      "examples": [
+        {
+          "en": "Advertising influences our choices.",
+          "tr": "Reklamlar seçimlerimizi etkiler."
+        },
+        {
+          "en": "His work influenced many young artists.",
+          "tr": "Eserleri birçok genç sanatçıyı etkiledi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "influence-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Many factors ____ the price of a house, such as its size and location.",
+          "options": [
+            "inhabit",
+            "invite",
+            "influence",
+            "inherit",
+            "invent"
+          ],
+          "answer": "influence",
+          "explanationTr": "Ev fiyatını birçok etken 'etkiler'."
+        },
+        {
+          "key": "influence-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The painter was strongly ____ by the art of Japan.",
+          "options": [
+            "influenced",
+            "invited",
+            "inherited",
+            "inhabited",
+            "invented"
+          ],
+          "answer": "influenced",
+          "explanationTr": "Ressam Japon sanatından 'etkilenmiştir'."
+        },
+        {
+          "key": "influence-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Judges must not allow their personal opinions to ____ their decisions.",
+          "options": [
+            "inherit",
+            "invent",
+            "influence",
+            "inhabit",
+            "invite"
+          ],
+          "answer": "influence",
+          "explanationTr": "Kişisel görüş kararı 'etkilememelidir'."
+        }
+      ]
+    },
+    {
+      "key": "influential-adjective",
+      "lemma": "influential",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "influence-noun",
+      "highlight": "flu",
+      "formationTr": "influence (etki) + -ial (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "etkili, nüfuzlu"
+      ],
+      "examples": [
+        {
+          "en": "She is one of the most influential writers of our time.",
+          "tr": "Çağımızın en etkili yazarlarından biridir."
+        },
+        {
+          "en": "His father has influential friends.",
+          "tr": "Babasının nüfuzlu dostları var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "influential-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Einstein is one of the most ____ scientists in history; his ideas changed physics completely.",
+          "options": [
+            "confidential",
+            "artificial",
+            "influential",
+            "initial",
+            "superficial"
+          ],
+          "answer": "influential",
+          "explanationTr": "Fiziği değiştiren bilim insanı 'etkili'dir."
+        },
+        {
+          "key": "influential-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The report was highly ____ and led to changes in the law.",
+          "options": [
+            "influential",
+            "partial",
+            "artificial",
+            "facial",
+            "initial"
+          ],
+          "answer": "influential",
+          "explanationTr": "Yasayı değiştiren rapor 'etkili'dir."
+        },
+        {
+          "key": "influential-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "He comes from a rich and ____ family that has produced three ministers.",
+          "options": [
+            "initial",
+            "superficial",
+            "essential",
+            "influential",
+            "artificial"
+          ],
+          "answer": "influential",
+          "explanationTr": "Üç bakan çıkaran aile 'nüfuzlu'dur."
+        }
+      ]
+    },
+    {
+      "key": "fluctuate-verb",
+      "lemma": "fluctuate",
+      "pos": "verb",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "fluct",
+      "formationTr": "fluct (dalga, akış) + -uate (fiil yapar)",
+      "literalTr": "dalgalanmak",
+      "meaningsTr": [
+        "dalgalanmak, inip çıkmak"
+      ],
+      "examples": [
+        {
+          "en": "Oil prices fluctuate throughout the year.",
+          "tr": "Petrol fiyatları yıl boyunca dalgalanır."
+        },
+        {
+          "en": "Her weight fluctuates between 60 and 65 kilos.",
+          "tr": "Kilosu 60 ile 65 arasında inip çıkar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "fluctuate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The price of gold tends to ____: it may rise in the morning and fall in the afternoon.",
+          "options": [
+            "celebrate",
+            "participate",
+            "graduate",
+            "hesitate",
+            "fluctuate"
+          ],
+          "answer": "fluctuate",
+          "explanationTr": "Sabah çıkıp öğleden sonra inen fiyat 'dalgalanır'."
+        },
+        {
+          "key": "fluctuate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "In the desert, temperatures ____ sharply between day and night.",
+          "options": [
+            "graduate",
+            "participate",
+            "illustrate",
+            "evaluate",
+            "fluctuate"
+          ],
+          "answer": "fluctuate",
+          "explanationTr": "Çölde sıcaklık gece ile gündüz arasında 'inip çıkar'."
+        },
+        {
+          "key": "fluctuate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The number of visitors ____ with the seasons, from fifty a day in winter to a thousand in summer.",
+          "options": [
+            "graduates",
+            "fluctuates",
+            "hesitates",
+            "concentrates",
+            "participates"
+          ],
+          "answer": "fluctuates",
+          "explanationTr": "Ziyaretçi sayısı mevsime göre 'dalgalanır'."
+        }
+      ]
+    },
+    {
+      "key": "fluctuation-noun",
+      "lemma": "fluctuation",
+      "pos": "noun",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "fluctuate-verb",
+      "highlight": "fluct",
+      "formationTr": "fluctuate (dalgalanmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "dalgalanma"
+      ],
+      "examples": [
+        {
+          "en": "There are large fluctuations in demand.",
+          "tr": "Talepte büyük dalgalanmalar var."
+        },
+        {
+          "en": "A small fluctuation in temperature is normal.",
+          "tr": "Sıcaklıkta küçük bir dalgalanma normaldir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "fluctuation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Seasonal ____ in demand mean that the hotel is full in July but empty in January.",
+          "options": [
+            "occupations",
+            "graduations",
+            "fluctuations",
+            "invitations",
+            "celebrations"
+          ],
+          "answer": "fluctuations",
+          "explanationTr": "Temmuzda dolu, ocakta boş otel talepteki 'dalgalanmayı' gösterir."
+        },
+        {
+          "key": "fluctuation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The machine keeps the temperature steady and prevents any ____.",
+          "options": [
+            "graduation",
+            "education",
+            "occupation",
+            "celebration",
+            "fluctuation"
+          ],
+          "answer": "fluctuation",
+          "explanationTr": "Sabit tutmak 'dalgalanmayı' önlemektir."
+        },
+        {
+          "key": "fluctuation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Investors are nervous about the sudden ____ in the value of the currency.",
+          "options": [
+            "invitations",
+            "occupations",
+            "graduations",
+            "fluctuations",
+            "imitations"
+          ],
+          "answer": "fluctuations",
+          "explanationTr": "Paranın değerindeki ani 'dalgalanmalar' yatırımcıyı tedirgin eder."
+        }
+      ]
+    },
+    {
+      "key": "influx-noun",
+      "lemma": "influx",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "flux",
+      "formationTr": "in- (içine) + flux (akış)",
+      "literalTr": "içeri akış",
+      "meaningsTr": [
+        "akın"
+      ],
+      "examples": [
+        {
+          "en": "The town cannot cope with the influx of tourists.",
+          "tr": "Kasaba turist akınıyla baş edemiyor."
+        },
+        {
+          "en": "There was a sudden influx of refugees.",
+          "tr": "Ani bir mülteci akını oldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "influx-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The summer ____ of tourists doubles the population of the island.",
+          "options": [
+            "inflation",
+            "influx",
+            "insect",
+            "index",
+            "income"
+          ],
+          "answer": "influx",
+          "explanationTr": "Yazın turist 'akını' nüfusu ikiye katlar."
+        },
+        {
+          "key": "influx-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Schools near the border were not ready for the sudden ____ of refugee children.",
+          "options": [
+            "inflation",
+            "insight",
+            "index",
+            "influx",
+            "insult"
+          ],
+          "answer": "influx",
+          "explanationTr": "Okullar mülteci çocuk 'akınına' hazır değildi."
+        },
+        {
+          "key": "influx-noun-q3",
+          "type": "vocabulary",
+          "prompt": "An ____ of foreign money helped the country to rebuild its industry.",
+          "options": [
+            "index",
+            "instinct",
+            "insult",
+            "insight",
+            "influx"
+          ],
+          "answer": "influx",
+          "explanationTr": "Yabancı para 'girişi, akını' sanayiyi canlandırmıştır."
+        }
+      ]
+    },
+    {
+      "key": "affluent-adjective",
+      "lemma": "affluent",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "flu",
+      "formationTr": "af- (-e doğru) + flu (akmak) + -ent (-an)",
+      "literalTr": "bolca akan",
+      "meaningsTr": [
+        "varlıklı, zengin"
+      ],
+      "examples": [
+        {
+          "en": "They live in an affluent part of the city.",
+          "tr": "Şehrin varlıklı bir semtinde yaşıyorlar."
+        },
+        {
+          "en": "Affluent societies produce more waste.",
+          "tr": "Varlıklı toplumlar daha çok atık üretir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "affluent-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "People in ____ countries spend more on holidays than people in poor ones do on food.",
+          "options": [
+            "absent",
+            "affluent",
+            "ancient",
+            "silent",
+            "fluent"
+          ],
+          "answer": "affluent",
+          "explanationTr": "Yoksul ülkelerin karşıtı 'varlıklı' ülkelerdir."
+        },
+        {
+          "key": "affluent-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The ____ suburb is full of large houses, swimming pools and expensive cars.",
+          "options": [
+            "affluent",
+            "fluent",
+            "ancient",
+            "absent",
+            "vacant"
+          ],
+          "answer": "affluent",
+          "explanationTr": "Havuzlu evlerle dolu semt 'zengin' bir semttir."
+        },
+        {
+          "key": "affluent-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "As the middle class became more ____, the demand for luxury goods increased.",
+          "options": [
+            "ignorant",
+            "silent",
+            "reluctant",
+            "absent",
+            "affluent"
+          ],
+          "answer": "affluent",
+          "explanationTr": "'Zenginleşen' orta sınıf lüks mal ister."
+        }
+      ]
+    },
+    {
+      "key": "fluid-noun",
+      "lemma": "fluid",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "flu",
+      "formationTr": "flu (akmak) + -id (sıfat ve isim yapar)",
+      "literalTr": "akan şey",
+      "meaningsTr": [
+        "sıvı"
+      ],
+      "examples": [
+        {
+          "en": "Drink plenty of fluids when you have a fever.",
+          "tr": "Ateşin varken bol sıvı al."
+        },
+        {
+          "en": "Fluid was leaking from the engine.",
+          "tr": "Motordan sıvı sızıyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "fluid-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Doctors advise patients with fever to drink plenty of ____.",
+          "options": [
+            "flames",
+            "fluids",
+            "floods",
+            "foods",
+            "flowers"
+          ],
+          "answer": "fluids",
+          "explanationTr": "Ateşli hasta bol 'sıvı' içmelidir."
+        },
+        {
+          "key": "fluid-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The body loses ____ through sweat, so athletes must drink water often.",
+          "options": [
+            "flesh",
+            "flour",
+            "flood",
+            "fluid",
+            "flame"
+          ],
+          "answer": "fluid",
+          "explanationTr": "Terle vücuttan 'sıvı' atılır."
+        },
+        {
+          "key": "fluid-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A clear ____ surrounds the brain and protects it from injury.",
+          "options": [
+            "flood",
+            "fluid",
+            "flight",
+            "flame",
+            "flavour"
+          ],
+          "answer": "fluid",
+          "explanationTr": "Beyni koruyan saydam şey bir 'sıvı'dır."
+        }
+      ]
+    },
+    {
+      "key": "superfluous-adjective",
+      "lemma": "superfluous",
+      "pos": "adjective",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "flu",
+      "formationTr": "super- (üstünden) + flu (akmak) + -ous (sıfat yapar)",
+      "literalTr": "taşıp akan",
+      "meaningsTr": [
+        "gereksiz, fazla"
+      ],
+      "examples": [
+        {
+          "en": "Remove all superfluous words from your essay.",
+          "tr": "Yazından bütün gereksiz sözcükleri çıkar."
+        },
+        {
+          "en": "Further explanation would be superfluous.",
+          "tr": "Daha fazla açıklama gereksiz olurdu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "superfluous-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The editor cut every ____ word, and the text became half as long.",
+          "options": [
+            "suspicious",
+            "superfluous",
+            "spacious",
+            "superior",
+            "superb"
+          ],
+          "answer": "superfluous",
+          "explanationTr": "Metni yarıya indiren editör 'gereksiz' sözcükleri atmıştır."
+        },
+        {
+          "key": "superfluous-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "Everyone had already understood, so his long explanation was completely ____.",
+          "options": [
+            "delicious",
+            "superfluous",
+            "suspicious",
+            "superior",
+            "spacious"
+          ],
+          "answer": "superfluous",
+          "explanationTr": "Herkes anladıysa açıklama 'gereksiz'dir."
+        },
+        {
+          "key": "superfluous-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Since the room was already bright, a second lamp seemed ____.",
+          "options": [
+            "superior",
+            "anxious",
+            "ambitious",
+            "suspicious",
+            "superfluous"
+          ],
+          "answer": "superfluous",
+          "explanationTr": "Aydınlık odada ikinci lamba 'gereksiz'dir."
+        }
+      ]
+    }
+  ]
+}

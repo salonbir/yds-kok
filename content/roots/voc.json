@@ -1,0 +1,843 @@
+{
+  "key": "voc",
+  "form": "voc / vok",
+  "meaningTr": "çağırmak, ses",
+  "origin": "Latince vocare: çağırmak; vox (voc-): ses",
+  "order": 40,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "avocado",
+      "reasonTr": "Meksika'da konuşulan Nahuatl dilindeki ahuacatl kelimesinden gelir."
+    },
+    {
+      "word": "havoc",
+      "reasonTr": "Eski Fransızca havot (yağma) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "provoke-verb",
+      "lemma": "provoke",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "vok",
+      "formationTr": "pro- (öne) + vok (çağırmak)",
+      "literalTr": "öne çağırmak, meydan okumak",
+      "meaningsTr": [
+        "kışkırtmak",
+        "(tepki) yol açmak"
+      ],
+      "examples": [
+        {
+          "en": "Do not provoke the dog.",
+          "tr": "Köpeği kışkırtma."
+        },
+        {
+          "en": "His speech provoked an angry reaction.",
+          "tr": "Konuşması öfkeli bir tepkiye yol açtı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "provoke-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The decision to close the hospital ____ angry protests in the town.",
+          "options": [
+            "protected",
+            "provoked",
+            "prepared",
+            "promised",
+            "provided"
+          ],
+          "answer": "provoked",
+          "explanationTr": "Hastaneyi kapatma kararı protestolara 'yol açmıştır'."
+        },
+        {
+          "key": "provoke-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Bears rarely attack people unless they are ____.",
+          "options": [
+            "protected",
+            "provided",
+            "promised",
+            "provoked",
+            "promoted"
+          ],
+          "answer": "provoked",
+          "explanationTr": "Ayı 'kışkırtılmadıkça' saldırmaz."
+        },
+        {
+          "key": "provoke-verb-q3",
+          "type": "vocabulary",
+          "prompt": "He kept calling me names in order to ____ me into a fight.",
+          "options": [
+            "provide",
+            "promote",
+            "protect",
+            "promise",
+            "provoke"
+          ],
+          "answer": "provoke",
+          "explanationTr": "Hakaret etmek kavgaya 'kışkırtmak' içindir."
+        }
+      ]
+    },
+    {
+      "key": "provocative-adjective",
+      "lemma": "provocative",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "provoke-verb",
+      "highlight": "voc",
+      "formationTr": "pro- (öne) + voc (çağırmak) + -ative (sıfat yapar)",
+      "literalTr": "öne çağıran",
+      "meaningsTr": [
+        "kışkırtıcı"
+      ],
+      "examples": [
+        {
+          "en": "He made a provocative remark about her family.",
+          "tr": "Ailesi hakkında kışkırtıcı bir söz söyledi."
+        },
+        {
+          "en": "The article was deliberately provocative.",
+          "tr": "Yazı bilerek kışkırtıcı yazılmıştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "provocative-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "His deliberately ____ comments made the crowd furious.",
+          "options": [
+            "productive",
+            "cooperative",
+            "attractive",
+            "provocative",
+            "protective"
+          ],
+          "answer": "provocative",
+          "explanationTr": "Kalabalığı öfkelendiren sözler 'kışkırtıcı'dır."
+        },
+        {
+          "key": "provocative-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The magazine chose a ____ title in order to start an argument among its readers.",
+          "options": [
+            "provocative",
+            "cooperative",
+            "passive",
+            "protective",
+            "productive"
+          ],
+          "answer": "provocative",
+          "explanationTr": "Tartışma başlatmak için 'kışkırtıcı' başlık seçilir."
+        },
+        {
+          "key": "provocative-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The army's exercises near the border were seen as ____ by the neighbouring country.",
+          "options": [
+            "protective",
+            "productive",
+            "provocative",
+            "talkative",
+            "decorative"
+          ],
+          "answer": "provocative",
+          "explanationTr": "Sınırdaki tatbikat komşuya 'kışkırtıcı' görünür."
+        }
+      ]
+    },
+    {
+      "key": "provocation-noun",
+      "lemma": "provocation",
+      "pos": "noun",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "provoke-verb",
+      "highlight": "voc",
+      "formationTr": "pro- (öne) + voc (çağırmak) + -ation (isim yapar)",
+      "literalTr": "öne çağırma",
+      "meaningsTr": [
+        "kışkırtma, tahrik"
+      ],
+      "examples": [
+        {
+          "en": "He attacked the man without any provocation.",
+          "tr": "Adama hiçbir tahrik olmadan saldırdı."
+        },
+        {
+          "en": "She stayed calm in spite of the provocation.",
+          "tr": "Kışkırtmaya karşın sakin kaldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "provocation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The dog bit the child without any ____; she was only walking past.",
+          "options": [
+            "preparation",
+            "promotion",
+            "production",
+            "protection",
+            "provocation"
+          ],
+          "answer": "provocation",
+          "explanationTr": "Yalnızca yanından geçen çocuk 'tahrik' etmemiştir."
+        },
+        {
+          "key": "provocation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The police remained calm despite repeated ____ from the crowd.",
+          "options": [
+            "protection",
+            "provocation",
+            "promotion",
+            "publication",
+            "cooperation"
+          ],
+          "answer": "provocation",
+          "explanationTr": "despite karşıtlık kurar: 'kışkırtmaya' karşın sakin kalınmıştır."
+        },
+        {
+          "key": "provocation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The government described the missile test as an act of ____.",
+          "options": [
+            "promotion",
+            "production",
+            "preparation",
+            "provocation",
+            "education"
+          ],
+          "answer": "provocation",
+          "explanationTr": "Füze denemesi bir 'kışkırtma' olarak nitelenmiştir."
+        }
+      ]
+    },
+    {
+      "key": "evoke-verb",
+      "lemma": "evoke",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "vok",
+      "formationTr": "e- (dışarı) + vok (çağırmak)",
+      "literalTr": "dışarı çağırmak",
+      "meaningsTr": [
+        "(anı, duygu) uyandırmak"
+      ],
+      "examples": [
+        {
+          "en": "The smell of bread evokes memories of my childhood.",
+          "tr": "Ekmek kokusu çocukluk anılarımı canlandırır."
+        },
+        {
+          "en": "The film evokes the atmosphere of the 1920s.",
+          "tr": "Film 1920'lerin havasını canlandırıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "evoke-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The old song ____ memories of her first summer by the sea.",
+          "options": [
+            "evolved",
+            "erected",
+            "evaded",
+            "evoked",
+            "escaped"
+          ],
+          "answer": "evoked",
+          "explanationTr": "Eski şarkı anıları 'canlandırmıştır'. evolve 'evrimleşmek' demektir."
+        },
+        {
+          "key": "evoke-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The photographs ____ a feeling of sadness in everyone who saw them.",
+          "options": [
+            "evaded",
+            "evolved",
+            "evoked",
+            "elected",
+            "escaped"
+          ],
+          "answer": "evoked",
+          "explanationTr": "Fotoğraflar hüzün 'uyandırmıştır'."
+        },
+        {
+          "key": "evoke-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Good poetry can ____ strong emotions with only a few words.",
+          "options": [
+            "evolve",
+            "evade",
+            "elect",
+            "erupt",
+            "evoke"
+          ],
+          "answer": "evoke",
+          "explanationTr": "İyi şiir güçlü duygular 'uyandırır'."
+        }
+      ]
+    },
+    {
+      "key": "invoke-verb",
+      "lemma": "invoke",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "vok",
+      "formationTr": "in- (içine, üzerine) + vok (çağırmak)",
+      "literalTr": "yardıma çağırmak",
+      "meaningsTr": [
+        "(yasaya) başvurmak, dayanmak",
+        "(yardıma) çağırmak"
+      ],
+      "examples": [
+        {
+          "en": "The government invoked an old law to stop the strike.",
+          "tr": "Hükümet grevi durdurmak için eski bir yasaya dayandı."
+        },
+        {
+          "en": "The priest invoked the help of God.",
+          "tr": "Rahip Tanrı'nın yardımını diledi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "invoke-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The government ____ emergency powers in order to send the army into the city.",
+          "options": [
+            "invented",
+            "imitated",
+            "invaded",
+            "invoked",
+            "inspected"
+          ],
+          "answer": "invoked",
+          "explanationTr": "Hükümet olağanüstü yetkilere 'başvurmuştur'."
+        },
+        {
+          "key": "invoke-verb-q2",
+          "type": "vocabulary",
+          "prompt": "He ____ his right to remain silent and refused to answer the police.",
+          "options": [
+            "invoked",
+            "invented",
+            "inserted",
+            "inspired",
+            "invaded"
+          ],
+          "answer": "invoked",
+          "explanationTr": "'invoke a right': bir hakka dayanmak, onu kullanmak."
+        },
+        {
+          "key": "invoke-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The company may ____ this clause of the contract if the goods arrive late.",
+          "options": [
+            "invade",
+            "inhabit",
+            "invoke",
+            "invite",
+            "invent"
+          ],
+          "answer": "invoke",
+          "explanationTr": "Mal gecikirse sözleşmenin bu maddesine 'dayanılabilir'."
+        }
+      ]
+    },
+    {
+      "key": "revoke-verb",
+      "lemma": "revoke",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "vok",
+      "formationTr": "re- (geri) + vok (çağırmak)",
+      "literalTr": "geri çağırmak",
+      "meaningsTr": [
+        "(izin, yetki) iptal etmek, geri almak"
+      ],
+      "examples": [
+        {
+          "en": "His driving licence was revoked.",
+          "tr": "Ehliyeti iptal edildi."
+        },
+        {
+          "en": "The king revoked the law.",
+          "tr": "Kral yasayı yürürlükten kaldırdı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "revoke-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The restaurant's licence was ____ after hundreds of customers fell ill.",
+          "options": [
+            "repeated",
+            "revoked",
+            "rewarded",
+            "renewed",
+            "repaired"
+          ],
+          "answer": "revoked",
+          "explanationTr": "Müşterileri hastalanan lokantanın ruhsatı 'iptal edilir'. renew tersidir."
+        },
+        {
+          "key": "revoke-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The government can ____ your visa if you break the conditions of your stay.",
+          "options": [
+            "revive",
+            "renew",
+            "reward",
+            "repeat",
+            "revoke"
+          ],
+          "answer": "revoke",
+          "explanationTr": "Koşula uymayanın vizesi 'iptal edilir'."
+        },
+        {
+          "key": "revoke-verb-q3",
+          "type": "vocabulary",
+          "prompt": "After he was caught spying, his citizenship was ____ and he had to leave the country.",
+          "options": [
+            "revoked",
+            "renewed",
+            "revised",
+            "repeated",
+            "rewarded"
+          ],
+          "answer": "revoked",
+          "explanationTr": "Casusun vatandaşlığı 'geri alınmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "advocate-verb",
+      "lemma": "advocate",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "voc",
+      "formationTr": "ad- (-e) + voc (çağırmak) + -ate (fiil yapar)",
+      "literalTr": "yardıma çağrılmak",
+      "meaningsTr": [
+        "savunmak, desteklemek"
+      ],
+      "examples": [
+        {
+          "en": "He advocates a ban on plastic bags.",
+          "tr": "Plastik poşetlerin yasaklanmasını savunuyor."
+        },
+        {
+          "en": "Many doctors advocate a diet low in sugar.",
+          "tr": "Birçok doktor şekeri az bir beslenmeyi savunur."
+        }
+      ],
+      "questions": [
+        {
+          "key": "advocate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "The party ____ higher taxes for the rich and free education for all.",
+          "options": [
+            "advocates",
+            "adjusts",
+            "advertises",
+            "admires",
+            "adapts"
+          ],
+          "answer": "advocates",
+          "explanationTr": "Parti bu politikaları 'savunur'."
+        },
+        {
+          "key": "advocate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Gandhi ____ peaceful protest and refused to use violence.",
+          "options": [
+            "admitted",
+            "adjusted",
+            "adapted",
+            "advertised",
+            "advocated"
+          ],
+          "answer": "advocated",
+          "explanationTr": "Gandhi barışçıl protestoyu 'savunmuştur'."
+        },
+        {
+          "key": "advocate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Few experts now ____ hitting children as a form of punishment.",
+          "options": [
+            "advertise",
+            "advocate",
+            "adapt",
+            "accompany",
+            "adjust"
+          ],
+          "answer": "advocate",
+          "explanationTr": "Çocuğa vurmayı artık az uzman 'savunur'."
+        }
+      ]
+    },
+    {
+      "key": "advocate-noun",
+      "lemma": "advocate",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "advocate-verb",
+      "highlight": "voc",
+      "formationTr": "ad- (-e) + voc (çağırmak) + -ate (isim yapar)",
+      "literalTr": "yardıma çağrılan kişi",
+      "meaningsTr": [
+        "savunucu"
+      ],
+      "examples": [
+        {
+          "en": "She is a strong advocate of women's rights.",
+          "tr": "Kadın haklarının güçlü bir savunucusudur."
+        },
+        {
+          "en": "Advocates of the plan say it will create jobs.",
+          "tr": "Planın savunucuları bunun iş yaratacağını söylüyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "advocate-noun-q1",
+          "type": "vocabulary",
+          "prompt": "A lifelong ____ of animal rights, she has never eaten meat.",
+          "options": [
+            "advocate",
+            "adversary",
+            "adult",
+            "addict",
+            "architect"
+          ],
+          "answer": "advocate",
+          "explanationTr": "Hiç et yemeyen kişi hayvan haklarının 'savunucusu'dur. adversary 'hasım' demektir."
+        },
+        {
+          "key": "advocate-noun-q2",
+          "type": "preposition",
+          "prompt": "He is known as an advocate ____ prison reform.",
+          "options": [
+            "with",
+            "to",
+            "by",
+            "of",
+            "at"
+          ],
+          "answer": "of",
+          "explanationTr": "'advocate of something': bir şeyin savunucusu. Bu isim of ile kullanılır."
+        },
+        {
+          "key": "advocate-noun-q3",
+          "type": "vocabulary",
+          "prompt": "____ of nuclear power argue that it is cleaner than coal.",
+          "options": [
+            "Adversaries",
+            "Advocates",
+            "Authors",
+            "Victims",
+            "Addicts"
+          ],
+          "answer": "Advocates",
+          "explanationTr": "Kömürden temiz olduğunu söyleyenler nükleer enerjinin 'savunucuları'dır."
+        }
+      ]
+    },
+    {
+      "key": "vocal-adjective",
+      "lemma": "vocal",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "voc",
+      "formationTr": "voc (ses) + -al (sıfat yapar)",
+      "literalTr": "sesle ilgili",
+      "meaningsTr": [
+        "sesle ilgili",
+        "düşüncesini açıkça söyleyen"
+      ],
+      "examples": [
+        {
+          "en": "Singers must protect their vocal cords.",
+          "tr": "Şarkıcılar ses tellerini korumalıdır."
+        },
+        {
+          "en": "He is a vocal critic of the government.",
+          "tr": "Hükümeti açıkça eleştiren biridir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "vocal-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Shouting for a long time can damage the ____ cords.",
+          "options": [
+            "visual",
+            "local",
+            "verbal",
+            "vital",
+            "vocal"
+          ],
+          "answer": "vocal",
+          "explanationTr": "'vocal cords': ses telleri."
+        },
+        {
+          "key": "vocal-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "A small but ____ group of residents spoke against the plan at every meeting.",
+          "options": [
+            "vacant",
+            "silent",
+            "vocal",
+            "verbal",
+            "vocational"
+          ],
+          "answer": "vocal",
+          "explanationTr": "Her toplantıda konuşan grup 'sesini yükselten' bir gruptur."
+        },
+        {
+          "key": "vocal-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "She has been a ____ supporter of the project and has defended it in many interviews.",
+          "options": [
+            "vertical",
+            "silent",
+            "vacant",
+            "vocal",
+            "vague"
+          ],
+          "answer": "vocal",
+          "explanationTr": "Birçok görüşmede savunduğuna göre desteğini 'açıkça dile getirir'."
+        }
+      ]
+    },
+    {
+      "key": "vocabulary-noun",
+      "lemma": "vocabulary",
+      "pos": "noun",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "voc",
+      "formationTr": "vocabul (ad, sözcük) + -ary (isim yapar)",
+      "literalTr": "sözcüklerin toplandığı yer",
+      "meaningsTr": [
+        "kelime dağarcığı, sözcükler"
+      ],
+      "examples": [
+        {
+          "en": "Reading is the best way to improve your vocabulary.",
+          "tr": "Okumak kelime dağarcığını geliştirmenin en iyi yoludur."
+        },
+        {
+          "en": "The text contains a lot of technical vocabulary.",
+          "tr": "Metinde çok sayıda teknik sözcük var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "vocabulary-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Children who read a lot usually have a larger ____ than those who do not.",
+          "options": [
+            "laboratory",
+            "vocabulary",
+            "salary",
+            "territory",
+            "boundary"
+          ],
+          "answer": "vocabulary",
+          "explanationTr": "Çok okuyan çocuğun 'kelime dağarcığı' geniştir."
+        },
+        {
+          "key": "vocabulary-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The article was hard to follow because of its technical ____.",
+          "options": [
+            "laboratory",
+            "salary",
+            "territory",
+            "vocabulary",
+            "library"
+          ],
+          "answer": "vocabulary",
+          "explanationTr": "Teknik 'sözcükler' yazıyı zorlaştırmıştır."
+        },
+        {
+          "key": "vocabulary-noun-q3",
+          "type": "vocabulary",
+          "prompt": "By the age of two, most children have a ____ of at least fifty words.",
+          "options": [
+            "boundary",
+            "salary",
+            "laboratory",
+            "territory",
+            "vocabulary"
+          ],
+          "answer": "vocabulary",
+          "explanationTr": "İki yaşındaki çocuğun en az elli kelimelik 'dağarcığı' vardır."
+        }
+      ]
+    },
+    {
+      "key": "vocation-noun",
+      "lemma": "vocation",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "voc",
+      "formationTr": "voc (çağırmak) + -ation (isim yapar)",
+      "literalTr": "içten gelen çağrı",
+      "meaningsTr": [
+        "meslek, (içten gelen) uğraş"
+      ],
+      "examples": [
+        {
+          "en": "Teaching is not just a job but a vocation.",
+          "tr": "Öğretmenlik yalnızca bir iş değil, gönülden bağlanılan bir uğraştır."
+        },
+        {
+          "en": "He found his vocation late in life.",
+          "tr": "Asıl mesleğini geç yaşta buldu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "vocation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "For her, nursing is not merely a job but a ____ to which she has given her whole life.",
+          "options": [
+            "violation",
+            "vacation",
+            "vocation",
+            "variation",
+            "location"
+          ],
+          "answer": "vocation",
+          "explanationTr": "Tüm ömrünü verdiği iş 'gönülden bağlı olduğu bir meslek'tir. vacation 'tatil' demektir."
+        },
+        {
+          "key": "vocation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "He left the bank at forty and discovered his true ____ as a painter.",
+          "options": [
+            "vacation",
+            "variation",
+            "violation",
+            "vocation",
+            "location"
+          ],
+          "answer": "vocation",
+          "explanationTr": "Kırkında asıl 'mesleğini' bulmuştur."
+        },
+        {
+          "key": "vocation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Many priests say that they felt a strong sense of ____ at an early age.",
+          "options": [
+            "location",
+            "vocation",
+            "isolation",
+            "violation",
+            "vacation"
+          ],
+          "answer": "vocation",
+          "explanationTr": "'a sense of vocation': bir mesleğe çağrılmış olma duygusu."
+        }
+      ]
+    },
+    {
+      "key": "vocational-adjective",
+      "lemma": "vocational",
+      "pos": "adjective",
+      "level": "C2",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "vocation-noun",
+      "highlight": "voc",
+      "formationTr": "vocation (meslek) + -al (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "mesleki"
+      ],
+      "examples": [
+        {
+          "en": "He attended a vocational school and became an electrician.",
+          "tr": "Meslek lisesine gitti ve elektrikçi oldu."
+        },
+        {
+          "en": "The centre offers vocational training to young people.",
+          "tr": "Merkez gençlere mesleki eğitim veriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "vocational-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ school trains students to become plumbers, cooks and mechanics.",
+          "options": [
+            "emotional",
+            "irrational",
+            "optional",
+            "vocational",
+            "fictional"
+          ],
+          "answer": "vocational",
+          "explanationTr": "Tesisatçı ve aşçı yetiştiren okul 'meslek' okuludur."
+        },
+        {
+          "key": "vocational-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "____ training helps unemployed people learn a skill and find work.",
+          "options": [
+            "Accidental",
+            "Fictional",
+            "Irrational",
+            "Emotional",
+            "Vocational"
+          ],
+          "answer": "Vocational",
+          "explanationTr": "İşsizlere beceri kazandıran eğitim 'mesleki' eğitimdir."
+        },
+        {
+          "key": "vocational-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Not every pupil wants to go to university, so ____ courses such as carpentry are important.",
+          "options": [
+            "emotional",
+            "fictional",
+            "provisional",
+            "irrational",
+            "vocational"
+          ],
+          "answer": "vocational",
+          "explanationTr": "Marangozluk gibi dersler 'mesleki' derslerdir."
+        }
+      ]
+    }
+  ]
+}

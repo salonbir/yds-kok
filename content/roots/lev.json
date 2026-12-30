@@ -1,0 +1,709 @@
+{
+  "key": "lev",
+  "form": "lev / liev",
+  "meaningTr": "kaldırmak, hafifletmek",
+  "origin": "Latince levare: kaldırmak, hafifletmek; levis: hafif",
+  "order": 37,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "believe",
+      "reasonTr": "Eski İngilizce belyfan (inanmak) fiilinden gelir."
+    },
+    {
+      "word": "level",
+      "reasonTr": "Latince libella (küçük terazi) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "relieve-verb",
+      "lemma": "relieve",
+      "pos": "verb",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "liev",
+      "formationTr": "re- (yeniden) + liev (hafifletmek)",
+      "literalTr": "yükünü hafifletmek",
+      "meaningsTr": [
+        "hafifletmek, dindirmek",
+        "rahatlatmak"
+      ],
+      "examples": [
+        {
+          "en": "This medicine relieves pain quickly.",
+          "tr": "Bu ilaç ağrıyı çabucak dindirir."
+        },
+        {
+          "en": "They built a new road to relieve traffic.",
+          "tr": "Trafiği rahatlatmak için yeni bir yol yaptılar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relieve-verb-q1",
+          "type": "vocabulary",
+          "prompt": "This cream helps to ____ the pain caused by insect bites.",
+          "options": [
+            "relieve",
+            "achieve",
+            "receive",
+            "deceive",
+            "retrieve"
+          ],
+          "answer": "relieve",
+          "explanationTr": "Krem acıyı 'dindirir'. receive 'almak' demektir."
+        },
+        {
+          "key": "relieve-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Listening to music is a good way to ____ stress after a hard day.",
+          "options": [
+            "retrieve",
+            "receive",
+            "revive",
+            "relieve",
+            "achieve"
+          ],
+          "answer": "relieve",
+          "explanationTr": "Müzik dinlemek stresi 'hafifletir'."
+        },
+        {
+          "key": "relieve-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The new underground line is expected to ____ the traffic in the city centre.",
+          "options": [
+            "achieve",
+            "retrieve",
+            "relieve",
+            "receive",
+            "deceive"
+          ],
+          "answer": "relieve",
+          "explanationTr": "Metro trafiği 'rahatlatır'."
+        }
+      ]
+    },
+    {
+      "key": "relief-noun",
+      "lemma": "relief",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "relieve-verb",
+      "highlight": "lief",
+      "formationTr": "re- (yeniden) + lief (hafifletmek)",
+      "literalTr": "yükün hafiflemesi",
+      "meaningsTr": [
+        "rahatlama",
+        "yardım"
+      ],
+      "examples": [
+        {
+          "en": "It was a relief to hear that everyone was safe.",
+          "tr": "Herkesin güvende olduğunu duymak bir rahatlamaydı."
+        },
+        {
+          "en": "Relief workers brought food to the victims.",
+          "tr": "Yardım görevlileri mağdurlara yiyecek getirdi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relief-noun-q1",
+          "type": "vocabulary",
+          "prompt": "To everyone's ____, the lost child was found alive the next morning.",
+          "options": [
+            "regret",
+            "grief",
+            "belief",
+            "brief",
+            "relief"
+          ],
+          "answer": "relief",
+          "explanationTr": "'to somebody's relief': birini rahatlatacak biçimde. grief 'keder' demektir."
+        },
+        {
+          "key": "relief-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The drug gives immediate ____ from headaches.",
+          "options": [
+            "relief",
+            "belief",
+            "thief",
+            "grief",
+            "proof"
+          ],
+          "answer": "relief",
+          "explanationTr": "İlaç baş ağrısından 'rahatlama' sağlar."
+        },
+        {
+          "key": "relief-noun-q3",
+          "type": "vocabulary",
+          "prompt": "After the flood, planes carried ____ supplies such as tents and food to the area.",
+          "options": [
+            "chief",
+            "relief",
+            "proof",
+            "grief",
+            "belief"
+          ],
+          "answer": "relief",
+          "explanationTr": "'relief supplies': yardım malzemesi."
+        }
+      ]
+    },
+    {
+      "key": "relieved-adjective",
+      "lemma": "relieved",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "relieve-verb",
+      "highlight": "liev",
+      "formationTr": "relieve (rahatlatmak) + -ed (-mış)",
+      "literalTr": null,
+      "meaningsTr": [
+        "rahatlamış, içi rahat"
+      ],
+      "examples": [
+        {
+          "en": "I was relieved to see her.",
+          "tr": "Onu görünce içim rahatladı."
+        },
+        {
+          "en": "He looked relieved after the exam.",
+          "tr": "Sınavdan sonra rahatlamış görünüyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relieved-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The parents were ____ to learn that their son's illness was not serious.",
+          "options": [
+            "ashamed",
+            "depressed",
+            "relieved",
+            "annoyed",
+            "exhausted"
+          ],
+          "answer": "relieved",
+          "explanationTr": "Hastalık ciddi değilse aile 'rahatlar'."
+        },
+        {
+          "key": "relieved-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "She felt ____ when the plane landed safely after the storm.",
+          "options": [
+            "frustrated",
+            "ashamed",
+            "offended",
+            "disappointed",
+            "relieved"
+          ],
+          "answer": "relieved",
+          "explanationTr": "Güvenli inişten sonra insan 'rahatlar'."
+        },
+        {
+          "key": "relieved-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "\"You passed the test,\" the teacher said, and the ____ student smiled at last.",
+          "options": [
+            "offended",
+            "frightened",
+            "jealous",
+            "relieved",
+            "embarrassed"
+          ],
+          "answer": "relieved",
+          "explanationTr": "Sonunda gülümseyen öğrenci 'rahatlamış'tır."
+        }
+      ]
+    },
+    {
+      "key": "alleviate-verb",
+      "lemma": "alleviate",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "lev",
+      "formationTr": "al- (-e) + lev (hafifletmek) + -iate (fiil yapar)",
+      "literalTr": "hafif kılmak",
+      "meaningsTr": [
+        "hafifletmek, azaltmak"
+      ],
+      "examples": [
+        {
+          "en": "The drug alleviates the symptoms but does not cure the disease.",
+          "tr": "İlaç belirtileri hafifletir ama hastalığı iyileştirmez."
+        },
+        {
+          "en": "The government wants to alleviate poverty.",
+          "tr": "Hükümet yoksulluğu azaltmak istiyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "alleviate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Doctors cannot cure the illness, but they can ____ the patient's pain.",
+          "options": [
+            "associate",
+            "alleviate",
+            "aggravate",
+            "accumulate",
+            "appreciate"
+          ],
+          "answer": "alleviate",
+          "explanationTr": "İyileştirilemeyen hastanın acısı 'hafifletilir'. aggravate tersidir."
+        },
+        {
+          "key": "alleviate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "The charity gives small loans to families in order to ____ poverty.",
+          "options": [
+            "associate",
+            "imitate",
+            "accumulate",
+            "alleviate",
+            "appreciate"
+          ],
+          "answer": "alleviate",
+          "explanationTr": "Küçük krediler yoksulluğu 'azaltmak' içindir."
+        },
+        {
+          "key": "alleviate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "More buses were put into service to ____ the overcrowding at rush hour.",
+          "options": [
+            "celebrate",
+            "appreciate",
+            "alleviate",
+            "associate",
+            "aggravate"
+          ],
+          "answer": "alleviate",
+          "explanationTr": "Ek otobüs kalabalığı 'hafifletir'."
+        }
+      ]
+    },
+    {
+      "key": "elevate-verb",
+      "lemma": "elevate",
+      "pos": "verb",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "highlight": "lev",
+      "formationTr": "e- (yukarı, dışarı) + lev (kaldırmak) + -ate (fiil yapar)",
+      "literalTr": "yukarı kaldırmak",
+      "meaningsTr": [
+        "yükseltmek"
+      ],
+      "examples": [
+        {
+          "en": "Elevate your foot to reduce the swelling.",
+          "tr": "Şişliği azaltmak için ayağını yukarı kaldır."
+        },
+        {
+          "en": "Stress can elevate blood pressure.",
+          "tr": "Stres tansiyonu yükseltebilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "elevate-verb-q1",
+          "type": "vocabulary",
+          "prompt": "Too much salt can ____ blood pressure to a dangerous level.",
+          "options": [
+            "eliminate",
+            "elevate",
+            "evaluate",
+            "educate",
+            "estimate"
+          ],
+          "answer": "elevate",
+          "explanationTr": "Tuz tansiyonu 'yükseltir'. eliminate 'yok etmek' demektir."
+        },
+        {
+          "key": "elevate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "If your ankle is swollen, rest and ____ your leg on a pillow.",
+          "options": [
+            "elevate",
+            "evacuate",
+            "estimate",
+            "evaluate",
+            "educate"
+          ],
+          "answer": "elevate",
+          "explanationTr": "Şiş bilekte bacak yastıkla 'yükseltilir'."
+        },
+        {
+          "key": "elevate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "The invention ____ him from an unknown teacher to a national hero.",
+          "options": [
+            "elevated",
+            "evaluated",
+            "estimated",
+            "evacuated",
+            "eliminated"
+          ],
+          "answer": "elevated",
+          "explanationTr": "Buluş onu ulusal kahramanlığa 'yükseltmiştir'."
+        }
+      ]
+    },
+    {
+      "key": "elevation-noun",
+      "lemma": "elevation",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "octanove",
+      "status": "published",
+      "parentKey": "elevate-verb",
+      "highlight": "lev",
+      "formationTr": "elevate (yükseltmek) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "yükseklik, rakım",
+        "yükselme"
+      ],
+      "examples": [
+        {
+          "en": "The village lies at an elevation of 2,000 metres.",
+          "tr": "Köy 2.000 metre yükseklikte yer alır."
+        },
+        {
+          "en": "An elevation in temperature may be a sign of infection.",
+          "tr": "Ateşin yükselmesi enfeksiyon belirtisi olabilir."
+        }
+      ],
+      "questions": [
+        {
+          "key": "elevation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The air gets thinner as the ____ increases, so climbers need extra oxygen.",
+          "options": [
+            "elevation",
+            "evaluation",
+            "education",
+            "evacuation",
+            "election"
+          ],
+          "answer": "elevation",
+          "explanationTr": "Hava 'yükseklik' arttıkça incelir."
+        },
+        {
+          "key": "elevation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Coffee grows best at an ____ of between 1,000 and 2,000 metres.",
+          "options": [
+            "education",
+            "emotion",
+            "evolution",
+            "evaluation",
+            "elevation"
+          ],
+          "answer": "elevation",
+          "explanationTr": "Metreyle verilen şey 'rakım'dır."
+        },
+        {
+          "key": "elevation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Even a small ____ in body temperature can be a sign of infection.",
+          "options": [
+            "evaluation",
+            "elevation",
+            "election",
+            "evacuation",
+            "education"
+          ],
+          "answer": "elevation",
+          "explanationTr": "Vücut ısısındaki 'yükselme' enfeksiyon belirtisidir."
+        }
+      ]
+    },
+    {
+      "key": "lever-noun",
+      "lemma": "lever",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "highlight": "lev",
+      "formationTr": "lev (kaldırmak) + -er (yapan şey)",
+      "literalTr": "kaldıran şey",
+      "meaningsTr": [
+        "kaldıraç, kol"
+      ],
+      "examples": [
+        {
+          "en": "Pull the lever to open the gate.",
+          "tr": "Kapıyı açmak için kolu çek."
+        },
+        {
+          "en": "He used a long stick as a lever.",
+          "tr": "Uzun bir sopayı kaldıraç olarak kullandı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "lever-noun-q1",
+          "type": "vocabulary",
+          "prompt": "With a long metal bar as a ____, two men were able to lift the heavy stone.",
+          "options": [
+            "lever",
+            "layer",
+            "lawyer",
+            "liver",
+            "ladder"
+          ],
+          "answer": "lever",
+          "explanationTr": "Taşı kaldırmaya yarayan çubuk 'kaldıraç'tır. liver 'karaciğer' demektir."
+        },
+        {
+          "key": "lever-noun-q2",
+          "type": "vocabulary",
+          "prompt": "To stop the machine, push the red ____ down.",
+          "options": [
+            "lever",
+            "leather",
+            "liver",
+            "layer",
+            "letter"
+          ],
+          "answer": "lever",
+          "explanationTr": "Makine 'kol' aşağı itilince durur."
+        },
+        {
+          "key": "lever-noun-q3",
+          "type": "vocabulary",
+          "prompt": "A simple ____ allows a small force to move a large weight.",
+          "options": [
+            "lawyer",
+            "lever",
+            "layer",
+            "liver",
+            "lecture"
+          ],
+          "answer": "lever",
+          "explanationTr": "Küçük kuvvetle ağır yük oynatan araç 'kaldıraç'tır."
+        }
+      ]
+    },
+    {
+      "key": "relevant-adjective",
+      "lemma": "relevant",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "lev",
+      "formationTr": "re- (yeniden) + lev (kaldırmak) + -ant (-an)",
+      "literalTr": "konuyu kaldıran, destekleyen",
+      "meaningsTr": [
+        "ilgili, konuyla bağlantılı"
+      ],
+      "examples": [
+        {
+          "en": "Send your CV and any relevant documents.",
+          "tr": "Özgeçmişinizi ve ilgili belgeleri gönderin."
+        },
+        {
+          "en": "Your question is not relevant to the topic.",
+          "tr": "Sorun konuyla ilgili değil."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relevant-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Applicants should have at least two years of ____ experience in the same field.",
+          "options": [
+            "reluctant",
+            "relevant",
+            "resistant",
+            "redundant",
+            "ignorant"
+          ],
+          "answer": "relevant",
+          "explanationTr": "Aynı alandaki deneyim 'ilgili' deneyimdir. reluctant 'isteksiz' demektir."
+        },
+        {
+          "key": "relevant-adjective-q2",
+          "type": "preposition",
+          "prompt": "These figures are not directly relevant ____ our discussion.",
+          "options": [
+            "of",
+            "to",
+            "at",
+            "for",
+            "by"
+          ],
+          "answer": "to",
+          "explanationTr": "'relevant to something': bir şeyle ilgili. Bu sıfat to ile kullanılır."
+        },
+        {
+          "key": "relevant-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The lawyer collected all the ____ facts before the case came to court.",
+          "options": [
+            "distant",
+            "arrogant",
+            "reluctant",
+            "redundant",
+            "relevant"
+          ],
+          "answer": "relevant",
+          "explanationTr": "Avukat davayla 'ilgili' olguları toplar."
+        }
+      ]
+    },
+    {
+      "key": "relevance-noun",
+      "lemma": "relevance",
+      "pos": "noun",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "relevant-adjective",
+      "highlight": "lev",
+      "formationTr": "relevant (ilgili) + -ance (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ilgi, bağlantı",
+        "önem, geçerlilik"
+      ],
+      "examples": [
+        {
+          "en": "I do not see the relevance of this question.",
+          "tr": "Bu sorunun konuyla ilgisini göremiyorum."
+        },
+        {
+          "en": "His ideas still have relevance today.",
+          "tr": "Düşünceleri bugün de önemini koruyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "relevance-noun-q1",
+          "type": "vocabulary",
+          "prompt": "Although it was written in 1920, the novel still has great ____ for modern readers.",
+          "options": [
+            "resistance",
+            "relevance",
+            "distance",
+            "ignorance",
+            "reluctance"
+          ],
+          "answer": "relevance",
+          "explanationTr": "Bugünün okuru için de roman 'önem' taşır."
+        },
+        {
+          "key": "relevance-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The judge did not see the ____ of the question to the case and told the lawyer to move on.",
+          "options": [
+            "substance",
+            "relevance",
+            "resistance",
+            "appearance",
+            "reluctance"
+          ],
+          "answer": "relevance",
+          "explanationTr": "Hâkim, sorunun davayla 'ilgisini' görememiştir."
+        },
+        {
+          "key": "relevance-noun-q3",
+          "type": "vocabulary",
+          "prompt": "Students learn better when they understand the ____ of a subject to their own lives.",
+          "options": [
+            "reluctance",
+            "insurance",
+            "ignorance",
+            "disturbance",
+            "relevance"
+          ],
+          "answer": "relevance",
+          "explanationTr": "Konunun yaşamlarıyla 'bağlantısını' gören daha iyi öğrenir."
+        }
+      ]
+    },
+    {
+      "key": "irrelevant-adjective",
+      "lemma": "irrelevant",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "relevant-adjective",
+      "highlight": "lev",
+      "formationTr": "ir- (değil) + relevant (ilgili)",
+      "literalTr": null,
+      "meaningsTr": [
+        "ilgisiz, konu dışı"
+      ],
+      "examples": [
+        {
+          "en": "Age is irrelevant if you can do the job.",
+          "tr": "İşi yapabiliyorsan yaşın önemi yok."
+        },
+        {
+          "en": "Leave out the irrelevant details.",
+          "tr": "Konu dışı ayrıntıları çıkar."
+        }
+      ],
+      "questions": [
+        {
+          "key": "irrelevant-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Please keep to the subject and do not waste time on ____ details.",
+          "options": [
+            "important",
+            "irresistible",
+            "irrelevant",
+            "intelligent",
+            "significant"
+          ],
+          "answer": "irrelevant",
+          "explanationTr": "Konuda kalmak için 'konu dışı' ayrıntı bırakılır."
+        },
+        {
+          "key": "irrelevant-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "His nationality is ____; what matters is whether he can play well.",
+          "options": [
+            "reluctant",
+            "irrelevant",
+            "essential",
+            "vital",
+            "important"
+          ],
+          "answer": "irrelevant",
+          "explanationTr": "Önemli olan oynamasıysa uyruğu 'önemsiz, ilgisiz'dir."
+        },
+        {
+          "key": "irrelevant-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "A good summary leaves out everything that is ____ to the main idea.",
+          "options": [
+            "crucial",
+            "essential",
+            "irrelevant",
+            "central",
+            "irresistible"
+          ],
+          "answer": "irrelevant",
+          "explanationTr": "Özetten ana fikirle 'ilgisiz' olan çıkarılır."
+        }
+      ]
+    }
+  ]
+}
