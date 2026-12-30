@@ -1,0 +1,703 @@
+{
+  "key": "part",
+  "form": "part",
+  "meaningTr": "parça, pay",
+  "origin": "Latince pars (part-): parça, pay",
+  "order": 72,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "partridge",
+      "reasonTr": "Yunanca perdix (keklik) kelimesinden gelir."
+    }
+  ],
+  "words": [
+    {
+      "key": "partial-adjective",
+      "lemma": "partial",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "part",
+      "formationTr": "part (parça) + -ial (sıfat yapar)",
+      "literalTr": "bir parçasıyla ilgili",
+      "meaningsTr": [
+        "kısmi, tam olmayan",
+        "taraflı"
+      ],
+      "examples": [
+        {
+          "en": "The treatment was only a partial success.",
+          "tr": "Tedavi yalnızca kısmi bir başarıydı."
+        },
+        {
+          "en": "We saw a partial eclipse of the sun.",
+          "tr": "Kısmi güneş tutulması gördük."
+        }
+      ],
+      "questions": [
+        {
+          "key": "partial-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The witness gave only a ____ description, as she had not seen the man's face.",
+          "options": [
+            "spatial",
+            "complete",
+            "martial",
+            "partial",
+            "total"
+          ],
+          "answer": "partial",
+          "explanationTr": "Yüzünü görmeyen tanığın tarifi 'kısmi'dir. total ve complete tersidir."
+        },
+        {
+          "key": "partial-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "He made a ____ recovery: he can walk again but cannot run.",
+          "options": [
+            "spatial",
+            "martial",
+            "total",
+            "complete",
+            "partial"
+          ],
+          "answer": "partial",
+          "explanationTr": "Yürüyüp koşamayan kişi 'kısmen' iyileşmiştir."
+        },
+        {
+          "key": "partial-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "This is only a ____ solution, because it solves one problem and leaves two others.",
+          "options": [
+            "total",
+            "complete",
+            "partial",
+            "spatial",
+            "martial"
+          ],
+          "answer": "partial",
+          "explanationTr": "Üç sorundan birini çözen çözüm 'kısmi'dir."
+        }
+      ]
+    },
+    {
+      "key": "partially-adverb",
+      "lemma": "partially",
+      "pos": "adverb",
+      "level": "B2",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "partial-adjective",
+      "highlight": "part",
+      "formationTr": "partial (kısmi) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "kısmen"
+      ],
+      "examples": [
+        {
+          "en": "The road is partially blocked.",
+          "tr": "Yol kısmen kapalı."
+        },
+        {
+          "en": "He is partially deaf.",
+          "tr": "Kısmen sağır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "partially-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The house was only ____ destroyed by the fire, so the family can still use two rooms.",
+          "options": [
+            "partially",
+            "entirely",
+            "completely",
+            "totally",
+            "patiently"
+          ],
+          "answer": "partially",
+          "explanationTr": "İki oda kullanılabiliyorsa ev 'kısmen' yanmıştır."
+        },
+        {
+          "key": "partially-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "She is ____ blind: she can see light and large shapes but cannot read.",
+          "options": [
+            "totally",
+            "entirely",
+            "patiently",
+            "partially",
+            "completely"
+          ],
+          "answer": "partially",
+          "explanationTr": "Işığı gören kişi 'kısmen' görme engellidir."
+        },
+        {
+          "key": "partially-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The plan was ____ successful; some of its aims were reached, but others were not.",
+          "options": [
+            "partially",
+            "totally",
+            "completely",
+            "entirely",
+            "patiently"
+          ],
+          "answer": "partially",
+          "explanationTr": "Amaçların bir bölümüne ulaşıldıysa plan 'kısmen' başarılıdır."
+        }
+      ]
+    },
+    {
+      "key": "impartial-adjective",
+      "lemma": "impartial",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "partial-adjective",
+      "highlight": "part",
+      "formationTr": "im- (değil) + partial (taraflı)",
+      "literalTr": "taraf tutmayan",
+      "meaningsTr": [
+        "tarafsız"
+      ],
+      "examples": [
+        {
+          "en": "A judge must be impartial.",
+          "tr": "Hâkim tarafsız olmalıdır."
+        },
+        {
+          "en": "We need impartial advice.",
+          "tr": "Tarafsız bir öneriye ihtiyacımız var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "impartial-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "A referee has to be ____ and must not favour either team.",
+          "options": [
+            "imperial",
+            "impartial",
+            "impolite",
+            "important",
+            "impatient"
+          ],
+          "answer": "impartial",
+          "explanationTr": "Takım kayırmayan hakem 'tarafsız'dır."
+        },
+        {
+          "key": "impartial-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The newspaper is known for its ____ reports, which give both sides of every story.",
+          "options": [
+            "imperial",
+            "impolite",
+            "impossible",
+            "impartial",
+            "impatient"
+          ],
+          "answer": "impartial",
+          "explanationTr": "İki tarafı da veren haber 'tarafsız'dır."
+        },
+        {
+          "key": "impartial-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "As his mother, I cannot be ____, so ask somebody else to judge his work.",
+          "options": [
+            "impolite",
+            "imperial",
+            "impossible",
+            "impatient",
+            "impartial"
+          ],
+          "answer": "impartial",
+          "explanationTr": "Annesi olduğu için 'tarafsız' olamaz."
+        }
+      ]
+    },
+    {
+      "key": "participate-verb",
+      "lemma": "participate",
+      "pos": "verb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "part",
+      "formationTr": "parti (pay) + cip (almak) + -ate (fiil yapar)",
+      "literalTr": "pay almak",
+      "meaningsTr": [
+        "katılmak, yer almak"
+      ],
+      "examples": [
+        {
+          "en": "All students participate in the project.",
+          "tr": "Projeye bütün öğrenciler katılıyor."
+        },
+        {
+          "en": "She participated in three Olympic Games.",
+          "tr": "Üç olimpiyata katıldı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "participate-verb-q1",
+          "type": "preposition",
+          "prompt": "More than fifty countries participated ____ the conference.",
+          "options": [
+            "to",
+            "at",
+            "in",
+            "of",
+            "with"
+          ],
+          "answer": "in",
+          "explanationTr": "'participate in something': bir şeye katılmak. Bu fiil in ile kullanılır."
+        },
+        {
+          "key": "participate-verb-q2",
+          "type": "vocabulary",
+          "prompt": "Shy students often do not ____ in class discussions.",
+          "options": [
+            "associate",
+            "participate",
+            "precipitate",
+            "appreciate",
+            "anticipate"
+          ],
+          "answer": "participate",
+          "explanationTr": "Çekingen öğrenci tartışmaya 'katılmaz'. anticipate 'önceden tahmin etmek' demektir."
+        },
+        {
+          "key": "participate-verb-q3",
+          "type": "vocabulary",
+          "prompt": "Two thousand runners ____ in last year's marathon.",
+          "options": [
+            "appreciated",
+            "associated",
+            "precipitated",
+            "participated",
+            "anticipated"
+          ],
+          "answer": "participated",
+          "explanationTr": "Koşucular maratona 'katılmıştır'."
+        }
+      ]
+    },
+    {
+      "key": "participant-noun",
+      "lemma": "participant",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "participate-verb",
+      "highlight": "part",
+      "formationTr": "participate (katılmak) + -ant (yapan kişi)",
+      "literalTr": null,
+      "meaningsTr": [
+        "katılımcı"
+      ],
+      "examples": [
+        {
+          "en": "Each participant received a certificate.",
+          "tr": "Her katılımcı bir sertifika aldı."
+        },
+        {
+          "en": "The participants in the study were all over sixty.",
+          "tr": "Araştırmaya katılanların hepsi altmış yaşın üzerindeydi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "participant-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ in the experiment were asked to sleep only four hours a night.",
+          "options": [
+            "partitions",
+            "pavements",
+            "parliaments",
+            "participants",
+            "particles"
+          ],
+          "answer": "participants",
+          "explanationTr": "Deneyde uykusu azaltılanlar 'katılımcı'dır."
+        },
+        {
+          "key": "participant-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Every ____ in the race must wear a number.",
+          "options": [
+            "particle",
+            "parliament",
+            "partition",
+            "pavement",
+            "participant"
+          ],
+          "answer": "participant",
+          "explanationTr": "Yarışa katılan kişi 'katılımcı'dır."
+        },
+        {
+          "key": "participant-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The course is limited to twelve ____, so book your place early.",
+          "options": [
+            "paragraphs",
+            "parliaments",
+            "particles",
+            "partitions",
+            "participants"
+          ],
+          "answer": "participants",
+          "explanationTr": "On iki kişiyle sınırlı kursa 'katılımcı' alınır."
+        }
+      ]
+    },
+    {
+      "key": "participation-noun",
+      "lemma": "participation",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "participate-verb",
+      "highlight": "part",
+      "formationTr": "participate (katılmak) + -ion (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "katılım"
+      ],
+      "examples": [
+        {
+          "en": "Class participation is part of your grade.",
+          "tr": "Derse katılım notunuzun bir parçasıdır."
+        },
+        {
+          "en": "The project needs the participation of local people.",
+          "tr": "Projenin yöre halkının katılımına ihtiyacı var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "participation-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The teacher encourages active ____ by asking every student a question.",
+          "options": [
+            "anticipation",
+            "precipitation",
+            "partition",
+            "participation",
+            "preparation"
+          ],
+          "answer": "participation",
+          "explanationTr": "Herkese soru sormak 'katılımı' artırır."
+        },
+        {
+          "key": "participation-noun-q2",
+          "type": "vocabulary",
+          "prompt": "____ in the survey is voluntary, so you may stop at any time.",
+          "options": [
+            "Presentation",
+            "Precipitation",
+            "Anticipation",
+            "Participation",
+            "Partition"
+          ],
+          "answer": "Participation",
+          "explanationTr": "Ankete 'katılım' gönüllüdür. precipitation 'yağış' demektir."
+        },
+        {
+          "key": "participation-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The low ____ in the election worried the government: only a third of citizens voted.",
+          "options": [
+            "anticipation",
+            "preparation",
+            "partition",
+            "participation",
+            "precipitation"
+          ],
+          "answer": "participation",
+          "explanationTr": "Üçte bir oy verdiyse 'katılım' düşüktür."
+        }
+      ]
+    },
+    {
+      "key": "particle-noun",
+      "lemma": "particle",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "part",
+      "formationTr": "part (parça) + -icle (küçültme eki)",
+      "literalTr": "küçük parça",
+      "meaningsTr": [
+        "parçacık, tanecik"
+      ],
+      "examples": [
+        {
+          "en": "Dust particles floated in the air.",
+          "tr": "Havada toz parçacıkları uçuşuyordu."
+        },
+        {
+          "en": "An electron is a tiny particle.",
+          "tr": "Elektron çok küçük bir parçacıktır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "particle-noun-q1",
+          "type": "vocabulary",
+          "prompt": "The mask stops tiny ____ of dust from entering the lungs.",
+          "options": [
+            "portraits",
+            "particles",
+            "participants",
+            "parcels",
+            "partners"
+          ],
+          "answer": "particles",
+          "explanationTr": "Maske toz 'parçacıklarını' durdurur."
+        },
+        {
+          "key": "particle-noun-q2",
+          "type": "vocabulary",
+          "prompt": "An atom is made up of even smaller ____.",
+          "options": [
+            "portraits",
+            "particles",
+            "partners",
+            "participants",
+            "parties"
+          ],
+          "answer": "particles",
+          "explanationTr": "Atom daha küçük 'parçacıklardan' oluşur."
+        },
+        {
+          "key": "particle-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The filter removes every ____ of sand from the water.",
+          "options": [
+            "party",
+            "partner",
+            "participant",
+            "particle",
+            "passenger"
+          ],
+          "answer": "particle",
+          "explanationTr": "Süzgeç kum 'taneciklerini' tutar."
+        }
+      ]
+    },
+    {
+      "key": "particular-adjective",
+      "lemma": "particular",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "part",
+      "formationTr": "particul (küçük parça) + -ar (sıfat yapar)",
+      "literalTr": "tek bir parçaya özgü",
+      "meaningsTr": [
+        "belirli, özel"
+      ],
+      "examples": [
+        {
+          "en": "Is there a particular book you want?",
+          "tr": "İstediğin belirli bir kitap var mı?"
+        },
+        {
+          "en": "This question is of particular interest to me.",
+          "tr": "Bu soru beni özellikle ilgilendiriyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "particular-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "I was not looking for anything in ____; I was just walking around the shop.",
+          "options": [
+            "public",
+            "private",
+            "popular",
+            "practical",
+            "particular"
+          ],
+          "answer": "particular",
+          "explanationTr": "'in particular': özellikle, belirli olarak."
+        },
+        {
+          "key": "particular-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "This ____ type of bird is found only on one island.",
+          "options": [
+            "particular",
+            "parental",
+            "passive",
+            "political",
+            "personal"
+          ],
+          "answer": "particular",
+          "explanationTr": "Tek adada bulunan 'belirli' tür anlatılıyor."
+        },
+        {
+          "key": "particular-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Doctors must pay ____ attention to patients who live alone.",
+          "options": [
+            "physical",
+            "popular",
+            "particular",
+            "parallel",
+            "parental"
+          ],
+          "answer": "particular",
+          "explanationTr": "'pay particular attention to': özellikle dikkat etmek."
+        }
+      ]
+    },
+    {
+      "key": "particularly-adverb",
+      "lemma": "particularly",
+      "pos": "adverb",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "particular-adjective",
+      "highlight": "part",
+      "formationTr": "particular (özel) + -ly (zarf yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "özellikle"
+      ],
+      "examples": [
+        {
+          "en": "The food is good, particularly the fish.",
+          "tr": "Yemekler güzel, özellikle balık."
+        },
+        {
+          "en": "It was a particularly cold winter.",
+          "tr": "Özellikle soğuk bir kıştı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "particularly-adverb-q1",
+          "type": "vocabulary",
+          "prompt": "The disease is dangerous, ____ for old people and small children.",
+          "options": [
+            "particularly",
+            "patiently",
+            "personally",
+            "politely",
+            "practically"
+          ],
+          "answer": "particularly",
+          "explanationTr": "En çok etkilenenler söylenirken 'özellikle' denir."
+        },
+        {
+          "key": "particularly-adverb-q2",
+          "type": "vocabulary",
+          "prompt": "I like all kinds of music, but I am ____ fond of jazz.",
+          "options": [
+            "politely",
+            "patiently",
+            "publicly",
+            "partially",
+            "particularly"
+          ],
+          "answer": "particularly",
+          "explanationTr": "Türler arasından caz 'özellikle' sevilir."
+        },
+        {
+          "key": "particularly-adverb-q3",
+          "type": "vocabulary",
+          "prompt": "The roads are always busy, ____ on Friday evenings.",
+          "options": [
+            "patiently",
+            "punctually",
+            "particularly",
+            "personally",
+            "politely"
+          ],
+          "answer": "particularly",
+          "explanationTr": "Yollar 'özellikle' cuma akşamı kalabalıktır."
+        }
+      ]
+    },
+    {
+      "key": "department-noun",
+      "lemma": "department",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "part",
+      "formationTr": "de- (ayrı) + part (parça) + -ment (isim yapar)",
+      "literalTr": "ayrılmış parça",
+      "meaningsTr": [
+        "bölüm, departman",
+        "bakanlık"
+      ],
+      "examples": [
+        {
+          "en": "She works in the sales department.",
+          "tr": "Satış bölümünde çalışıyor."
+        },
+        {
+          "en": "He is head of the history department.",
+          "tr": "Tarih bölümünün başkanıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "department-noun-q1",
+          "type": "vocabulary",
+          "prompt": "If you have a complaint, please contact our customer service ____.",
+          "options": [
+            "department",
+            "development",
+            "document",
+            "departure",
+            "deposit"
+          ],
+          "answer": "department",
+          "explanationTr": "Şikâyet müşteri hizmetleri 'bölümüne' iletilir. departure 'kalkış' demektir."
+        },
+        {
+          "key": "department-noun-q2",
+          "type": "vocabulary",
+          "prompt": "The university has opened a new ____ of computer engineering.",
+          "options": [
+            "deposit",
+            "department",
+            "document",
+            "apartment",
+            "departure"
+          ],
+          "answer": "department",
+          "explanationTr": "Üniversitede bilgisayar mühendisliği 'bölümü' açılmıştır."
+        },
+        {
+          "key": "department-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He left the police ____ after twenty years to become a private detective.",
+          "options": [
+            "department",
+            "departure",
+            "development",
+            "apartment",
+            "deposit"
+          ],
+          "answer": "department",
+          "explanationTr": "'police department': emniyet, polis teşkilatı."
+        }
+      ]
+    }
+  ]
+}

@@ -111,7 +111,7 @@ Testler: `dotnet test`. Başka bir PostgreSQL kullanmak için `YDSAPP_TEST_DB` o
 
 30 kök ve 494 kelime (son 10 kök ve 134 kelime dahil) 23 Aralık 2026'da proje sahibinin isteğiyle topluca yayınlandı. Bir İngilizce öğretmeni henüz kontrol etmedi; gramer kartları için de aynısı geçerli. Kelimeler panelden sonradan da düzeltilebilir.
 
-41 kök ve 398 kelime daha (pend, fin, lect, val, cur, sens, lev, pel, flu, voc, cis, solv, gen, sta, sum, ple, plic, spir, volv, jus, cred, equ, spond, min, viv, nov, fus, nat, pet, lat, tribut, fid, loc, mem, tect, put, log, clar, man, sci, pat) 30 Aralık 2026'da eklendi: toplam 71 kök, 892 kelime. Bunları da bir İngilizce öğretmeni henüz kontrol etmedi.
+42 kök ve 408 kelime daha (pend, fin, lect, val, cur, sens, lev, pel, flu, voc, cis, solv, gen, sta, sum, ple, plic, spir, volv, jus, cred, equ, spond, min, viv, nov, fus, nat, pet, lat, tribut, fid, loc, mem, tect, put, log, clar, man, sci, pat, part) 30 Aralık 2026'da eklendi: toplam 72 kök, 902 kelime. Bunları da bir İngilizce öğretmeni henüz kontrol etmedi.
 
 ## İçeriği uygulamanın içine koymak
 
