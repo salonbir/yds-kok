@@ -1,0 +1,705 @@
+{
+  "key": "pat",
+  "form": "pat / pass",
+  "meaningTr": "katlanmak, acı çekmek",
+  "origin": "Latince pati (pass-): katlanmak, acı çekmek",
+  "order": 71,
+  "status": "published",
+  "lookalikes": [
+    {
+      "word": "passport",
+      "reasonTr": "Latince passus (adım) kelimesinden gelen pass (geçmek) ile kurulmuştur."
+    },
+    {
+      "word": "pattern",
+      "reasonTr": "Latince pater (baba) kelimesinden gelir; ilk anlamı 'örnek alınan kişi'dir."
+    }
+  ],
+  "words": [
+    {
+      "key": "patient-adjective",
+      "lemma": "patient",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pat",
+      "formationTr": "pat (katlanmak) + -ient (sıfat yapar)",
+      "literalTr": "katlanabilen",
+      "meaningsTr": [
+        "sabırlı"
+      ],
+      "examples": [
+        {
+          "en": "Be patient; the bus will come soon.",
+          "tr": "Sabırlı ol, otobüs birazdan gelir."
+        },
+        {
+          "en": "She is very patient with small children.",
+          "tr": "Küçük çocuklara karşı çok sabırlıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "patient-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "You need to be ____ when you teach beginners, because they learn slowly.",
+          "options": [
+            "urgent",
+            "patient",
+            "violent",
+            "ancient",
+            "absent"
+          ],
+          "answer": "patient",
+          "explanationTr": "Yavaş öğrenenlere ders veren 'sabırlı' olmalıdır."
+        },
+        {
+          "key": "patient-adjective-q2",
+          "type": "preposition",
+          "prompt": "The teacher was very patient ____ the slower pupils.",
+          "options": [
+            "at",
+            "from",
+            "of",
+            "by",
+            "with"
+          ],
+          "answer": "with",
+          "explanationTr": "'patient with somebody': birine karşı sabırlı. Bu sıfat with ile kullanılır."
+        },
+        {
+          "key": "patient-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Bird watchers must be ____, as they often wait for hours to see a single bird.",
+          "options": [
+            "patient",
+            "urgent",
+            "frequent",
+            "ancient",
+            "violent"
+          ],
+          "answer": "patient",
+          "explanationTr": "Saatlerce bekleyen kişi 'sabırlı'dır."
+        }
+      ]
+    },
+    {
+      "key": "patience-noun",
+      "lemma": "patience",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "patient-adjective",
+      "highlight": "pat",
+      "formationTr": "patient (sabırlı) + -ence (isim yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sabır"
+      ],
+      "examples": [
+        {
+          "en": "Teaching requires a lot of patience.",
+          "tr": "Öğretmenlik çok sabır ister."
+        },
+        {
+          "en": "I am losing my patience.",
+          "tr": "Sabrım tükeniyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "patience-noun-q1",
+          "type": "vocabulary",
+          "prompt": "After waiting for two hours, he lost his ____ and left.",
+          "options": [
+            "evidence",
+            "audience",
+            "science",
+            "presence",
+            "patience"
+          ],
+          "answer": "patience",
+          "explanationTr": "İki saat bekleyen kişinin 'sabrı' tükenmiştir. audience 'izleyici' demektir."
+        },
+        {
+          "key": "patience-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Making a clock by hand takes great skill and ____.",
+          "options": [
+            "patience",
+            "absence",
+            "audience",
+            "silence",
+            "violence"
+          ],
+          "answer": "patience",
+          "explanationTr": "Elle saat yapmak beceri ve 'sabır' ister."
+        },
+        {
+          "key": "patience-noun-q3",
+          "type": "vocabulary",
+          "prompt": "She answered every question with endless ____, even the silly ones.",
+          "options": [
+            "evidence",
+            "patience",
+            "audience",
+            "sentence",
+            "absence"
+          ],
+          "answer": "patience",
+          "explanationTr": "Saçma soruları bile yanıtlamak 'sabır' ister."
+        }
+      ]
+    },
+    {
+      "key": "impatient-adjective",
+      "lemma": "impatient",
+      "pos": "adjective",
+      "level": "A2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "patient-adjective",
+      "highlight": "pat",
+      "formationTr": "im- (değil) + patient (sabırlı)",
+      "literalTr": null,
+      "meaningsTr": [
+        "sabırsız"
+      ],
+      "examples": [
+        {
+          "en": "Do not be so impatient!",
+          "tr": "Bu kadar sabırsız olma!"
+        },
+        {
+          "en": "The children were impatient to open their presents.",
+          "tr": "Çocuklar hediyelerini açmak için sabırsızlanıyordu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "impatient-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The drivers grew ____ in the long queue and began to sound their horns.",
+          "options": [
+            "impartial",
+            "impatient",
+            "imaginary",
+            "impressive",
+            "important"
+          ],
+          "answer": "impatient",
+          "explanationTr": "Kuyrukta korna çalan sürücüler 'sabırsız'dır."
+        },
+        {
+          "key": "impatient-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "He is too ____ to read long books; he always jumps to the last page.",
+          "options": [
+            "impartial",
+            "imaginary",
+            "impatient",
+            "immortal",
+            "imperial"
+          ],
+          "answer": "impatient",
+          "explanationTr": "Son sayfaya atlayan okur 'sabırsız'dır."
+        },
+        {
+          "key": "impatient-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The film had not started after an hour, and the audience was getting ____.",
+          "options": [
+            "impartial",
+            "imaginary",
+            "impatient",
+            "immortal",
+            "imperial"
+          ],
+          "answer": "impatient",
+          "explanationTr": "Bir saat bekleyen izleyici 'sabırsızlanır'."
+        }
+      ]
+    },
+    {
+      "key": "passion-noun",
+      "lemma": "passion",
+      "pos": "noun",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pass",
+      "formationTr": "pass (acı çekmek) + -ion (isim yapar)",
+      "literalTr": "insana acı veren güçlü duygu",
+      "meaningsTr": [
+        "tutku"
+      ],
+      "examples": [
+        {
+          "en": "Music is her great passion.",
+          "tr": "Müzik onun büyük tutkusudur."
+        },
+        {
+          "en": "He spoke with passion about human rights.",
+          "tr": "İnsan hakları üzerine tutkuyla konuştu."
+        }
+      ],
+      "questions": [
+        {
+          "key": "passion-noun-q1",
+          "type": "preposition",
+          "prompt": "She has had a passion ____ painting since she was a child.",
+          "options": [
+            "at",
+            "with",
+            "for",
+            "of",
+            "by"
+          ],
+          "answer": "for",
+          "explanationTr": "'passion for something': bir şeye tutku. Bu isim for ile kullanılır."
+        },
+        {
+          "key": "passion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "Football is more than a hobby for him; it is a real ____.",
+          "options": [
+            "passion",
+            "poison",
+            "pension",
+            "position",
+            "portion"
+          ],
+          "answer": "passion",
+          "explanationTr": "Hobiden fazlası 'tutku'dur. pension 'emekli maaşı' demektir."
+        },
+        {
+          "key": "passion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "He plays the violin with such ____ that people in the audience often cry.",
+          "options": [
+            "position",
+            "pension",
+            "passion",
+            "portion",
+            "pollution"
+          ],
+          "answer": "passion",
+          "explanationTr": "İzleyeni ağlatan 'tutkuyla' çalmaktır."
+        }
+      ]
+    },
+    {
+      "key": "passionate-adjective",
+      "lemma": "passionate",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "passion-noun",
+      "highlight": "pass",
+      "formationTr": "passion (tutku) + -ate (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "tutkulu, ateşli"
+      ],
+      "examples": [
+        {
+          "en": "She is passionate about animal rights.",
+          "tr": "Hayvan hakları konusunda çok tutkuludur."
+        },
+        {
+          "en": "He gave a passionate speech.",
+          "tr": "Ateşli bir konuşma yaptı."
+        }
+      ],
+      "questions": [
+        {
+          "key": "passionate-adjective-q1",
+          "type": "preposition",
+          "prompt": "He is passionate ____ protecting the environment.",
+          "options": [
+            "into",
+            "about",
+            "from",
+            "at",
+            "by"
+          ],
+          "answer": "about",
+          "explanationTr": "'passionate about something': bir şeye tutkuyla bağlı. Bu sıfat about ile kullanılır."
+        },
+        {
+          "key": "passionate-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "In a ____ speech, she called on people to fight for their freedom.",
+          "options": [
+            "fortunate",
+            "duplicate",
+            "private",
+            "separate",
+            "passionate"
+          ],
+          "answer": "passionate",
+          "explanationTr": "Özgürlüğe çağıran konuşma 'ateşli'dir."
+        },
+        {
+          "key": "passionate-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Only a ____ collector would travel across the world to buy a single stamp.",
+          "options": [
+            "moderate",
+            "separate",
+            "passionate",
+            "duplicate",
+            "desolate"
+          ],
+          "answer": "passionate",
+          "explanationTr": "Tek pul için dünyayı dolaşan koleksiyoncu 'tutkulu'dur."
+        }
+      ]
+    },
+    {
+      "key": "compassion-noun",
+      "lemma": "compassion",
+      "pos": "noun",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pass",
+      "formationTr": "com- (birlikte) + pass (acı çekmek) + -ion (isim yapar)",
+      "literalTr": "birlikte acı çekme",
+      "meaningsTr": [
+        "merhamet, şefkat"
+      ],
+      "examples": [
+        {
+          "en": "The nurse treated him with compassion.",
+          "tr": "Hemşire ona şefkatle davrandı."
+        },
+        {
+          "en": "He showed no compassion for his enemies.",
+          "tr": "Düşmanlarına hiç merhamet göstermedi."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compassion-noun-q1",
+          "type": "vocabulary",
+          "prompt": "She felt great ____ for the homeless children and gave them food.",
+          "options": [
+            "completion",
+            "composition",
+            "competition",
+            "compassion",
+            "compression"
+          ],
+          "answer": "compassion",
+          "explanationTr": "Evsiz çocuklara duyulan 'merhamet'tir. competition 'yarışma' demektir."
+        },
+        {
+          "key": "compassion-noun-q2",
+          "type": "vocabulary",
+          "prompt": "A good doctor needs not only knowledge but also ____ for people in pain.",
+          "options": [
+            "competition",
+            "composition",
+            "compression",
+            "completion",
+            "compassion"
+          ],
+          "answer": "compassion",
+          "explanationTr": "Acı çekene 'şefkat' gerekir."
+        },
+        {
+          "key": "compassion-noun-q3",
+          "type": "vocabulary",
+          "prompt": "The cruel king had no ____ and punished even children.",
+          "options": [
+            "completion",
+            "comparison",
+            "compassion",
+            "compression",
+            "composition"
+          ],
+          "answer": "compassion",
+          "explanationTr": "Çocukları bile cezalandıran kralda 'merhamet' yoktur."
+        }
+      ]
+    },
+    {
+      "key": "compassionate-adjective",
+      "lemma": "compassionate",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "parentKey": "compassion-noun",
+      "highlight": "pass",
+      "formationTr": "compassion (merhamet) + -ate (sıfat yapar)",
+      "literalTr": null,
+      "meaningsTr": [
+        "merhametli, şefkatli"
+      ],
+      "examples": [
+        {
+          "en": "She is a kind and compassionate woman.",
+          "tr": "İyi kalpli ve merhametli bir kadındır."
+        },
+        {
+          "en": "We need a more compassionate society.",
+          "tr": "Daha merhametli bir topluma ihtiyacımız var."
+        }
+      ],
+      "questions": [
+        {
+          "key": "compassionate-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The ____ nurse sat with the dying man all night, so that he would not be alone.",
+          "options": [
+            "complicated",
+            "compact",
+            "compulsory",
+            "competitive",
+            "compassionate"
+          ],
+          "answer": "compassionate",
+          "explanationTr": "Bütün gece yanında oturan hemşire 'şefkatli'dir."
+        },
+        {
+          "key": "compassionate-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "A ____ person cannot see others suffer without trying to help.",
+          "options": [
+            "compassionate",
+            "compulsory",
+            "competitive",
+            "compact",
+            "complicated"
+          ],
+          "answer": "compassionate",
+          "explanationTr": "Acı çekene yardım eden kişi 'merhametli'dir."
+        },
+        {
+          "key": "compassionate-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "The judge was ____ and gave the poor mother a very light sentence.",
+          "options": [
+            "compassionate",
+            "comparable",
+            "competitive",
+            "compact",
+            "compulsory"
+          ],
+          "answer": "compassionate",
+          "explanationTr": "Hafif ceza veren hâkim 'merhametli' davranmıştır."
+        }
+      ]
+    },
+    {
+      "key": "passive-adjective",
+      "lemma": "passive",
+      "pos": "adjective",
+      "level": "B1",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pass",
+      "formationTr": "pass (katlanmak) + -ive (sıfat yapar)",
+      "literalTr": "başına gelene katlanan",
+      "meaningsTr": [
+        "edilgen, pasif"
+      ],
+      "examples": [
+        {
+          "en": "Do not be a passive listener; ask questions.",
+          "tr": "Pasif bir dinleyici olma, soru sor."
+        },
+        {
+          "en": "Passive smoking is harmful too.",
+          "tr": "Pasif içicilik de zararlıdır."
+        }
+      ],
+      "questions": [
+        {
+          "key": "passive-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "Watching television is a ____ activity, whereas playing sport is active.",
+          "options": [
+            "massive",
+            "passive",
+            "positive",
+            "primitive",
+            "permanent"
+          ],
+          "answer": "passive",
+          "explanationTr": "whereas karşıtlık kurar: spor etkin, televizyon izlemek 'edilgen'dir."
+        },
+        {
+          "key": "passive-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "He is so ____ that he lets other people make all his decisions.",
+          "options": [
+            "positive",
+            "massive",
+            "passive",
+            "possessive",
+            "persuasive"
+          ],
+          "answer": "passive",
+          "explanationTr": "Kararı başkalarına bırakan kişi 'pasif'tir."
+        },
+        {
+          "key": "passive-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "____ smoking means breathing in the smoke of other people's cigarettes.",
+          "options": [
+            "Persuasive",
+            "Massive",
+            "Primitive",
+            "Passive",
+            "Positive"
+          ],
+          "answer": "Passive",
+          "explanationTr": "'passive smoking': pasif içicilik."
+        }
+      ]
+    },
+    {
+      "key": "compatible-adjective",
+      "lemma": "compatible",
+      "pos": "adjective",
+      "level": "B2",
+      "levelSource": "cefr-j",
+      "status": "published",
+      "highlight": "pat",
+      "formationTr": "com- (birlikte) + pat (katlanmak) + -ible (-ebilir)",
+      "literalTr": "birbirine katlanabilen",
+      "meaningsTr": [
+        "uyumlu, bağdaşır"
+      ],
+      "examples": [
+        {
+          "en": "This printer is compatible with my computer.",
+          "tr": "Bu yazıcı bilgisayarımla uyumlu."
+        },
+        {
+          "en": "Are work and family life compatible?",
+          "tr": "İş ile aile yaşamı bağdaşır mı?"
+        }
+      ],
+      "questions": [
+        {
+          "key": "compatible-adjective-q1",
+          "type": "preposition",
+          "prompt": "The new software is not compatible ____ older phones.",
+          "options": [
+            "for",
+            "with",
+            "at",
+            "by",
+            "of"
+          ],
+          "answer": "with",
+          "explanationTr": "'compatible with something': bir şeyle uyumlu. Bu sıfat with ile kullanılır."
+        },
+        {
+          "key": "compatible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The two friends are so ____ that they have shared a flat for years without a quarrel.",
+          "options": [
+            "comparable",
+            "compatible",
+            "compulsory",
+            "competitive",
+            "complicated"
+          ],
+          "answer": "compatible",
+          "explanationTr": "Yıllarca kavga etmeden yaşayanlar 'uyumlu'dur."
+        },
+        {
+          "key": "compatible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Before a blood transfusion, doctors check that the two blood types are ____.",
+          "options": [
+            "compulsory",
+            "compatible",
+            "complicated",
+            "competitive",
+            "countable"
+          ],
+          "answer": "compatible",
+          "explanationTr": "Nakilden önce kan gruplarının 'uyumlu' olduğuna bakılır."
+        }
+      ]
+    },
+    {
+      "key": "incompatible-adjective",
+      "lemma": "incompatible",
+      "pos": "adjective",
+      "level": "C1",
+      "levelSource": "estimate",
+      "status": "published",
+      "parentKey": "compatible-adjective",
+      "highlight": "pat",
+      "formationTr": "in- (değil) + compatible (uyumlu)",
+      "literalTr": null,
+      "meaningsTr": [
+        "uyumsuz, bağdaşmaz"
+      ],
+      "examples": [
+        {
+          "en": "The two systems are incompatible.",
+          "tr": "İki sistem uyumsuz."
+        },
+        {
+          "en": "His ideas are incompatible with democracy.",
+          "tr": "Düşünceleri demokrasiyle bağdaşmıyor."
+        }
+      ],
+      "questions": [
+        {
+          "key": "incompatible-adjective-q1",
+          "type": "vocabulary",
+          "prompt": "The couple separated because they were completely ____ and argued every day.",
+          "options": [
+            "incompatible",
+            "indispensable",
+            "incomplete",
+            "incredible",
+            "inevitable"
+          ],
+          "answer": "incompatible",
+          "explanationTr": "Her gün tartışan çift 'uyumsuz'dur."
+        },
+        {
+          "key": "incompatible-adjective-q2",
+          "type": "vocabulary",
+          "prompt": "The old charger is ____ with the new phone, so you will have to buy another.",
+          "options": [
+            "incomplete",
+            "incompatible",
+            "incapable",
+            "indispensable",
+            "inevitable"
+          ],
+          "answer": "incompatible",
+          "explanationTr": "Yenisi alınacaksa eski şarj aleti 'uyumsuz'dur."
+        },
+        {
+          "key": "incompatible-adjective-q3",
+          "type": "vocabulary",
+          "prompt": "Working at night is ____ with a normal family life, many nurses say.",
+          "options": [
+            "incompatible",
+            "indispensable",
+            "incredible",
+            "incomplete",
+            "incapable"
+          ],
+          "answer": "incompatible",
+          "explanationTr": "Gece çalışmak aile yaşamıyla 'bağdaşmaz'."
+        }
+      ]
+    }
+  ]
+}
